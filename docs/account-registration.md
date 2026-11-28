@@ -9,15 +9,17 @@ L'inscription ne connecte pas automatiquement l'utilisateur. Un message neutre d
 
 ## Clé publique Turnstile
 
-Le Worker sert `/account-config.js` avec le binding public `TURNSTILE_SITE_KEY`. Créez/configurez le widget Cloudflare Turnstile pour le hostname de la page de compte, puis ajoutez sa **Site Key publique** comme variable du Worker Cloudflare. La clé secrète reste uniquement côté API et ne doit jamais être ajoutée à ce dépôt.
+Sur Cloudflare Pages, la route `/account-config.js` est servie par `functions/account-config.js`. Elle lit la variable publique `TURNSTILE_SITE_KEY` dans l'environnement Pages actif et la transmet à la page du compte. Configurez cette variable dans **Aperçu (Preview)** pour tester la PR, puis dans **Production** seulement lors de la mise en production.
+
+Créez/configurez le widget Turnstile pour le hostname de la page de compte. La clé secrète reste uniquement côté API et ne doit jamais être ajoutée à ce dépôt ni à Cloudflare Pages.
 
 La page affiche une erreur explicite tant que la Site Key publique n'est pas configurée. Le renvoi de lien et l'inscription exigent chacun une nouvelle validation Turnstile.
 
 ## Ordre de mise en service
 
-1. Configurer la Site Key publique dans le Worker.
-2. Déployer le site depuis la PR approuvée.
+1. Configurer la Site Key publique dans l'environnement Pages **Aperçu**.
+2. Déployer l'aperçu de cette PR et vérifier que Turnstile s'affiche.
 3. Déployer séparément l'API avec la clé secrète Turnstile et la clé API Brevo.
 4. Tester création, mail de confirmation, connexion avant/après vérification et renvoi.
 
-Cette PR ne configure ni le VPS ni Caddy et ne lance aucun déploiement.
+Cette PR ne configure ni le VPS ni Caddy et ne déploie pas le site en production.
