@@ -229,30 +229,7 @@ function setAuthStage(stage){
   else setTurnstileMode(stage==="forgot"?"password-reset":"")
 }
 function activatePanel(name){
-  $("manageSessionsButton")?.addEventListener("click",async()=>{
-  $("sessionsManager").hidden=false;
-  $("sessionsSummary").textContent="Chargement des sessions…";
-  $("otherSessionsList").innerHTML="";
-  $("revokeOtherSessionsButton").disabled=true;
-  setBusy(dashboardView,true);clearNotice();
-  try{renderOtherSessions(await manageAccountSessions(false))}
-  catch(error){showNotice(error.message,"error")}
-  finally{setBusy(dashboardView,false)}
-});
-$("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
-  if(!window.confirm("Déconnecter toutes les autres sessions de ce compte ? Votre session actuelle restera active."))return;
-  setBusy(dashboardView,true);clearNotice();
-  try{
-    const result=await manageAccountSessions(true);
-    renderOtherSessions(result);
-    const count=get(result,"revokedCount","RevokedCount")||0;
-    showNotice(count
-      ?"Les "+count+" autre"+(count>1?"s":"")+" session"+(count>1?"s":"")+" ont été déconnectées."
-      :"Aucune autre session active à déconnecter.","success")
-  }catch(error){showNotice(error.message,"error")}
-  finally{setBusy(dashboardView,false)}
-});
-document.querySelectorAll(".accountMenuItem").forEach(btn=>btn.classList.toggle("active",btn.dataset.section===name));
+  document.querySelectorAll(".accountMenuItem").forEach(btn=>btn.classList.toggle("active",btn.dataset.section===name));
   document.querySelectorAll(".accountPanel").forEach(panel=>panel.classList.toggle("active",panel.dataset.panel===name));
   if(innerWidth<1000)document.querySelector(".accountContent")?.scrollIntoView({behavior:"smooth",block:"start"})
 }
@@ -417,6 +394,29 @@ $("changePasswordForm")?.addEventListener("submit",async e=>{
     $("loginEmail").value=email;
     $("loginPassword").value="";
     showNotice("Mot de passe modifié. Reconnectez-vous avec votre nouveau mot de passe.","success")
+  }catch(error){showNotice(error.message,"error")}
+  finally{setBusy(dashboardView,false)}
+});
+$("manageSessionsButton")?.addEventListener("click",async()=>{
+  $("sessionsManager").hidden=false;
+  $("sessionsSummary").textContent="Chargement des sessions…";
+  $("otherSessionsList").innerHTML="";
+  $("revokeOtherSessionsButton").disabled=true;
+  setBusy(dashboardView,true);clearNotice();
+  try{renderOtherSessions(await manageAccountSessions(false))}
+  catch(error){showNotice(error.message,"error")}
+  finally{setBusy(dashboardView,false)}
+});
+$("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
+  if(!window.confirm("Déconnecter toutes les autres sessions de ce compte ? Votre session actuelle restera active."))return;
+  setBusy(dashboardView,true);clearNotice();
+  try{
+    const result=await manageAccountSessions(true);
+    renderOtherSessions(result);
+    const count=get(result,"revokedCount","RevokedCount")||0;
+    showNotice(count
+      ?"Les "+count+" autre"+(count>1?"s":"")+" session"+(count>1?"s":"")+" ont été déconnectées."
+      :"Aucune autre session active à déconnecter.","success")
   }catch(error){showNotice(error.message,"error")}
   finally{setBusy(dashboardView,false)}
 });
