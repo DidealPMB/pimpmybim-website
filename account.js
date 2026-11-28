@@ -408,14 +408,14 @@ $("manageSessionsButton")?.addEventListener("click",async()=>{
   finally{setBusy(dashboardView,false)}
 });
 $("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
-  if(!window.confirm("Déconnecter toutes les autres sessions de ce compte ? Votre session actuelle restera active."))return;
+  if(!window.confirm("Révoquer les jetons des autres sessions ? Votre session actuelle restera active. Les sessions révoquées perdront leur accès au prochain renouvellement ; un jeton d’accès déjà délivré reste valable jusqu’à son expiration."))return;
   setBusy(dashboardView,true);clearNotice();
   try{
     const result=await manageAccountSessions(true);
     renderOtherSessions(result);
     const count=get(result,"revokedCount","RevokedCount")||0;
     showNotice(count
-      ?"Les "+count+" autre"+(count>1?"s":"")+" session"+(count>1?"s":"")+" ont été déconnectées."
+      ?"Les jetons de renouvellement de "+count+" autre"+(count>1?"s":"")+" session"+(count>1?"s":"")+" ont été révoqués."
       :"Aucune autre session active à déconnecter.","success")
   }catch(error){showNotice(error.message,"error")}
   finally{setBusy(dashboardView,false)}
