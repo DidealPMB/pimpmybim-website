@@ -218,9 +218,19 @@
           <section class="accountPanel" data-panel="security">
             <div class="panelHeader"><div><div class="accountKicker">SÉCURITÉ</div><h2>Gestion du compte</h2><p class="accountMuted">Les fonctions liées aux emails seront activées avec le service d'envoi automatique.</p></div></div>
             <div class="securityGrid">
-              <article class="securityCard"><div><strong>Mot de passe</strong><span>Modifier ou récupérer votre mot de passe.</span></div><button class="accountButton ghost" type="button" disabled>Bientôt</button></article>
+              <article class="securityCard"><div><strong>Mot de passe</strong><span>Modifier ou récupérer votre mot de passe.</span></div><button id="showChangePasswordForm" class="accountButton ghost" type="button">Modifier</button></article>
               <article class="securityCard"><div><strong>Vérification email</strong><span>Valider l'adresse email liée à votre compte.</span></div><button class="accountButton ghost" type="button" disabled>Bientôt</button></article>
               <article class="securityCard"><div><strong>Sessions</strong><span>Déconnecter vos sessions actives sur les autres appareils.</span></div><button class="accountButton ghost" type="button" disabled>Bientôt</button></article>
+              <form id="changePasswordForm" class="accountForm" hidden>
+                <label><span>Mot de passe actuel</span><input id="currentPassword" name="currentPassword" type="password" autocomplete="current-password" required></label>
+                <label><span>Nouveau mot de passe</span><input id="newPassword" name="newPassword" type="password" autocomplete="new-password" minlength="8" maxlength="256" required placeholder="8 caractères minimum"></label>
+                <label><span>Confirmer le nouveau mot de passe</span><input id="confirmNewPassword" name="confirmNewPassword" type="password" autocomplete="new-password" minlength="8" maxlength="256" required placeholder="Répétez le mot de passe"></label>
+                <div class="changePasswordActions">
+                  <button class="accountButton primary" type="submit">Changer mon mot de passe</button>
+                  <button id="cancelChangePassword" class="accountButton ghost" type="button">Annuler</button>
+                </div>
+                <p class="authHint">Après le changement, vous devrez vous reconnecter. Les autres appareils devront également renouveler leur connexion.</p>
+              </form>
             </div>
           </section>
         </div>
@@ -231,6 +241,6 @@
   <footer class="siteFooter"></footer>
   <script src="site-shell.js?v=20261002-account5"></script>
   <script src="/account-config"></script>
-  <script src="account.js?v=20261128-password-reset1"></script>
+  <script src="account.js?v=20261128-password-change1"></script>
 </body>
 </html>
