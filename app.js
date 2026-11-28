@@ -6,16 +6,16 @@ installGlobalNav();
 function renderAccountNav(){
  const link=$(".accountNavLink");if(!link)return;
  let data=null;try{data=JSON.parse(sessionStorage.getItem("pmb-account-web-session-v1")||"null")}catch{}
- const user=data?.user||data?.User||null,connected=Boolean((data?.accessToken||data?.AccessToken)&&user);
+ const user=data?.user||data?.User||null,connected=Boolean((data?.accessToken||data?.AccessToken)&&user),en=localStorage.getItem("pmb-site-lang")==="en";
  const name=user?.displayName||user?.DisplayName||user?.name||"";
  const email=user?.email||user?.Email||"";
  const initials=(name||email||"P").trim().split(/[\s@._-]+/).filter(Boolean).slice(0,2).map(x=>x[0]).join("").toUpperCase()||"P";
  link.classList.toggle("isConnected",connected);
  const avatar=$(".accountNavAvatar",link),title=$(".accountNavTitle",link),state=$(".accountNavState",link);
  if(avatar)avatar.textContent=connected?initials:"♙";
- if(title)title.textContent=connected?(name.split(/\s+/)[0]||"Mon compte"):"Mon compte";
- if(state)state.textContent=connected?"Compte connecté":"Se connecter";
- link.setAttribute("aria-label",connected?"Mon compte — connecté":"Se connecter à mon compte");
+ if(title)title.textContent=connected?(name.split(/\s+/)[0]||(en?"Account":"Mon compte")):(en?"Account":"Mon compte");
+ if(state)state.textContent=connected?(en?"Connected":"Compte connecté"):(en?"Sign in":"Se connecter");
+ link.setAttribute("aria-label",connected?(en?"Account — connected":"Mon compte — connecté"):(en?"Sign in to your account":"Se connecter à mon compte"));
 }
 renderAccountNav();
 window.addEventListener("storage",e=>{if(e.key==="pmb-account-web-session-v1")renderAccountNav()});
