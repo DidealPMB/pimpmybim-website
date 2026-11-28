@@ -9,7 +9,7 @@ L'inscription ne connecte pas automatiquement l'utilisateur. Un message neutre d
 
 ## Clé publique Turnstile
 
-Sur Cloudflare Pages, la route `/account-config.js` est servie par `functions/account-config.js`. Elle lit la variable publique `TURNSTILE_SITE_KEY` dans l'environnement Pages actif et la transmet à la page du compte. Configurez cette variable dans **Aperçu (Preview)** pour tester la PR, puis dans **Production** seulement lors de la mise en production.
+Sur Cloudflare Pages, `functions/account-config.js` est servi à l'URL `/account-config` (sans extension). La fonction lit la variable publique `TURNSTILE_SITE_KEY` dans l'environnement Pages actif et la transmet à la page du compte. Configurez cette variable dans **Aperçu (Preview)** pour tester la PR, puis dans **Production** seulement lors de la mise en production.
 
 Créez/configurez le widget Turnstile pour le hostname de la page de compte. La clé secrète reste uniquement côté API et ne doit jamais être ajoutée à ce dépôt ni à Cloudflare Pages.
 
