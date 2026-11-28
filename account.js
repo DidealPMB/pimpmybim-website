@@ -89,6 +89,39 @@ async function authorized(path,options={}){
   }
 }
 function formatDate(value){if(!value)return"—";const d=new Date(value);return Number.isNaN(d.getTime())?"—":new Intl.DateTimeFormat("fr-FR",{day:"2-digit",month:"2-digit",year:"numeric"}).format(d)}
+function formatDateTime(value){if(!value)return"—";const d=new Date(value);return Number.isNaN(d.getTime())?"—":new Intl.DateTimeFormat("fr-FR",{day:"2-digit",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"}).format(d)}
+async function manageAccountSessions(revokeOthers=false){
+  const run=()=>request("/api/account/sessions/manage",{
+    method:"POST",
+    headers:{"Authorization":"Bearer "+token()},
+    body:JSON.stringify({refreshToken:refreshToken(),revokeOthers})
+  });
+  try{return await run()}catch(err){
+    if(err.status!==401||!refreshToken())throw err;
+    const fresh=await request("/api/account/token/refresh",{method:"POST",body:JSON.stringify({refreshToken:refreshToken()})});
+    saveSession(fresh);
+    return run()
+  }
+}
+function renderOtherSessions(snapshot){
+  const sessions=get(snapshot,"otherSessions","OtherSessions")||[];
+  const list=$("otherSessionsList");list.innerHTML="";
+  $("sessionsSummary").textContent=sessions.length
+    ?sessions.length+" autre"+(sessions.length>1?"s":"")+" session"+(sessions.length>1?"s":"")+" active"+(sessions.length>1?"s":"")+". Votre session actuelle est conservée."
+    :"Aucune autre session active. Votre session actuelle est conservée.";
+  $("revokeOtherSessionsButton").disabled=sessions.length===0;
+  sessions.forEach(item=>{
+    const row=document.createElement("div");row.className="accountDevice";
+    const info=document.createElement("div");
+    const title=document.createElement("strong");
+    title.textContent="Connexion du "+formatDateTime(get(item,"createdAtUtc","CreatedAtUtc"));
+    const meta=document.createElement("div");meta.className="accountDeviceMeta";
+    const expires=document.createElement("span");expires.textContent="Expire le "+formatDateTime(get(item,"expiresAtUtc","ExpiresAtUtc"));
+    meta.append(expires);info.append(title,meta);
+    const status=document.createElement("span");status.className="accountDeviceStatus active";status.textContent="Active";
+    row.append(info,status);list.appendChild(row)
+  })
+}
 function planLabel(code,name){const c=String(code||"FREE").toUpperCase();if(c==="PREMIUM")return"IFC Pro";if(c==="PRO")return"IFC Control";if(c==="FREE")return"IFC Viewer";if(c==="TRIAL")return"IFC Trial";if(c==="OWNER"||c==="PROMAX")return"PMB Owner";return name||("PMB "+c)}
 function projectLimitText(value){return value===null||value===undefined?"Illimité":String(value)}
 function initials(name){const parts=String(name||"P").trim().split(/\s+/).filter(Boolean);return (parts[0]?.[0]||"P")+(parts.length>1?(parts.at(-1)?.[0]||""):"")}
@@ -361,6 +394,29 @@ $("changePasswordForm")?.addEventListener("submit",async e=>{
     $("loginEmail").value=email;
     $("loginPassword").value="";
     showNotice("Mot de passe modifié. Reconnectez-vous avec votre nouveau mot de passe.","success")
+  }catch(error){showNotice(error.message,"error")}
+  finally{setBusy(dashboardView,false)}
+});
+$("manageSessionsButton")?.addEventListener("click",async()=>{
+  $("sessionsManager").hidden=false;
+  $("sessionsSummary").textContent="Chargement des sessions…";
+  $("otherSessionsList").innerHTML="";
+  $("revokeOtherSessionsButton").disabled=true;
+  setBusy(dashboardView,true);clearNotice();
+  try{renderOtherSessions(await manageAccountSessions(false))}
+  catch(error){showNotice(error.message,"error")}
+  finally{setBusy(dashboardView,false)}
+});
+$("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
+  if(!window.confirm("Révoquer les jetons des autres sessions ? Votre session actuelle restera active. Les sessions révoquées perdront leur accès au prochain renouvellement ; un jeton d’accès déjà délivré reste valable jusqu’à son expiration."))return;
+  setBusy(dashboardView,true);clearNotice();
+  try{
+    const result=await manageAccountSessions(true);
+    renderOtherSessions(result);
+    const count=get(result,"revokedCount","RevokedCount")||0;
+    showNotice(count
+      ?"Les jetons de renouvellement de "+count+" autre"+(count>1?"s":"")+" session"+(count>1?"s":"")+" ont été révoqués."
+      :"Aucune autre session active à déconnecter.","success")
   }catch(error){showNotice(error.message,"error")}
   finally{setBusy(dashboardView,false)}
 });

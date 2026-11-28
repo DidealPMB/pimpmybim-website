@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="style.css?v=20261002-account4">
   <link rel="stylesheet" href="theme-v2.css?v=20261002-account4">
   <link rel="stylesheet" href="pro-pages.css?v=20261002-account4">
-  <link rel="stylesheet" href="account.css?v=20261002-account5">
+  <link rel="stylesheet" href="account.css?v=20261129-sessions1">
 </head>
 <body>
   <div class="noise"></div>
@@ -220,7 +220,17 @@
             <div class="securityGrid">
               <article class="securityCard"><div><strong>Mot de passe</strong><span>Modifier ou récupérer votre mot de passe.</span></div><button id="showChangePasswordForm" class="accountButton ghost" type="button">Modifier</button></article>
               <article class="securityCard"><div><strong>Vérification email</strong><span>Valider l'adresse email liée à votre compte.</span></div><button class="accountButton ghost" type="button" disabled>Bientôt</button></article>
-              <article class="securityCard"><div><strong>Sessions</strong><span>Déconnecter vos sessions actives sur les autres appareils.</span></div><button class="accountButton ghost" type="button" disabled>Bientôt</button></article>
+              <article class="securityCard"><div><strong>Sessions</strong><span>Consulter les connexions actives et fermer celles des autres appareils.</span></div><button id="manageSessionsButton" class="accountButton ghost" type="button">Gérer</button></article>
+              <div id="sessionsManager" class="accountCard sessionsManager" hidden>
+                <div class="accountKicker">SESSIONS ACTIVES</div>
+                <h3>Connexions à votre compte</h3>
+                <p id="sessionsSummary" class="accountMuted">Chargement des sessions…</p>
+                <p class="authHint">La date de connexion et l’expiration sont affichées. Les noms d’appareil ne sont pas disponibles. Une session déjà ouverte peut rester utilisable jusqu’à l’expiration de son jeton d’accès.</p>
+                <div id="otherSessionsList" class="accountDeviceList"></div>
+                <div class="sessionManagerActions">
+                  <button id="revokeOtherSessionsButton" class="accountButton ghost" type="button" disabled>Révoquer les autres sessions</button>
+                </div>
+              </div>
               <form id="changePasswordForm" class="accountForm" hidden>
                 <label><span>Mot de passe actuel</span><input id="currentPassword" name="currentPassword" type="password" autocomplete="current-password" required></label>
                 <label><span>Nouveau mot de passe</span><input id="newPassword" name="newPassword" type="password" autocomplete="new-password" minlength="8" maxlength="256" required placeholder="8 caractères minimum"></label>
@@ -241,6 +251,6 @@
   <footer class="siteFooter"></footer>
   <script src="site-shell.js?v=20261002-account5"></script>
   <script src="/account-config"></script>
-  <script src="account.js?v=20261128-password-change1"></script>
+  <script src="account.js?v=20261129-sessions1"></script>
 </body>
 </html>
