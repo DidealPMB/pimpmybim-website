@@ -37,7 +37,7 @@
             <p id="authSubtitle" class="accountMuted">Retrouvez vos licences, appareils et droits PMB.</p>
           </div>
 
-          <div class="authTabs" role="tablist" aria-label="Accès au compte">
+          <div id="authTabs" class="authTabs" role="tablist" aria-label="Accès au compte">
             <button id="showLogin" class="authTab active" type="button" role="tab" aria-selected="true">Se connecter</button>
             <button id="showRegister" class="authTab" type="button" role="tab" aria-selected="false">Créer un compte</button>
           </div>
@@ -57,8 +57,31 @@
               <input id="loginPassword" name="password" type="password" autocomplete="current-password" required placeholder="••••••••">
             </label>
             <button class="accountButton primary" type="submit">Se connecter</button>
-            <button id="forgotPasswordButton" class="authTextButton" type="button" disabled>Mot de passe oublié ?</button>
+            <button id="forgotPasswordButton" class="authTextButton" type="button">Mot de passe oublié ?</button>
             <button id="resendVerificationButton" class="authTextButton" type="button" hidden>Renvoyer le lien de vérification</button>
+          </form>
+
+          <form id="forgotPasswordForm" class="accountForm" hidden>
+            <label>
+              <span>Adresse email</span>
+              <input id="forgotEmail" name="email" type="email" autocomplete="email" required placeholder="vous@entreprise.fr">
+            </label>
+            <p class="authHint">Si un compte existe pour cette adresse, vous recevrez un lien valable quelques minutes.</p>
+            <button class="accountButton primary" type="submit">Envoyer le lien de réinitialisation</button>
+            <button id="backToLoginFromForgot" class="authTextButton" type="button">Retour à la connexion</button>
+          </form>
+
+          <form id="resetPasswordForm" class="accountForm" hidden>
+            <label>
+              <span>Nouveau mot de passe</span>
+              <input id="resetPassword" name="newPassword" type="password" autocomplete="new-password" minlength="8" maxlength="256" required placeholder="8 caractères minimum">
+            </label>
+            <label>
+              <span>Confirmer le nouveau mot de passe</span>
+              <input id="resetPasswordConfirm" name="newPasswordConfirm" type="password" autocomplete="new-password" minlength="8" maxlength="256" required placeholder="Répétez le mot de passe">
+            </label>
+            <button class="accountButton primary" type="submit">Enregistrer le nouveau mot de passe</button>
+            <button id="backToLoginFromReset" class="authTextButton" type="button">Retour à la connexion</button>
           </form>
 
           <form id="registerForm" class="accountForm" hidden>
@@ -208,6 +231,6 @@
   <footer class="siteFooter"></footer>
   <script src="site-shell.js?v=20261002-account5"></script>
   <script src="/account-config"></script>
-  <script src="account.js?v=20261127-email-verification1"></script>
+  <script src="account.js?v=20261128-password-reset1"></script>
 </body>
 </html>

@@ -5,6 +5,7 @@ let turnstileWidgetId=null;
 let turnstileToken="";
 let turnstileAction="";
 let turnstileLoadPromise=null;
+let passwordResetToken="";
 const $=id=>document.getElementById(id);
 const authView=$("authView"),dashboardView=$("dashboardView"),guestHero=$("guestHero"),notice=$("accountNotice");
 let session=loadSession();
@@ -46,7 +47,9 @@ function setTurnstileMode(mode){
   }
   $("turnstileHelp").textContent=mode==="register"
     ?"Confirmez que vous êtes une personne pour créer votre compte."
-    :"Confirmez que vous êtes une personne pour demander un nouveau lien.";
+    :mode==="password-reset"
+      ?"Confirmez que vous êtes une personne pour recevoir un lien de réinitialisation."
+      :"Confirmez que vous êtes une personne pour demander un nouveau lien.";
   loadTurnstile().then(()=>{
     if(turnstileWidgetId!==null){window.turnstile.reset(turnstileWidgetId);return}
     turnstileWidgetId=window.turnstile.render("#turnstileWidget",{
@@ -178,6 +181,13 @@ function switchAuth(mode){
   if(login)$("resendVerificationButton").hidden=true;
   setTurnstileMode(login?"":"register")
 }
+function setAuthStage(stage){
+  const modes=["login","register","forgot","reset"];
+  modes.forEach(mode=>{const form=$(mode==="login"?"loginForm":mode==="register"?"registerForm":mode==="forgot"?"forgotPasswordForm":"resetPasswordForm");if(form)form.hidden=mode!==stage});
+  $("authTabs").hidden=stage==="forgot"||stage==="reset";
+  if(stage==="login"||stage==="register")switchAuth(stage);
+  else setTurnstileMode(stage==="forgot"?"password-reset":"")
+}
 function activatePanel(name){
   document.querySelectorAll(".accountMenuItem").forEach(btn=>btn.classList.toggle("active",btn.dataset.section===name));
   document.querySelectorAll(".accountPanel").forEach(panel=>panel.classList.toggle("active",panel.dataset.panel===name));
@@ -207,7 +217,52 @@ function choosePlan(plan){
 }
 $("showLogin")?.addEventListener("click",()=>switchAuth("login"));
 $("showRegister")?.addEventListener("click",()=>switchAuth("register"));
-$("forgotPasswordButton")?.addEventListener("click",()=>showNotice("La récupération par email sera activée avec l'envoi automatique des emails PMB.",""));
+$("forgotPasswordButton")?.addEventListener("click",()=>{
+  $("forgotEmail").value=$("loginEmail").value.trim();
+  clearNotice();setAuthStage("forgot");$("forgotEmail").focus()
+});
+$("forgotPasswordForm")?.addEventListener("submit",async e=>{
+  e.preventDefault();clearNotice();
+  const captchaToken=currentTurnstileToken();
+  if(!captchaToken){
+    setTurnstileMode("password-reset");
+    showNotice("Complétez la vérification anti-robot avant de demander le lien.","error");
+    return
+  }
+  setBusy(authView,true);
+  try{
+    const result=await request("/api/account/password/forgot",{
+      method:"POST",
+      body:JSON.stringify({email:$("forgotEmail").value.trim(),turnstileToken:captchaToken})
+    });
+    showNotice(result.message||"Si un compte correspond à cette adresse, un lien de réinitialisation a été envoyé.","success");
+    resetTurnstile()
+  }catch(err){showNotice(err.message,"error");resetTurnstile()}
+  finally{setBusy(authView,false)}
+});
+$("resetPasswordForm")?.addEventListener("submit",async e=>{
+  e.preventDefault();clearNotice();
+  const password=$("resetPassword").value;
+  if(password!==$("resetPasswordConfirm").value){
+    showNotice("Les deux mots de passe ne correspondent pas.","error");return
+  }
+  if(!passwordResetToken){
+    showNotice("Ce lien de réinitialisation est absent ou a expiré. Demandez-en un nouveau.","error");return
+  }
+  setBusy(authView,true);
+  try{
+    await request("/api/account/password/reset",{
+      method:"POST",
+      body:JSON.stringify({token:passwordResetToken,newPassword:password})
+    });
+    passwordResetToken="";saveSession(null);$("resetPasswordForm").reset();
+    setAuthStage("login");
+    showNotice("Votre mot de passe a été modifié. Vous pouvez vous connecter.","success")
+  }catch(err){showNotice(err.message,"error")}
+  finally{setBusy(authView,false)}
+});
+$("backToLoginFromForgot")?.addEventListener("click",()=>{clearNotice();switchAuth("login")});
+$("backToLoginFromReset")?.addEventListener("click",()=>{passwordResetToken="";history.replaceState(null,"",location.pathname+location.hash);clearNotice();switchAuth("login")});
 $("loginForm")?.addEventListener("submit",async e=>{
   e.preventDefault();clearNotice();setBusy(authView,true);
   try{await authenticate("/api/account/login",{email:$("loginEmail").value.trim(),password:$("loginPassword").value})}
@@ -300,8 +355,20 @@ async function handleVerificationLink(){
   return true
 }
 
+async function handlePasswordResetLink(){
+  const params=new URLSearchParams(location.search);
+  const resetToken=params.get("reset");
+  if(resetToken===null)return false;
+  history.replaceState(null,"",location.pathname+location.hash);
+  passwordResetToken=resetToken;
+  saveSession(null);showGuest();setAuthStage("reset");
+  if(!passwordResetToken)showNotice("Ce lien de réinitialisation est absent ou invalide. Demandez-en un nouveau.","error");
+  return true
+}
+
 (async function boot(){
   if(await handleVerificationLink())return;
+  if(await handlePasswordResetLink())return;
   if(!session){showGuest();return}
   try{await loadDashboard()}
   catch{saveSession(null);showGuest();showNotice("Votre session a expiré. Connectez-vous à nouveau.","error")}
