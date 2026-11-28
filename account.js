@@ -328,6 +328,42 @@ $("resendVerificationButton")?.addEventListener("click",async()=>{
   }catch(err){showNotice(err.message,"error");resetTurnstile()}
   finally{setBusy(authView,false)}
 });
+$("showChangePasswordForm")?.addEventListener("click",()=>{
+  clearNotice();
+  $("changePasswordForm").hidden=false;
+  $("currentPassword").focus()
+});
+$("cancelChangePassword")?.addEventListener("click",()=>{
+  $("changePasswordForm").reset();
+  $("changePasswordForm").hidden=true;
+  clearNotice()
+});
+$("changePasswordForm")?.addEventListener("submit",async e=>{
+  e.preventDefault();clearNotice();
+  const currentPassword=$("currentPassword").value;
+  const newPassword=$("newPassword").value;
+  if(newPassword!==$("confirmNewPassword").value){
+    showNotice("Les deux nouveaux mots de passe ne correspondent pas.","error");return
+  }
+  if(newPassword===currentPassword){
+    showNotice("Choisissez un mot de passe différent de l’actuel.","error");return
+  }
+  setBusy(dashboardView,true);
+  try{
+    await authorized("/api/account/password/change",{
+      method:"POST",
+      body:JSON.stringify({currentPassword,newPassword})
+    });
+    const email=$("sidebarEmail").textContent.trim();
+    $("changePasswordForm").reset();
+    $("changePasswordForm").hidden=true;
+    saveSession(null);showGuest();switchAuth("login");
+    $("loginEmail").value=email;
+    $("loginPassword").value="";
+    showNotice("Mot de passe modifié. Reconnectez-vous avec votre nouveau mot de passe.","success")
+  }catch(error){showNotice(error.message,"error")}
+  finally{setBusy(dashboardView,false)}
+});
 document.querySelectorAll(".accountMenuItem").forEach(btn=>btn.addEventListener("click",()=>activatePanel(btn.dataset.section)));
 $("refreshAccount")?.addEventListener("click",async()=>{
   setBusy(dashboardView,true);clearNotice();
