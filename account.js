@@ -134,7 +134,7 @@ function renderFeatures(features){
 function renderDevices(devices){
   const root=$("deviceList");root.innerHTML="";
   const list=Array.isArray(devices)?devices:[];
-  if(!list.length){root.innerHTML='<div class="accountDeviceEmpty">Le détail des appareils n’est pas encore disponible. Consultez le compteur d’activations dans la vue d’ensemble.</div>';return}
+  if(!list.length){root.innerHTML='<div class="accountDeviceEmpty"><span class="accountDeviceEmptyIcon" aria-hidden="true">⌘</span><strong>Aucun appareil affiché pour le moment</strong><span>Les appareils apparaîtront ici après leur activation depuis PMB Platform. Les données de licence restent liées à l’appareil.</span></div>';return}
   list.forEach(device=>{
     const active=Boolean(get(device,"isActive","IsActive"));
     const name=get(device,"machineName","MachineName")||"Appareil sans nom";
