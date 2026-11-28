@@ -9,7 +9,7 @@ let passwordResetToken="";
 const $=id=>document.getElementById(id);
 const authView=$("authView"),dashboardView=$("dashboardView"),guestHero=$("guestHero"),notice=$("accountNotice");
 let session=loadSession();
-let currentPlanCode="FREE";
+let currentPlanCode="";
 let billingCycle="monthly";
 
 function loadSession(){try{return JSON.parse(sessionStorage.getItem(SESSION_KEY)||"null")}catch{return null}}
@@ -122,7 +122,7 @@ function renderDevices(devices){
 function profileName(profile){return get(profile,"displayName","DisplayName","name","Name")||"Utilisateur PMB"}
 function profileEmail(profile){return get(profile,"email","Email")||""}
 function renderDashboard(profile,ent,devices){
-  const code=get(ent,"planCode","PlanCode")||"FREE";
+  const code=get(ent,"planCode","PlanCode")||"";
   currentPlanCode=String(code).toUpperCase();
   const name=get(ent,"planName","PlanName");
   const limits=get(ent,"limits","Limits")||{};
@@ -143,25 +143,32 @@ function renderDashboard(profile,ent,devices){
   $("profileEmail").textContent=email||"—";
   $("profileStatus").textContent=disabled?"Désactivé":"Actif";
   $("profileStatusBadge").textContent=disabled?"Désactivé":"Compte actif";
-  $("planName").textContent=planLabel(code,name);
-  $("licenseStatus").textContent=licenseActive===false&&currentPlanCode!=="FREE"?"Licence inactive":String(licenseStatus);
-  $("projectLimit").textContent=projectLimitText(get(limits,"maxProjects","MaxProjects"));
-  $("activationCount").textContent=String(active)+" / "+String(max);
-  $("activationBadge").textContent=String(active)+" / "+String(max)+" activations";
-  $("expiresAt").textContent=expires?formatDate(expires):"—";
-  $("expiryCaption").textContent=expires?"date d'expiration":"aucune expiration";
-  renderFeatures(get(ent,"features","Features")||[]);
+  $("planName").textContent=ent?planLabel(code,name):"Détails indisponibles";
+  $("licenseStatus").textContent=ent?(licenseActive===false&&currentPlanCode!=="FREE"?"Licence inactive":String(licenseStatus)):"Droits liés à un appareil";
+  $("projectLimit").textContent=ent?projectLimitText(get(limits,"maxProjects","MaxProjects")):"—";
+  $("activationCount").textContent=ent?String(active)+" / "+String(max):"—";
+  $("activationBadge").textContent=ent?String(active)+" / "+String(max)+" activations":"Détails indisponibles";
+  $("expiresAt").textContent=ent?(expires?formatDate(expires):"—"):"—";
+  $("expiryCaption").textContent=ent?(expires?"date d'expiration":"aucune expiration"):"données indisponibles";
+  if(ent)renderFeatures(get(ent,"features","Features")||[]);
+  else $("featureList").innerHTML='<span class="accountMuted">Les droits de cette licence sont liés à un appareil. Le portail ne les affiche pas encore.</span>';
   renderDevices(devices);
   renderPlanState();
   showAccount()
 }
+function isMachineIdRequired(error){
+  const errors=get(error?.data,"errors","Errors")||{};
+  return Object.keys(errors).some(key=>key.toLowerCase()==="machineid")
+}
 async function loadDashboard(){
   clearNotice();
-  const [profile,ent]=await Promise.all([
-    authorized("/api/account/me"),
-    authorized("/api/account/entitlements")
-  ]);
-  renderDashboard(profile,ent,[])
+  const profile=await authorized("/api/account/me");
+  let ent=null;
+  try{ent=await authorized("/api/account/entitlements")}
+  catch(error){if(!isMachineIdRequired(error))throw error}
+  renderDashboard(profile,ent,[]);
+  if(!ent)showNotice("Compte connecté. Les droits de licence sont liés à un appareil et ne sont pas encore affichés dans ce portail.","info");
+  return Boolean(ent)
 }
 async function authenticate(path,payload){
   const data=await request(path,{method:"POST",body:JSON.stringify(payload)});
@@ -324,7 +331,7 @@ $("resendVerificationButton")?.addEventListener("click",async()=>{
 document.querySelectorAll(".accountMenuItem").forEach(btn=>btn.addEventListener("click",()=>activatePanel(btn.dataset.section)));
 $("refreshAccount")?.addEventListener("click",async()=>{
   setBusy(dashboardView,true);clearNotice();
-  try{await loadDashboard();showNotice("Compte et droits actualisés.","success")}
+  try{if(await loadDashboard())showNotice("Compte et droits actualisés.","success")}
   catch(err){showNotice(err.message,"error")}
   finally{setBusy(dashboardView,false)}
 });
