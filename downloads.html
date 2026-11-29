@@ -1,1 +1,47 @@
-<!doctype html><html lang="fr" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Téléchargements — Pimp My BIM</title><link rel="stylesheet" href="style.css?v=20260831-1"><link rel="stylesheet" href="theme-v2.css?v=20261129-account2"></head><body><header><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/Logo_avec%20transparence.png" alt="Pimp My BIM"></a><nav class="navlinks"><a href="index.html#revit">Plugin Revit</a><a href="index.html#ifc">IFC Platform</a><a href="docs.html">Documentation Plugin Revit</a><a href="docs-app.html">Documentation IFC</a><a class="navcta" href="index.html#pricing">Tarifs →</a></nav><div class="controls"><button class="iconbtn" id="themeToggle">☾</button><button class="langbtn" id="langToggle">FR</button></div></div></header><main><section class="resourceHero"><div class="wrap"><div class="kicker">DOWNLOAD CENTER</div><h1>Télécharger, installer, commencer.</h1><p class="heroCopy">Les versions actuellement disponibles sont des préversions internes. Les achats en ligne ne sont pas encore ouverts. Les installateurs publiés sont affichés ci-dessous.</p><div class="resourceGrid"><article class="resourceCard" id="revit"><span class="statusPill">PMB REVIT PLUGIN</span><h2>Plugin Revit</h2><p>Plugin Windows pour Autodesk Revit. La version interne de prévisualisation est en cours de validation ; aucun installateur public n’est encore proposé.</p><div class="docsList"><div><strong>Compatibilité visée</strong><span>Revit 2023 à 2027, selon la build utilisée.</span></div><div><strong>Préversion interne</strong><span>La version publique et ses installateurs restent à publier.</span></div><div><strong>Licence</strong><span>Les offres Free, Pro et Premium ne sont pas encore ouvertes à l’achat.</span></div></div><div class="actions"><a class="btn primary" id="revitAccess" href="mailto:support@pimpmybim.fr?subject=Demande%20d%E2%80%99acc%C3%A8s%20b%C3%AAta%20PMB%20Revit">Demander un accès bêta</a><a class="btn" href="docs.html#installation">Guide d'installation</a></div></article><article class="resourceCard" id="ifc"><span class="statusPill">PMB IFC PLATFORM</span><h2>IFC Viewer & Control</h2><p>Application Windows de bureau. Les IFC sont ouverts et traités localement sur le poste ; les fonctions avancées comprennent règles qualité, BCF, comparaison, optimisation géométrique, nomenclatures et Data Manager.</p><div class="docsList"><div id="ifcReleaseFallback"><strong>Bêta sur demande</strong><span>Contactez-nous pour participer au programme pilote.</span></div><div id="ifcRelease" hidden><strong>Dernière bêta Windows</strong><span id="ifcReleaseVersion"></span><a class="btn primary" id="ifcReleaseLink">Télécharger l’installateur IFC</a></div><div><strong>Viewer & contrôle</strong><span>Viewer, règles, analyses et issues BCF.</span></div><div><strong>Évolutions du modèle</strong><span>Comparaison, diagnostic géométrique et édition des données.</span></div></div><div class="actions"><a class="btn primary" id="ifcAccess" href="mailto:support@pimpmybim.fr?subject=Demande%20d%E2%80%99acc%C3%A8s%20b%C3%AAta%20PMB%20IFC">Demander un accès bêta</a><a class="btn" href="docs-app.html">Documentation IFC</a></div></article></div></div></section></main><footer class="siteFooter"><div class="wrap"><div class="footerBottom"><span>© 2026 Pimp My BIM · Download Center</span><a href="index.html">← Retour au site</a></div></div></footer><script src="app.js?v=20261129-account-redesign"></script><script>const p=new URLSearchParams(location.search).get('plan');if(p){const label=p.replaceAll('-',' ').replace(/\b\w/g,c=>c.toUpperCase());const target=p.startsWith('ifc')?document.getElementById('ifcAccess'):document.getElementById('revitAccess');if(target){target.textContent='Demander un accès bêta';target.href='mailto:support@pimpmybim.fr?subject='+encodeURIComponent('Demande d’accès bêta PMB — '+label);}}</script><script src="/ifc-downloads.js?v=1"></script></body></html>
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Téléchargez PMB IFC Platform pour Windows et ouvrez vos maquettes IFC sans compte.">
+  <title>Téléchargements — Pimp My BIM</title>
+  <link rel="stylesheet" href="/style.css?v=20260831-1">
+  <link rel="stylesheet" href="/theme-v2.css?v=20261129-account2">
+  <link rel="stylesheet" href="/downloads.css?v=1">
+</head>
+<body>
+  <header></header>
+  <main class="downloads-main">
+    <div class="wrap">
+      <h1>Téléchargements</h1>
+      <p class="downloads-intro">Retrouvez les applications Pimp My BIM pour Windows.</p>
+      <article class="downloads-product downloads-ifc" id="ifc">
+        <div class="downloads-product-copy">
+          <img class="downloads-product-icon" src="/assets/icons/ifc/03-Viewer.png" alt="" width="52" height="52">
+          <h2>PMB IFC Platform</h2>
+          <p>Ouvrez et explorez vos maquettes IFC, gérez vos projets et coordonnez vos sujets BCF. Les fichiers sont traités localement sur votre poste.</p>
+          <ul class="downloads-tags" aria-label="Informations sur le produit">
+            <li>Windows</li><li>Free sans compte</li><li>Viewer IFC et BCF</li>
+          </ul>
+        </div>
+        <section class="downloads-release" aria-labelledby="ifcReleaseHeading">
+          <h3 id="ifcReleaseHeading">Installateur Windows</h3>
+          <p id="ifcReleaseVersion">1.0.0-beta.2</p>
+          <a class="btn primary" id="ifcReleaseLink" href="https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.0.0-beta.2.exe">Télécharger la bêta IFC</a>
+          <a class="downloads-doc" href="/docs-app.html">Documentation IFC →</a>
+        </section>
+      </article>
+      <article class="downloads-product downloads-revit" id="revit">
+        <div>
+          <h2>PMB Revit Plugin</h2>
+          <p>Outils de production BIM pour Autodesk Revit.</p>
+        </div>
+        <span class="downloads-status">Téléchargement en pause</span>
+      </article>
+    </div>
+  </main>
+  <footer class="siteFooter"><div class="wrap"><div class="footerBottom"><span>© Pimp My BIM</span><a href="/">Retour au site</a></div></div></footer>
+  <script src="/app.js?v=20261129-account-redesign"></script>
+  <script src="/ifc-downloads.js?v=2"></script>
+</body>
+</html>
