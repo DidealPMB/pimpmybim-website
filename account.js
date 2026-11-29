@@ -125,11 +125,296 @@ function renderOtherSessions(snapshot){
 function planLabel(code,name){const c=String(code||"FREE").toUpperCase();if(c==="PREMIUM")return"IFC Pro";if(c==="PRO")return"IFC Control";if(c==="FREE")return"IFC Viewer";if(c==="TRIAL")return"IFC Trial";if(c==="OWNER"||c==="PROMAX")return"PMB Owner";return name||("PMB "+c)}
 function projectLimitText(value){return value===null||value===undefined?"Illimité":String(value)}
 function initials(name){const parts=String(name||"P").trim().split(/\s+/).filter(Boolean);return (parts[0]?.[0]||"P")+(parts.length>1?(parts.at(-1)?.[0]||""):"")}
-function renderFeatures(features){
-  const root=$("featureList");root.innerHTML="";
-  const list=Array.isArray(features)?features:[];
-  if(!list.length){root.innerHTML='<span class="accountMuted">Aucun droit spécifique retourné.</span>';return}
-  list.forEach(feature=>{const el=document.createElement("span");el.className="accountFeature";el.textContent=feature;root.appendChild(el)})
+const featureCatalog = {
+  "PMB-PLATFORM": [
+    [
+      "PROJECTS",
+      "Projets IFC",
+      "ifc/02-Projet IFC.png"
+    ],
+    [
+      "MODEL_MANAGEMENT",
+      "Gestion des maquettes",
+      "ifc/02-Projet IFC.png"
+    ],
+    [
+      "VIEWER",
+      "Visionneuse IFC",
+      "ifc/03-Viewer.png"
+    ],
+    [
+      "BCF_MANAGER",
+      "Gestionnaire BCF",
+      "ifc/04-BCF.png"
+    ],
+    [
+      "BIM_AUDIT",
+      "Contrôles BIM",
+      "ifc/05-Contrôle.png"
+    ],
+    [
+      "ADVANCED_COORDINATION",
+      "Coordination avancée",
+      "ifc/05-Contrôle.png"
+    ],
+    [
+      "MODEL_COMPARISON",
+      "Comparaison de maquettes",
+      "ifc/03-Viewer.png"
+    ],
+    [
+      "QUANTITIES",
+      "Quantités et nomenclatures",
+      "ifc/06-Nomenclatures.png"
+    ],
+    [
+      "PLANNING",
+      "Planification",
+      "ifc/07-Planification.png"
+    ],
+    [
+      "REPORTING",
+      "Rapports",
+      "ifc/01-Tableau de bord.png"
+    ],
+    [
+      "REPORT_CUSTOMIZATION",
+      "Personnalisation des rapports"
+    ],
+    [
+      "INTERFACE_CUSTOMIZATION",
+      "Personnalisation de l’interface"
+    ],
+    [
+      "VIEWER_CUSTOMIZATION",
+      "Personnalisation de la visionneuse",
+      "ifc/03-Viewer.png"
+    ],
+    [
+      "IFC_TOOLS",
+      "Outils IFC",
+      "PMB_PimpMyIFC_32x32.png"
+    ],
+    [
+      "DATA_MANAGER_IFC",
+      "Data Manager IFC",
+      "PMB_DataManager_32x32.png"
+    ],
+    [
+      "ADMINISTRATION",
+      "Administration"
+    ]
+  ],
+  "PMB-REVIT": [
+    [
+      "BCF_MANAGER",
+      "Gestionnaire BCF",
+      "PMB_PimpMyBCF_32x32.png"
+    ],
+    [
+      "PARAM_FILL_RATE",
+      "Remplissage des paramètres",
+      "PMB_ParameterFillRate_32x32_v2.png"
+    ],
+    [
+      "ACTIVITY_TRACKER",
+      "Activity Tracker",
+      "PMB_ActivityTracker_32x32.png"
+    ],
+    [
+      "LEVELS_MANAGER",
+      "Level Manager",
+      "PMB_LevelsManager_32x32.png"
+    ],
+    [
+      "CONSTRAINTS",
+      "Contraintes"
+    ],
+    [
+      "ADVANCED_SELECTION",
+      "Sélection avancée",
+      "PMB_AdvancedSelection_32x32.png"
+    ],
+    [
+      "INFORMATION",
+      "Informations",
+      "PMB_Icon_Informations_32x32.png"
+    ],
+    [
+      "SETTINGS",
+      "Paramètres",
+      "PMB_Icon_Settings_32x32.png"
+    ],
+    [
+      "BIM_HEALTH",
+      "BIM Health",
+      "PMB_BimHealth_32x32.png"
+    ],
+    [
+      "MODEL_INSIGHTS",
+      "Model Insight",
+      "PMB_ModelInsight_32x32.png"
+    ],
+    [
+      "DELIVERABLES",
+      "Livrables"
+    ],
+    [
+      "FAMILY_CLEANER",
+      "Family Cleaner",
+      "PMB_FamilyCleaner_32x32.png"
+    ],
+    [
+      "FAMILY_RENAMER",
+      "Family Renamer",
+      "PMB_FamilyRenamer_32x32.png"
+    ],
+    [
+      "LINKS_MANAGER",
+      "Gestionnaire de liens",
+      "PMB_LinksManager_32x32.png"
+    ],
+    [
+      "IFC_CLASSIFICATION",
+      "Classification IFC",
+      "PMB_PimpMyIFC_32x32.png"
+    ],
+    [
+      "COORDINATES",
+      "Coordonnées",
+      "PMB_Coordinates_32x32.png"
+    ],
+    [
+      "ROOMS_MANAGER",
+      "Room Manager",
+      "PMB_RoomsManager_32x32.png"
+    ],
+    [
+      "VIEWS_MANAGER",
+      "View Manager",
+      "PMB_ViewManager_32x32.png"
+    ],
+    [
+      "SHEETS_MANAGER",
+      "Sheet Manager",
+      "PMB_SheetsManager_32x32.png"
+    ],
+    [
+      "WORKSET_MANAGER",
+      "Workset Manager",
+      "PMB_WorksetManager_32x32.png"
+    ],
+    [
+      "TRANSFER_SINGLE",
+      "Transfert simple",
+      "PMB_TransferSingle_32x32.png"
+    ],
+    [
+      "PARAM_MAPPING",
+      "Mapping des paramètres",
+      "PMB_ParameterMapping_32x32.png"
+    ],
+    [
+      "PMB_LIVE",
+      "PMB Live",
+      "PMB_Live_32x32.png"
+    ],
+    [
+      "BULK_FAMILY_SAVE",
+      "Enregistrement des familles",
+      "PMB_Familysave_32x32.png"
+    ],
+    [
+      "SHARED_PARAMS",
+      "Paramètres partagés",
+      "PMB_SharedParams_32x32.png"
+    ],
+    [
+      "PARAM_MANAGER",
+      "Parameter Manager",
+      "PMB_ParameterManager_32x32.png"
+    ],
+    [
+      "DATA_MANAGER",
+      "Data Manager Excel",
+      "PMB_DataManager_32x32.png"
+    ],
+    [
+      "MICRO_IMPLANTATION",
+      "Microimplantation",
+      "PMB_MicroImplantation_32x32.png"
+    ],
+    [
+      "ROOM_HATCH",
+      "Hachures des pièces",
+      "PMB_RoomHatchPro_32x32.png"
+    ],
+    [
+      "CODIFICATION",
+      "Codification Manager",
+      "PMB_CodificationManager_32x32.png"
+    ],
+    [
+      "PUBLISHER",
+      "Publisher"
+    ]
+  ]
+};
+const productNames = new Map([
+  ["PMB-PLATFORM", "PMB IFC Platform"],
+  ["PMB-REVIT", "PMB Revit Plugin"],
+]);
+
+function renderFeatures(profile, entitlement){
+  const root=$("featureList");
+  root.replaceChildren();
+  const licenses=get(profile,"licenses","Licenses");
+  const products=new Map();
+  const sources=Array.isArray(licenses)&&licenses.length
+    ? licenses.filter(license=>license.status==="Active")
+    : entitlement?.licenseActive&&entitlement.productCode ? [entitlement] : [];
+
+  for(const {productCode,features} of sources){
+    if(!productNames.has(productCode)||!Array.isArray(features))continue;
+    if(!products.has(productCode))products.set(productCode,new Set());
+    for(const code of features)products.get(productCode).add(code);
+  }
+
+  for(const [productCode,features] of products){
+    const modules=featureCatalog[productCode].filter(([code])=>features.has(code));
+    if(!modules.length)continue;
+    const section=document.createElement("section");
+    section.className="accountProduct";
+    const heading=document.createElement("h4");
+    const logo=document.createElement("img");
+    logo.src="/assets/Logo_avec%20transparence.png";
+    logo.alt="";
+    heading.append(logo,productNames.get(productCode));
+    const list=document.createElement("ul");
+    for(const [,name,icon] of modules){
+      const item=document.createElement("li");
+      if(icon){
+        const image=document.createElement("img");
+        image.src="/assets/icons/"+icon.split("/").map(encodeURIComponent).join("/");
+        image.alt="";
+        image.loading="lazy";
+        item.append(image);
+      }
+      item.append(name);
+      list.append(item);
+    }
+    section.append(heading,list);
+    root.append(section);
+  }
+
+  if(!root.childElementCount){
+    const message=document.createElement("p");
+    message.className="accountMuted";
+    message.textContent=Array.isArray(licenses)
+      ? "Aucun module actif à afficher pour ce compte."
+      : "Le détail des fonctionnalités est indisponible.";
+    root.append(message);
+  }
 }
 function renderDevices(devices){
   const root=$("deviceList");root.innerHTML="";
@@ -167,6 +452,7 @@ function renderDashboard(profile,ent,devices){
   const display=profileName(profile),email=profileEmail(profile);
   const disabled=Boolean(get(profile,"isDisabled","IsDisabled"));
   const detailsAvailable=Boolean(ent);
+  const isSummary=ent?.isAccountSummary===true;
   $("welcomeTitle").textContent="Bonjour "+display;
   $("sidebarName").textContent=display;
   $("sidebarEmail").textContent=email;
@@ -175,16 +461,15 @@ function renderDashboard(profile,ent,devices){
   $("profileEmail").textContent=email||"—";
   $("profileStatus").textContent=disabled?"Désactivé":"Actif";
   $("profileStatusBadge").textContent=disabled?"Désactivé":"Compte actif";
-  $("planName").textContent=detailsAvailable?planLabel(code,name):"À synchroniser";
+  $("planName").textContent=detailsAvailable?planLabel(code,name):"Indisponible";
   $("licenseStatus").textContent=detailsAvailable?(licenseActive===false&&currentPlanCode!=="FREE"?"Licence inactive":String(licenseStatus)):"Droits liés à un appareil";
-  $("projectLimit").textContent=detailsAvailable?projectLimitText(get(limits,"maxProjects","MaxProjects")):"À synchroniser";
-  $("activationCount").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max):"À synchroniser";
-  $("activationBadge").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max)+" activations":"À synchroniser";
-  $("expiresAt").textContent=detailsAvailable?(expires?formatDate(expires):"Aucune"):"À synchroniser";
+  $("projectLimit").textContent=detailsAvailable&&!isSummary?projectLimitText(get(limits,"maxProjects","MaxProjects")):"Indisponible";
+  $("activationCount").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max):"Indisponible";
+  $("activationBadge").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max)+" activations":"Indisponible";
+  $("expiresAt").textContent=detailsAvailable?(expires?formatDate(expires):"Aucune"):"Indisponible";
   $("expiryCaption").textContent=detailsAvailable?(expires?"date d'expiration":"aucune expiration"):"Détails liés à l'appareil";
   document.querySelectorAll(".accountStat").forEach(card=>card.classList.toggle("isUnavailable",!detailsAvailable));
-  if(detailsAvailable)renderFeatures(get(ent,"features","Features")||[]);
-  else $("featureList").innerHTML='<span class="accountMuted">Les droits de licence seront affichés après synchronisation avec un appareil PMB activé.</span>';
+  renderFeatures(profile,ent);
   renderDevices(devices);
   renderPlanState();
   showAccount()
@@ -196,11 +481,26 @@ function isMachineIdRequired(error){
 async function loadDashboard(){
   clearNotice();
   const profile=await authorized("/api/account/me");
+  const licenses=get(profile,"licenses","Licenses");
+  if(Array.isArray(licenses)&&licenses.length){
+    const platform=licenses.filter(item=>item.productCode==="PMB-PLATFORM");
+    const candidates=platform.length?platform:licenses;
+    const license=candidates.find(item=>item.status==="Active")||candidates[0];
+    renderDashboard(profile,{
+      isAccountSummary:true,
+      planCode:license.planCode,
+      planName:license.isBetaAccess?"PMB Bêta":license.planName,
+      licenseStatus:({Active:"Licence active",Expired:"Licence expirée",Revoked:"Licence révoquée"})[license.status]||license.status,
+      expiresAtUtc:license.expiresAtUtc,
+      activations:{active:license.activeActivations,max:license.maxActivations}
+    },[]);
+    return true;
+  }
   let ent=null;
   try{ent=await authorized("/api/account/entitlements")}
   catch(error){if(!isMachineIdRequired(error))throw error}
   renderDashboard(profile,ent,[]);
-  if(!ent)showNotice("Compte connecté. Les droits de licence sont liés à un appareil et ne sont pas encore affichés dans ce portail.","info");
+  if(!ent)showNotice("Les détails de cette licence ne sont pas disponibles sur le portail.","info");
   return Boolean(ent)
 }
 async function authenticate(path,payload){
