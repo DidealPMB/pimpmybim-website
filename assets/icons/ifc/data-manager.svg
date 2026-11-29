@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">PMB Data Manager IFC</title>
+  <desc id="description">Cube IFC, grille de données et flèches d’échange bidirectionnel.</desc>
+  <defs>
+    <linearGradient id="tile" x1="18" y1="12" x2="111" y2="116" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset="1" stop-color="#edf7ef"/></linearGradient>
+    <linearGradient id="top" x1="28" y1="34" x2="72" y2="54" gradientUnits="userSpaceOnUse"><stop stop-color="#dff4e3"/><stop offset="1" stop-color="#9fdda9"/></linearGradient>
+    <linearGradient id="side" x1="52" y1="51" x2="74" y2="88" gradientUnits="userSpaceOnUse"><stop stop-color="#63c578"/><stop offset="1" stop-color="#279f45"/></linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="165%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#1b6f31" flood-opacity=".2"/></filter>
+  </defs>
+  <rect x="10" y="8" width="108" height="108" rx="25" fill="url(#tile)" stroke="#dce8df" filter="url(#shadow)"/>
+  <g stroke="#fff" stroke-linejoin="round" stroke-width="1.6">
+    <path d="M24 43 49 28l26 15-26 15-25-15z" fill="url(#top)"/>
+    <path d="M24 43v31l25 15V58L24 43z" fill="#bce7c5"/>
+    <path d="M49 58l26-15v31L49 89V58z" fill="url(#side)"/>
+  </g>
+  <g transform="translate(66 58)">
+    <rect width="39" height="34" rx="5" fill="#fff" stroke="#79c989" stroke-width="2"/>
+    <path d="M13 1v32M26 1v32M1 11h37M1 22h37" fill="none" stroke="#b6dfbf" stroke-width="1.7"/>
+    <path d="M4 7h5M17 7h5M30 7h5M4 18h5M17 18h5M30 18h5M4 29h5M17 29h5M30 29h5" stroke="#35ad51" stroke-linecap="round" stroke-width="2.2"/>
+  </g>
+  <g fill="none" stroke="#198b3a" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4">
+    <path d="M30 99h38l-7-7M68 99l-7 7"/>
+    <path d="M98 107H60l7-7M60 107l7 7"/>
+  </g>
+</svg>
