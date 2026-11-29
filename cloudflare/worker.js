@@ -38,7 +38,7 @@ async function proxyAccountRequest(request) {
   });
 }
 
-export async function serveLatestRelease(request) {
+export async function serveLatestRelease(request, bucket) {
   const incomingUrl = new URL(request.url);
   const channel = incomingUrl.searchParams.get("channel");
   const options = { headers: { "Cache-Control": "no-store" } };
@@ -50,14 +50,15 @@ export async function serveLatestRelease(request) {
   }
 
   try {
-    const upstream = await fetch(`${RELEASE_ORIGIN}/${channel}/latest.json`, {
-      redirect: "error",
-      cache: "no-store",
-    });
-    if (upstream.status === 404) return new Response(null, { ...options, status: 404 });
-    if (!upstream.ok) throw new Error("Release storage unavailable");
-
-    const release = await upstream.json();
+    const key = `${channel}/latest.json`;
+    const releaseObject = bucket
+      ? await bucket.get(key)
+      : await fetch(`${RELEASE_ORIGIN}/${key}`, { redirect: "error" });
+    if (!releaseObject || releaseObject.status === 404) {
+      return new Response(null, { ...options, status: 404 });
+    }
+    if (releaseObject.ok === false) throw new Error("Release storage unavailable");
+    const release = await releaseObject.json();
     if (!release || release.channel !== channel || typeof release.version !== "string"
         || !VERSION_PATTERN.test(release.version) || typeof release.sha256 !== "string"
         || !/^[a-f0-9]{64}$/i.test(release.sha256)) throw new Error("Invalid release metadata");
@@ -101,7 +102,7 @@ export default {
     }
 
     if (url.pathname === UPDATE_PATH) {
-      return serveLatestRelease(request);
+      return serveLatestRelease(request, env.DOWNLOADS);
     }
 
     return env.ASSETS.fetch(request);
