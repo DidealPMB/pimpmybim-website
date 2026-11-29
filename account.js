@@ -167,6 +167,7 @@ function renderDashboard(profile,ent,devices){
   const display=profileName(profile),email=profileEmail(profile);
   const disabled=Boolean(get(profile,"isDisabled","IsDisabled"));
   const detailsAvailable=Boolean(ent);
+  const isSummary=ent?.isAccountSummary===true;
   $("welcomeTitle").textContent="Bonjour "+display;
   $("sidebarName").textContent=display;
   $("sidebarEmail").textContent=email;
@@ -175,16 +176,16 @@ function renderDashboard(profile,ent,devices){
   $("profileEmail").textContent=email||"—";
   $("profileStatus").textContent=disabled?"Désactivé":"Actif";
   $("profileStatusBadge").textContent=disabled?"Désactivé":"Compte actif";
-  $("planName").textContent=detailsAvailable?planLabel(code,name):"À synchroniser";
+  $("planName").textContent=detailsAvailable?planLabel(code,name):"Indisponible";
   $("licenseStatus").textContent=detailsAvailable?(licenseActive===false&&currentPlanCode!=="FREE"?"Licence inactive":String(licenseStatus)):"Droits liés à un appareil";
-  $("projectLimit").textContent=detailsAvailable?projectLimitText(get(limits,"maxProjects","MaxProjects")):"À synchroniser";
-  $("activationCount").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max):"À synchroniser";
-  $("activationBadge").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max)+" activations":"À synchroniser";
-  $("expiresAt").textContent=detailsAvailable?(expires?formatDate(expires):"Aucune"):"À synchroniser";
+  $("projectLimit").textContent=detailsAvailable&&!isSummary?projectLimitText(get(limits,"maxProjects","MaxProjects")):"Indisponible";
+  $("activationCount").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max):"Indisponible";
+  $("activationBadge").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max)+" activations":"Indisponible";
+  $("expiresAt").textContent=detailsAvailable?(expires?formatDate(expires):"Aucune"):"Indisponible";
   $("expiryCaption").textContent=detailsAvailable?(expires?"date d'expiration":"aucune expiration"):"Détails liés à l'appareil";
   document.querySelectorAll(".accountStat").forEach(card=>card.classList.toggle("isUnavailable",!detailsAvailable));
-  if(detailsAvailable)renderFeatures(get(ent,"features","Features")||[]);
-  else $("featureList").innerHTML='<span class="accountMuted">Les droits de licence seront affichés après synchronisation avec un appareil PMB activé.</span>';
+  if(detailsAvailable&&!isSummary)renderFeatures(get(ent,"features","Features")||[]);
+  else $("featureList").innerHTML='<span class="accountMuted">Le portail ne dispose pas du détail des fonctionnalités de cette licence.</span>';
   renderDevices(devices);
   renderPlanState();
   showAccount()
@@ -196,11 +197,26 @@ function isMachineIdRequired(error){
 async function loadDashboard(){
   clearNotice();
   const profile=await authorized("/api/account/me");
+  const licenses=get(profile,"licenses","Licenses");
+  if(Array.isArray(licenses)&&licenses.length){
+    const platform=licenses.filter(item=>item.productCode==="PMB-PLATFORM");
+    const candidates=platform.length?platform:licenses;
+    const license=candidates.find(item=>item.status==="Active")||candidates[0];
+    renderDashboard(profile,{
+      isAccountSummary:true,
+      planCode:license.planCode,
+      planName:license.isBetaAccess?"PMB Bêta":license.planName,
+      licenseStatus:({Active:"Licence active",Expired:"Licence expirée",Revoked:"Licence révoquée"})[license.status]||license.status,
+      expiresAtUtc:license.expiresAtUtc,
+      activations:{active:license.activeActivations,max:license.maxActivations}
+    },[]);
+    return true;
+  }
   let ent=null;
   try{ent=await authorized("/api/account/entitlements")}
   catch(error){if(!isMachineIdRequired(error))throw error}
   renderDashboard(profile,ent,[]);
-  if(!ent)showNotice("Compte connecté. Les droits de licence sont liés à un appareil et ne sont pas encore affichés dans ce portail.","info");
+  if(!ent)showNotice("Les détails de cette licence ne sont pas disponibles sur le portail.","info");
   return Boolean(ent)
 }
 async function authenticate(path,payload){
