@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title description">
+  <title id="title">Optimisation IFC</title>
+  <desc id="description">Un groupe de volumes BIM converge vers un cube géométrique simplifié.</desc>
+  <defs>
+    <linearGradient id="tile" x1="22" y1="14" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#edf7ef"/>
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="64" y1="48" x2="88" y2="63" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dff4e3"/>
+      <stop offset="1" stop-color="#9fdda9"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="63" y1="61" x2="75" y2="91" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c8ebcf"/>
+      <stop offset="1" stop-color="#7dce8c"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="83" y1="61" x2="90" y2="89" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65c778"/>
+      <stop offset="1" stop-color="#2ca74a"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="165%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#1b6f31" flood-opacity=".2"/>
+    </filter>
+    <filter id="cubeShadow" x="-35%" y="-35%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.8" flood-color="#1d6730" flood-opacity=".18"/>
+    </filter>
+  </defs>
+
+  <rect x="10" y="8" width="108" height="108" rx="25" fill="url(#tile)" stroke="#dce8df" filter="url(#shadow)"/>
+
+  <g fill="none" stroke="#78ca87" stroke-linejoin="round" stroke-width="2.4" opacity=".92">
+    <path d="M28 45l10-6 10 6-10 6-10-6z"/>
+    <path d="M28 45v12l10 6 10-6V45M38 51v12"/>
+    <path d="M41 30l9-5 9 5-9 5-9-5z" opacity=".78"/>
+    <path d="M41 30v10l9 5 9-5V30M50 35v10" opacity=".78"/>
+    <path d="M30 69l8-5 8 5-8 5-8-5z" opacity=".62"/>
+    <path d="M30 69v9l8 5 8-5v-9M38 74v9" opacity=".62"/>
+  </g>
+
+  <path d="M49 54c8-2 13-1 18 3" fill="none" stroke="#35ad51" stroke-linecap="round" stroke-width="4"/>
+  <path d="M61 49l8 9-11 2" fill="none" stroke="#35ad51" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+
+  <g filter="url(#cubeShadow)" stroke="#ffffff" stroke-linejoin="round" stroke-width="1.4">
+    <path d="M62 59l16-10 17 10-17 10-16-10z" fill="url(#cubeTop)"/>
+    <path d="M62 59v24l16 10V69L62 59z" fill="url(#cubeLeft)"/>
+    <path d="M78 69l17-10v24L78 93V69z" fill="url(#cubeRight)"/>
+  </g>
+
+  <path d="M58 98h42" stroke="#9ed9a9" stroke-linecap="round" stroke-width="3" opacity=".7"/>
+  <circle cx="99" cy="98" r="3" fill="#36ad52"/>
+</svg>
