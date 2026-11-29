@@ -13,7 +13,7 @@ let currentPlanCode="";
 let billingCycle="monthly";
 
 function loadSession(){try{return JSON.parse(sessionStorage.getItem(SESSION_KEY)||"null")}catch{return null}}
-function saveSession(value){session=value;if(value)sessionStorage.setItem(SESSION_KEY,JSON.stringify(value));else sessionStorage.removeItem(SESSION_KEY)}
+function saveSession(value){session=value;if(value)sessionStorage.setItem(SESSION_KEY,JSON.stringify(value));else sessionStorage.removeItem(SESSION_KEY);window.dispatchEvent(new Event("pmb:account-session-change"))}
 function token(){return session?.accessToken||session?.AccessToken||""}
 function refreshToken(){return session?.refreshToken||session?.RefreshToken||""}
 function get(obj,...keys){for(const k of keys){if(obj&&obj[k]!==undefined)return obj[k]}return null}
@@ -134,7 +134,7 @@ function renderFeatures(features){
 function renderDevices(devices){
   const root=$("deviceList");root.innerHTML="";
   const list=Array.isArray(devices)?devices:[];
-  if(!list.length){root.innerHTML='<div class="accountDeviceEmpty">Le détail des appareils n’est pas encore disponible. Consultez le compteur d’activations dans la vue d’ensemble.</div>';return}
+  if(!list.length){root.innerHTML='<div class="accountDeviceEmpty"><span class="accountDeviceEmptyIcon" aria-hidden="true">⌘</span><strong>Aucun appareil affiché pour le moment</strong><span>Les appareils apparaîtront ici après leur activation depuis PMB Platform. Les données de licence restent liées à l’appareil.</span></div>';return}
   list.forEach(device=>{
     const active=Boolean(get(device,"isActive","IsActive"));
     const name=get(device,"machineName","MachineName")||"Appareil sans nom";
@@ -160,14 +160,13 @@ function renderDashboard(profile,ent,devices){
   const name=get(ent,"planName","PlanName");
   const limits=get(ent,"limits","Limits")||{};
   const acts=get(ent,"activations","Activations")||{};
-  const active=get(acts,"active","Active")??0;
-  const max=get(acts,"max","Max")??0;
+  const active=get(acts,"active","Active"),max=get(acts,"max","Max");
   const expires=get(ent,"expiresAtUtc","ExpiresAtUtc");
   const licenseActive=get(ent,"licenseActive","LicenseActive");
   const licenseStatus=get(ent,"licenseStatus","LicenseStatus")||"ACTIVE";
   const display=profileName(profile),email=profileEmail(profile);
   const disabled=Boolean(get(profile,"isDisabled","IsDisabled"));
-
+  const detailsAvailable=Boolean(ent);
   $("welcomeTitle").textContent="Bonjour "+display;
   $("sidebarName").textContent=display;
   $("sidebarEmail").textContent=email;
@@ -176,15 +175,16 @@ function renderDashboard(profile,ent,devices){
   $("profileEmail").textContent=email||"—";
   $("profileStatus").textContent=disabled?"Désactivé":"Actif";
   $("profileStatusBadge").textContent=disabled?"Désactivé":"Compte actif";
-  $("planName").textContent=ent?planLabel(code,name):"Détails indisponibles";
-  $("licenseStatus").textContent=ent?(licenseActive===false&&currentPlanCode!=="FREE"?"Licence inactive":String(licenseStatus)):"Droits liés à un appareil";
-  $("projectLimit").textContent=ent?projectLimitText(get(limits,"maxProjects","MaxProjects")):"—";
-  $("activationCount").textContent=ent?String(active)+" / "+String(max):"—";
-  $("activationBadge").textContent=ent?String(active)+" / "+String(max)+" activations":"Détails indisponibles";
-  $("expiresAt").textContent=ent?(expires?formatDate(expires):"—"):"—";
-  $("expiryCaption").textContent=ent?(expires?"date d'expiration":"aucune expiration"):"données indisponibles";
-  if(ent)renderFeatures(get(ent,"features","Features")||[]);
-  else $("featureList").innerHTML='<span class="accountMuted">Les droits de cette licence sont liés à un appareil. Le portail ne les affiche pas encore.</span>';
+  $("planName").textContent=detailsAvailable?planLabel(code,name):"À synchroniser";
+  $("licenseStatus").textContent=detailsAvailable?(licenseActive===false&&currentPlanCode!=="FREE"?"Licence inactive":String(licenseStatus)):"Droits liés à un appareil";
+  $("projectLimit").textContent=detailsAvailable?projectLimitText(get(limits,"maxProjects","MaxProjects")):"À synchroniser";
+  $("activationCount").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max):"À synchroniser";
+  $("activationBadge").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max)+" activations":"À synchroniser";
+  $("expiresAt").textContent=detailsAvailable?(expires?formatDate(expires):"Aucune"):"À synchroniser";
+  $("expiryCaption").textContent=detailsAvailable?(expires?"date d'expiration":"aucune expiration"):"Détails liés à l'appareil";
+  document.querySelectorAll(".accountStat").forEach(card=>card.classList.toggle("isUnavailable",!detailsAvailable));
+  if(detailsAvailable)renderFeatures(get(ent,"features","Features")||[]);
+  else $("featureList").innerHTML='<span class="accountMuted">Les droits de licence seront affichés après synchronisation avec un appareil PMB activé.</span>';
   renderDevices(devices);
   renderPlanState();
   showAccount()
