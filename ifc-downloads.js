@@ -8,7 +8,10 @@ async function showIfcRelease() {
     const link = new URL(release.downloadUrl);
     if (release.channel !== "beta" || !/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(release.version)
         || link.href !== `https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-${release.version}.exe`) return;
-    document.getElementById("ifcReleaseVersion").textContent = release.version;
+    const beta = /^(\d+)\.(\d+)\.\d+-beta\.(\d+)$/.exec(release.version);
+    document.getElementById("ifcReleaseVersion").textContent = beta
+      ? `PMB IFC Platform ${beta[1]}.${beta[2]} — Bêta ${beta[3]}`
+      : `PMB IFC Platform ${release.version}`;
     document.getElementById("ifcReleaseLink").href = link.href;
     card.hidden = false;
     document.getElementById("ifcReleaseFallback").hidden = true;
