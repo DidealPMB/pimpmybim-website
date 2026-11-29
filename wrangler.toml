@@ -5,3 +5,7 @@ compatibility_date = "2026-10-05"
 [assets]
 directory = "."
 binding = "ASSETS"
+
+[[r2_buckets]]
+binding = "DOWNLOADS"
+bucket_name = "pmb-downloads"
