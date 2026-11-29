@@ -193,12 +193,12 @@ const featureCatalog = {
     [
       "IFC_TOOLS",
       "Outils IFC",
-      "PMB_PimpMyIFC_32x32.png"
+      "ifc/optimizer.svg"
     ],
     [
       "DATA_MANAGER_IFC",
       "Data Manager IFC",
-      "PMB_DataManager_32x32.png"
+      "ifc/data-manager.svg"
     ],
     [
       "ADMINISTRATION",
