@@ -1,6 +1,6 @@
 async function showIfcRelease() {
-  const card = document.getElementById("ifcRelease");
-  if (!card) return;
+  const downloadLink = document.getElementById("ifcReleaseLink");
+  if (!downloadLink) return;
   try {
     const response = await fetch("/api/updates/latest?channel=beta", { cache: "no-store" });
     if (!response.ok) return;
@@ -12,11 +12,9 @@ async function showIfcRelease() {
     document.getElementById("ifcReleaseVersion").textContent = beta
       ? `PMB IFC Platform ${beta[1]}.${beta[2]} — Bêta ${beta[3]}`
       : `PMB IFC Platform ${release.version}`;
-    document.getElementById("ifcReleaseLink").href = link.href;
-    card.hidden = false;
-    document.getElementById("ifcReleaseFallback").hidden = true;
+    downloadLink.href = link.href;
   } catch {
-    // Keep the access request available when the release feed cannot be read.
+    // Keep the verified installer link available when the release feed cannot be read.
   }
 }
 showIfcRelease();
