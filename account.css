@@ -25,3 +25,11 @@
 .accountDeviceEmpty strong{color:var(--text);font-size:16px}.accountDeviceEmptyIcon{display:grid;place-items:center;width:48px;height:48px;border-radius:16px;background:color-mix(in srgb,var(--lime) 20%,var(--surface));color:var(--lime-deep);font-size:23px}.accountNotice{border-radius:14px}
 @media(max-width:1000px){.accountApp{grid-template-columns:1fr}.accountSidebar{top:auto;padding:14px}.accountMenu{gap:4px}.accountMenuItem{min-height:46px;padding:0 8px;gap:6px}.accountMenuItem i{width:30px;height:30px}.accountSidebarBottom{grid-template-columns:1fr 1fr}.panelHeader{min-height:132px;padding:24px}.accountStat{min-height:132px}}
 @media(max-width:600px){.accountMain{padding-top:72px}.accountWorkspace{padding-left:14px;padding-right:14px}.accountPanel{gap:12px}.accountSidebar{border-radius:20px}.accountIdentity{padding-bottom:13px}.accountStats{grid-template-columns:1fr 1fr;gap:9px}.accountStat{min-height:126px;padding:14px;border-radius:16px}.accountStat strong{font-size:19px;margin:12px 0 5px}.accountStat span{font-size:11px}.accountStat span i{width:25px;height:25px}.accountStat small{font-size:10px}.overviewGrid{gap:10px}.accountCard{padding:19px;border-radius:18px}.panelHeader{border-radius:20px}.accountDeviceEmpty{min-height:180px;padding:22px}}
+.accountProductsCard { grid-column: 1 / -1; }
+.accountFeatureList { display: grid; gap: 16px; }
+.accountProduct { padding: 16px; border: 1px solid var(--line); border-radius: 16px; }
+.accountProduct h4 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; }
+.accountProduct h4 img { width: 64px; height: 34px; padding: 3px; object-fit: contain; background: #f7f8f4; border-radius: 8px; }
+.accountProduct ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.accountProduct li { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 7px 9px; border-radius: 10px; background: var(--surface2); font-size: 13px; }
+.accountProduct li img { width: 24px; height: 24px; object-fit: contain; flex: none; }
