@@ -8,7 +8,7 @@ export async function onRequestGet({ request }) {
 
   try {
     const upstream = await fetch(`https://download.pimpmybim.fr/${channel}/latest.json`, {
-      redirect: "error",
+      redirect: "manual",
       cf: { cacheTtl: 0 },
     });
     if (upstream.status === 404) return new Response(null, { ...options, status: 404 });
