@@ -49,14 +49,10 @@ export async function serveLatestRelease(request, bucket) {
     return new Response(null, { ...options, status: 400 });
   }
 
-  try {
-    const key = `${channel}/latest.json`;
-    const releaseObject = bucket
-      ? await bucket.get(key)
-      : await fetch(`${RELEASE_ORIGIN}/${key}`, { redirect: "error" });
-    if (!releaseObject || releaseObject.status === 404) {
-      return new Response(null, { ...options, status: 404 });
-    }
+  const key = `${channel}/latest.json`;
+
+  async function validatedResponse(releaseObject) {
+    if (!releaseObject || releaseObject.status === 404) return null;
     if (releaseObject.ok === false) throw new Error("Release storage unavailable");
     const release = await releaseObject.json();
     if (!release || release.channel !== channel || typeof release.version !== "string"
@@ -75,7 +71,22 @@ export async function serveLatestRelease(request, bucket) {
       releaseNotes: typeof release.releaseNotes === "string" ? release.releaseNotes : "",
       publishedAtUtc: typeof release.publishedAtUtc === "string" ? release.publishedAtUtc : "",
     }, options);
-  } catch {
+  }
+
+  if (bucket) {
+    try {
+      const response = await validatedResponse(await bucket.get(key));
+      if (response) return response;
+    } catch (error) {
+      console.warn("Release R2 binding read/validation failed:", error?.message);
+    }
+  }
+
+  try {
+    const response = await validatedResponse(await fetch(`${RELEASE_ORIGIN}/${key}`, { redirect: "error", cache: "no-store" }));
+    return response || new Response(null, { ...options, status: 404 });
+  } catch (error) {
+    console.warn("Public release feed read/validation failed:", error?.message);
     return new Response(null, { ...options, status: 502 });
   }
 }
