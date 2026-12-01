@@ -63,3 +63,35 @@ test("non-API requests still use the static asset binding", async () => {
 
   assert.equal(await response.text(), "asset");
 });
+
+test("a failing R2 binding falls back to the validated public release feed", async (context) => {
+  context.mock.method(globalThis, "fetch", async (url) => {
+    assert.equal(url, "https://download.pimpmybim.fr/beta/latest.json");
+    return Response.json(release);
+  });
+  const response = await worker.fetch(
+    new Request("https://pimpmybim.fr/api/updates/latest?channel=beta"),
+    { ...environment(), DOWNLOADS: { get: async () => { throw new Error("R2 unavailable"); } } },
+  );
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).version, release.version);
+});
+
+test("valid R2 binding remains preferred", async (context) => {
+  context.mock.method(globalThis, "fetch", async () => { throw new Error("Unexpected fallback"); });
+  const response = await worker.fetch(
+    new Request("https://pimpmybim.fr/api/updates/latest?channel=beta"),
+    { ...environment(), DOWNLOADS: { get: async () => ({ json: async () => release }) } },
+  );
+  assert.equal(response.status, 200);
+});
+
+test("invalid metadata on both sources remains rejected", async (context) => {
+  const invalid = { ...release, sha256: "invalid" };
+  context.mock.method(globalThis, "fetch", async () => Response.json(invalid));
+  const response = await worker.fetch(
+    new Request("https://pimpmybim.fr/api/updates/latest?channel=beta"),
+    { ...environment(), DOWNLOADS: { get: async () => ({ json: async () => invalid }) } },
+  );
+  assert.equal(response.status, 502);
+});
