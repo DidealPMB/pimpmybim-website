@@ -9,7 +9,7 @@ export async function onRequestGet({ request }) {
   try {
     const upstream = await fetch(`https://download.pimpmybim.fr/${channel}/latest.json`, {
       redirect: "error",
-      cache: "no-store",
+      cf: { cacheTtl: 0 },
     });
     if (upstream.status === 404) return new Response(null, { ...options, status: 404 });
     if (!upstream.ok) throw new Error("Release storage unavailable");
@@ -31,7 +31,8 @@ export async function onRequestGet({ request }) {
       releaseNotes: typeof release.releaseNotes === "string" ? release.releaseNotes : "",
       publishedAtUtc: typeof release.publishedAtUtc === "string" ? release.publishedAtUtc : "",
     }, options);
-  } catch {
-    return new Response(null, { ...options, status: 502 });
+  } catch (error) {
+    console.error("Update feed failure", error?.message);
+    return Response.json({ code: "UPDATE_FEED_UNAVAILABLE", detail: error instanceof Error ? error.message : "Unknown error" }, { ...options, status: 502 });
   }
 }
