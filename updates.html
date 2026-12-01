@@ -1,13 +1,42 @@
 <!doctype html>
 <html lang="fr" data-theme="light">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Versions & disponibilité — Pimp My BIM</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="theme-v2.css?v=20261129-account2"><link rel="stylesheet" href="pro-pages.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Versions & disponibilité — Pimp My BIM</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="theme-v2.css?v=20261129-account2"><link rel="stylesheet" href="pro-pages.css"><style>
+.releaseOverview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:48px}
+.releaseProduct{padding:24px;border:1px solid var(--line);border-radius:20px;background:var(--surface);display:flex;flex-direction:column;gap:14px;min-width:0}
+.releaseProductTop{display:flex;align-items:center;gap:14px}
+.releaseIcon{width:48px;height:48px;display:grid;place-items:center;flex:none;border-radius:13px;background:var(--surface2,var(--surface));border:1px solid var(--line);color:var(--lime-deep);font:800 13px ui-monospace,monospace}
+.releaseProduct h2{font-size:20px;letter-spacing:-.03em;margin:0}
+.releaseProduct p{color:var(--muted);font-size:14px;line-height:1.55;margin:0}
+.releaseMeta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+.releaseMeta strong{font:700 13px ui-monospace,monospace;color:inherit}
+.releaseProduct .btn{align-self:flex-start;margin-top:auto}
+.releaseHistory{padding-bottom:90px}
+.releaseHeading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
+.releaseHeading h2{font-size:clamp(25px,3vw,36px);letter-spacing:-.04em;margin:6px 0 0}
+.releaseHeading p{color:var(--muted);font-size:13px;max-width:320px;margin:0}
+.releaseList{display:grid;gap:10px}
+.releaseRow{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 22px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.releaseRow.isLatest{padding:26px 22px;border-color:color-mix(in srgb,var(--lime-deep) 48%,var(--line));background:linear-gradient(115deg,color-mix(in srgb,var(--lime) 6%,var(--surface)),var(--surface))}
+.releaseRow .releaseIcon{width:42px;height:42px;border-radius:11px}
+.releaseRow h3{margin:0;font:750 17px ui-monospace,monospace;letter-spacing:-.03em;overflow-wrap:anywhere}
+.releaseRow.isLatest h3{font-size:23px}
+.releaseRow p{margin:6px 0 0;color:var(--muted);font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.releaseRowTop{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.releaseTag{font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.isLatest .releaseTag{color:var(--lime-deep);border:1px solid color-mix(in srgb,var(--lime-deep) 38%,var(--line));border-radius:999px;padding:4px 8px}
+.releaseRow .btn{white-space:nowrap;display:inline-flex;align-items:center;gap:9px;justify-content:center}
+.releaseRow .btn svg{width:16px;height:16px}
+.releaseArchiveLabel{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--muted);margin:14px 0 2px}
+.releaseList>p{color:var(--muted);padding:18px;border:1px solid var(--line);border-radius:14px}
+@media(max-width:700px){.releaseOverview{grid-template-columns:1fr;margin-bottom:32px}.releaseHeading{align-items:start;flex-direction:column;gap:8px}.releaseRow,.releaseRow.isLatest{grid-template-columns:36px minmax(0,1fr);padding:16px;gap:12px}.releaseRow .releaseIcon{width:36px;height:36px}.releaseRow .btn{grid-column:2;justify-self:start}.releaseRow.isLatest h3{font-size:20px}.releaseHistory{padding-bottom:55px}}
+</style></head>
 <body><main>
 <section class="resourceHero"><div class="wrap"><div class="kicker">VERSIONS & DISPONIBILITÉ</div><h1>État des versions.</h1><p class="heroCopy">Retrouvez les versions disponibles de nos logiciels, les builds bêta publiés et les liens officiels de téléchargement. Les préversions ne constituent pas des versions stables.</p><div class="actions"><a class="btn primary" href="downloads.html">Télécharger</a><a class="btn" href="docs.html">Documentation Revit</a><a class="btn" href="docs-app.html">Documentation IFC</a></div></div></section>
-<section class="wrap resourceGrid">
-<article class="resourceCard"><span class="statusPill">PMB REVIT PLUGIN · PRÉVERSION</span><h2>1.1.0-beta.9</h2><p>Build de préversion interne. Les installateurs publics et l’ouverture des offres commerciales ne sont pas encore publiés.</p><div class="docsList"><div><strong>Compatibilité</strong><span>Revit 2023 à 2027, selon la build.</span></div><div><strong>Modules documentés</strong><span>Publisher, Data Manager, BIM Health, BCF, renommeurs, gestion des vues et feuilles, et outils de productivité.</span></div><div><strong>Canal public</strong><span>Aucune version stable publique pour le moment.</span></div></div></article>
-<article class="resourceCard"><span class="statusPill">PMB IFC PLATFORM · BÊTA</span><h2 id="ifcCurrentVersion">Version bêta</h2><p>Installateur bêta pour l’application Windows. La plateforme n’est pas un viewer web : elle s’installe sur le poste et traite localement les fichiers IFC.</p><div class="docsList"><div><strong>Fonctions</strong><span>Viewer, règles qualité, BCF, comparaison de versions, diagnostic et optimisation géométrique, Data Manager, nomenclatures et reporting.</span></div><div><strong>Diffusion</strong><span>Installateurs bêta Windows disponibles ci-dessous.</span></div><div><strong>Commercialisation</strong><span>Les tarifs sont prévisionnels ; l’achat en ligne n’est pas ouvert.</span></div></div></article>
+<section class="wrap releaseOverview">
+<article class="releaseProduct"><div class="releaseProductTop"><div class="releaseIcon" aria-hidden="true">RVT</div><div><h2>PMB Revit Plugin</h2><div class="releaseMeta"><strong>1.1.0-beta.9</strong><span>·</span><span id="revitStatus">Préversion interne</span></div></div></div><p id="revitSummary">Revit 2023 à 2027, selon la build. Aucun installateur public pour le moment.</p><a class="btn" href="docs.html" id="revitDocs">Documentation Revit</a></article>
+<article class="releaseProduct"><div class="releaseProductTop"><div class="releaseIcon" aria-hidden="true">IFC</div><div><h2>PMB IFC Platform</h2><div class="releaseMeta"><strong id="ifcCurrentVersion">Version bêta</strong><span>·</span><span>Windows / IFC</span></div></div></div><p id="ifcSummary">Application Windows de consultation et de contrôle IFC. Traitement local des maquettes.</p><a class="btn" href="#ifcReleaseHistory" id="ifcHistoryJump">Versions disponibles ↓</a></article>
 </section>
-<section class="wrap proSection" id="ifcReleaseHistory"><div class="sectionHead"><div><div class="kicker">PMB IFC PLATFORM · WINDOWS</div><h2>Historique des versions</h2></div><p>Les cinq dernières versions bêta disponibles de la série en cours. Les anciennes versions restent accessibles pour les tests et la compatibilité.</p></div><div id="ifcHistoryList" class="timeline" aria-live="polite"><p>Chargement des versions…</p></div><noscript><p>Activez JavaScript pour consulter l’historique ou accédez à la <a href="downloads.html">page de téléchargement</a>.</p></noscript></section>
+<section class="wrap releaseHistory" id="ifcReleaseHistory"><div class="releaseHeading"><div><div class="kicker">PMB IFC PLATFORM · WINDOWS</div><h2>Versions disponibles</h2></div><p>Jusqu’à cinq builds bêta de la série en cours. Les anciennes versions sont réservées aux besoins de compatibilité et de test.</p></div><div id="ifcHistoryList" class="releaseList" aria-live="polite"><p>Chargement des versions…</p></div><noscript><p>Activez JavaScript ou accédez à la <a href="downloads.html">page de téléchargement</a>.</p></noscript></section>
 <script>
 (async function () {
   const list = document.getElementById("ifcHistoryList");
@@ -17,27 +46,51 @@
   function render() {
     const en = document.documentElement.lang === "en";
     const section = document.getElementById("ifcReleaseHistory");
-    section.querySelector("h2").textContent = en ? "Release history" : "Historique des versions";
-    section.querySelector(".sectionHead p").textContent = en ? "The five latest available beta builds in the current series. Older builds remain available for testing and compatibility." : "Les cinq dernières versions bêta disponibles de la série en cours. Les anciennes versions restent accessibles pour les tests et la compatibilité.";
+    section.querySelector("h2").textContent = en ? "Available releases" : "Versions disponibles";
+    section.querySelector(".releaseHeading p").textContent = en ? "Up to five beta builds from the current series. Older builds are intended for compatibility and testing." : "Jusqu’à cinq builds bêta de la série en cours. Les anciennes versions sont réservées aux besoins de compatibilité et de test.";
+    document.getElementById("revitStatus").textContent = en ? "Internal preview" : "Préversion interne";
+    document.getElementById("revitSummary").textContent = en ? "Revit 2023–2027, depending on the build. No public installer yet." : "Revit 2023 à 2027, selon la build. Aucun installateur public pour le moment.";
+    document.getElementById("revitDocs").textContent = en ? "Revit documentation" : "Documentation Revit";
+    document.getElementById("ifcSummary").textContent = en ? "Windows application for viewing and checking IFC files. Models are processed locally." : "Application Windows de consultation et de contrôle IFC. Traitement local des maquettes.";
+    document.getElementById("ifcHistoryJump").textContent = en ? "Available releases ↓" : "Versions disponibles ↓";
     if (!releases || !releases.length) {
       list.textContent = failed ? (en ? "Release history temporarily unavailable. See the downloads page." : "Historique temporairement indisponible. Consultez la page de téléchargement.") : (en ? "Loading releases…" : "Chargement des versions…");
       return;
     }
     heading.textContent = releases[0].version;
     list.replaceChildren();
-    for (const release of releases) {
+    for (const [index, release] of releases.entries()) {
+      if (index === 1) {
+        const label = document.createElement("h3");
+        label.className = "releaseArchiveLabel";
+        label.textContent = en ? "Previous versions" : "Versions précédentes";
+        list.append(label);
+      }
       const article = document.createElement("article");
+      article.className = "releaseRow" + (release.latest ? " isLatest" : "");
+      const icon = document.createElement("div");
+      icon.className = "releaseIcon";
+      icon.setAttribute("aria-hidden", "true");
+      icon.textContent = "IFC";
+      const info = document.createElement("div");
+      const top = document.createElement("div");
+      top.className = "releaseRowTop";
       const badge = document.createElement("span");
-      badge.textContent = release.latest ? (en ? "LATEST BETA" : "DERNIÈRE BÊTA") : (en ? "PREVIOUS BUILD" : "VERSION ANTÉRIEURE");
+      badge.className = "releaseTag";
+      badge.textContent = release.latest ? (en ? "Latest beta" : "Dernière bêta") : "Beta";
       const title = document.createElement("h3");
       title.textContent = release.version;
       const notes = document.createElement("p");
-      notes.textContent = release.releaseNotes || (en ? "Windows beta installer (.exe)" : "Installateur bêta Windows (.exe)");
+      notes.textContent = release.releaseNotes || (en ? "Windows installer · .exe" : "Installateur Windows · .exe");
       const link = document.createElement("a");
       link.className = release.latest ? "btn primary" : "btn";
       link.href = release.downloadUrl;
-      link.textContent = en ? "Download EXE" : "Télécharger l’EXE";
-      article.append(badge, title, notes, link);
+      link.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>';
+      link.append(document.createTextNode(en ? "Download EXE" : "Télécharger l’EXE"));
+      link.setAttribute("aria-label", link.textContent + " " + release.version);
+      top.append(title, badge);
+      info.append(top, notes);
+      article.append(icon, info, link);
       list.append(article);
     }
   }
