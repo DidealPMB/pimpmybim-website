@@ -522,9 +522,9 @@ function switchAuth(mode){
   setTurnstileMode(login?"":"register")
 }
 function setAuthStage(stage){
-  const modes=["login","register","forgot","reset"];
-  modes.forEach(mode=>{const form=$(mode==="login"?"loginForm":mode==="register"?"registerForm":mode==="forgot"?"forgotPasswordForm":"resetPasswordForm");if(form)form.hidden=mode!==stage});
-  $("authTabs").hidden=stage==="forgot"||stage==="reset";
+  const modes=["login","register","forgot","reset","verify"];
+  modes.forEach(mode=>{const form=$(mode==="login"?"loginForm":mode==="register"?"registerForm":mode==="forgot"?"forgotPasswordForm":mode==="verify"?"verifyEmailForm":"resetPasswordForm");if(form)form.hidden=mode!==stage});
+  $("authTabs").hidden=stage==="forgot"||stage==="reset"||stage==="verify";
   if(stage==="login"||stage==="register")switchAuth(stage);
   else setTurnstileMode(stage==="forgot"?"password-reset":"")
 }
@@ -740,17 +740,37 @@ renderBillingCycle();switchAuth("login");
 async function handleVerificationLink(){
   const params=new URLSearchParams(location.search);
   const verificationToken=params.get("verify");
-  if(!verificationToken)return false;
+  if(verificationToken===null)return false;
   history.replaceState(null,"",location.pathname+location.hash);
-  saveSession(null);showGuest();switchAuth("login");setBusy(authView,true);
-  try{
-    const result=await request("/api/account/email/verify",{
-      method:"POST",
-      body:JSON.stringify({token:verificationToken})
-    });
-    showNotice(result.message||"Adresse vérifiée. Vous pouvez maintenant vous connecter.","success")
-  }catch(err){showNotice(err.message,"error")}
-  finally{setBusy(authView,false)}
+  saveSession(null);showGuest();setAuthStage("verify");
+  $("authTitle").textContent="Confirmez votre adresse e-mail";
+  $("authSubtitle").textContent="Confirmez votre adresse pour activer votre compte Pimp My BIM.";
+  const button=$("confirmVerificationButton"),back=$("backToLoginFromVerify");
+  let pending=false,active=true;
+  const leave=()=>{active=false;setAuthStage("login")};
+  back.addEventListener("click",()=>{if(!pending){leave();clearNotice()}});
+  if(!verificationToken){
+    button.disabled=true;
+    showNotice("Ce lien est absent ou invalide. Connectez-vous pour demander un nouveau lien.","error");
+    return true
+  }
+  $("verifyEmailForm").addEventListener("submit",async e=>{
+    e.preventDefault();
+    if(!active||pending)return;
+    pending=true;button.disabled=true;back.disabled=true;clearNotice();setBusy(authView,true);
+    try{
+      const result=await request("/api/account/email/verify",{
+        method:"POST",body:JSON.stringify({token:verificationToken})
+      });
+      leave();
+      showNotice(result?.message||"Adresse vérifiée. Vous pouvez maintenant vous connecter.","success")
+    }catch(err){
+      showNotice("La vérification a échoué. Réessayez ou revenez à la connexion pour demander un nouveau lien.","error")
+    }finally{
+      pending=false;button.disabled=!active;back.disabled=false;setBusy(authView,false)
+    }
+  });
+  button.focus();
   return true
 }
 
