@@ -71,6 +71,12 @@
             <button id="backToLoginFromForgot" class="authTextButton" type="button">Retour à la connexion</button>
           </form>
 
+          <form id="verifyEmailForm" class="accountForm" hidden>
+            <p class="authHint">Cliquez sur le bouton ci-dessous pour confirmer votre adresse e-mail.</p>
+            <button id="confirmVerificationButton" class="accountButton primary" type="submit">Confirmer mon adresse e-mail</button>
+            <button id="backToLoginFromVerify" class="authTextButton" type="button">Retour à la connexion</button>
+          </form>
+
           <form id="resetPasswordForm" class="accountForm" hidden>
             <label>
               <span>Nouveau mot de passe</span>
@@ -243,6 +249,6 @@
   <footer class="siteFooter"></footer>
   <script src="site-shell.js?v=20261129-account2"></script>
   <script src="/account-config"></script>
-  <script src="account.js?v=20261129-ifc-icons"></script>
+  <script src="account.js?v=20261202-explicit-verification"></script>
 </body>
 </html>
