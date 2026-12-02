@@ -739,7 +739,7 @@ renderBillingCycle();switchAuth("login");
 
 async function handleVerificationLink(){
   const params=new URLSearchParams(location.search);
-  const verificationToken=params.get("verify");
+  let verificationToken=params.get("verify");
   if(verificationToken===null)return false;
   history.replaceState(null,"",location.pathname+location.hash);
   saveSession(null);showGuest();setAuthStage("verify");
@@ -747,7 +747,7 @@ async function handleVerificationLink(){
   $("authSubtitle").textContent="Confirmez votre adresse pour activer votre compte Pimp My BIM.";
   const button=$("confirmVerificationButton"),back=$("backToLoginFromVerify");
   let pending=false,active=true;
-  const leave=()=>{active=false;setAuthStage("login")};
+  const leave=()=>{active=false;verificationToken="";setAuthStage("login")};
   back.addEventListener("click",()=>{if(!pending){leave();clearNotice()}});
   if(!verificationToken){
     button.disabled=true;
