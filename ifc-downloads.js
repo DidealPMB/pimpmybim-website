@@ -30,7 +30,9 @@ async function checkSession() {
   }
   if (response.status === 401 || response.status === 403 || response.status === 404) return false;
   if (!response.ok) throw new Error("Session service unavailable");
-  return true;
+  const profile = await response.json();
+  return String(profile.status ?? profile.Status ?? "").toLowerCase() === "active"
+    && (profile.emailVerified ?? profile.EmailVerified) === true;
 }
 async function requireSession() {
   if (await checkSession()) return true;
