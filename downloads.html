@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Téléchargez PMB IFC Platform pour Windows et ouvrez vos maquettes IFC sans compte.">
+  <meta name="description" content="Connectez-vous à votre compte PMB pour télécharger les applications Windows.">
   <title>Téléchargements — Pimp My BIM</title>
   <link rel="stylesheet" href="/style.css?v=20260831-1">
   <link rel="stylesheet" href="/theme-v2.css?v=20261129-account2">
@@ -12,6 +12,8 @@
 <body>
   <header></header>
   <main class="downloads-main">
+    <div class="wrap" id="downloadGate" role="status"><h1>Téléchargements</h1><p id="downloadGateMessage">Vérification de votre connexion…</p><p><a class="btn primary" href="/account.html?returnTo=downloads">Se connecter ou créer un compte gratuit</a></p><noscript>Activez JavaScript pour accéder aux téléchargements.</noscript></div>
+    <div id="downloadContent" hidden style="display:none">
     <div class="wrap">
       <h1>Téléchargements</h1>
       <p class="downloads-intro">Retrouvez les applications Pimp My BIM pour Windows.</p>
@@ -26,8 +28,8 @@
         </div>
         <section class="downloads-release" aria-labelledby="ifcReleaseHeading">
           <h3 id="ifcReleaseHeading">Installateur Windows</h3>
-          <p id="ifcReleaseVersion">1.0.0-beta.2</p>
-          <a class="btn primary" id="ifcReleaseLink" href="https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.0.0-beta.2.exe">Télécharger la bêta IFC</a>
+          <p id="ifcReleaseVersion">Chargement de la version…</p>
+          <a class="btn primary" id="ifcReleaseLink" aria-disabled="true">Télécharger la bêta IFC</a>
           <a class="downloads-doc" href="/docs-app.html">Documentation IFC →</a>
         </section>
       </article>
@@ -39,9 +41,10 @@
         <span class="downloads-status">Téléchargement en pause</span>
       </article>
     </div>
+    </div>
   </main>
   <footer class="siteFooter"><div class="wrap"><div class="footerBottom"><span>© Pimp My BIM</span><a href="/">Retour au site</a></div></div></footer>
   <script src="/app.js?v=20261129-account-redesign"></script>
-  <script src="/ifc-downloads.js?v=2"></script>
+  <script src="/ifc-downloads.js?v=3"></script>
 </body>
 </html>
