@@ -11,7 +11,7 @@
   function meta(selector,attrs){let el=document.head.querySelector(selector);if(!el){el=document.createElement('meta');Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));document.head.appendChild(el)}return el}
   function link(selector,attrs){let el=document.head.querySelector(selector);if(!el){el=document.createElement('link');Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));document.head.appendChild(el)}return el}
   link('link[rel="canonical"]',{rel:'canonical',href:canonical}).setAttribute('href',canonical);
-  meta('meta[name="robots"]',{name:'robots',content:'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'});
+  meta('meta[name="robots"]',{name:'robots',content:/^\/(account|demo)(\.html)?\/?$/.test(cleanPath)?'noindex,nofollow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'});
   const ogType=isBlogArticle?'article':'website';
   meta('meta[property="og:type"]',{property:'og:type',content:ogType}).setAttribute('content',ogType);
   meta('meta[property="og:site_name"]',{property:'og:site_name',content:'Pimp My BIM'});
