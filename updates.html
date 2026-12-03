@@ -34,7 +34,7 @@
 <section class="resourceHero"><div class="wrap"><div class="kicker">VERSIONS & DISPONIBILITÉ</div><h1>État des versions.</h1><p class="heroCopy">Retrouvez les versions disponibles de nos logiciels, les builds bêta publiés et les liens officiels de téléchargement. Les préversions ne constituent pas des versions stables.</p><div class="actions"><a class="btn primary" href="downloads.html">Télécharger</a><a class="btn" href="docs.html">Documentation Revit</a><a class="btn" href="docs-app.html">Documentation IFC</a></div></div></section>
 <section class="wrap releaseOverview">
 <article class="releaseProduct"><div class="releaseProductTop"><div class="releaseIcon" aria-hidden="true">RVT</div><div><h2>PMB Revit Plugin</h2><div class="releaseMeta"><strong>1.1.0-beta.9</strong><span>·</span><span id="revitStatus">Préversion interne</span></div></div></div><p id="revitSummary">Revit 2023 à 2027, selon la build. Aucun installateur public pour le moment.</p><a class="btn" href="docs.html" id="revitDocs">Documentation Revit</a></article>
-<article class="releaseProduct"><div class="releaseProductTop"><div class="releaseIcon" aria-hidden="true">IFC</div><div><h2>PMB IFC Platform</h2><div class="releaseMeta"><strong id="ifcCurrentVersion">Version bêta</strong><span>·</span><span>Windows / IFC</span></div></div></div><p id="ifcSummary">Application Windows de consultation et de contrôle IFC. Traitement local des maquettes.</p><a class="btn" href="#ifcReleaseHistory" id="ifcHistoryJump">Versions disponibles ↓</a></article>
+<article class="releaseProduct"><div class="releaseProductTop"><div class="releaseIcon" aria-hidden="true">IFC</div><div><h2>PMB IFC Platform</h2><div class="releaseMeta"><strong id="ifcCurrentVersion">Version bêta</strong><span>·</span><span>Windows / IFC</span></div></div></div><p id="ifcSummary">Application Windows de consultation et de contrôle IFC. Traitement local des maquettes. Téléchargement avec un compte PMB gratuit.</p><a class="btn" href="#ifcReleaseHistory" id="ifcHistoryJump">Versions disponibles ↓</a></article>
 </section>
 <section class="wrap releaseHistory" id="ifcReleaseHistory"><div class="releaseHeading"><div><div class="kicker">PMB IFC PLATFORM · WINDOWS</div><h2>Versions disponibles</h2></div><p>Jusqu’à cinq builds bêta de la série en cours. Les anciennes versions sont réservées aux besoins de compatibilité et de test.</p></div><div id="ifcHistoryList" class="releaseList" aria-live="polite"><p>Chargement des versions…</p></div><noscript><p>Activez JavaScript ou accédez à la <a href="downloads.html">page de téléchargement</a>.</p></noscript></section>
 <script>
@@ -51,7 +51,7 @@
     document.getElementById("revitStatus").textContent = en ? "Internal preview" : "Préversion interne";
     document.getElementById("revitSummary").textContent = en ? "Revit 2023–2027, depending on the build. No public installer yet." : "Revit 2023 à 2027, selon la build. Aucun installateur public pour le moment.";
     document.getElementById("revitDocs").textContent = en ? "Revit documentation" : "Documentation Revit";
-    document.getElementById("ifcSummary").textContent = en ? "Windows application for viewing and checking IFC files. Models are processed locally." : "Application Windows de consultation et de contrôle IFC. Traitement local des maquettes.";
+    document.getElementById("ifcSummary").textContent = en ? "Windows application for viewing and checking IFC files. Models are processed locally. A free PMB account is required to download." : "Application Windows de consultation et de contrôle IFC. Traitement local des maquettes. Téléchargement avec un compte PMB gratuit.";
     document.getElementById("ifcHistoryJump").textContent = en ? "Available releases ↓" : "Versions disponibles ↓";
     if (!releases || !releases.length) {
       list.textContent = failed ? (en ? "Release history temporarily unavailable. See the downloads page." : "Historique temporairement indisponible. Consultez la page de téléchargement.") : (en ? "Loading releases…" : "Chargement des versions…");
@@ -84,7 +84,7 @@
       notes.textContent = release.releaseNotes || (en ? "Windows installer · .exe" : "Installateur Windows · .exe");
       const link = document.createElement("a");
       link.className = release.latest ? "btn primary" : "btn";
-      link.href = release.downloadUrl;
+      link.href = "/downloads.html?version=" + encodeURIComponent(release.version);
       link.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>';
       link.append(document.createTextNode(en ? "Download EXE" : "Télécharger l’EXE"));
       link.setAttribute("aria-label", link.textContent + " " + release.version);

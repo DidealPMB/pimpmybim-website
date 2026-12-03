@@ -10,6 +10,8 @@ const $=id=>document.getElementById(id);
 const authView=$("authView"),dashboardView=$("dashboardView"),guestHero=$("guestHero"),notice=$("accountNotice");
 let session=loadSession();
 const returnToDownloads=new URLSearchParams(location.search).get("returnTo")==="downloads";
+const requestedDownloadVersion=new URLSearchParams(location.search).get("version");
+const downloadsReturnUrl="/downloads.html"+(requestedDownloadVersion&&/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(requestedDownloadVersion)?"?version="+encodeURIComponent(requestedDownloadVersion):"");
 let currentPlanCode="";
 let billingCycle="monthly";
 
@@ -507,7 +509,7 @@ async function loadDashboard(){
 async function authenticate(path,payload){
   const data=await request(path,{method:"POST",body:JSON.stringify(payload)});
   saveSession(data);
-  if(returnToDownloads){await authorized("/api/account/me");location.replace("/downloads.html");return;}
+  if(returnToDownloads){await authorized("/api/account/me");location.replace(downloadsReturnUrl);return;}
   await loadDashboard()
 }
 function switchAuth(mode){
@@ -791,7 +793,7 @@ async function handlePasswordResetLink(){
   if(await handleVerificationLink())return;
   if(await handlePasswordResetLink())return;
   if(!session){showGuest();if(returnToDownloads)showNotice("Connectez-vous ou créez un compte gratuit pour accéder aux téléchargements.","info");return}
-  try{if(returnToDownloads){await authorized("/api/account/me");location.replace("/downloads.html");return;}await loadDashboard()}
+  try{if(returnToDownloads){await authorized("/api/account/me");location.replace(downloadsReturnUrl);return;}await loadDashboard()}
   catch{saveSession(null);showGuest();showNotice("Votre session a expiré. Connectez-vous à nouveau.","error")}
 })();
 })();
