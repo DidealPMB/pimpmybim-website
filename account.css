@@ -33,3 +33,5 @@
 .accountProduct ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
 .accountProduct li { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 7px 9px; border-radius: 10px; background: var(--surface2); font-size: 13px; }
 .accountProduct li img { width: 24px; height: 24px; object-fit: contain; flex: none; }
+
+.accountLicenseSummary{display:grid;grid-template-columns:1fr auto;gap:6px;padding:12px 0;border-top:1px solid var(--line)}.accountLicenseSummary small{grid-column:1/-1;color:var(--muted)}#productLicenseList{margin-bottom:20px}
