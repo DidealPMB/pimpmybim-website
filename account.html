@@ -104,7 +104,7 @@
               <input id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="8" required placeholder="8 caractères minimum">
             </label>
             <button class="accountButton primary" type="submit">Créer mon compte gratuit</button>
-            <p class="authHint">Votre compte démarre en PMB Free. Vous devrez confirmer votre adresse e-mail avant de vous connecter.</p>
+            <p class="authHint">Votre compte démarre en PMB Free. Vous devrez confirmer votre adresse e-mail avant de vous connecter.</p><p class="authHint">Vos données servent à gérer votre compte, vos licences et la sécurité du service. Consultez les <a href="/legal.html#privacy">informations de confidentialité</a> et les <a href="/legal.html#cgu">conditions d’utilisation</a>.</p>
           </form>
 
           <p class="accountSecurityNote">Votre mot de passe n'est jamais stocké sur ce site. L'authentification est assurée par le serveur PMB.</p>
@@ -207,17 +207,17 @@
 
           <section class="accountPanel" data-panel="devices">
             <div class="panelHeader">
-              <div><div class="accountKicker">APPAREILS</div><h2>Mes activations</h2><p class="accountMuted">Les appareils apparaissent après activation depuis PMB Platform.</p></div>
+              <div><div class="accountKicker">APPAREILS</div><h2>Mes activations</h2><p class="accountMuted">Le détail des appareils sera disponible après raccordement du portail aux activations.</p></div>
               <span id="activationBadge" class="accountBadge">—</span>
             </div>
             <div id="deviceList" class="accountDeviceList"><div class="accountDeviceEmpty">Aucun appareil à afficher.</div></div>
           </section>
 
           <section class="accountPanel" data-panel="security">
-            <div class="panelHeader"><div><div class="accountKicker">SÉCURITÉ</div><h2>Gestion du compte</h2><p class="accountMuted">Les fonctions liées aux emails seront activées avec le service d'envoi automatique.</p></div></div>
+            <div class="panelHeader"><div><div class="accountKicker">SÉCURITÉ</div><h2>Gestion du compte</h2><p class="accountMuted">La confirmation d’adresse et la récupération du mot de passe utilisent le service d’e-mail transactionnel PMB.</p></div></div>
             <div class="securityGrid">
               <article class="securityCard"><div><strong>Mot de passe</strong><span>Modifier ou récupérer votre mot de passe.</span></div><button id="showChangePasswordForm" class="accountButton ghost" type="button">Modifier</button></article>
-              <article class="securityCard"><div><strong>Vérification email</strong><span>Valider l'adresse email liée à votre compte.</span></div><button class="accountButton ghost" type="button" disabled>Bientôt</button></article>
+              <article class="securityCard"><div><strong>Vérification email</strong><span>Adresse e-mail confirmée lors de l’inscription.</span></div><button class="accountButton ghost" type="button" disabled>Vérifiée</button></article>
               <article class="securityCard"><div><strong>Sessions</strong><span>Consulter les connexions actives et fermer celles des autres appareils.</span></div><button id="manageSessionsButton" class="accountButton ghost" type="button">Gérer</button></article>
               <div id="sessionsManager" class="accountCard sessionsManager" hidden>
                 <div class="accountKicker">SESSIONS ACTIVES</div>
@@ -249,6 +249,6 @@
   <footer class="siteFooter"></footer>
   <script src="site-shell.js?v=20261129-account2"></script>
   <script src="/account-config"></script>
-  <script src="account.js?v=20261203-download-return"></script>
+  <script src="account.js?v=20261203-audit"></script>
 </body>
 </html>
