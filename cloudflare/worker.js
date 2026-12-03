@@ -116,6 +116,12 @@ export default {
       return serveLatestRelease(request, env.DOWNLOADS);
     }
 
+    if (url.pathname === "/account-config" && request.method === "GET") {
+      const siteKey = typeof env.TURNSTILE_SITE_KEY === "string" ? env.TURNSTILE_SITE_KEY.trim() : "";
+      return new Response("window.PMB_ACCOUNT_CONFIG = Object.freeze({ turnstileSiteKey: " + JSON.stringify(siteKey) + " });", {
+        headers: { "Content-Type": "application/javascript; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" }
+      });
+    }
     return env.ASSETS.fetch(request);
   },
 };
