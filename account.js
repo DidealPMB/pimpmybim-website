@@ -91,6 +91,13 @@ async function authorized(path,options={}){
     return run();
   }
 }
+async function activeProfile(){
+  const profile=await authorized("/api/account/me");
+  if(String(get(profile,"status","Status")||"").toLowerCase()!=="active" || get(profile,"emailVerified","EmailVerified")!==true){
+    saveSession(null);showGuest();throw new Error("Compte désactivé ou adresse e-mail non vérifiée.");
+  }
+  return profile;
+}
 function formatDate(value){if(!value)return"—";const d=new Date(value);return Number.isNaN(d.getTime())?"—":new Intl.DateTimeFormat("fr-FR",{day:"2-digit",month:"2-digit",year:"numeric"}).format(d)}
 function formatDateTime(value){if(!value)return"—";const d=new Date(value);return Number.isNaN(d.getTime())?"—":new Intl.DateTimeFormat("fr-FR",{day:"2-digit",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"}).format(d)}
 async function manageAccountSessions(revokeOthers=false){
@@ -125,8 +132,8 @@ function renderOtherSessions(snapshot){
     row.append(info,status);list.appendChild(row)
   })
 }
-function planLabel(code,name){const c=String(code||"FREE").toUpperCase();if(c==="PREMIUM")return"IFC Pro";if(c==="PRO")return"IFC Control";if(c==="FREE")return"IFC Viewer";if(c==="TRIAL")return"IFC Trial";if(c==="OWNER"||c==="PROMAX")return"PMB Owner";return name||("PMB "+c)}
-function projectLimitText(value){return value===null||value===undefined?"Illimité":String(value)}
+function planLabel(code,name,product){if(product==="PMB-REVIT")return name||("Revit "+(code||"Free"));const c=String(code||"FREE").toUpperCase();if(c==="PREMIUM")return"IFC Pro";if(c==="PRO")return"IFC Control";if(c==="FREE")return"IFC Viewer";if(c==="TRIAL")return"IFC Trial";if(c==="OWNER"||c==="PROMAX")return"PMB Owner";return name||("PMB "+c)}
+function projectLimitText(value){return value===null||value===undefined?"Non renseigné":String(value)}
 function initials(name){const parts=String(name||"P").trim().split(/\s+/).filter(Boolean);return (parts[0]?.[0]||"P")+(parts.length>1?(parts.at(-1)?.[0]||""):"")}
 const featureCatalog = {
   "PMB-PLATFORM": [
@@ -422,7 +429,7 @@ function renderFeatures(profile, entitlement){
 function renderDevices(devices){
   const root=$("deviceList");root.innerHTML="";
   const list=Array.isArray(devices)?devices:[];
-  if(!list.length){root.innerHTML='<div class="accountDeviceEmpty"><span class="accountDeviceEmptyIcon" aria-hidden="true">⌘</span><strong>Aucun appareil affiché pour le moment</strong><span>Les appareils apparaîtront ici après leur activation depuis PMB Platform. Les données de licence restent liées à l’appareil.</span></div>';return}
+  if(!list.length){root.innerHTML='<div class="accountDeviceEmpty"><span class="accountDeviceEmptyIcon" aria-hidden="true">⌘</span><strong>Détail des appareils indisponible</strong><span>Le détail des appareils n’est pas encore accessible dans le portail. Consultez le compteur d’activations de votre licence.</span></div>';return}
   list.forEach(device=>{
     const active=Boolean(get(device,"isActive","IsActive"));
     const name=get(device,"machineName","MachineName")||"Appareil sans nom";
@@ -453,7 +460,7 @@ function renderDashboard(profile,ent,devices){
   const licenseActive=get(ent,"licenseActive","LicenseActive");
   const licenseStatus=get(ent,"licenseStatus","LicenseStatus")||"ACTIVE";
   const display=profileName(profile),email=profileEmail(profile);
-  const disabled=Boolean(get(profile,"isDisabled","IsDisabled"));
+  const disabled=String(get(profile,"status","Status")||"").toLowerCase()!=="active";
   const detailsAvailable=Boolean(ent);
   const isSummary=ent?.isAccountSummary===true;
   $("welcomeTitle").textContent="Bonjour "+display;
@@ -464,7 +471,7 @@ function renderDashboard(profile,ent,devices){
   $("profileEmail").textContent=email||"—";
   $("profileStatus").textContent=disabled?"Désactivé":"Actif";
   $("profileStatusBadge").textContent=disabled?"Désactivé":"Compte actif";
-  $("planName").textContent=detailsAvailable?planLabel(code,name):"Indisponible";
+  $("planName").textContent=detailsAvailable?planLabel(code,name,ent?.productCode):"Indisponible";
   $("licenseStatus").textContent=detailsAvailable?(licenseActive===false&&currentPlanCode!=="FREE"?"Licence inactive":String(licenseStatus)):"Droits liés à un appareil";
   $("projectLimit").textContent=detailsAvailable&&!isSummary?projectLimitText(get(limits,"maxProjects","MaxProjects")):"Indisponible";
   $("activationCount").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max):"Indisponible";
@@ -483,7 +490,7 @@ function isMachineIdRequired(error){
 }
 async function loadDashboard(){
   clearNotice();
-  const profile=await authorized("/api/account/me");
+  const profile=await activeProfile();
   const licenses=get(profile,"licenses","Licenses");
   if(Array.isArray(licenses)&&licenses.length){
     const platform=licenses.filter(item=>item.productCode==="PMB-PLATFORM");
@@ -492,6 +499,7 @@ async function loadDashboard(){
     renderDashboard(profile,{
       isAccountSummary:true,
       planCode:license.planCode,
+      productCode:license.productCode,
       planName:license.isBetaAccess?"PMB Bêta":license.planName,
       licenseStatus:({Active:"Licence active",Expired:"Licence expirée",Revoked:"Licence révoquée"})[license.status]||license.status,
       expiresAtUtc:license.expiresAtUtc,
@@ -509,7 +517,7 @@ async function loadDashboard(){
 async function authenticate(path,payload){
   const data=await request(path,{method:"POST",body:JSON.stringify(payload)});
   saveSession(data);
-  if(returnToDownloads){await authorized("/api/account/me");location.replace(downloadsReturnUrl);return;}
+  if(returnToDownloads){await activeProfile();location.replace(downloadsReturnUrl);return;}
   await loadDashboard()
 }
 function switchAuth(mode){
@@ -793,7 +801,7 @@ async function handlePasswordResetLink(){
   if(await handleVerificationLink())return;
   if(await handlePasswordResetLink())return;
   if(!session){showGuest();if(returnToDownloads)showNotice("Connectez-vous ou créez un compte gratuit pour accéder aux téléchargements.","info");return}
-  try{if(returnToDownloads){await authorized("/api/account/me");location.replace(downloadsReturnUrl);return;}await loadDashboard()}
+  try{if(returnToDownloads){await activeProfile();location.replace(downloadsReturnUrl);return;}await loadDashboard()}
   catch{saveSession(null);showGuest();showNotice("Votre session a expiré. Connectez-vous à nouveau.","error")}
 })();
 })();
