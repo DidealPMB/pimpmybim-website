@@ -1,0 +1,63 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { onRequestGet as latest } from "../functions/api/updates/latest.js";
+import { onRequestGet as history } from "../functions/api/updates/history.js";
+import { onRequestGet as config } from "../functions/account-config.js";
+import { onRequest as account } from "../functions/api/account/[[path]].js";
+
+const origin="https://pimpmybim.fr";
+const distribution="https://download.pimpmybim.fr";
+const version="1.0.0-beta.3";
+const release={channel:"beta",version,downloadUrl:distribution+"/beta/PMB-IFC-Platform-Setup-"+version+".exe",sha256:"AB".repeat(32),releaseNotes:"Beta",publishedAtUtc:"2026-12-03T00:00:00Z"};
+const req=(path,init)=>new Request(origin+path,init);
+test("Pages latest preserves the desktop update contract",async t=>{
+  t.mock.method(globalThis,"fetch",async url=>{assert.equal(url,distribution+"/beta/latest.json");return Response.json(release)});
+  const res=await latest({request:req("/api/updates/latest?channel=beta")});
+  assert.equal(res.status,200);assert.equal(res.headers.get("cache-control"),"no-store");
+  assert.deepEqual(await res.json(),{...release,sha256:release.sha256.toLowerCase(),mandatory:false});
+});
+test("Pages latest rejects unsupported channel without network",async t=>{
+  t.mock.method(globalThis,"fetch",()=>{throw new Error("unexpected fetch")});
+  assert.equal((await latest({request:req("/api/updates/latest?channel=invalid")})).status,400);
+});
+test("Pages latest rejects external installer URLs and invalid hashes",async t=>{
+  for(const invalid of [{...release,downloadUrl:"https://example.test/a.exe"},{...release,sha256:"bad"}]){
+    const mock=t.mock.method(globalThis,"fetch",async()=>Response.json(invalid));
+    assert.equal((await latest({request:req("/api/updates/latest?channel=beta")})).status,502);
+    mock.mock.restore();
+  }
+});
+test("Pages latest preserves missing feed status",async t=>{
+  t.mock.method(globalThis,"fetch",async()=>new Response(null,{status:404}));
+  assert.equal((await latest({request:req("/api/updates/latest?channel=beta")})).status,404);
+});
+test("Pages history uses latest and lists only existing installers",async t=>{
+  t.mock.method(globalThis,"fetch",async(url,options)=>{
+    if(url.endsWith("/latest.json"))return Response.json(release);
+    assert.equal(options.method,"HEAD");
+    return url.endsWith("beta.2.exe")?new Response(null,{headers:{"content-length":"123","content-type":"application/octet-stream"}}):new Response(null,{status:404});
+  });
+  const res=await history({request:req("/api/updates/history")});
+  assert.equal(res.status,200);
+  assert.deepEqual((await res.json()).releases.map(x=>x.version),[version,"1.0.0-beta.2"]);
+});
+test("Pages account config only exposes public site key",async()=>{
+  const res=await config({env:{TURNSTILE_SITE_KEY:" public-key ",TURNSTILE_SECRET_KEY:"private-key"}});
+  const body=await res.text();
+  assert.match(body,/public-key/);assert.doesNotMatch(body,/private-key/);
+  assert.equal(res.headers.get("cache-control"),"no-store");
+});
+test("Pages account proxy preserves bearer and upstream status",async t=>{
+  t.mock.method(globalThis,"fetch",async(url,init)=>{
+    assert.equal(String(url),"https://license.pimpmybim.fr/api/account/me");
+    assert.equal(init.headers.get("authorization"),"Bearer example");
+    return Response.json({status:"Disabled"});
+  });
+  const res=await account({request:req("/api/account/me",{headers:{Authorization:"Bearer example"}}),params:{path:["me"]}});
+  assert.equal(res.status,200);assert.equal(res.headers.get("cache-control"),"no-store");assert.equal((await res.json()).status,"Disabled");
+});
+test("Pages account proxy reports upstream unavailable",async t=>{
+  t.mock.method(globalThis,"fetch",async()=>{throw new Error("offline")});
+  const res=await account({request:req("/api/account/me"),params:{path:["me"]}});
+  assert.equal(res.status,502);assert.equal((await res.json()).code,"ACCOUNT_PROXY_UNAVAILABLE");
+});

@@ -1,5 +1,6 @@
 (()=>{
-  const path=(location.pathname.split('/').pop()||'index.html').toLowerCase();
+  const leaf=(location.pathname.split('/').pop()||'index.html').toLowerCase();
+  const path=leaf.endsWith('.html')?leaf:leaf+'.html';
   const isDoc=['docs.html','docs-app.html','architecture.html','enterprise.html'].includes(path);
 
   function addStyles(){

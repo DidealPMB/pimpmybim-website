@@ -3,15 +3,15 @@
   window.__pmbSeoLoaded=true;
   const ORIGIN='https://pimpmybim.fr';
   const path=location.pathname||'/';
-  const cleanPath=path==='/index.html'?'/':path;
+  const cleanPath=path.replace(/\/index\.html$/,'/').replace(/\.html$/,'').replace(/^\/blog$/,'/blog/');
   const canonical=ORIGIN+cleanPath;
   const title=(document.title||'Pimp My BIM').trim();
   const description=(document.querySelector('meta[name="description"]')?.content||'Pimp My BIM — plugin Revit et plateforme IFC pour automatiser la production BIM, contrôler les données et fiabiliser les livrables IFC.').trim();
-  const isBlogArticle=cleanPath.startsWith('/blog/')&&cleanPath!='/blog/'&&cleanPath.endsWith('.html');
+  const isBlogArticle=cleanPath.startsWith('/blog/')&&cleanPath!='/blog/'&&!cleanPath.endsWith('/');
   function meta(selector,attrs){let el=document.head.querySelector(selector);if(!el){el=document.createElement('meta');Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));document.head.appendChild(el)}return el}
   function link(selector,attrs){let el=document.head.querySelector(selector);if(!el){el=document.createElement('link');Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));document.head.appendChild(el)}return el}
   link('link[rel="canonical"]',{rel:'canonical',href:canonical}).setAttribute('href',canonical);
-  meta('meta[name="robots"]',{name:'robots',content:'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'});
+  meta('meta[name="robots"]',{name:'robots',content:/^\/(account|demo)(\.html)?\/?$/.test(cleanPath)?'noindex,nofollow':'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'});
   const ogType=isBlogArticle?'article':'website';
   meta('meta[property="og:type"]',{property:'og:type',content:ogType}).setAttribute('content',ogType);
   meta('meta[property="og:site_name"]',{property:'og:site_name',content:'Pimp My BIM'});
@@ -31,7 +31,8 @@
     }:cleanPath==='/'?{
       '@context':'https://schema.org','@graph':[
         {'@type':'WebSite',name:'Pimp My BIM',url:ORIGIN+'/',description},
-        {'@type':'SoftwareApplication',name:'Pimp My BIM',applicationCategory:'BusinessApplication',operatingSystem:'Windows',url:ORIGIN+'/',description,offers:{'@type':'Offer',price:'0',priceCurrency:'EUR'}}
+        {'@type':'SoftwareApplication',name:'PMB IFC Platform',applicationCategory:'BusinessApplication',operatingSystem:'Windows',url:ORIGIN+'/#ifc',description:'Application Windows de visualisation et de contrôle IFC.'},
+        {'@type':'SoftwareApplication',name:'PMB Revit Plugin',applicationCategory:'BusinessApplication',operatingSystem:'Windows',url:ORIGIN+'/#revit',description:'Plugin Autodesk Revit en préversion interne.'}
       ]
     }:{'@context':'https://schema.org','@type':'WebPage',name:title,url:canonical,description,isPartOf:{'@type':'WebSite',name:'Pimp My BIM',url:ORIGIN+'/'}};
     const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(data);document.head.appendChild(s);
