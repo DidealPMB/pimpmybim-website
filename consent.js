@@ -1,7 +1,7 @@
 (()=>{if(!window.__pmbDocsNavigationRequested){window.__pmbDocsNavigationRequested=true;const s=document.createElement('script');s.src='/docs-navigation.js?v=20260904-2';document.head.appendChild(s)}})();
-(()=>{if(!window.__pmbSeoRequested){window.__pmbSeoRequested=true;const s=document.createElement('script');s.src='/seo.js?v=20260903-1';document.head.appendChild(s)}})();
+(()=>{if(!window.__pmbSeoRequested){window.__pmbSeoRequested=true;const s=document.createElement('script');s.src='/seo.js?v=20261203-audit';document.head.appendChild(s)}})();
 (()=>{if(!window.__pmbShellRequested){window.__pmbShellRequested=true;const s=document.createElement('script');s.src='/site-shell.js?v=20260903-4';document.head.appendChild(s)}})();
-(()=>{if(!window.__pmbPricingRequested){window.__pmbPricingRequested=true;const s=document.createElement('script');s.src='/pricing-v2.js?v=20260903-1';document.head.appendChild(s)}})();
+(()=>{if(!window.__pmbPricingRequested){window.__pmbPricingRequested=true;const s=document.createElement('script');s.src='/pricing-v2.js?v=20261203-audit';document.head.appendChild(s)}})();
 (()=>{if(!window.__pmbIfcVideoFixRequested){window.__pmbIfcVideoFixRequested=true;const s=document.createElement('script');s.src='/ifc-video-fix.js?v=20260903-1';document.head.appendChild(s)}})();
 (()=>{if(!window.__pmbIfcLayoutRequested){window.__pmbIfcLayoutRequested=true;const s=document.createElement('script');s.src='/ifc-layout-fix.js?v=20260903-1';document.head.appendChild(s)}})();
 
@@ -36,7 +36,7 @@
   }
 
   function loadGoogleTag(){
-    if(window.__pmbConsentGaLoaded)return;
+    if(read()!==true||window.__pmbConsentGaLoaded)return;
     window.__pmbConsentGaLoaded=true;
     window.__pmbGaInstalled=true;
 
@@ -79,9 +79,8 @@
 
   function apply(value,el){
     save(value);
-    loadGoogleTag();
-    updateConsent(value);
-    if(!value)clearGa();
+    if(value){window['ga-disable-'+ID]=false;loadGoogleTag();updateConsent(true);}
+    else{window['ga-disable-'+ID]=true;clearGa();if(window.__pmbConsentGaLoaded){el?.remove();location.reload();return;}}
     el?.remove();
   }
 
@@ -122,11 +121,10 @@
 
   function init(){
     style();
-    loadGoogleTag();
     const c=read();
-    if(c===true)updateConsent(true);
-    else if(c===false)updateConsent(false);
-    else banner();
+    window['ga-disable-'+ID]=c!==true;
+    if(c===true){loadGoogleTag();updateConsent(true);}
+    else if(c===null)banner();
     prefs();
   }
 
