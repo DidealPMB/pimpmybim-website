@@ -1,5 +1,7 @@
 const SESSION_KEY = "pmb-account-web-session-v1";
-const LOGIN_URL = "/account.html?returnTo=downloads";
+const requestedVersion = new URLSearchParams(location.search).get("version");
+const versionPattern = /^\d+\.\d+\.\d+(?:-[\w.-]+)?$/;
+const LOGIN_URL = "/account.html?returnTo=downloads" + (requestedVersion && versionPattern.test(requestedVersion) ? "&version=" + encodeURIComponent(requestedVersion) : "");
 function readSession() {
   try { return JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null"); }
   catch { return null; }
@@ -42,13 +44,15 @@ async function showIfcRelease() {
   link.removeAttribute("href");
   link.setAttribute("aria-disabled", "true");
   try {
-    const response = await fetch("/api/updates/latest?channel=beta", { cache: "no-store" });
+    const response = await fetch(requestedVersion ? "/api/updates/history" : "/api/updates/latest?channel=beta", { cache: "no-store" });
     if (!response.ok) throw new Error("Release unavailable");
-    const release = await response.json();
-    if (release.channel !== "beta" || !/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(release.version)
+    const data = await response.json();
+    const release = requestedVersion ? data.releases?.slice(0, 5).find(r => r.version === requestedVersion) : data;
+    if (!release) throw new Error("Requested release unavailable");
+    if ((!requestedVersion && release.channel !== "beta") || !/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(release.version)
         || release.downloadUrl !== `https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-${release.version}.exe`) throw new Error("Invalid release");
     version.textContent = "PMB IFC Platform " + release.version;
-    link.href = release.downloadUrl;
+    link.href = "/downloads.html?version=" + encodeURIComponent(release.version);
     link.removeAttribute("aria-disabled");
     link.onclick = async event => {
       event.preventDefault();
@@ -60,6 +64,7 @@ async function showIfcRelease() {
 async function bootDownloads() {
   const content = document.getElementById("downloadContent");
   const gate = document.getElementById("downloadGate");
+  gate.querySelector("a").href = LOGIN_URL;
   content.hidden = true;
   content.style.display = "none";
   gate.hidden = false;
