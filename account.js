@@ -479,6 +479,7 @@ function renderDashboard(profile,ent,devices){
   $("expiresAt").textContent=detailsAvailable?(expires?formatDate(expires):"Aucune"):"Indisponible";
   $("expiryCaption").textContent=detailsAvailable?(expires?"date d'expiration":"aucune expiration"):"Détails liés à l'appareil";
   document.querySelectorAll(".accountStat").forEach(card=>card.classList.toggle("isUnavailable",!detailsAvailable));
+  renderLicenseSummaries(profile);
   renderFeatures(profile,ent);
   renderDevices(devices);
   renderPlanState();
@@ -488,6 +489,32 @@ function isMachineIdRequired(error){
   const errors=get(error?.data,"errors","Errors")||{};
   return Object.keys(errors).some(key=>key.toLowerCase()==="machineid")
 }
+function renderLicenseSummaries(profile){
+  const root=$("productLicenseList");if(!root)return;
+  root.replaceChildren();
+  const licenses=get(profile,"licenses","Licenses");
+  for(const [productCode,name] of productNames){
+    const section=document.createElement("section");section.className="accountProduct";
+    const title=document.createElement("h4");title.textContent=name;section.append(title);
+    const rows=Array.isArray(licenses)?licenses.filter(item=>item.productCode===productCode):[];
+    if(!rows.length){
+      const p=document.createElement("p");p.className="accountMuted";
+      p.textContent=Array.isArray(licenses)?"Aucune licence nominative attribuée. Le socle gratuit dépend du produit.":"Informations indisponibles.";
+      section.append(p);
+    }
+    for(const license of rows){
+      const row=document.createElement("div");row.className="accountLicenseSummary";
+      const label=document.createElement("strong");
+      label.textContent=license.isBetaAccess?"Bêta privée":planLabel(license.planCode,license.planName,productCode);
+      const details=document.createElement("span");
+      details.textContent=({Active:"Active",Expired:"Expirée",Revoked:"Révoquée"})[license.status]||license.status||"Statut inconnu";
+      const count=document.createElement("small");
+      count.textContent="Activations : "+(license.activeActivations??"—")+" / "+(license.maxActivations??"—")+" · Expiration : "+(license.expiresAtUtc?formatDate(license.expiresAtUtc):"Aucune");
+      row.append(label,details,count);section.append(row);
+    }
+    root.append(section);
+  }
+}
 async function loadDashboard(){
   clearNotice();
   const profile=await activeProfile();
@@ -495,7 +522,9 @@ async function loadDashboard(){
   if(Array.isArray(licenses)&&licenses.length){
     const platform=licenses.filter(item=>item.productCode==="PMB-PLATFORM");
     const candidates=platform.length?platform:licenses;
-    const license=candidates.find(item=>item.status==="Active")||candidates[0];
+    const ranks={FREE:0,PRO:1,PREMIUM:2,TRIAL_3D:2,BETA:3,OWNER:4,PROMAX:4};
+    const active=candidates.filter(item=>item.status==="Active");
+    const license=(active.length?active:candidates).slice().sort((a,b)=>(ranks[b.planCode]??-1)-(ranks[a.planCode]??-1))[0];
     renderDashboard(profile,{
       isAccountSummary:true,
       planCode:license.planCode,
@@ -507,6 +536,7 @@ async function loadDashboard(){
     },[]);
     return true;
   }
+  if(Array.isArray(licenses)&&!licenses.length){renderDashboard(profile,null,[]);$("planName").textContent="Compte gratuit";$("licenseStatus").textContent="Aucune licence nominative";return true;}
   let ent=null;
   try{ent=await authorized("/api/account/entitlements")}
   catch(error){if(!isMachineIdRequired(error))throw error}
