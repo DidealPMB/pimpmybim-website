@@ -1,4 +1,4 @@
-(()=>{if(!document.querySelector('script[data-pmb-i18n]')){const i=document.createElement('script');i.src='/i18n.js?v=20261204-3';i.dataset.pmbI18n='1';document.head.appendChild(i)}})();
+(()=>{if(!document.querySelector('script[data-pmb-i18n]')){const i=document.createElement('script');i.src='/i18n.js?v=20261204-4';i.dataset.pmbI18n='1';document.head.appendChild(i)}})();
 (()=>{if(!window.__pmbConsentRequested){window.__pmbConsentRequested=true;const s=document.createElement('script');s.src='/consent.js?v=20261203-audit2';document.head.appendChild(s)}})();
 const blogRoot=document.documentElement;
 function setBlogTheme(theme){blogRoot.dataset.theme=theme;localStorage.setItem('pmb-site-theme',theme);const b=document.querySelector('#themeToggle');if(b){b.textContent=theme==='dark'?'☀':'☾';b.setAttribute('aria-label',theme==='dark'?'Passer en thème clair':'Passer en thème sombre')}}
