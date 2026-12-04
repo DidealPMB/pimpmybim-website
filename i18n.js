@@ -223,3 +223,46 @@ const lang=()=>localStorage.getItem("pmb-site-lang")||document.documentElement.l
 function run(){const d=M[lang()];if(!d||!location.pathname.endsWith("/blog/")&&!location.pathname.endsWith("/blog/index.html"))return;const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);const h=$(".blogHero h1"),p=$(".blogHero p");if(h)h.textContent=d[0];if(p)p.textContent=d[1];$$(".blogFilters a").forEach((e,i)=>{if(d[i+2])e.textContent=d[i+2]});const sh=$(".blogSectionHead .kicker");if(sh)sh.textContent=d[7];const h2=$(".blogSectionHead h2");if(h2)h2.textContent=d[8];const sp=$(".blogSectionHead p");if(sp)sp.textContent=d[9];document.documentElement.lang=lang()}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(run,20),{once:true});else setTimeout(run,20);
 })();
+
+
+(()=>{
+const maps={
+de:{
+docsHead:["ERSTE SCHRITTE","QUALITÄT & KOORDINATION","VERWALTUNG","BEREINIGUNG","PRODUKTIVITÄT","VERÖFFENTLICHUNG & REPORTING"],
+docs:["Übersicht","Installation & Kompatibilität","Konto & verbundene Dienste","BIM Health","PMB Issues / BCF","Parameter Fill Rate","Model Insights","Parameter Mapping","Activity Tracker","Pimp My Links","Shared Params Manager","Parameter Manager","Pimp My IFC","PMB Coordinates","Data Manager","Level Manager","Room / Space Manager","View Manager","Sheets Manager","Workset Manager","Reference Planes Manager","Submit Cleaner","Family Cleaner","Family Renamer","Batch Renamer","Bulk Family Save","Advanced Selection","Transfer Single","Microimplantation","Room Hatch Pro","Codification Manager","Publisher","Exporte & Berichte"],
+appHead:["ERSTE SCHRITTE","PROJEKTBEREICH","KOORDINATION & QUALITÄT","DATEN & STEUERUNG","NACHVERFOLGBARKEIT"],
+app:["Übersicht","Konto & Authentifizierung","Lizenzen & Berechtigungen","Sitzung & Sicherheit","Dashboard","IFC-Projekt","Viewer","BCF / Issues","IFC-Prüfung","IFC-Optimierung","Updates & Vergleich","Tabellen","Planung","Verlauf","Reporting"]
+},
+es:{
+docsHead:["PRIMEROS PASOS","CALIDAD Y COORDINACIÓN","GESTIÓN","LIMPIEZA","PRODUCTIVIDAD","PUBLICACIÓN E INFORMES"],
+docs:["Vista general","Instalación y compatibilidad","Cuenta y servicios conectados","BIM Health","PMB Issues / BCF","Parameter Fill Rate","Model Insights","Parameter Mapping","Activity Tracker","Pimp My Links","Shared Params Manager","Parameter Manager","Pimp My IFC","PMB Coordinates","Data Manager","Level Manager","Room / Space Manager","View Manager","Sheets Manager","Workset Manager","Reference Planes Manager","Submit Cleaner","Family Cleaner","Family Renamer","Batch Renamer","Bulk Family Save","Advanced Selection","Transfer Single","Microimplantation","Room Hatch Pro","Codification Manager","Publisher","Exportaciones e informes"],
+appHead:["PRIMEROS PASOS","ESPACIO DE PROYECTO","COORDINACIÓN Y CALIDAD","DATOS Y GESTIÓN","TRAZABILIDAD"],
+app:["Vista general","Cuenta y autenticación","Licencias y permisos","Sesión y seguridad","Panel de control","Proyecto IFC","Visor","BCF / incidencias","Control IFC","Optimización IFC","Actualizaciones y comparación","Tablas","Planificación","Historial","Informes"]
+},
+it:{
+docsHead:["PRIME OPERAZIONI","QUALITÀ E COORDINAMENTO","GESTIONE","PULIZIA","PRODUTTIVITÀ","PUBBLICAZIONE E REPORTING"],
+docs:["Panoramica","Installazione e compatibilità","Account e servizi connessi","BIM Health","PMB Issues / BCF","Parameter Fill Rate","Model Insights","Parameter Mapping","Activity Tracker","Pimp My Links","Shared Params Manager","Parameter Manager","Pimp My IFC","PMB Coordinates","Data Manager","Level Manager","Room / Space Manager","View Manager","Sheets Manager","Workset Manager","Reference Planes Manager","Submit Cleaner","Family Cleaner","Family Renamer","Batch Renamer","Bulk Family Save","Advanced Selection","Transfer Single","Microimplantation","Room Hatch Pro","Codification Manager","Publisher","Esportazioni e report"],
+appHead:["PRIME OPERAZIONI","AREA DI PROGETTO","COORDINAMENTO E QUALITÀ","DATI E CONTROLLO","TRACCIABILITÀ"],
+app:["Panoramica","Account e autenticazione","Licenze e autorizzazioni","Sessione e sicurezza","Dashboard","Progetto IFC","Viewer","BCF / Issues","Controllo IFC","Ottimizzazione IFC","Aggiornamenti e confronto","Abachi","Pianificazione","Cronologia","Reporting"]
+},
+pt:{
+docsHead:["PRIMEIROS PASSOS","QUALIDADE E COORDENAÇÃO","GESTÃO","LIMPEZA","PRODUTIVIDADE","PUBLICAÇÃO E RELATÓRIOS"],
+docs:["Visão geral","Instalação e compatibilidade","Conta e serviços ligados","BIM Health","PMB Issues / BCF","Parameter Fill Rate","Model Insights","Parameter Mapping","Activity Tracker","Pimp My Links","Shared Params Manager","Parameter Manager","Pimp My IFC","PMB Coordinates","Data Manager","Level Manager","Room / Space Manager","View Manager","Sheets Manager","Workset Manager","Reference Planes Manager","Submit Cleaner","Family Cleaner","Family Renamer","Batch Renamer","Bulk Family Save","Advanced Selection","Transfer Single","Microimplantation","Room Hatch Pro","Codification Manager","Publisher","Exportações e relatórios"],
+appHead:["PRIMEIROS PASSOS","ESPAÇO DO PROJETO","COORDENAÇÃO E QUALIDADE","DADOS E GESTÃO","RASTREABILIDADE"],
+app:["Visão geral","Conta e autenticação","Licenças e permissões","Sessão e segurança","Painel","Projeto IFC","Visualizador","BCF / Issues","Controlo IFC","Otimização IFC","Atualizações e comparação","Tabelas","Planeamento","Histórico","Relatórios"]
+},
+en:{
+docsHead:["GETTING STARTED","QUALITY & COORDINATION","MANAGE","CLEANER","PRODUCTIVITY","PUBLISHING & REPORTING"],
+docs:["Overview","Installation & compatibility","Account & connected services","BIM Health","PMB Issues / BCF","Parameter Fill Rate","Model Insights","Parameter Mapping","Activity Tracker","Pimp My Links","Shared Params Manager","Parameter Manager","Pimp My IFC","PMB Coordinates","Data Manager","Level Manager","Room / Space Manager","View Manager","Sheets Manager","Workset Manager","Reference Planes Manager","Submit Cleaner","Family Cleaner","Family Renamer","Batch Renamer","Bulk Family Save","Advanced Selection","Transfer Single","Microimplantation","Room Hatch Pro","Codification Manager","Publisher","Exports & reports"],
+appHead:["GETTING STARTED","PROJECT SPACE","COORDINATION & QUALITY","DATA & MANAGEMENT","TRACEABILITY"],
+app:["Overview","Account & authentication","Licences & permissions","Session & security","Dashboard","IFC project","Viewer","BCF / Issues","IFC checks","IFC optimization","Updates & comparison","Schedules","Planning","History","Reporting"]
+}
+};
+function run(){const l=localStorage.getItem("pmb-site-lang")||document.documentElement.lang||"fr",d=maps[l];if(!d)return;
+const isApp=location.pathname.endsWith("/docs-app.html"),isRevit=location.pathname.endsWith("/docs.html");if(!isApp&&!isRevit)return;
+const nav=document.querySelector(".docNav");if(!nav)return;const heads=nav.querySelectorAll("strong"),links=nav.querySelectorAll("a");
+(isApp?d.appHead:d.docsHead).forEach((v,i)=>{if(heads[i])heads[i].textContent=v});
+(isApp?d.app:d.docs).forEach((v,i)=>{if(links[i])links[i].textContent=v});
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(run,40),{once:true});else setTimeout(run,40);
+})();
