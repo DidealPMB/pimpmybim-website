@@ -194,16 +194,16 @@ updates:["Estado das versões.","Consulte as versões disponíveis, as builds be
 function put(el,v){if(el&&v!==undefined)el.textContent=v}
 function apply(){
  const l=L(),d=D[l];if(!d)return;
- if(location.pathname.endsWith("/faq.html")){
+ if((/\/faq(?:\.html)?\/?$/.test(location.pathname))){
   put(document.querySelector(".resourceHero h1"),d.faq[0]);put(document.querySelector(".resourceHero .heroCopy"),d.faq[1]);
   document.querySelectorAll(".faqList details").forEach((el,i)=>{const x=d.faq[i+2];if(x){put(el.querySelector("summary"),x[0]);put(el.querySelector("p"),x[1])}});
  }
- if(location.pathname.endsWith("/downloads.html")){
+ if((/\/downloads(?:\.html)?\/?$/.test(location.pathname))){
   const x=d.downloads;put(document.querySelector("#downloadGate h2"),x[0]);put(document.querySelector("#downloadGateMessage"),x[3]);put(document.querySelector("#downloadGate .btn"),x[2]);put(document.querySelector("#downloadGate noscript"),x[4]);put(document.querySelector("main h1"),x[0]);put(document.querySelector(".downloads-intro"),x[1]);put(document.querySelector(".downloads-ifc .downloads-product-copy>p"),x[5]);document.querySelectorAll(".downloads-tags li").forEach((e,i)=>put(e,[ "Windows",x[6],x[7] ][i]));put(document.querySelector("#ifcReleaseHeading"),x[8]);put(document.querySelector("#ifcReleaseVersion"),x[9]);put(document.querySelector("#ifcReleaseLink"),x[10]);put(document.querySelector(".downloads-doc"),x[11]);put(document.querySelector(".downloads-revit p"),x[12]);put(document.querySelector(".downloads-status"),x[13]);
  }
- if(location.pathname.endsWith("/docs.html")){put(document.querySelector(".resourceHero h1"),d.docs[0]);put(document.querySelector(".resourceHero .heroCopy"),d.docs[1]);const a=document.querySelectorAll(".docSwitch a");put(a[0],d.docs[2]);put(a[1],d.docs[3]);}
- if(location.pathname.endsWith("/docs-app.html")){put(document.querySelector(".resourceHero h1"),d.docsapp[0]);put(document.querySelector(".resourceHero .heroCopy"),d.docsapp[1]);const a=document.querySelectorAll(".docSwitch a");put(a[0],d.docsapp[2]);put(a[1],d.docsapp[3]);}
- if(location.pathname.endsWith("/updates.html")){const x=d.updates;put(document.querySelector(".resourceHero h1"),x[0]);put(document.querySelector(".resourceHero .heroCopy"),x[1]);document.querySelectorAll(".resourceHero .actions a").forEach((e,i)=>put(e,[x[2],x[3],x[4]][i]));put(document.querySelector("#revitStatus"),x[5]);put(document.querySelector("#revitSummary"),x[6]);put(document.querySelector("#ifcSummary"),x[7]);put(document.querySelector("#ifcHistoryJump"),x[8]);put(document.querySelector("#ifcReleaseHistory h2"),x[8]);put(document.querySelector(".releaseHeading p"),x[9]);}
+ if((/\/docs(?:\.html)?\/?$/.test(location.pathname))){put(document.querySelector(".resourceHero h1"),d.docs[0]);put(document.querySelector(".resourceHero .heroCopy"),d.docs[1]);const a=document.querySelectorAll(".docSwitch a");put(a[0],d.docs[2]);put(a[1],d.docs[3]);}
+ if((/\/docs-app(?:\.html)?\/?$/.test(location.pathname))){put(document.querySelector(".resourceHero h1"),d.docsapp[0]);put(document.querySelector(".resourceHero .heroCopy"),d.docsapp[1]);const a=document.querySelectorAll(".docSwitch a");put(a[0],d.docsapp[2]);put(a[1],d.docsapp[3]);}
+ if((/\/updates(?:\.html)?\/?$/.test(location.pathname))){const x=d.updates;put(document.querySelector(".resourceHero h1"),x[0]);put(document.querySelector(".resourceHero .heroCopy"),x[1]);document.querySelectorAll(".resourceHero .actions a").forEach((e,i)=>put(e,[x[2],x[3],x[4]][i]));put(document.querySelector("#revitStatus"),x[5]);put(document.querySelector("#revitSummary"),x[6]);put(document.querySelector("#ifcSummary"),x[7]);put(document.querySelector("#ifcHistoryJump"),x[8]);put(document.querySelector("#ifcReleaseHistory h2"),x[8]);put(document.querySelector(".releaseHeading p"),x[9]);}
  document.documentElement.lang=l;
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(apply,20),{once:true});else setTimeout(apply,20);
@@ -259,7 +259,7 @@ app:["Overview","Account & authentication","Licences & permissions","Session & s
 }
 };
 function run(){const l=localStorage.getItem("pmb-site-lang")||document.documentElement.lang||"fr",d=maps[l];if(!d)return;
-const isApp=location.pathname.endsWith("/docs-app.html"),isRevit=location.pathname.endsWith("/docs.html");if(!isApp&&!isRevit)return;
+const isApp=(/\/docs-app(?:\.html)?\/?$/.test(location.pathname)),isRevit=(/\/docs(?:\.html)?\/?$/.test(location.pathname));if(!isApp&&!isRevit)return;
 const nav=document.querySelector(".docNav");if(!nav)return;const heads=nav.querySelectorAll("strong"),links=nav.querySelectorAll("a");
 (isApp?d.appHead:d.docsHead).forEach((v,i)=>{if(heads[i])heads[i].textContent=v});
 (isApp?d.app:d.docs).forEach((v,i)=>{if(links[i])links[i].textContent=v});
@@ -398,7 +398,7 @@ const DOC_EN={
 "Liste complète des écarts destinée au traitement et à la revue BIM.":"Complete list of discrepancies for resolution and BIM review.",
 "Valeurs attendues, règles réellement appliquées, couverture par classe et répartition des classes IFC.":"Expected values, rules actually applied, coverage by class and IFC class distribution."
 };
-function run(){const l=localStorage.getItem("pmb-site-lang")||document.documentElement.lang||"fr";if(l!=="en")return;const page=location.pathname.endsWith("/docs-app.html")?"app":location.pathname.endsWith("/docs.html")?"revit":null;if(!page)return;const root=document.querySelector(".docContent")||document.querySelector("main article")||document.querySelector("main");if(!root)return;root.querySelectorAll("h2,h3,p").forEach(el=>{const key=el.textContent.replace(/\s+/g," ").trim();if(DOC_EN[key])el.textContent=DOC_EN[key]});}
+function run(){const l=localStorage.getItem("pmb-site-lang")||document.documentElement.lang||"fr";if(l!=="en")return;const page=(/\/docs-app(?:\.html)?\/?$/.test(location.pathname))?"app":(/\/docs(?:\.html)?\/?$/.test(location.pathname))?"revit":null;if(!page)return;const root=document.querySelector(".docContent")||document.querySelector("main article")||document.querySelector("main");if(!root)return;root.querySelectorAll("h2,h3,p").forEach(el=>{const key=el.textContent.replace(/\s+/g," ").trim();if(DOC_EN[key]&&el.children.length===0)el.textContent=DOC_EN[key]});}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(run,80),{once:true});else setTimeout(run,80);
 })();
 
@@ -462,6 +462,6 @@ pt:{
 "Chaque contrôle est qualifié par statut et sévérité. PMB distingue PASS, FAIL, NOT_APPLICABLE et ERROR, calcule la couverture du périmètre réellement contrôlé et consolide les résultats en indicateurs de conformité.":"Cada verificação é classificada por estado e gravidade. O PMB distingue PASS, FAIL, NOT_APPLICABLE e ERROR, calcula a cobertura do âmbito efetivamente verificado e consolida os resultados em indicadores de conformidade."
 }
 };
-function run(){const l=localStorage.getItem("pmb-site-lang")||document.documentElement.lang||"fr",map=CORE[l];if(!map)return;const p=location.pathname.endsWith("/docs-app.html")?"app":location.pathname.endsWith("/docs.html")?"revit":null;if(!p)return;const root=document.querySelector("main");if(!root)return;root.querySelectorAll("h2,h3,p").forEach(el=>{const k=el.textContent.replace(/\s+/g," ").trim();if(map[k])el.textContent=map[k]});}
+function run(){const l=localStorage.getItem("pmb-site-lang")||document.documentElement.lang||"fr",map=CORE[l];if(!map)return;const p=(/\/docs-app(?:\.html)?\/?$/.test(location.pathname))?"app":(/\/docs(?:\.html)?\/?$/.test(location.pathname))?"revit":null;if(!p)return;const root=document.querySelector("main");if(!root)return;root.querySelectorAll("h2,h3,p").forEach(el=>{const k=el.textContent.replace(/\s+/g," ").trim();if(map[k]&&el.children.length===0)el.textContent=map[k]});}
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setTimeout(run,100),{once:true});else setTimeout(run,100);
 })();
