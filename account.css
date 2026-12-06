@@ -35,3 +35,6 @@
 .accountProduct li img { width: 24px; height: 24px; object-fit: contain; flex: none; }
 
 .accountLicenseSummary{display:grid;grid-template-columns:1fr auto;gap:6px;padding:12px 0;border-top:1px solid var(--line)}.accountLicenseSummary small{grid-column:1/-1;color:var(--muted)}#productLicenseList{margin-bottom:20px}
+
+/* Account security guidance */
+.passwordGuidance{display:grid;gap:8px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface2)}.passwordGuidance ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px;font-size:12px;color:var(--muted)}.passwordGuidance li.valid{color:var(--text);font-weight:750}.passwordMeter{height:5px;background:var(--line);border-radius:9px;overflow:hidden}.passwordMeter span{display:block;height:100%;background:var(--lime-deep);transition:width .15s}.passwordToggle{justify-self:end;text-decoration:underline}.accountForm .accountTerms{display:flex;align-items:flex-start;gap:10px}.accountForm .accountTerms input{flex:0 0 18px;width:18px;height:18px;padding:0;margin:2px 0;accent-color:var(--lime-deep)}.accountTerms span{line-height:1.55}.accountTerms a{text-decoration:underline}@media(max-width:420px){.passwordGuidance ul{grid-template-columns:1fr}}
