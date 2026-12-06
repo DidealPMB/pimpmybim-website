@@ -622,9 +622,55 @@ $("forgotPasswordForm")?.addEventListener("submit",async e=>{
   }catch(err){showNotice(err.message,"error");resetTurnstile()}
   finally{setBusy(authView,false)}
 });
+
+// Client-side guidance only: the API must enforce the same policy.
+function passwordChecks(value){
+  return [value.length>=12,value.length<=256,/\p{Lu}/u.test(value),/\p{Ll}/u.test(value),/\p{Nd}/u.test(value),/[\p{P}\p{S}]/u.test(value)];
+}
+function validateNewPassword(value){
+  return passwordChecks(value).every(Boolean);
+}
+function setupPasswordGuidance(){
+  const labels=["12 caractères minimum","256 caractères maximum","Une majuscule","Une minuscule","Un chiffre","Un caractère spécial"];
+  for(const id of ["registerPassword","resetPassword","newPassword"]){
+    const input=$(id);
+    if(!input)continue;
+    const label=input.parentElement;
+    const panel=document.createElement("div");
+    panel.className="passwordGuidance";
+    panel.id=id+"Rules";
+    const meter=document.createElement("div");
+    meter.className="passwordMeter";
+    meter.setAttribute("aria-hidden","true");
+    const bar=document.createElement("span");
+    meter.append(bar);
+    panel.append(meter);
+    const list=document.createElement("ul");
+    const rows=labels.map(text=>{const li=document.createElement("li");li.textContent=text;list.append(li);return li});
+    panel.append(list);
+    const status=document.createElement("p");
+    status.className="authHint";
+    status.setAttribute("aria-live","polite");
+    panel.append(status);
+    input.setAttribute("aria-describedby",panel.id);
+    label.after(panel);
+    const toggle=document.createElement("button");
+    toggle.type="button";toggle.className="authTextButton passwordToggle";
+    toggle.textContent="Afficher le mot de passe";toggle.setAttribute("aria-controls",id);
+    toggle.addEventListener("click",()=>{const show=input.type==="password";input.type=show?"text":"password";toggle.textContent=show?"Masquer le mot de passe":"Afficher le mot de passe"});
+    label.append(toggle);
+    const update=()=>{const checks=passwordChecks(input.value);const count=checks.filter(Boolean).length;rows.forEach((row,i)=>{row.classList.toggle("valid",checks[i]);row.textContent=(checks[i]?"✓ ":"○ ")+labels[i]});bar.style.width=(100*count/checks.length)+"%";status.textContent=validateNewPassword(input.value)?"Critères respectés.":"Critères : "+count+"/"+checks.length;};
+    input.addEventListener("input",update);
+    input.form?.addEventListener("reset",()=>queueMicrotask(()=>{input.type="password";toggle.textContent="Afficher le mot de passe";update()}));
+    update();
+  }
+}
+setupPasswordGuidance();
+
 $("resetPasswordForm")?.addEventListener("submit",async e=>{
   e.preventDefault();clearNotice();
   const password=$("resetPassword").value;
+  if(!validateNewPassword(password)){showNotice("Le mot de passe ne respecte pas les critères indiqués.","error");return}
   if(password!==$("resetPasswordConfirm").value){
     showNotice("Les deux mots de passe ne correspondent pas.","error");return
   }
@@ -659,6 +705,10 @@ $("loginForm")?.addEventListener("submit",async e=>{
 });
 $("registerForm")?.addEventListener("submit",async e=>{
   e.preventDefault();clearNotice();
+  const password=$("registerPassword").value;
+  if(!validateNewPassword(password)){showNotice("Le mot de passe ne respecte pas les critères indiqués.","error");return}
+  if(password!==$("registerPasswordConfirm").value){showNotice("Les deux mots de passe ne correspondent pas.","error");return}
+  if(!$("registerTerms").checked){showNotice("Vous devez accepter les conditions générales d’utilisation.","error");return}
   const captchaToken=currentTurnstileToken();
   if(!captchaToken){
     setTurnstileMode("register");
@@ -676,7 +726,7 @@ $("registerForm")?.addEventListener("submit",async e=>{
         turnstileToken:captchaToken
       })
     });
-    saveSession(null);switchAuth("login");
+    $("registerForm").reset();saveSession(null);switchAuth("login");
     showNotice(result.message||"Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail.","success")
   }catch(err){showNotice(err.message,"error");resetTurnstile()}
   finally{setBusy(authView,false)}
@@ -717,6 +767,7 @@ $("changePasswordForm")?.addEventListener("submit",async e=>{
   e.preventDefault();clearNotice();
   const currentPassword=$("currentPassword").value;
   const newPassword=$("newPassword").value;
+  if(!validateNewPassword(newPassword)){showNotice("Le mot de passe ne respecte pas les critères indiqués.","error");return}
   if(newPassword!==$("confirmNewPassword").value){
     showNotice("Les deux nouveaux mots de passe ne correspondent pas.","error");return
   }
