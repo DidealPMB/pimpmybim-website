@@ -61,7 +61,7 @@ function setTurnstileMode(mode){
       "expired-callback":()=>{turnstileToken=""},
       "error-callback":()=>{turnstileToken="";showNotice("La vérification anti-robot a échoué. Réessayez.","error")}
     })
-  }).catch(error=>showNotice(error.message,"error"))
+  }).catch(error=>showNotice(accountSecurityError(error),"error"))
 }
 function currentTurnstileToken(){
   return window.turnstile&&turnstileWidgetId!==null
@@ -79,7 +79,7 @@ async function request(path,options={}){
   const headers={"Accept":"application/json",...(options.body?{"Content-Type":"application/json"}:{}),...(options.headers||{})};
   const res=await fetch(API+path,{...options,headers});
   const data=await parseResponse(res);
-  if(!res.ok){const err=new Error(get(data,"message","Message","title","Title")||("Erreur HTTP "+res.status));err.status=res.status;err.data=data;throw err}
+  if(!res.ok){const err=new Error(get(data,"message","Message","title","Title")||("Erreur HTTP "+res.status));err.status=res.status;err.data=data;err.retryAfter=res.headers.get("Retry-After");throw err}
   return data;
 }
 async function authorized(path,options={}){
@@ -619,17 +619,45 @@ $("forgotPasswordForm")?.addEventListener("submit",async e=>{
     });
     showNotice(result.message||"Si un compte correspond à cette adresse, un lien de réinitialisation a été envoyé.","success");
     resetTurnstile()
-  }catch(err){showNotice(err.message,"error");resetTurnstile()}
+  }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
 });
 
 // Client-side guidance only: the API must enforce the same policy.
+const displayedTermsVersion="CGU-2026-12-06";
 function passwordChecks(value){
-  return [value.length>=12,value.length<=256,/\p{Lu}/u.test(value),/\p{Ll}/u.test(value),/\p{Nd}/u.test(value),/[\p{P}\p{S}]/u.test(value)];
+  return [value.length>=12,value.length<=256,/\p{Lu}/u.test(value),/\p{Ll}/u.test(value),/\p{Nd}/u.test(value),value.split("").some(character=>!/[\p{L}\p{Nd}\p{White_Space}]/u.test(character))];
 }
 function validateNewPassword(value){
   return passwordChecks(value).every(Boolean);
 }
+
+// During coordinated rollout only, the old API does not expose this endpoint.
+// Fall back solely on 404 and only to the exact document displayed by the site.
+async function registrationTermsVersion(){
+  let current;
+  try{current=await request("/api/account/terms/current",{cache:"no-store"})}
+  catch(err){if(err.status===404)return displayedTermsVersion;throw err}
+  if(get(current,"currentVersion","CurrentVersion")!==displayedTermsVersion){
+    throw new Error("Les conditions d’utilisation ont changé. Rechargez la page ou réessayez ultérieurement.");
+  }
+  return displayedTermsVersion;
+}
+function accountSecurityError(err){
+  const code=get(err.data,"code","Code");
+  if(err.status===429){
+    const seconds=Number(err.retryAfter);
+    return "Trop de tentatives de connexion. "+(Number.isFinite(seconds)&&seconds>0?"Réessayez dans "+Math.ceil(seconds)+" seconde(s).":"Réessayez dans quelques instants.");
+  }
+  if(code==="PASSWORD_TOO_COMMON"||code==="PASSWORD_COMPROMISED")return "Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.";
+  if(code==="PASSWORD_CHECK_UNAVAILABLE"||err.status===503)return "Le service de vérification est temporairement indisponible. Réessayez ultérieurement.";
+  if(code==="PASSWORD_POLICY_VIOLATION")return "Le mot de passe ne respecte pas les critères indiqués.";
+  const errors=get(err.data,"errors","Errors")||{};
+  if(code==="TERMS_NOT_ACCEPTED"||code==="TERMS_VERSION_INVALID"||Object.keys(errors).some(key=>/^(acceptedTerms|termsVersion)$/i.test(key)))return "Les conditions d’utilisation doivent être acceptées dans leur version actuelle. Rechargez la page.";
+  if(Object.keys(errors).some(key=>/^(password|newPassword)$/i.test(key)))return "Le mot de passe ne respecte pas les critères indiqués.";
+  return err.message;
+}
+
 function setupPasswordGuidance(){
   const labels=["12 caractères minimum","256 caractères maximum","Une majuscule","Une minuscule","Un chiffre","Un caractère spécial"];
   for(const id of ["registerPassword","resetPassword","newPassword"]){
@@ -686,7 +714,7 @@ $("resetPasswordForm")?.addEventListener("submit",async e=>{
     passwordResetToken="";saveSession(null);$("resetPasswordForm").reset();
     setAuthStage("login");
     showNotice("Votre mot de passe a été modifié. Vous pouvez vous connecter.","success")
-  }catch(err){showNotice(err.message,"error")}
+  }catch(err){showNotice(accountSecurityError(err),"error")}
   finally{setBusy(authView,false)}
 });
 $("backToLoginFromForgot")?.addEventListener("click",()=>{clearNotice();switchAuth("login")});
@@ -699,7 +727,7 @@ $("loginForm")?.addEventListener("submit",async e=>{
     if(err.status===403&&code==="EMAIL_NOT_VERIFIED"){
       $("resendVerificationButton").hidden=false;
       showNotice("Cette adresse n'est pas encore vérifiée. Consultez votre boîte mail ou demandez un nouveau lien.","error")
-    }else showNotice(err.status===401?"Email ou mot de passe incorrect.":err.message,"error")
+    }else showNotice(err.status===401?"Email ou mot de passe incorrect.":accountSecurityError(err),"error")
   }
   finally{setBusy(authView,false)}
 });
@@ -717,18 +745,21 @@ $("registerForm")?.addEventListener("submit",async e=>{
   }
   setBusy(authView,true);
   try{
+    const termsVersion=await registrationTermsVersion();
     const result=await request("/api/account/register",{
       method:"POST",
       body:JSON.stringify({
         displayName:$("registerName").value.trim(),
         email:$("registerEmail").value.trim(),
-        password:$("registerPassword").value,
-        turnstileToken:captchaToken
+        password,
+        turnstileToken:captchaToken,
+        acceptedTerms:true,
+        termsVersion
       })
     });
     $("registerForm").reset();saveSession(null);switchAuth("login");
     showNotice(result.message||"Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail.","success")
-  }catch(err){showNotice(err.message,"error");resetTurnstile()}
+  }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
 });
 $("resendVerificationButton")?.addEventListener("click",async()=>{
@@ -750,7 +781,7 @@ $("resendVerificationButton")?.addEventListener("click",async()=>{
     });
     showNotice(result.message||"Si cette adresse peut être vérifiée, un lien vient d'être envoyé.","success");
     resetTurnstile()
-  }catch(err){showNotice(err.message,"error");resetTurnstile()}
+  }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
 });
 $("showChangePasswordForm")?.addEventListener("click",()=>{
@@ -787,7 +818,7 @@ $("changePasswordForm")?.addEventListener("submit",async e=>{
     $("loginEmail").value=email;
     $("loginPassword").value="";
     showNotice("Mot de passe modifié. Reconnectez-vous avec votre nouveau mot de passe.","success")
-  }catch(error){showNotice(error.message,"error")}
+  }catch(error){showNotice(accountSecurityError(error),"error")}
   finally{setBusy(dashboardView,false)}
 });
 $("manageSessionsButton")?.addEventListener("click",async()=>{
@@ -797,7 +828,7 @@ $("manageSessionsButton")?.addEventListener("click",async()=>{
   $("revokeOtherSessionsButton").disabled=true;
   setBusy(dashboardView,true);clearNotice();
   try{renderOtherSessions(await manageAccountSessions(false))}
-  catch(error){showNotice(error.message,"error")}
+  catch(error){showNotice(accountSecurityError(error),"error")}
   finally{setBusy(dashboardView,false)}
 });
 $("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
@@ -810,14 +841,14 @@ $("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
     showNotice(count
       ?"Les jetons de renouvellement de "+count+" autre"+(count>1?"s":"")+" session"+(count>1?"s":"")+" ont été révoqués."
       :"Aucune autre session active à déconnecter.","success")
-  }catch(error){showNotice(error.message,"error")}
+  }catch(error){showNotice(accountSecurityError(error),"error")}
   finally{setBusy(dashboardView,false)}
 });
 document.querySelectorAll(".accountMenuItem").forEach(btn=>btn.addEventListener("click",()=>activatePanel(btn.dataset.section)));
 $("refreshAccount")?.addEventListener("click",async()=>{
   setBusy(dashboardView,true);clearNotice();
   try{if(await loadDashboard())showNotice("Compte et droits actualisés.","success")}
-  catch(err){showNotice(err.message,"error")}
+  catch(err){showNotice(accountSecurityError(err),"error")}
   finally{setBusy(dashboardView,false)}
 });
 $("logoutButton")?.addEventListener("click",async()=>{
