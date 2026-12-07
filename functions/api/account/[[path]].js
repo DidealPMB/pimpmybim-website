@@ -34,7 +34,12 @@ export async function onRequest(context) {
   if (!clientIp || clientIp.includes(",")) {
     return new Response(null, {status: 400});
   }
-  headers.set("X-Real-IP", clientIp);
+  const proxyToken = context.env?.PMB_WEBSITE_PROXY_TOKEN;
+  if (!proxyToken) {
+    return new Response(null, {status: 503, headers: {"Cache-Control": "no-store"}});
+  }
+  headers.set("X-PMB-Client-IP", clientIp);
+  headers.set("X-PMB-Proxy-Token", proxyToken);
   if (!headers.has("Accept")) headers.set("Accept", "application/json");
 
   const init = {

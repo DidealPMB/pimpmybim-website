@@ -51,14 +51,15 @@ test("Pages account proxy preserves bearer and upstream status",async t=>{
   t.mock.method(globalThis,"fetch",async(url,init)=>{
     assert.equal(String(url),"https://license.pimpmybim.fr/api/account/me");
     assert.equal(init.headers.get("authorization"),"Bearer example");
-    assert.equal(init.headers.get("X-Real-IP"),"192.0.2.10");
+    assert.equal(init.headers.get("X-PMB-Client-IP"),"192.0.2.10");
+    assert.equal(init.headers.get("X-PMB-Proxy-Token"),"test-secret");
     return Response.json({status:"Disabled"});
   });
-  const res=await account({request:req("/api/account/me",{headers:{Authorization:"Bearer example","CF-Connecting-IP":"192.0.2.10"}}),params:{path:["me"]}});
+  const res=await account({request:req("/api/account/me",{headers:{Authorization:"Bearer example","CF-Connecting-IP":"192.0.2.10"}}),params:{path:["me"]},env:{PMB_WEBSITE_PROXY_TOKEN:"test-secret"}});
   assert.equal(res.status,200);assert.equal(res.headers.get("cache-control"),"no-store");assert.equal((await res.json()).status,"Disabled");
 });
 test("Pages account proxy reports upstream unavailable",async t=>{
   t.mock.method(globalThis,"fetch",async()=>{throw new Error("offline")});
-  const res=await account({request:req("/api/account/me",{headers:{"CF-Connecting-IP":"192.0.2.10"}}),params:{path:["me"]}});
+  const res=await account({request:req("/api/account/me",{headers:{"CF-Connecting-IP":"192.0.2.10"}}),params:{path:["me"]},env:{PMB_WEBSITE_PROXY_TOKEN:"test-secret"}});
   assert.equal(res.status,502);assert.equal((await res.json()).code,"ACCOUNT_PROXY_UNAVAILABLE");
 });
