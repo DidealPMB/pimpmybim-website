@@ -632,12 +632,9 @@ function validateNewPassword(value){
   return passwordChecks(value).every(Boolean);
 }
 
-// During coordinated rollout only, the old API does not expose this endpoint.
-// Fall back solely on 404 and only to the exact document displayed by the site.
+// During coordinated rollout, fail closed if the API cannot confirm the terms version.
 async function registrationTermsVersion(){
-  let current;
-  try{current=await request("/api/account/terms/current",{cache:"no-store"})}
-  catch(err){if(err.status===404)return displayedTermsVersion;throw err}
+  const current=await request("/api/account/terms/current",{cache:"no-store"});
   if(get(current,"currentVersion","CurrentVersion")!==displayedTermsVersion){
     throw new Error("Les conditions d’utilisation ont changé. Rechargez la page ou réessayez ultérieurement.");
   }
@@ -650,6 +647,7 @@ function accountSecurityError(err){
     return "Trop de tentatives de connexion. "+(Number.isFinite(seconds)&&seconds>0?"Réessayez dans "+Math.ceil(seconds)+" seconde(s).":"Réessayez dans quelques instants.");
   }
   if(code==="PASSWORD_TOO_COMMON"||code==="PASSWORD_COMPROMISED")return "Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.";
+  if(code==="REGISTRATION_TEMPORARILY_DISABLED")return "Les inscriptions sont temporairement suspendues.";
   if(code==="PASSWORD_CHECK_UNAVAILABLE"||err.status===503)return "Le service de vérification est temporairement indisponible. Réessayez ultérieurement.";
   if(code==="PASSWORD_POLICY_VIOLATION")return "Le mot de passe ne respecte pas les critères indiqués.";
   const errors=get(err.data,"errors","Errors")||{};
