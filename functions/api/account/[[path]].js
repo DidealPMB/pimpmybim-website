@@ -13,6 +13,18 @@ export async function onRequest(context) {
     UPSTREAM_ORIGIN
   );
 
+  // Registration stays closed until the API and contractual documents are ready.
+  if (upstreamUrl.pathname.replace(/\/+$/, "").toLowerCase() === "/api/account/register" &&
+      context.env?.ACCOUNT_REGISTRATION_ENABLED !== "true") {
+    return new Response(JSON.stringify({
+      code: "REGISTRATION_TEMPORARILY_DISABLED",
+      message: "Les inscriptions sont temporairement suspendues."
+    }), {status: 503, headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      "Cache-Control": "no-store"
+    }});
+  }
+
   const headers = new Headers();
   for (const name of ["accept", "authorization", "content-type"]) {
     const value = request.headers.get(name);
