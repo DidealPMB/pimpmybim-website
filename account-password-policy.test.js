@@ -24,3 +24,14 @@ test("registration sends explicit consent and exact terms version",()=>{
   assert.match(source,/\/api\/account\/terms\/current/);
   assert.match(html,/CGU-2026-12-06/);
 });
+
+ test("registration fails closed if terms API is unavailable or mismatched",async()=>{
+  const fragment=source.slice(source.indexOf("const displayedTermsVersion="),source.indexOf("function accountSecurityError"));
+  const ctx=vm.createContext({request:async()=>{throw Object.assign(new Error("not found"),{status:404})},get:(obj,key)=>obj[key]});
+  vm.runInContext(fragment,ctx);
+  await assert.rejects(ctx.registrationTermsVersion(),/not found/);
+  ctx.request=async()=>({currentVersion:"other"});
+  await assert.rejects(ctx.registrationTermsVersion(),/changé/);
+  ctx.request=async()=>({currentVersion:"CGU-2026-12-06"});
+  assert.equal(await ctx.registrationTermsVersion(),"CGU-2026-12-06");
+});
