@@ -13,9 +13,29 @@ export async function onRequest(context) {
     UPSTREAM_ORIGIN
   );
 
-  const headers = new Headers(request.headers);
-  headers.delete("Host");
-  headers.set("Accept", headers.get("Accept") || "application/json");
+  // Registration stays closed until the API and contractual documents are ready.
+  if (upstreamUrl.pathname.replace(/\/+$/, "").toLowerCase() === "/api/account/register" &&
+      context.env?.ACCOUNT_REGISTRATION_ENABLED !== "true") {
+    return new Response(JSON.stringify({
+      code: "REGISTRATION_TEMPORARILY_DISABLED",
+      message: "Les inscriptions sont temporairement suspendues."
+    }), {status: 503, headers: {
+      "Content-Type": "application/json; charset=utf-8",
+      "Cache-Control": "no-store"
+    }});
+  }
+
+  const headers = new Headers();
+  for (const name of ["accept", "authorization", "content-type"]) {
+    const value = request.headers.get(name);
+    if (value) headers.set(name, value);
+  }
+  const clientIp = request.headers.get("CF-Connecting-IP");
+  if (!clientIp || clientIp.includes(",")) {
+    return new Response(null, {status: 400});
+  }
+  headers.set("X-Real-IP", clientIp);
+  if (!headers.has("Accept")) headers.set("Accept", "application/json");
 
   const init = {
     method: request.method,
