@@ -17,14 +17,6 @@
     document.head.appendChild(s);
   }
 
-  function makeMegaItem(href,icon,title,subtitle,extraClass=''){
-    const a=document.createElement('a');
-    a.href=href;
-    a.className=`megaItem ${extraClass}`.trim();
-    a.innerHTML=`<i>${icon}</i><div><strong>${title}</strong><span>${subtitle}</span></div>`;
-    return a;
-  }
-
   function fixProductDocumentationLinks(){
     const revitDoc=document.querySelector('#revit .actions a[href*="docs"]');
     if(revitDoc)revitDoc.href='docs.html';
@@ -46,18 +38,18 @@
       if(generic){
         generic.classList.add('pmbOpsRevitDocs');
         const h=generic.querySelector('h3'),p=generic.querySelector('p'),b=generic.querySelector('b');
-        if(h)h.textContent='Documentation Plugin Revit';
-        if(p)p.textContent='Installation, modules Revit, workflows, exports et reporting.';
-        if(b)b.textContent='Ouvrir la doc Revit →';
+        if(h)h.textContent=en()?'Revit plugin documentation':'Documentation Plugin Revit';
+        if(p)p.textContent=en()?'Installation, Revit modules, workflows, exports and reporting.':'Installation, modules Revit, workflows, exports et reporting.';
+        if(b)b.textContent=en()?'Open Revit docs →':'Ouvrir la doc Revit →';
         if(!ops.querySelector('.pmbOpsIfcDocs')){
           const ifc=generic.cloneNode(true);
           ifc.href='docs-app.html';
           ifc.classList.remove('pmbOpsRevitDocs');
           ifc.classList.add('pmbOpsIfcDocs');
           const ih=ifc.querySelector('h3'),ip=ifc.querySelector('p'),ib=ifc.querySelector('b');
-          if(ih)ih.textContent='Documentation Application IFC';
-          if(ip)ip.textContent='Viewer, BCF, contrôles qualité, données, historique et reporting.';
-          if(ib)ib.textContent='Ouvrir la doc IFC →';
+          if(ih)ih.textContent=en()?'IFC application documentation':'Documentation Application IFC';
+          if(ip)ip.textContent=en()?'Viewer, BCF, quality checks, data, history and reporting.':'Viewer, BCF, contrôles qualité, données, historique et reporting.';
+          if(ib)ib.textContent=en()?'Open IFC docs →':'Ouvrir la doc IFC →';
           generic.insertAdjacentElement('afterend',ifc);
         }
       }
