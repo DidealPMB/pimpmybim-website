@@ -441,3 +441,360 @@ Object.assign(window.PMBTranslations, {
     "Links für Support, Fehlermeldungen und Funktionswünsche befinden sich in der Fußzeile. Sie öffnen eine E-Mail an das Team mit vorausgefülltem Betreff."
   ]
 });
+
+Object.assign(window.PMBTranslations,{
+  "Privacy preferences": [
+    "Preferencias de privacidad",
+    "Preferenze sulla privacy",
+    "Preferências de privacidade",
+    "Datenschutzeinstellungen"
+  ],
+  "Your privacy preferences": [
+    "Tus preferencias de privacidad",
+    "Le tue preferenze sulla privacy",
+    "As suas preferências de privacidade",
+    "Ihre Datenschutzeinstellungen"
+  ],
+  "Essential storage and your saved preferences remain enabled. With your consent, Google Analytics 4 helps us measure website traffic.": [
+    "El almacenamiento esencial y tus preferencias guardadas permanecen activos. Con tu consentimiento, Google Analytics 4 nos ayuda a medir el tráfico del sitio.",
+    "La memorizzazione essenziale e le preferenze salvate restano attive. Con il tuo consenso, Google Analytics 4 ci aiuta a misurare il traffico del sito.",
+    "O armazenamento essencial e as preferências guardadas permanecem ativos. Com o seu consentimento, o Google Analytics 4 ajuda-nos a medir o tráfego do site.",
+    "Notwendiger Speicher und gespeicherte Einstellungen bleiben aktiv. Mit Ihrer Einwilligung hilft uns Google Analytics 4, die Website-Nutzung zu messen."
+  ],
+  "Learn more": [
+    "Más información",
+    "Scopri di più",
+    "Saber mais",
+    "Weitere Informationen"
+  ],
+  "Essential only": [
+    "Solo esenciales",
+    "Solo essenziali",
+    "Apenas essenciais",
+    "Nur notwendige"
+  ],
+  "Accept all": [
+    "Aceptar todo",
+    "Accetta tutti",
+    "Aceitar tudo",
+    "Alle akzeptieren"
+  ],
+  "Customize": [
+    "Personalizar",
+    "Personalizza",
+    "Personalizar",
+    "Anpassen"
+  ],
+  "Essential": [
+    "Esenciales",
+    "Essenziali",
+    "Essenciais",
+    "Notwendig"
+  ],
+  "Website operation and saved preferences.": [
+    "Funcionamiento del sitio y preferencias guardadas.",
+    "Funzionamento del sito e preferenze salvate.",
+    "Funcionamento do site e preferências guardadas.",
+    "Website-Funktion und gespeicherte Einstellungen."
+  ],
+  "Essential cookies always enabled": [
+    "Cookies esenciales siempre activos",
+    "Cookie essenziali sempre attivi",
+    "Cookies essenciais sempre ativos",
+    "Notwendige Cookies immer aktiv"
+  ],
+  "Analytics": [
+    "Analítica",
+    "Analisi",
+    "Análise",
+    "Analyse"
+  ],
+  "Google Analytics 4 — website traffic statistics.": [
+    "Google Analytics 4 — estadísticas de tráfico web.",
+    "Google Analytics 4 — statistiche sul traffico web.",
+    "Google Analytics 4 — estatísticas de tráfego do site.",
+    "Google Analytics 4 — Website-Nutzungsstatistik."
+  ],
+  "Allow Google Analytics": [
+    "Permitir Google Analytics",
+    "Consenti Google Analytics",
+    "Permitir Google Analytics",
+    "Google Analytics erlauben"
+  ],
+  "Save preferences": [
+    "Guardar preferencias",
+    "Salva preferenze",
+    "Guardar preferências",
+    "Einstellungen speichern"
+  ],
+  "Manage cookie preferences": [
+    "Gestionar preferencias de cookies",
+    "Gestisci preferenze cookie",
+    "Gerir preferências de cookies",
+    "Cookie-Einstellungen verwalten"
+  ],
+  "PRICING": [
+    "PRECIOS",
+    "PREZZI",
+    "PREÇOS",
+    "PREISE"
+  ],
+  "Choose Revit, IFC or the PMB BIM Suite.": [
+    "Elige Revit, IFC o PMB BIM Suite.",
+    "Scegli Revit, IFC o PMB BIM Suite.",
+    "Escolha Revit, IFC ou PMB BIM Suite.",
+    "Wählen Sie Revit, IFC oder die PMB BIM Suite."
+  ],
+  "The planned Free, Revit, IFC and BIM Suite offers are in pre-launch. Prices shown are indicative; online sales are not open yet.": [
+    "Las ofertas Free, Revit, IFC y BIM Suite están en fase de prelanzamiento. Los precios son orientativos; la venta en línea aún no está disponible.",
+    "Le offerte Free, Revit, IFC e BIM Suite sono in fase di pre-lancio. I prezzi sono indicativi; la vendita online non è ancora disponibile.",
+    "As ofertas Free, Revit, IFC e BIM Suite estão em pré-lançamento. Os preços são indicativos; as vendas online ainda não estão abertas.",
+    "Die Tarife Free, Revit, IFC und BIM Suite befinden sich in der Vorbereitungsphase. Die Preise sind unverbindlich; der Online-Verkauf ist noch nicht verfügbar."
+  ],
+  "Billing period": [
+    "Periodo de facturación",
+    "Periodo di fatturazione",
+    "Período de faturação",
+    "Abrechnungszeitraum"
+  ],
+  "Monthly": [
+    "Mensual",
+    "Mensile",
+    "Mensal",
+    "Monatlich"
+  ],
+  "Annual": [
+    "Anual",
+    "Annuale",
+    "Anual",
+    "Jährlich"
+  ],
+  "Get started": [
+    "Empezar",
+    "Inizia",
+    "Começar",
+    "Einstieg"
+  ],
+  "Planned free offer to explore the ecosystem.": [
+    "Oferta gratuita prevista para explorar el ecosistema.",
+    "Offerta gratuita prevista per esplorare l'ecosistema.",
+    "Oferta gratuita prevista para explorar o ecossistema.",
+    "Geplanter kostenloser Tarif zum Kennenlernen des Ökosystems."
+  ],
+  "Free": [
+    "Gratis",
+    "Gratuito",
+    "Gratuito",
+    "Kostenlos"
+  ],
+  "Essential Revit modules": [
+    "Módulos esenciales de Revit",
+    "Moduli Revit essenziali",
+    "Módulos essenciais Revit",
+    "Wesentliche Revit-Module"
+  ],
+  "No credit card required": [
+    "Sin tarjeta de crédito",
+    "Nessuna carta di credito richiesta",
+    "Sem cartão de crédito",
+    "Keine Kreditkarte erforderlich"
+  ],
+  "See access options": [
+    "Ver opciones de acceso",
+    "Vedi opzioni di accesso",
+    "Ver opções de acesso",
+    "Zugangsoptionen ansehen"
+  ],
+  "Production + control": [
+    "Producción + control",
+    "Produzione + controllo",
+    "Produção + controlo",
+    "Produktion + Prüfung"
+  ],
+  "The core suite for Revit production and IFC quality control.": [
+    "La suite principal para producción Revit y control de calidad IFC.",
+    "La suite principale per la produzione Revit e il controllo qualità IFC.",
+    "A suite principal para produção Revit e controlo de qualidade IFC.",
+    "Die zentrale Suite für Revit-Produktion und IFC-Qualitätsprüfung."
+  ],
+  "/ month": [
+    "/ mes",
+    "/ mese",
+    "/ mês",
+    "/ Monat"
+  ],
+  "year": [
+    "año",
+    "anno",
+    "ano",
+    "Jahr"
+  ],
+  "month": [
+    "mes",
+    "mese",
+    "mês",
+    "Monat"
+  ],
+  "/ year": [
+    "/ año",
+    "/ anno",
+    "/ ano",
+    "/ Jahr"
+  ],
+  "equivalent to 22.42 € / month": [
+    "equivale a 22,42 € / mes",
+    "pari a 22,42 € / mese",
+    "equivalente a 22,42 € / mês",
+    "entspricht 22,42 € / Monat"
+  ],
+  "equivalent to 31.58 € / month": [
+    "equivale a 31,58 € / mes",
+    "pari a 31,58 € / mese",
+    "equivalente a 31,58 € / mês",
+    "entspricht 31,58 € / Monat"
+  ],
+  "Quality rules and analyses": [
+    "Reglas y análisis de calidad",
+    "Regole e analisi di qualità",
+    "Regras e análises de qualidade",
+    "Qualitätsregeln und Analysen"
+  ],
+  "Advanced Revit automation": [
+    "Automatización avanzada de Revit",
+    "Automazione Revit avanzata",
+    "Automação Revit avançada",
+    "Erweiterte Revit-Automatisierung"
+  ],
+  "Full suite": [
+    "Suite completa",
+    "Suite completa",
+    "Suite completa",
+    "Komplettsuite"
+  ],
+  "For BIM managers and recurring quality-control workflows.": [
+    "Para BIM managers y procesos recurrentes de control de calidad.",
+    "Per BIM manager e flussi ricorrenti di controllo qualità.",
+    "Para BIM managers e processos recorrentes de controlo de qualidade.",
+    "Für BIM-Manager und wiederkehrende Qualitätsprüfungen."
+  ],
+  "Analysis history": [
+    "Historial de análisis",
+    "Storico delle analisi",
+    "Histórico de análises",
+    "Analyseverlauf"
+  ],
+  "Issues and advanced tracking": [
+    "Incidencias y seguimiento avanzado",
+    "Segnalazioni e monitoraggio avanzato",
+    "Ocorrências e acompanhamento avançado",
+    "Issues und erweiterte Nachverfolgung"
+  ],
+  "All Premium modules": [
+    "Todos los módulos Premium",
+    "Tutti i moduli Premium",
+    "Todos os módulos Premium",
+    "Alle Premium-Module"
+  ],
+  "STANDALONE": [
+    "POR SEPARADO",
+    "SINGOLI PRODOTTI",
+    "EM SEPARADO",
+    "EINZELPRODUKTE"
+  ],
+  "Need only one product?": [
+    "¿Solo necesitas un producto?",
+    "Ti serve un solo prodotto?",
+    "Precisa de apenas um produto?",
+    "Benötigen Sie nur ein Produkt?"
+  ],
+  "Standalone Revit and IFC plans are planned. Online purchase will open with the public launch.": [
+    "Se prevén planes independientes de Revit e IFC. La compra en línea se abrirá con el lanzamiento público.",
+    "Sono previsti piani Revit e IFC separati. L'acquisto online sarà disponibile al lancio pubblico.",
+    "Estão previstos planos Revit e IFC separados. A compra online abrirá no lançamento público.",
+    "Separate Revit- und IFC-Tarife sind geplant. Der Online-Kauf wird zum öffentlichen Start verfügbar sein."
+  ],
+  "Indicative prices per user, excluding VAT where applicable. Online sales are not open yet. Compare annual bundle and standalone prices before choosing. The IFC beta can be downloaded with a free account; advanced access is assigned separately.": [
+    "Precios orientativos por usuario, sin IVA cuando corresponda. La venta en línea aún no está disponible. Compara los precios anuales de los paquetes y productos individuales antes de elegir. La beta IFC se descarga con una cuenta gratuita; el acceso avanzado se asigna por separado.",
+    "Prezzi indicativi per utente, IVA esclusa ove applicabile. La vendita online non è ancora disponibile. Confronta i prezzi annuali delle suite e dei prodotti singoli prima di scegliere. La beta IFC è scaricabile con un account gratuito; l'accesso avanzato è assegnato separatamente.",
+    "Preços indicativos por utilizador, sem IVA quando aplicável. As vendas online ainda não estão abertas. Compare os preços anuais das suites e produtos individuais antes de escolher. A beta IFC pode ser transferida com uma conta gratuita; o acesso avançado é atribuído separadamente.",
+    "Unverbindliche Preise pro Nutzer, gegebenenfalls zzgl. MwSt. Der Online-Verkauf ist noch nicht verfügbar. Vergleichen Sie die Jahrespreise der Suiten und Einzelprodukte. Die IFC-Beta kann mit einem kostenlosen Konto heruntergeladen werden; erweiterte Zugänge werden separat vergeben."
+  ],
+  "Unable to verify your session. Please try again.": [
+    "No se pudo verificar tu sesión. Inténtalo de nuevo.",
+    "Impossibile verificare la sessione. Riprova.",
+    "Não foi possível verificar a sessão. Tente novamente.",
+    "Ihre Sitzung konnte nicht geprüft werden. Bitte erneut versuchen."
+  ],
+  "Download temporarily unavailable. Please try again later.": [
+    "Descarga temporalmente no disponible. Inténtalo más tarde.",
+    "Download temporaneamente non disponibile. Riprova più tardi.",
+    "Transferência temporariamente indisponível. Tente mais tarde.",
+    "Download vorübergehend nicht verfügbar. Bitte später erneut versuchen."
+  ],
+  "Unable to verify your connection. Refresh the page to try again.": [
+    "No se pudo verificar tu conexión. Actualiza la página.",
+    "Impossibile verificare la connessione. Aggiorna la pagina.",
+    "Não foi possível verificar a ligação. Atualize a página.",
+    "Ihre Verbindung konnte nicht geprüft werden. Laden Sie die Seite erneut."
+  ],
+  "Enable JavaScript to access downloads.": [
+    "Activa JavaScript para acceder a las descargas.",
+    "Attiva JavaScript per accedere ai download.",
+    "Ative o JavaScript para aceder às transferências.",
+    "Aktivieren Sie JavaScript, um auf Downloads zuzugreifen."
+  ],
+  "Product documentation": [
+    "Documentación del producto",
+    "Documentazione prodotto",
+    "Documentação do produto",
+    "Produktdokumentation"
+  ],
+  "Revit plugin": [
+    "Plugin Revit",
+    "Plugin Revit",
+    "Plugin Revit",
+    "Revit-Plugin"
+  ],
+  "IFC application": [
+    "Aplicación IFC",
+    "Applicazione IFC",
+    "Aplicação IFC",
+    "IFC-Anwendung"
+  ],
+  "Technical architecture": [
+    "Arquitectura técnica",
+    "Architettura tecnica",
+    "Arquitetura técnica",
+    "Technische Architektur"
+  ],
+  "Security & deployment": [
+    "Seguridad y despliegue",
+    "Sicurezza e distribuzione",
+    "Segurança e implementação",
+    "Sicherheit & Bereitstellung"
+  ],
+  "Open Revit docs →": [
+    "Abrir documentación Revit →",
+    "Apri documentazione Revit →",
+    "Abrir documentação Revit →",
+    "Revit-Dokumentation öffnen →"
+  ],
+  "Open IFC docs →": [
+    "Abrir documentación IFC →",
+    "Apri documentazione IFC →",
+    "Abrir documentação IFC →",
+    "IFC-Dokumentation öffnen →"
+  ],
+  "Installation, Revit modules, workflows, exports and reporting.": [
+    "Instalación, módulos Revit, flujos de trabajo, exportaciones e informes.",
+    "Installazione, moduli Revit, flussi di lavoro, esportazioni e report.",
+    "Instalação, módulos Revit, fluxos de trabalho, exportações e relatórios.",
+    "Installation, Revit-Module, Workflows, Exporte und Berichte."
+  ],
+  "Viewer, BCF, quality checks, data, history and reporting.": [
+    "Visor, BCF, controles de calidad, datos, historial e informes.",
+    "Visualizzatore, BCF, controlli qualità, dati, storico e report.",
+    "Visualizador, BCF, controlos de qualidade, dados, histórico e relatórios.",
+    "Viewer, BCF, Qualitätsprüfungen, Daten, Verlauf und Berichte."
+  ]
+});
