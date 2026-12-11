@@ -420,3 +420,447 @@ window.PMBDocTranslations = {
     "Vergleich"
   ]
 };
+
+Object.assign(window.PMBDocTranslations,{
+  "Model Insights fournit une lecture synthétique du contenu du projet Revit à travers des KPI, les principales catégories, les familles les plus représentées et des statistiques documentaires.": [
+    "Model Insights summarizes Revit project content through KPIs, main categories, most common families and document statistics.",
+    "Model Insights resume el contenido del proyecto Revit mediante KPI, categorías principales, familias más frecuentes y estadísticas documentales.",
+    "Model Insights sintetizza il contenuto del progetto Revit tramite KPI, categorie principali, famiglie più rappresentate e statistiche documentali.",
+    "O Model Insights sintetiza o conteúdo do projeto Revit através de KPI, categorias principais, famílias mais representadas e estatísticas documentais.",
+    "Model Insights fasst Revit-Projektinhalte anhand von KPIs, Hauptkategorien, häufigsten Familien und Dokumentstatistiken zusammen."
+  ],
+  "les statistiques du modèle peuvent être exportées en CSV pour analyse ou consolidation externe.": [
+    "Model statistics can be exported to CSV for external analysis or consolidation.",
+    "Las estadísticas del modelo pueden exportarse a CSV para análisis o consolidación externa.",
+    "Le statistiche del modello possono essere esportate in CSV per analisi o consolidamento esterno.",
+    "As estatísticas do modelo podem ser exportadas para CSV para análise ou consolidação externa.",
+    "Modellstatistiken können zur externen Analyse oder Konsolidierung als CSV exportiert werden."
+  ],
+  "Sources multiples": [
+    "Multiple sources",
+    "Múltiples fuentes",
+    "Fonti multiple",
+    "Múltiplas fontes",
+    "Mehrere Quellen"
+  ],
+  "Cible": [
+    "Target",
+    "Destino",
+    "Destinazione",
+    "Destino",
+    "Ziel"
+  ],
+  "Parameter Mapping analyse les paramètres disponibles sur les éléments puis permet d’associer une ou plusieurs sources à un paramètre cible avec prévisualisation avant transfert.": [
+    "Parameter Mapping scans available element parameters and maps one or more sources to a target parameter, with a preview before transfer.",
+    "Parameter Mapping analiza los parámetros disponibles de los elementos y permite asignar una o varias fuentes a un parámetro de destino con vista previa antes de transferir.",
+    "Parameter Mapping analizza i parametri disponibili degli elementi e associa una o più fonti a un parametro di destinazione con anteprima prima del trasferimento.",
+    "O Parameter Mapping analisa os parâmetros disponíveis dos elementos e permite associar uma ou várias fontes a um parâmetro de destino com pré-visualização antes da transferência.",
+    "Parameter Mapping analysiert verfügbare Elementparameter und ordnet eine oder mehrere Quellen einem Zielparameter zu, mit Vorschau vor der Übertragung."
+  ],
+  "Sélection active": [
+    "Active selection",
+    "Selección activa",
+    "Selezione attiva",
+    "Seleção ativa",
+    "Aktive Auswahl"
+  ],
+  "Synchronisation": [
+    "Synchronization",
+    "Sincronización",
+    "Sincronizzazione",
+    "Sincronização",
+    "Synchronisierung"
+  ],
+  "PMB Live est un panneau dockable synchronisé avec la sélection Revit. Il fournit un retour contextuel immédiat sur les éléments sélectionnés sans multiplier les boîtes de dialogue.": [
+    "PMB Live is a dockable pane synchronized with the Revit selection. It provides immediate contextual feedback on selected elements without opening numerous dialogs.",
+    "PMB Live es un panel acoplable sincronizado con la selección de Revit. Ofrece información contextual inmediata sobre los elementos seleccionados sin abrir múltiples diálogos.",
+    "PMB Live è un pannello ancorabile sincronizzato con la selezione Revit. Fornisce informazioni contestuali immediate sugli elementi selezionati senza moltiplicare le finestre di dialogo.",
+    "O PMB Live é um painel acoplável sincronizado com a seleção Revit. Fornece informação contextual imediata sobre os elementos selecionados sem multiplicar caixas de diálogo.",
+    "PMB Live ist ein andockbares Fenster, das mit der Revit-Auswahl synchronisiert wird. Es liefert unmittelbar Kontextinformationen zu ausgewählten Elementen ohne zahlreiche Dialogfenster."
+  ],
+  "Activity Tracker centralise l’activité des commandes PMB et les principaux événements Revit afin de fournir une lecture temporelle de l’utilisation du plugin et des projets manipulés.": [
+    "Activity Tracker centralizes PMB command activity and key Revit events to provide a timeline of plugin usage and the projects involved.",
+    "Activity Tracker centraliza la actividad de comandos PMB y los principales eventos Revit para ofrecer una cronología del uso del plugin y de los proyectos utilizados.",
+    "Activity Tracker centralizza l'attività dei comandi PMB e i principali eventi Revit per fornire una cronologia dell'uso del plugin e dei progetti coinvolti.",
+    "O Activity Tracker centraliza a atividade dos comandos PMB e os principais eventos Revit para fornecer uma cronologia da utilização do plugin e dos projetos envolvidos.",
+    "Activity Tracker erfasst PMB-Befehlsaktivitäten und wichtige Revit-Ereignisse zentral, um Plugin-Nutzung und bearbeitete Projekte zeitlich darzustellen."
+  ],
+  "l’historique peut être exporté en CSV, Excel, HTML ou PDF.": [
+    "History can be exported to CSV, Excel, HTML or PDF.",
+    "El historial puede exportarse a CSV, Excel, HTML o PDF.",
+    "Lo storico può essere esportato in CSV, Excel, HTML o PDF.",
+    "O histórico pode ser exportado para CSV, Excel, HTML ou PDF.",
+    "Der Verlauf kann als CSV, Excel, HTML oder PDF exportiert werden."
+  ],
+  "Pimp My Links centralise l’audit des références externes du projet : liens Revit, liens IFC ainsi que liens et imports DWG. La liste filtrée peut être exportée pour conserver ou transmettre l’état des références du projet.": [
+    "Pimp My Links centralizes auditing of external project references: Revit links, IFC links, and DWG links and imports. The filtered list can be exported to retain or share the status of project references.",
+    "Pimp My Links centraliza la auditoría de referencias externas: vínculos Revit, IFC y vínculos e importaciones DWG. La lista filtrada puede exportarse para conservar o compartir el estado de las referencias.",
+    "Pimp My Links centralizza l'audit dei riferimenti esterni: collegamenti Revit, IFC e collegamenti e importazioni DWG. L'elenco filtrato può essere esportato per conservare o condividere lo stato dei riferimenti.",
+    "O Pimp My Links centraliza a auditoria das referências externas: ligações Revit, IFC e ligações e importações DWG. A lista filtrada pode ser exportada para conservar ou partilhar o estado das referências.",
+    "Pimp My Links bündelt die Prüfung externer Projektreferenzen: Revit- und IFC-Verknüpfungen sowie DWG-Verknüpfungen und -Importe. Die gefilterte Liste kann exportiert werden, um den Referenzstatus zu archivieren oder weiterzugeben."
+  ],
+  "Fichier SPF": [
+    "SPF file",
+    "Archivo SPF",
+    "File SPF",
+    "Ficheiro SPF",
+    "SPF-Datei"
+  ],
+  "Liaisons": [
+    "Bindings",
+    "Vinculaciones",
+    "Associazioni",
+    "Associações",
+    "Bindungen"
+  ],
+  "Shared Params Manager centralise les paramètres partagés, leurs définitions et leurs liaisons au projet afin de faciliter le déploiement et le contrôle d’un référentiel de paramètres.": [
+    "Shared Params Manager centralizes shared parameters, their definitions and project bindings to simplify deployment and verification of a parameter reference set.",
+    "Shared Params Manager centraliza parámetros compartidos, definiciones y vinculaciones al proyecto para facilitar la implantación y comprobación de un catálogo de parámetros.",
+    "Shared Params Manager centralizza parametri condivisi, definizioni e associazioni al progetto per facilitare la distribuzione e verifica di un repertorio di parametri.",
+    "O Shared Params Manager centraliza parâmetros partilhados, definições e associações ao projeto para facilitar a implementação e verificação de um referencial de parâmetros.",
+    "Shared Params Manager verwaltet gemeinsam genutzte Parameter, Definitionen und Projektbindungen zentral, um Bereitstellung und Prüfung eines Parameterstandards zu vereinfachen."
+  ],
+  "Création en masse": [
+    "Bulk creation",
+    "Creación masiva",
+    "Creazione in massa",
+    "Criação em massa",
+    "Massenerstellung"
+  ],
+  "Parameter Manager crée et gère en masse les paramètres liés au projet avec sélection des catégories, type de paramètre, liaison instance ou type, groupe et validation avant application.": [
+    "Parameter Manager creates and manages project-bound parameters in bulk, with category selection, parameter type, instance or type binding, group and validation before applying changes.",
+    "Parameter Manager crea y gestiona en masa parámetros vinculados al proyecto, con selección de categorías, tipo de parámetro, vinculación de ejemplar o tipo, grupo y validación antes de aplicar.",
+    "Parameter Manager crea e gestisce in massa parametri associati al progetto, con selezione categorie, tipo di parametro, associazione istanza o tipo, gruppo e validazione prima dell'applicazione.",
+    "O Parameter Manager cria e gere em massa parâmetros associados ao projeto, com seleção de categorias, tipo de parâmetro, associação de instância ou tipo, grupo e validação antes da aplicação.",
+    "Parameter Manager erstellt und verwaltet projektgebundene Parameter stapelweise, mit Kategorieauswahl, Parametertyp, Exemplar- oder Typbindung, Gruppe und Prüfung vor der Anwendung."
+  ],
+  "les données du gestionnaire peuvent être produites en CSV, Excel, HTML ou PDF.": [
+    "Manager data can be exported to CSV, Excel, HTML or PDF.",
+    "Los datos del gestor pueden exportarse a CSV, Excel, HTML o PDF.",
+    "I dati del gestore possono essere esportati in CSV, Excel, HTML o PDF.",
+    "Os dados do gestor podem ser exportados para CSV, Excel, HTML ou PDF.",
+    "Die Verwaltungsdaten können als CSV, Excel, HTML oder PDF ausgegeben werden."
+  ],
+  "Classe IFC": [
+    "IFC class",
+    "Clase IFC",
+    "Classe IFC",
+    "Classe IFC",
+    "IFC-Klasse"
+  ],
+  "Pimp My IFC analyse catégories, familles et types Revit afin d’assister la préparation de la classification IFC et du Predefined Type avant export IFC.": [
+    "Pimp My IFC analyzes Revit categories, families and types to assist with IFC classification and Predefined Type preparation before IFC export.",
+    "Pimp My IFC analiza categorías, familias y tipos de Revit para preparar la clasificación IFC y el Predefined Type antes de exportar IFC.",
+    "Pimp My IFC analizza categorie, famiglie e tipi Revit per preparare la classificazione IFC e il Predefined Type prima dell'esportazione IFC.",
+    "O Pimp My IFC analisa categorias, famílias e tipos Revit para apoiar a preparação da classificação IFC e do Predefined Type antes da exportação IFC.",
+    "Pimp My IFC analysiert Revit-Kategorien, Familien und Typen, um IFC-Klassifizierung und Predefined Type vor dem IFC-Export vorzubereiten."
+  ],
+  "Rapport de classification :": [
+    "Classification report:",
+    "Informe de clasificación:",
+    "Report di classificazione:",
+    "Relatório de classificação:",
+    "Klassifizierungsbericht:"
+  ],
+  "la revue des classifications peut être exportée en CSV, Excel, HTML ou PDF pour validation et traçabilité.": [
+    "The classification review can be exported to CSV, Excel, HTML or PDF for validation and traceability.",
+    "La revisión de clasificaciones puede exportarse a CSV, Excel, HTML o PDF para validación y trazabilidad.",
+    "La revisione delle classificazioni può essere esportata in CSV, Excel, HTML o PDF per validazione e tracciabilità.",
+    "A revisão das classificações pode ser exportada para CSV, Excel, HTML ou PDF para validação e rastreabilidade.",
+    "Die Klassifizierungsprüfung kann zur Validierung und Nachverfolgbarkeit als CSV, Excel, HTML oder PDF exportiert werden."
+  ],
+  "PMB Coordinates calcule et exploite les coordonnées d’éléments selon les différents référentiels Revit et les coordonnées géographiques WGS84.": [
+    "PMB Coordinates calculates and uses element coordinates in the different Revit coordinate systems and WGS84 geographic coordinates.",
+    "PMB Coordinates calcula y utiliza coordenadas de elementos según los distintos sistemas de referencia Revit y las coordenadas geográficas WGS84.",
+    "PMB Coordinates calcola e utilizza le coordinate degli elementi nei diversi sistemi di riferimento Revit e nelle coordinate geografiche WGS84.",
+    "O PMB Coordinates calcula e utiliza coordenadas dos elementos nos diferentes referenciais Revit e nas coordenadas geográficas WGS84.",
+    "PMB Coordinates berechnet und nutzt Elementkoordinaten in den verschiedenen Revit-Koordinatensystemen sowie geografische WGS84-Koordinaten."
+  ],
+  "les coordonnées calculées peuvent être livrées en CSV, Excel, HTML ou PDF.": [
+    "Calculated coordinates can be delivered in CSV, Excel, HTML or PDF.",
+    "Las coordenadas calculadas pueden entregarse en CSV, Excel, HTML o PDF.",
+    "Le coordinate calcolate possono essere fornite in CSV, Excel, HTML o PDF.",
+    "As coordenadas calculadas podem ser entregues em CSV, Excel, HTML ou PDF.",
+    "Berechnete Koordinaten können als CSV, Excel, HTML oder PDF bereitgestellt werden."
+  ],
+  "RÉÉCRITURE DES PARAMÈTRES REVIT": [
+    "REVIT PARAMETER WRITE-BACK",
+    "REESCRITURA DE PARÁMETROS REVIT",
+    "RISCRITTURA PARAMETRI REVIT",
+    "REESCRITA DE PARÂMETROS REVIT",
+    "REVIT-PARAMETER ZURÜCKSCHREIBEN"
+  ],
+  "Data Manager transforme Excel en interface d’édition massive des données Revit. Le module exporte les paramètres du modèle vers un fichier Excel structuré, permet de modifier ou compléter les valeurs hors de Revit, puis réimporte le fichier afin de réécrire les paramètres correspondants dans la maquette.": [
+    "Data Manager turns Excel into a bulk Revit data editing interface. It exports model parameters to a structured Excel file, allows values to be edited or completed outside Revit, then reimports the file to write the corresponding parameters back into the model.",
+    "Data Manager convierte Excel en una interfaz de edición masiva de datos Revit. Exporta parámetros del modelo a un archivo Excel estructurado, permite modificar o completar valores fuera de Revit y reimporta el archivo para reescribir los parámetros correspondientes en el modelo.",
+    "Data Manager trasforma Excel in un'interfaccia di modifica massiva dei dati Revit. Esporta i parametri del modello in un file Excel strutturato, consente di modificare o completare i valori fuori da Revit e reimporta il file per riscrivere i parametri corrispondenti nel modello.",
+    "O Data Manager transforma o Excel numa interface de edição em massa de dados Revit. Exporta parâmetros do modelo para um ficheiro Excel estruturado, permite alterar ou completar valores fora do Revit e reimporta o ficheiro para reescrever os parâmetros correspondentes no modelo.",
+    "Data Manager macht Excel zur Oberfläche für die Massenbearbeitung von Revit-Daten. Er exportiert Modellparameter in eine strukturierte Excel-Datei, ermöglicht das Ändern oder Ergänzen von Werten außerhalb von Revit und importiert die Datei erneut, um die entsprechenden Parameter ins Modell zurückzuschreiben."
+  ],
+  "Workflow Excel bidirectionnel :": [
+    "Bidirectional Excel workflow:",
+    "Flujo bidireccional con Excel:",
+    "Flusso Excel bidirezionale:",
+    "Fluxo Excel bidirecional:",
+    "Bidirektionaler Excel-Workflow:"
+  ],
+  "exportez les données Revit vers Excel, corrigez ou enrichissez les valeurs avec les outils Excel, puis réinjectez ces modifications dans Revit sans ressaisie élément par élément.": [
+    "Export Revit data to Excel, correct or enrich values using Excel tools, then write changes back to Revit without re-entering each element individually.",
+    "Exporta datos Revit a Excel, corrige o enriquece valores con sus herramientas y reintegra los cambios en Revit sin introducirlos elemento por elemento.",
+    "Esporta dati Revit in Excel, correggi o arricchisci i valori con gli strumenti Excel e reinserisci le modifiche in Revit senza ridigitare ogni elemento.",
+    "Exporte dados Revit para Excel, corrija ou enriqueça valores com as ferramentas Excel e reintegre alterações no Revit sem introduzir cada elemento individualmente.",
+    "Revit-Daten nach Excel exportieren, Werte mit Excel-Werkzeugen korrigieren oder ergänzen und Änderungen ohne erneute Eingabe pro Element in Revit zurückschreiben."
+  ],
+  "Sélectionnez les données et paramètres à exporter.": [
+    "Select the data and parameters to export.",
+    "Selecciona los datos y parámetros que deseas exportar.",
+    "Seleziona dati e parametri da esportare.",
+    "Selecione os dados e parâmetros a exportar.",
+    "Zu exportierende Daten und Parameter auswählen."
+  ],
+  "Modifiez, complétez ou contrôlez les valeurs dans Excel.": [
+    "Edit, complete or check values in Excel.",
+    "Modifica, completa o comprueba valores en Excel.",
+    "Modifica, completa o controlla i valori in Excel.",
+    "Altere, complete ou verifique valores no Excel.",
+    "Werte in Excel ändern, ergänzen oder prüfen."
+  ],
+  "Réimportez le fichier pour mettre à jour les paramètres dans Revit.": [
+    "Reimport the file to update parameters in Revit.",
+    "Reimporta el archivo para actualizar los parámetros en Revit.",
+    "Reimporta il file per aggiornare i parametri in Revit.",
+    "Reimporte o ficheiro para atualizar os parâmetros no Revit.",
+    "Datei erneut importieren, um Parameter in Revit zu aktualisieren."
+  ],
+  "Data Manager — import / export Excel et mise à jour des paramètres Revit.": [
+    "Data Manager — Excel import/export and Revit parameter updates.",
+    "Data Manager — importación/exportación Excel y actualización de parámetros Revit.",
+    "Data Manager — importazione/esportazione Excel e aggiornamento parametri Revit.",
+    "Data Manager — importação/exportação Excel e atualização de parâmetros Revit.",
+    "Data Manager — Excel-Import/-Export und Aktualisierung von Revit-Parametern."
+  ],
+  "Level Manager regroupe les informations utiles à l’audit des niveaux du projet et des éléments qui leur sont associés.": [
+    "Level Manager gathers information for auditing project levels and their associated elements.",
+    "Level Manager reúne información para auditar niveles del proyecto y sus elementos asociados.",
+    "Level Manager raccoglie informazioni per l'audit dei livelli di progetto e degli elementi associati.",
+    "O Level Manager reúne informação para auditar os níveis do projeto e os elementos associados.",
+    "Level Manager bündelt Informationen zur Prüfung von Projektebenen und zugehörigen Elementen."
+  ],
+  "Room / Space Manager analyse les pièces et espaces du modèle hôte ou des liens Revit, identifie les éléments associés et permet d’exploiter ou propager les informations spatiales vers le modèle.": [
+    "Room / Space Manager analyzes rooms and spaces in the host model or Revit links, identifies associated elements and enables spatial information to be used or propagated into the model.",
+    "Room / Space Manager analiza habitaciones y espacios del modelo anfitrión o vínculos Revit, identifica elementos asociados y permite utilizar o propagar información espacial al modelo.",
+    "Room / Space Manager analizza locali e spazi del modello host o dei collegamenti Revit, identifica gli elementi associati e permette di utilizzare o propagare informazioni spaziali nel modello.",
+    "O Room / Space Manager analisa compartimentos e espaços do modelo anfitrião ou das ligações Revit, identifica elementos associados e permite utilizar ou propagar informação espacial para o modelo.",
+    "Room / Space Manager analysiert Räume und MEP-Räume im Hostmodell oder in Revit-Verknüpfungen, identifiziert zugehörige Elemente und ermöglicht die Nutzung oder Übertragung räumlicher Informationen ins Modell."
+  ],
+  "les données spatiales peuvent être générées en CSV, Excel, HTML ou PDF.": [
+    "Spatial data can be generated in CSV, Excel, HTML or PDF.",
+    "Los datos espaciales pueden generarse en CSV, Excel, HTML o PDF.",
+    "I dati spaziali possono essere generati in CSV, Excel, HTML o PDF.",
+    "Os dados espaciais podem ser gerados em CSV, Excel, HTML ou PDF.",
+    "Raumdaten können als CSV, Excel, HTML oder PDF ausgegeben werden."
+  ],
+  "View Manager centralise les vues du projet, leur filtrage et les opérations en masse.": [
+    "View Manager centralizes project views, filtering and bulk operations.",
+    "View Manager centraliza vistas del proyecto, filtros y operaciones masivas.",
+    "View Manager centralizza viste di progetto, filtri e operazioni in massa.",
+    "O View Manager centraliza vistas do projeto, filtros e operações em massa.",
+    "View Manager bündelt Projektansichten, Filterung und Stapeloperationen."
+  ],
+  "Sheets Manager fournit une vue compacte des feuilles Revit avec recherche, sélection multiple et opérations en masse.": [
+    "Sheets Manager provides a compact overview of Revit sheets with search, multiple selection and bulk operations.",
+    "Sheets Manager ofrece una vista compacta de planos Revit con búsqueda, selección múltiple y operaciones masivas.",
+    "Sheets Manager offre una vista compatta delle tavole Revit con ricerca, selezione multipla e operazioni in massa.",
+    "O Sheets Manager apresenta uma vista compacta das folhas Revit com pesquisa, seleção múltipla e operações em massa.",
+    "Sheets Manager bietet eine kompakte Übersicht über Revit-Pläne mit Suche, Mehrfachauswahl und Stapeloperationen."
+  ],
+  "Sous-projets": [
+    "Worksets",
+    "Subproyectos",
+    "Workset",
+    "Subprojetos",
+    "Bearbeitungsbereiche"
+  ],
+  "Workset Manager regroupe les opérations de gestion des sous-projets pour les modèles collaboratifs.": [
+    "Workset Manager groups workset management operations for collaborative models.",
+    "Workset Manager agrupa operaciones de gestión de subproyectos para modelos colaborativos.",
+    "Workset Manager raggruppa le operazioni di gestione dei workset per modelli collaborativi.",
+    "O Workset Manager reúne operações de gestão de subprojetos para modelos colaborativos.",
+    "Workset Manager bündelt die Verwaltung von Bearbeitungsbereichen in kollaborativen Modellen."
+  ],
+  "l’état des sous-projets peut être produit en CSV, Excel, HTML ou PDF.": [
+    "Workset status can be reported in CSV, Excel, HTML or PDF.",
+    "El estado de subproyectos puede exportarse a CSV, Excel, HTML o PDF.",
+    "Lo stato dei workset può essere riportato in CSV, Excel, HTML o PDF.",
+    "O estado dos subprojetos pode ser produzido em CSV, Excel, HTML ou PDF.",
+    "Der Status der Bearbeitungsbereiche kann als CSV, Excel, HTML oder PDF ausgegeben werden."
+  ],
+  "Reference Planes Manager liste les plans de référence et les éléments rattachés afin de diagnostiquer les dépendances et contraintes.": [
+    "Reference Planes Manager lists reference planes and associated elements to diagnose dependencies and constraints.",
+    "Reference Planes Manager enumera planos de referencia y elementos asociados para diagnosticar dependencias y restricciones.",
+    "Reference Planes Manager elenca piani di riferimento ed elementi associati per diagnosticare dipendenze e vincoli.",
+    "O Reference Planes Manager lista planos de referência e elementos associados para diagnosticar dependências e restrições.",
+    "Reference Planes Manager listet Referenzebenen und zugehörige Elemente zur Diagnose von Abhängigkeiten und Zwangsbedingungen auf."
+  ],
+  "Submit Cleaner prépare la maquette avant livraison en identifiant les feuilles incomplètes, vues non placées, légendes ou nomenclatures orphelines, gabarits de vue et filtres inutilisés.": [
+    "Submit Cleaner prepares the model for delivery by identifying incomplete sheets, unplaced views, orphaned legends or schedules, and unused view templates and filters.",
+    "Submit Cleaner prepara el modelo para la entrega identificando planos incompletos, vistas sin colocar, leyendas o tablas huérfanas y plantillas de vista y filtros sin usar.",
+    "Submit Cleaner prepara il modello alla consegna identificando tavole incomplete, viste non posizionate, legende o abachi orfani, modelli di vista e filtri inutilizzati.",
+    "O Submit Cleaner prepara o modelo para entrega identificando folhas incompletas, vistas não colocadas, legendas ou tabelas órfãs, modelos de vista e filtros não utilizados.",
+    "Submit Cleaner bereitet das Modell zur Abgabe vor, indem unvollständige Pläne, nicht platzierte Ansichten, verwaiste Legenden oder Listen sowie ungenutzte Ansichtsvorlagen und Filter erkannt werden."
+  ],
+  "Rapport de livraison :": [
+    "Delivery report:",
+    "Informe de entrega:",
+    "Report di consegna:",
+    "Relatório de entrega:",
+    "Abgabebericht:"
+  ],
+  "le diagnostic peut être exporté en CSV, Excel, HTML ou PDF pour conserver la trace du contrôle effectué avant remise.": [
+    "The diagnostic can be exported to CSV, Excel, HTML or PDF to document the check performed before delivery.",
+    "El diagnóstico puede exportarse a CSV, Excel, HTML o PDF para documentar el control previo a la entrega.",
+    "La diagnostica può essere esportata in CSV, Excel, HTML o PDF per documentare il controllo prima della consegna.",
+    "O diagnóstico pode ser exportado para CSV, Excel, HTML ou PDF para documentar a verificação antes da entrega.",
+    "Die Diagnose kann als CSV, Excel, HTML oder PDF exportiert werden, um die Prüfung vor der Abgabe zu dokumentieren."
+  ],
+  "Family Cleaner contrôle et nettoie les familles Revit chargées ou stockées dans un dossier RFA. Le dry-run et les journaux permettent de vérifier l’impact avant traitement.": [
+    "Family Cleaner checks and cleans Revit families loaded in the project or stored in an RFA folder. Dry runs and logs allow impact to be verified before processing.",
+    "Family Cleaner comprueba y limpia familias Revit cargadas o almacenadas en una carpeta RFA. La simulación y los registros permiten comprobar el impacto antes del proceso.",
+    "Family Cleaner controlla e pulisce famiglie Revit caricate o archiviate in una cartella RFA. La simulazione e i log consentono di verificare l'impatto prima del trattamento.",
+    "O Family Cleaner verifica e limpa famílias Revit carregadas ou guardadas numa pasta RFA. A simulação e os registos permitem verificar o impacto antes do processamento.",
+    "Family Cleaner prüft und bereinigt geladene Revit-Familien oder Familien in einem RFA-Ordner. Testlauf und Protokolle ermöglichen die Prüfung der Auswirkungen vor der Verarbeitung."
+  ],
+  "Family Renamer applique des règles de renommage aux familles du projet avec prévisualisation avant validation.": [
+    "Family Renamer applies renaming rules to project families with a preview before confirmation.",
+    "Family Renamer aplica reglas de renombrado a familias del proyecto con vista previa antes de confirmar.",
+    "Family Renamer applica regole di rinomina alle famiglie di progetto con anteprima prima della conferma.",
+    "O Family Renamer aplica regras de renomeação às famílias do projeto com pré-visualização antes da confirmação.",
+    "Family Renamer wendet Umbenennungsregeln auf Projektfamilien an, mit Vorschau vor der Bestätigung."
+  ],
+  "Batch Renamer applique des opérations de renommage en série aux éléments ciblés dans Revit, pour accélérer la mise en conformité des noms au sein d’un projet.": [
+    "Batch Renamer performs bulk renaming on targeted Revit elements to bring project names into compliance faster.",
+    "Batch Renamer renombra en serie elementos Revit seleccionados para acelerar la conformidad de nombres del proyecto.",
+    "Batch Renamer rinomina in serie gli elementi Revit selezionati per accelerare la conformità dei nomi di progetto.",
+    "O Batch Renamer renomeia em série elementos Revit selecionados para acelerar a conformidade dos nomes no projeto.",
+    "Batch Renamer benennt gezielte Revit-Elemente stapelweise um, um Projektnamen schneller an Vorgaben anzupassen."
+  ],
+  "Bulk Family Save traite et sauvegarde en série les familles du projet afin de réduire les opérations répétitives lorsqu’un ensemble de familles doit être extrait ou archivé.": [
+    "Bulk Family Save processes and saves project families in bulk to reduce repetitive work when extracting or archiving a set of families.",
+    "Bulk Family Save procesa y guarda familias del proyecto en serie para reducir tareas repetitivas al extraer o archivar conjuntos de familias.",
+    "Bulk Family Save elabora e salva in serie le famiglie di progetto per ridurre attività ripetitive durante estrazione o archiviazione di gruppi di famiglie.",
+    "O Bulk Family Save processa e guarda famílias do projeto em série para reduzir tarefas repetitivas na extração ou arquivo de conjuntos de famílias.",
+    "Bulk Family Save verarbeitet und speichert Projektfamilien stapelweise, um wiederkehrende Arbeit beim Extrahieren oder Archivieren von Familiengruppen zu reduzieren."
+  ],
+  "Advanced Selection étend la sélection native de Revit avec des filtres ciblés et des sélections réutilisables.": [
+    "Advanced Selection extends native Revit selection with targeted filters and reusable selections.",
+    "Advanced Selection amplía la selección nativa de Revit con filtros específicos y selecciones reutilizables.",
+    "Advanced Selection estende la selezione nativa Revit con filtri mirati e selezioni riutilizzabili.",
+    "O Advanced Selection amplia a seleção nativa Revit com filtros específicos e seleções reutilizáveis.",
+    "Advanced Selection erweitert die native Revit-Auswahl um gezielte Filter und wiederverwendbare Auswahlen."
+  ],
+  "Transfer Single copie un élément du document actif vers un autre document Revit ouvert et gère le choix du projet cible.": [
+    "Transfer Single copies an element from the active document to another open Revit document and manages target project selection.",
+    "Transfer Single copia un elemento del documento activo a otro documento Revit abierto y permite elegir el proyecto de destino.",
+    "Transfer Single copia un elemento dal documento attivo a un altro documento Revit aperto e gestisce la scelta del progetto di destinazione.",
+    "O Transfer Single copia um elemento do documento ativo para outro documento Revit aberto e gere a escolha do projeto de destino.",
+    "Transfer Single kopiert ein Element aus dem aktiven Dokument in ein anderes geöffnetes Revit-Dokument und ermöglicht die Auswahl des Zielprojekts."
+  ],
+  "Microimplantation automatise l’implantation d’un ensemble de familles dans une pièce cible à partir des familles/types sélectionnés, d’une hauteur et d’offsets XY.": [
+    "Microimplantation automates placement of a set of families in a target room using selected families/types, a height and XY offsets.",
+    "Microimplantation automatiza la colocación de familias en una habitación de destino según familias/tipos seleccionados, una altura y desplazamientos XY.",
+    "Microimplantation automatizza il posizionamento di famiglie in un locale di destinazione usando famiglie/tipi selezionati, un'altezza e offset XY.",
+    "O Microimplantation automatiza a implantação de famílias num compartimento de destino a partir das famílias/tipos selecionados, altura e desvios XY.",
+    "Microimplantation automatisiert die Platzierung von Familien in einem Zielraum anhand ausgewählter Familien/Typen, einer Höhe und XY-Versätzen."
+  ],
+  "Room Hatch Pro génère des régions remplies à partir des pièces sélectionnées du modèle hôte ou des liens Revit, avec offset et prévisualisation.": [
+    "Room Hatch Pro generates filled regions from selected rooms in the host model or Revit links, with offset and preview.",
+    "Room Hatch Pro genera regiones rellenas a partir de habitaciones seleccionadas del modelo anfitrión o vínculos Revit, con desplazamiento y vista previa.",
+    "Room Hatch Pro genera regioni di riempimento da locali selezionati del modello host o dei collegamenti Revit, con offset e anteprima.",
+    "O Room Hatch Pro gera regiões preenchidas a partir de compartimentos selecionados do modelo anfitrião ou ligações Revit, com desvio e pré-visualização.",
+    "Room Hatch Pro erzeugt gefüllte Bereiche aus ausgewählten Räumen im Hostmodell oder in Revit-Verknüpfungen, mit Versatz und Vorschau."
+  ],
+  "Règles": [
+    "Rules",
+    "Reglas",
+    "Regole",
+    "Regras",
+    "Regeln"
+  ],
+  "Codification Manager structure et applique les règles de codification BIM depuis une interface dédiée.": [
+    "Codification Manager structures and applies BIM coding rules through a dedicated interface.",
+    "Codification Manager estructura y aplica reglas de codificación BIM desde una interfaz específica.",
+    "Codification Manager struttura e applica regole di codifica BIM tramite un'interfaccia dedicata.",
+    "O Codification Manager estrutura e aplica regras de codificação BIM através de uma interface dedicada.",
+    "Codification Manager strukturiert BIM-Codierungsregeln und wendet sie über eine eigene Oberfläche an."
+  ],
+  "les résultats de codification peuvent être restitués dans des rapports HTML et PDF.": [
+    "Coding results can be delivered in HTML and PDF reports.",
+    "Los resultados de codificación pueden presentarse en informes HTML y PDF.",
+    "I risultati di codifica possono essere restituiti in report HTML e PDF.",
+    "Os resultados de codificação podem ser apresentados em relatórios HTML e PDF.",
+    "Codierungsergebnisse können in HTML- und PDF-Berichten ausgegeben werden."
+  ],
+  "PUBLICATION": [
+    "PUBLISHING",
+    "PUBLICACIÓN",
+    "PUBBLICAZIONE",
+    "PUBLICAÇÃO",
+    "PUBLIZIEREN"
+  ],
+  "Accès privé : OWNER et bêta privée Revit selon les droits attribués. Non inclus dans les offres commerciales standard actuelles.": [
+    "Private access: OWNER and private Revit beta according to assigned entitlements. Not included in current standard commercial plans.",
+    "Acceso privado: OWNER y beta privada Revit según derechos asignados. No incluido en los planes comerciales estándar actuales.",
+    "Accesso privato: OWNER e beta privata Revit secondo i diritti assegnati. Non incluso nei piani commerciali standard attuali.",
+    "Acesso privado: OWNER e beta privada Revit conforme os direitos atribuídos. Não incluído nos planos comerciais padrão atuais.",
+    "Privater Zugang: OWNER und private Revit-Beta gemäß zugewiesenen Berechtigungen. Nicht in aktuellen kommerziellen Standardtarifen enthalten."
+  ],
+  "Publisher prépare et publie des livrables PDF, DWG ou DXF à partir des feuilles et vues sélectionnées. Il prend en charge les formats, les règles de nommage et l’export natif Revit ; la publication est préparée de façon transactionnelle avec un manifeste SHA-256 pour tracer les fichiers produits.": [
+    "Publisher prepares and publishes PDF, DWG or DXF deliverables from selected sheets and views. It supports formats, naming rules and native Revit export; publication is prepared transactionally with a SHA-256 manifest to track generated files.",
+    "Publisher prepara y publica entregables PDF, DWG o DXF a partir de planos y vistas seleccionados. Admite formatos, reglas de nomenclatura y exportación nativa Revit; la publicación se prepara de forma transaccional con un manifiesto SHA-256 para rastrear los archivos generados.",
+    "Publisher prepara e pubblica elaborati PDF, DWG o DXF da tavole e viste selezionate. Supporta formati, regole di denominazione ed esportazione nativa Revit; la pubblicazione è preparata in modo transazionale con un manifest SHA-256 per tracciare i file prodotti.",
+    "O Publisher prepara e publica entregáveis PDF, DWG ou DXF a partir de folhas e vistas selecionadas. Suporta formatos, regras de nomeação e exportação nativa Revit; a publicação é preparada de forma transacional com um manifesto SHA-256 para rastrear os ficheiros produzidos.",
+    "Publisher bereitet PDF-, DWG- oder DXF-Lieferobjekte aus ausgewählten Plänen und Ansichten vor und veröffentlicht sie. Er unterstützt Formate, Benennungsregeln und nativen Revit-Export; die Veröffentlichung wird transaktional mit einem SHA-256-Manifest zur Nachverfolgung erzeugter Dateien vorbereitet."
+  ],
+  "La disponibilité de chaque format dépend de la version de Revit et de la préversion distribuée.": [
+    "Format availability depends on the Revit version and the distributed pre-release.",
+    "La disponibilidad de cada formato depende de la versión de Revit y de la versión preliminar distribuida.",
+    "La disponibilità dei formati dipende dalla versione Revit e dalla pre-release distribuita.",
+    "A disponibilidade dos formatos depende da versão Revit e da pré-versão distribuída.",
+    "Die Verfügbarkeit der Formate hängt von der Revit-Version und der verteilten Vorabversion ab."
+  ],
+  "Le contrôle ne s’arrête pas à l’interface Revit.": [
+    "Quality control goes beyond the Revit interface.",
+    "El control no termina en la interfaz Revit.",
+    "Il controllo non si ferma all'interfaccia Revit.",
+    "O controlo não termina na interface Revit.",
+    "Die Prüfung endet nicht an der Revit-Oberfläche."
+  ],
+  "PMB dispose d’une architecture de reporting commune permettant aux modules compatibles de produire des livrables autonomes. Selon le module et l’édition, les résultats peuvent être générés en HTML, PDF, Excel ou CSV. Les rapports peuvent ainsi être archivés, transmis à une équipe projet ou repris dans un workflow de contrôle externe.": [
+    "PMB has a common reporting architecture allowing compatible modules to produce standalone deliverables. Depending on the module and edition, results can be generated in HTML, PDF, Excel or CSV. Reports can be archived, shared with a project team or used in an external checking workflow.",
+    "PMB dispone de una arquitectura común de informes que permite generar entregables independientes desde módulos compatibles. Según el módulo y la edición, los resultados pueden generarse en HTML, PDF, Excel o CSV. Los informes pueden archivarse, compartirse con el equipo o utilizarse en controles externos.",
+    "PMB dispone di un'architettura comune di reporting che consente ai moduli compatibili di produrre elaborati autonomi. Secondo il modulo e l'edizione, i risultati possono essere generati in HTML, PDF, Excel o CSV. I report possono essere archiviati, condivisi con il team o utilizzati in controlli esterni.",
+    "O PMB dispõe de uma arquitetura comum de reporting que permite aos módulos compatíveis produzir entregáveis autónomos. Conforme o módulo e edição, os resultados podem ser gerados em HTML, PDF, Excel ou CSV. Os relatórios podem ser arquivados, partilhados com a equipa ou utilizados em controlos externos.",
+    "PMB verfügt über eine gemeinsame Berichtsarchitektur, mit der kompatible Module eigenständige Lieferobjekte erzeugen. Je nach Modul und Edition sind HTML, PDF, Excel oder CSV möglich. Berichte können archiviert, dem Projektteam übermittelt oder in externen Prüfworkflows verwendet werden."
+  ],
+  "Rapports à l’image du client :": [
+    "Client-branded reports:",
+    "Informes con identidad del cliente:",
+    "Report con identità del cliente:",
+    "Relatórios com identidade do cliente:",
+    "Berichte im Kundendesign:"
+  ],
+  "l’apparence des rapports peut être personnalisée pour reprendre l’identité graphique du client ou du projet, notamment le logo, les informations d’en-tête et la présentation générale du document.": [
+    "Report appearance can be customized to reflect client or project branding, including logo, header information and overall document layout.",
+    "La apariencia de los informes puede personalizarse con la identidad del cliente o proyecto, incluidos logotipo, encabezado y presentación general.",
+    "L'aspetto dei report può essere personalizzato secondo l'identità grafica del cliente o progetto, inclusi logo, intestazione e impaginazione generale.",
+    "O aspeto dos relatórios pode ser personalizado conforme a identidade gráfica do cliente ou projeto, incluindo logótipo, cabeçalho e apresentação geral.",
+    "Das Berichtsdesign kann an die visuelle Identität des Kunden oder Projekts angepasst werden, einschließlich Logo, Kopfzeileninformationen und allgemeinem Dokumentlayout."
+  ],
+  "L’export HTML est disponible dans le moteur de reporting ; les exports PDF, Excel et CSV font partie des capacités de reporting Pro. La personnalisation de l’apparence permet d’adapter les rapports à l’identité du client ou du projet.": [
+    "HTML export is available in the reporting engine; PDF, Excel and CSV exports are part of Pro reporting capabilities. Appearance customization allows reports to match client or project branding.",
+    "La exportación HTML está disponible en el motor de informes; PDF, Excel y CSV forman parte de las funciones Pro. La personalización permite adaptar informes a la identidad del cliente o proyecto.",
+    "L'esportazione HTML è disponibile nel motore di reporting; PDF, Excel e CSV fanno parte delle funzioni Pro. La personalizzazione consente di adattare i report all'identità del cliente o progetto.",
+    "A exportação HTML está disponível no motor de reporting; PDF, Excel e CSV fazem parte das funcionalidades Pro. A personalização permite adaptar relatórios à identidade do cliente ou projeto.",
+    "HTML-Export ist im Berichtssystem verfügbar; PDF-, Excel- und CSV-Exporte gehören zu den Pro-Berichtsfunktionen. Das Design kann an die Identität des Kunden oder Projekts angepasst werden."
+  ]
+});
