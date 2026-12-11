@@ -2,6 +2,7 @@
   const ID='G-KD5YMHQ4V8';
   const KEY='pmb-analytics-consent-v2';
   const MAX=180*24*60*60*1000;
+  const accountPage=/^\/account(?:\.html)?\/?$/.test(location.pathname);
 
   function read(){
     try{
@@ -29,7 +30,7 @@
   }
 
   function loadGoogleTag(){
-    if(read()!==true||window.__pmbConsentGaLoaded)return;
+    if(accountPage||read()!==true||window.__pmbConsentGaLoaded)return;
     window.__pmbConsentGaLoaded=true;
     window.__pmbGaInstalled=true;
 
@@ -72,7 +73,7 @@
 
   function apply(value,el){
     save(value);
-    if(value){window['ga-disable-'+ID]=false;loadGoogleTag();updateConsent(true);}
+    if(value){window['ga-disable-'+ID]=accountPage;loadGoogleTag();if(!accountPage)updateConsent(true);}
     else{window['ga-disable-'+ID]=true;clearGa();if(window.__pmbConsentGaLoaded){el?.remove();location.reload();return;}}
     el?.remove();
   }
@@ -116,8 +117,8 @@
   function init(){
     style();
     const c=read();
-    window['ga-disable-'+ID]=c!==true;
-    if(c===true){loadGoogleTag();updateConsent(true);}
+    window['ga-disable-'+ID]=accountPage||c!==true;
+    if(c===true){loadGoogleTag();if(!accountPage)updateConsent(true);}
     else if(c===null)banner();
     prefs();
   }
