@@ -1071,3 +1071,90 @@ Object.assign(window.PMBTranslations,{
     "Dokumentation lesen"
   ]
 });
+
+Object.assign(window.PMBTranslations,{
+  "Available releases": [
+    "Versiones disponibles",
+    "Versioni disponibili",
+    "Versões disponíveis",
+    "Verfügbare Versionen"
+  ],
+  "Up to five beta builds from the current series. Older builds are intended for compatibility and testing.": [
+    "Hasta cinco compilaciones beta de la serie actual. Las anteriores se destinan a compatibilidad y pruebas.",
+    "Fino a cinque build beta della serie corrente. Le precedenti sono destinate a compatibilità e test.",
+    "Até cinco compilações beta da série atual. As anteriores destinam-se a compatibilidade e testes.",
+    "Bis zu fünf Beta-Builds der aktuellen Serie. Ältere Builds dienen der Kompatibilität und Tests."
+  ],
+  "Seven beta profiles published. Update tested in Revit 2023; other profiles require runtime validation. No public initial installer yet.": [
+    "Siete perfiles beta publicados. Actualización probada en Revit 2023; los demás requieren validación en ejecución. Sin instalador inicial público todavía.",
+    "Sette profili beta pubblicati. Aggiornamento testato in Revit 2023; gli altri richiedono verifica in esecuzione. Installatore iniziale pubblico non ancora disponibile.",
+    "Sete perfis beta publicados. Atualização testada no Revit 2023; os restantes requerem validação em execução. Instalador inicial público ainda indisponível.",
+    "Sieben Beta-Profile veröffentlicht. Update in Revit 2023 getestet; weitere Profile müssen zur Laufzeit geprüft werden. Noch kein öffentlicher Erstinstaller."
+  ],
+  "Windows application for viewing and checking IFC files. Models are processed locally. A free PMB account is required to download.": [
+    "Aplicación Windows para visualizar y comprobar archivos IFC. Los modelos se procesan localmente. Se necesita una cuenta PMB gratuita para descargar.",
+    "Applicazione Windows per visualizzare e verificare file IFC. I modelli sono elaborati localmente. Per scaricare serve un account PMB gratuito.",
+    "Aplicação Windows para visualizar e verificar ficheiros IFC. Os modelos são processados localmente. É necessária uma conta PMB gratuita para transferir.",
+    "Windows-Anwendung zur Anzeige und Prüfung von IFC-Dateien. Modelle werden lokal verarbeitet. Zum Download ist ein kostenloses PMB-Konto erforderlich."
+  ],
+  "Available releases ↓": [
+    "Versiones disponibles ↓",
+    "Versioni disponibili ↓",
+    "Versões disponíveis ↓",
+    "Verfügbare Versionen ↓"
+  ],
+  "Release history temporarily unavailable. See the downloads page.": [
+    "Historial temporalmente no disponible. Consulta la página de descargas.",
+    "Storico temporaneamente non disponibile. Consulta la pagina Download.",
+    "Histórico temporariamente indisponível. Consulte a página de transferências.",
+    "Versionsverlauf vorübergehend nicht verfügbar. Siehe Downloadseite."
+  ],
+  "Loading releases…": [
+    "Cargando versiones…",
+    "Caricamento versioni…",
+    "A carregar versões…",
+    "Versionen werden geladen…"
+  ],
+  "Previous versions": [
+    "Versiones anteriores",
+    "Versioni precedenti",
+    "Versões anteriores",
+    "Frühere Versionen"
+  ],
+  "Latest beta": [
+    "Última beta",
+    "Ultima beta",
+    "Última beta",
+    "Neueste Beta"
+  ],
+  "Windows installer · .exe": [
+    "Instalador Windows · .exe",
+    "Installatore Windows · .exe",
+    "Instalador Windows · .exe",
+    "Windows-Installer · .exe"
+  ],
+  "Download EXE": [
+    "Descargar EXE",
+    "Scarica EXE",
+    "Transferir EXE",
+    "EXE herunterladen"
+  ],
+  "VERSIONS & AVAILABILITY": [
+    "VERSIONES Y DISPONIBILIDAD",
+    "VERSIONI E DISPONIBILITÀ",
+    "VERSÕES E DISPONIBILIDADE",
+    "VERSIONEN & VERFÜGBARKEIT"
+  ],
+  "Release status.": [
+    "Estado de las versiones.",
+    "Stato delle versioni.",
+    "Estado das versões.",
+    "Versionsstatus."
+  ],
+  "Find available software versions, published beta builds and official download links. Pre-release builds are not stable releases.": [
+    "Consulta las versiones disponibles, las compilaciones beta publicadas y los enlaces oficiales de descarga. Las versiones preliminares no son versiones estables.",
+    "Consulta le versioni disponibili, le build beta pubblicate e i link ufficiali di download. Le versioni preliminari non sono versioni stabili.",
+    "Consulte as versões disponíveis, as compilações beta publicadas e as ligações oficiais de transferência. As pré-versões não são versões estáveis.",
+    "Verfügbare Softwareversionen, veröffentlichte Beta-Builds und offizielle Downloadlinks. Vorabversionen sind keine stabilen Versionen."
+  ]
+});
