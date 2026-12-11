@@ -864,3 +864,202 @@ Object.assign(window.PMBDocTranslations,{
     "HTML-Export ist im Berichtssystem verfügbar; PDF-, Excel- und CSV-Exporte gehören zu den Pro-Berichtsfunktionen. Das Design kann an die Identität des Kunden oder Projekts angepasst werden."
   ]
 });
+
+Object.assign(window.PMBDocTranslations,{
+  "L’écosystème Pimp My BIM s’appuie désormais sur un service de compte et de licence commun aux produits connectés. Ce socle centralise l’authentification, les plans, les droits fonctionnels et les activations de postes sans stocker le mot de passe dans les interfaces clientes.": [
+    "The Pimp My BIM ecosystem now relies on a shared account and licensing service for connected products. It centralizes authentication, plans, feature entitlements and workstation activations without storing passwords in client interfaces.",
+    "El ecosistema Pimp My BIM utiliza un servicio común de cuentas y licencias para los productos conectados. Centraliza autenticación, planes, derechos funcionales y activaciones de equipos sin almacenar contraseñas en las interfaces cliente.",
+    "L'ecosistema Pimp My BIM utilizza un servizio comune di account e licenze per i prodotti connessi. Centralizza autenticazione, piani, diritti funzionali e attivazioni delle postazioni senza memorizzare password nelle interfacce client.",
+    "O ecossistema Pimp My BIM utiliza um serviço comum de contas e licenças para os produtos ligados. Centraliza autenticação, planos, direitos funcionais e ativações de postos sem guardar palavras-passe nas interfaces cliente.",
+    "Das Pimp My BIM-Ökosystem nutzt einen gemeinsamen Konto- und Lizenzdienst für verbundene Produkte. Er zentralisiert Authentifizierung, Tarife, Funktionsberechtigungen und Arbeitsplatzaktivierungen, ohne Passwörter in Clientoberflächen zu speichern."
+  ],
+  "Compte": [
+    "Account",
+    "Cuenta",
+    "Account",
+    "Conta",
+    "Konto"
+  ],
+  "Création et connexion via l’API PMB avec adresse email, mot de passe et profil utilisateur.": [
+    "Registration and sign-in via the PMB API using an email address, password and user profile.",
+    "Registro e inicio de sesión mediante la API PMB con correo electrónico, contraseña y perfil de usuario.",
+    "Registrazione e accesso tramite API PMB con indirizzo email, password e profilo utente.",
+    "Registo e início de sessão através da API PMB com email, palavra-passe e perfil de utilizador.",
+    "Registrierung und Anmeldung über die PMB-API mit E-Mail-Adresse, Passwort und Benutzerprofil."
+  ],
+  "Licence": [
+    "License",
+    "Licencia",
+    "Licenza",
+    "Licença",
+    "Lizenz"
+  ],
+  "Les droits sont calculés côté serveur à partir du plan et des fonctionnalités autorisées.": [
+    "Entitlements are calculated on the server based on the plan and authorized features.",
+    "Los derechos se calculan en el servidor según el plan y las funciones autorizadas.",
+    "I diritti sono calcolati lato server in base al piano e alle funzionalità autorizzate.",
+    "Os direitos são calculados no servidor com base no plano e nas funcionalidades autorizadas.",
+    "Berechtigungen werden serverseitig anhand des Tarifs und der freigegebenen Funktionen berechnet."
+  ],
+  "Session": [
+    "Session",
+    "Sesión",
+    "Sessione",
+    "Sessão",
+    "Sitzung"
+  ],
+  "Les applications Windows peuvent conserver les jetons de session protégés localement, sans enregistrer le mot de passe.": [
+    "Windows applications can retain locally protected session tokens without storing the password.",
+    "Las aplicaciones Windows pueden conservar tokens de sesión protegidos localmente sin almacenar la contraseña.",
+    "Le applicazioni Windows possono conservare token di sessione protetti localmente senza memorizzare la password.",
+    "As aplicações Windows podem conservar tokens de sessão protegidos localmente sem guardar a palavra-passe.",
+    "Windows-Anwendungen können lokal geschützte Sitzungstokens aufbewahren, ohne das Passwort zu speichern."
+  ],
+  "Périmètre :": [
+    "Scope:",
+    "Alcance:",
+    "Ambito:",
+    "Âmbito:",
+    "Geltungsbereich:"
+  ],
+  "PMB IFC Platform utilise déjà ce socle de comptes et d’entitlements. PMB License V2 est également fonctionnel dans Revit 2023 avec un compte PMB. La distribution initiale publique reste suspendue.": [
+    "PMB IFC Platform already uses this account and entitlement infrastructure. PMB License V2 also works in Revit 2023 with a PMB account. Public initial distribution remains suspended.",
+    "PMB IFC Platform ya utiliza esta infraestructura de cuentas y derechos. PMB License V2 también funciona en Revit 2023 con una cuenta PMB. La distribución inicial pública sigue suspendida.",
+    "PMB IFC Platform utilizza già questa infrastruttura di account e diritti. PMB License V2 funziona anche in Revit 2023 con un account PMB. La distribuzione iniziale pubblica resta sospesa.",
+    "O PMB IFC Platform já utiliza esta infraestrutura de contas e direitos. O PMB License V2 também funciona no Revit 2023 com uma conta PMB. A distribuição inicial pública continua suspensa.",
+    "PMB IFC Platform nutzt diese Konto- und Berechtigungsinfrastruktur bereits. PMB License V2 funktioniert auch in Revit 2023 mit einem PMB-Konto. Die öffentliche Erstverteilung bleibt ausgesetzt."
+  ],
+  "Architecture de sécurité": [
+    "Security architecture",
+    "Arquitectura de seguridad",
+    "Architettura di sicurezza",
+    "Arquitetura de segurança",
+    "Sicherheitsarchitektur"
+  ],
+  "Le service de compte utilise une authentification par jetons, des refresh tokens pour le renouvellement de session et des jetons de licence signés pour les droits exploitables côté client. Les secrets de signature et d’administration restent côté serveur.": [
+    "The account service uses token-based authentication, refresh tokens for session renewal and signed license tokens for client-side entitlements. Signing and administration secrets remain on the server.",
+    "El servicio de cuentas utiliza autenticación por tokens, tokens de renovación de sesión y tokens de licencia firmados para los derechos del cliente. Los secretos de firma y administración permanecen en el servidor.",
+    "Il servizio account usa autenticazione tramite token, refresh token per rinnovare la sessione e token di licenza firmati per i diritti lato client. I segreti di firma e amministrazione restano sul server.",
+    "O serviço de contas utiliza autenticação por tokens, refresh tokens para renovar sessões e tokens de licença assinados para os direitos do cliente. Os segredos de assinatura e administração permanecem no servidor.",
+    "Der Kontodienst verwendet tokenbasierte Authentifizierung, Refresh-Tokens zur Sitzungserneuerung und signierte Lizenztokens für clientseitige Berechtigungen. Signatur- und Verwaltungsgeheimnisse bleiben auf dem Server."
+  ],
+  "Gestion des appareils": [
+    "Device management",
+    "Gestión de dispositivos",
+    "Gestione dispositivi",
+    "Gestão de dispositivos",
+    "Geräteverwaltung"
+  ],
+  "Les offres payantes peuvent limiter le nombre de postes actifs. L’identification technique d’une machine et son nom d’affichage sont transmis uniquement lorsqu’une activation doit être créée ou réutilisée. Les appareils liés au compte peuvent ensuite être présentés dans l’espace utilisateur.": [
+    "Paid plans may limit the number of active workstations. A machine's technical identifier and display name are transmitted only when an activation must be created or reused. Devices linked to the account can then be displayed in the user portal.",
+    "Los planes de pago pueden limitar los equipos activos. El identificador técnico y el nombre visible de una máquina solo se transmiten al crear o reutilizar una activación. Los dispositivos vinculados pueden mostrarse en el portal de usuario.",
+    "I piani a pagamento possono limitare le postazioni attive. L'identificativo tecnico e il nome visualizzato della macchina vengono trasmessi solo quando occorre creare o riutilizzare un'attivazione. I dispositivi associati possono poi essere mostrati nel portale utente.",
+    "Os planos pagos podem limitar os postos ativos. O identificador técnico e o nome apresentado da máquina só são transmitidos ao criar ou reutilizar uma ativação. Os dispositivos associados podem depois ser apresentados no portal de utilizador.",
+    "Kostenpflichtige Tarife können aktive Arbeitsplätze begrenzen. Technische Maschinenkennung und Anzeigename werden nur beim Erstellen oder Wiederverwenden einer Aktivierung übertragen. Verknüpfte Geräte können anschließend im Benutzerportal angezeigt werden."
+  ],
+  "BIM Health consolide les indicateurs essentiels d’une maquette Revit dans un tableau de bord unique : avertissements, poids du fichier, vues, feuilles, niveaux, liens, familles, paramètres et contrôles MEP.": [
+    "BIM Health consolidates essential Revit model indicators into one dashboard: warnings, file size, views, sheets, levels, links, families, parameters and MEP checks.",
+    "BIM Health reúne los indicadores esenciales del modelo Revit en un panel: advertencias, tamaño de archivo, vistas, planos, niveles, vínculos, familias, parámetros y controles MEP.",
+    "BIM Health riunisce gli indicatori essenziali del modello Revit in un dashboard: avvisi, dimensione del file, viste, tavole, livelli, collegamenti, famiglie, parametri e controlli MEP.",
+    "O BIM Health reúne os indicadores essenciais do modelo Revit num painel: avisos, tamanho do ficheiro, vistas, folhas, níveis, ligações, famílias, parâmetros e verificações MEP.",
+    "BIM Health bündelt wesentliche Revit-Modellkennzahlen in einem Dashboard: Warnungen, Dateigröße, Ansichten, Pläne, Ebenen, Verknüpfungen, Familien, Parameter und MEP-Prüfungen."
+  ],
+  "l’audit peut être sorti de Revit sous forme de rapport Excel, HTML ou PDF pour une revue qualité, une réunion BIM ou un archivage de contrôle.": [
+    "The audit can be exported from Revit as an Excel, HTML or PDF report for quality reviews, BIM meetings or audit archives.",
+    "La auditoría puede exportarse desde Revit como informe Excel, HTML o PDF para revisiones de calidad, reuniones BIM o archivo de controles.",
+    "L'audit può essere esportato da Revit come report Excel, HTML o PDF per revisioni qualità, riunioni BIM o archiviazione dei controlli.",
+    "A auditoria pode ser exportada do Revit como relatório Excel, HTML ou PDF para revisões de qualidade, reuniões BIM ou arquivo de verificações.",
+    "Die Prüfung kann aus Revit als Excel-, HTML- oder PDF-Bericht für Qualitätsreviews, BIM-Besprechungen oder Prüfarchive exportiert werden."
+  ],
+  "BIM Health — tableau de bord d’audit de la maquette.": [
+    "BIM Health — model audit dashboard.",
+    "BIM Health — panel de auditoría del modelo.",
+    "BIM Health — dashboard di audit del modello.",
+    "BIM Health — painel de auditoria do modelo.",
+    "BIM Health — Dashboard zur Modellprüfung."
+  ],
+  "PMB Issues gère les sujets de coordination BCF directement depuis Revit. Chaque issue conserve son contexte visuel, son viewpoint, sa capture et les informations nécessaires au suivi.": [
+    "PMB Issues manages BCF coordination topics directly in Revit. Each issue retains its visual context, viewpoint, snapshot and tracking information.",
+    "PMB Issues gestiona temas de coordinación BCF directamente en Revit. Cada incidencia conserva contexto visual, punto de vista, captura e información de seguimiento.",
+    "PMB Issues gestisce i temi di coordinamento BCF direttamente in Revit. Ogni segnalazione conserva contesto visivo, viewpoint, schermata e informazioni di monitoraggio.",
+    "O PMB Issues gere temas de coordenação BCF diretamente no Revit. Cada ocorrência conserva contexto visual, viewpoint, captura e informação de acompanhamento.",
+    "PMB Issues verwaltet BCF-Koordinationsthemen direkt in Revit. Jedes Issue behält visuellen Kontext, Viewpoint, Screenshot und Nachverfolgungsinformationen."
+  ],
+  "les issues peuvent être importées et exportées au format BCF. PMB dispose également de rapports CSV, Excel, HTML et PDF pour produire une synthèse exploitable hors de Revit.": [
+    "Issues can be imported and exported in BCF format. PMB also provides CSV, Excel, HTML and PDF reports for summaries usable outside Revit.",
+    "Las incidencias pueden importarse y exportarse en BCF. PMB también proporciona informes CSV, Excel, HTML y PDF para resúmenes utilizables fuera de Revit.",
+    "Le segnalazioni possono essere importate ed esportate in BCF. PMB offre anche report CSV, Excel, HTML e PDF per sintesi utilizzabili fuori da Revit.",
+    "As ocorrências podem ser importadas e exportadas em BCF. O PMB também disponibiliza relatórios CSV, Excel, HTML e PDF para sínteses utilizáveis fora do Revit.",
+    "Issues können im BCF-Format importiert und exportiert werden. PMB bietet außerdem CSV-, Excel-, HTML- und PDF-Berichte für außerhalb von Revit nutzbare Zusammenfassungen."
+  ],
+  "Créez ou importez les sujets BCF.": [
+    "Create or import BCF topics.",
+    "Crea o importa temas BCF.",
+    "Crea o importa temi BCF.",
+    "Crie ou importe temas BCF.",
+    "BCF-Themen erstellen oder importieren."
+  ],
+  "Qualifiez et contrôlez les issues.": [
+    "Classify and check issues.",
+    "Clasifica y comprueba las incidencias.",
+    "Qualifica e controlla le segnalazioni.",
+    "Classifique e verifique as ocorrências.",
+    "Issues klassifizieren und prüfen."
+  ],
+  "Exportez le BCF ou un rapport de suivi.": [
+    "Export BCF or a tracking report.",
+    "Exporta BCF o un informe de seguimiento.",
+    "Esporta BCF o un report di monitoraggio.",
+    "Exporte BCF ou um relatório de acompanhamento.",
+    "BCF oder Nachverfolgungsbericht exportieren."
+  ],
+  "PMB Issues / BCF — gestion des sujets de coordination.": [
+    "PMB Issues / BCF — coordination topic management.",
+    "PMB Issues / BCF — gestión de temas de coordinación.",
+    "PMB Issues / BCF — gestione dei temi di coordinamento.",
+    "PMB Issues / BCF — gestão de temas de coordenação.",
+    "PMB Issues / BCF — Verwaltung von Koordinationsthemen."
+  ],
+  "Parameter Fill Rate mesure la complétude des paramètres par catégorie, famille et type afin d’identifier immédiatement les champs renseignés, partiellement renseignés ou vides.": [
+    "Parameter Fill Rate measures parameter completeness by category, family and type to immediately identify populated, partially populated or empty fields.",
+    "Parameter Fill Rate mide la completitud de parámetros por categoría, familia y tipo para identificar inmediatamente campos completos, parcialmente completos o vacíos.",
+    "Parameter Fill Rate misura la completezza dei parametri per categoria, famiglia e tipo per individuare subito campi compilati, parzialmente compilati o vuoti.",
+    "O Parameter Fill Rate mede a completude dos parâmetros por categoria, família e tipo para identificar imediatamente campos preenchidos, parcialmente preenchidos ou vazios.",
+    "Parameter Fill Rate misst die Parametervollständigkeit nach Kategorie, Familie und Typ, um ausgefüllte, teilweise ausgefüllte oder leere Felder sofort zu erkennen."
+  ],
+  "les résultats de complétude peuvent être produits en Excel, HTML ou PDF pour documenter le respect des exigences informationnelles.": [
+    "Completeness results can be generated in Excel, HTML or PDF to document compliance with information requirements.",
+    "Los resultados de completitud pueden generarse en Excel, HTML o PDF para documentar el cumplimiento de requisitos de información.",
+    "I risultati di completezza possono essere generati in Excel, HTML o PDF per documentare il rispetto dei requisiti informativi.",
+    "Os resultados de completude podem ser gerados em Excel, HTML ou PDF para documentar o cumprimento dos requisitos de informação.",
+    "Vollständigkeitsergebnisse können als Excel, HTML oder PDF ausgegeben werden, um die Erfüllung von Informationsanforderungen zu dokumentieren."
+  ],
+  "Parameter Fill Rate — contrôle de complétude des paramètres.": [
+    "Parameter Fill Rate — parameter completeness check.",
+    "Parameter Fill Rate — control de completitud de parámetros.",
+    "Parameter Fill Rate — controllo della completezza dei parametri.",
+    "Parameter Fill Rate — verificação da completude dos parâmetros.",
+    "Parameter Fill Rate — Prüfung der Parametervollständigkeit."
+  ],
+  "RAPPORT · PDF": [
+    "REPORT · PDF",
+    "INFORME · PDF",
+    "REPORT · PDF",
+    "RELATÓRIO · PDF",
+    "BERICHT · PDF"
+  ],
+  "RAPPORT · HTML / PDF": [
+    "REPORT · HTML / PDF",
+    "INFORME · HTML / PDF",
+    "REPORT · HTML / PDF",
+    "RELATÓRIO · HTML / PDF",
+    "BERICHT · HTML / PDF"
+  ],
+  "Rapport · HTML · PDF": [
+    "Report · HTML · PDF",
+    "Informe · HTML · PDF",
+    "Report · HTML · PDF",
+    "Relatório · HTML · PDF",
+    "Bericht · HTML · PDF"
+  ]
+});
