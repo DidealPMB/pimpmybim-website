@@ -1277,3 +1277,405 @@ Object.assign(window.PMBAccountTranslations,{
     "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an."
   ]
 });
+
+Object.assign(window.PMBAccountTranslations,{
+  "La protection anti-robot du site n'est pas encore configurée.": [
+    "Bot protection is not configured.",
+    "La protección antibots no está configurada.",
+    "La protezione anti-bot non è configurata.",
+    "A proteção antirobô não está configurada.",
+    "Der Bot-Schutz ist nicht konfiguriert."
+  ],
+  "Cloudflare Turnstile n'a pas pu démarrer.": [
+    "Cloudflare Turnstile could not start.",
+    "Cloudflare Turnstile no pudo iniciarse.",
+    "Impossibile avviare Cloudflare Turnstile.",
+    "Não foi possível iniciar Cloudflare Turnstile.",
+    "Cloudflare Turnstile konnte nicht gestartet werden."
+  ],
+  "Le service anti-robot Cloudflare est inaccessible.": [
+    "Cloudflare bot verification is unavailable.",
+    "La verificación antibots de Cloudflare no está disponible.",
+    "La verifica anti-bot Cloudflare non è disponibile.",
+    "A verificação antirobô Cloudflare está indisponível.",
+    "Die Cloudflare-Botprüfung ist nicht verfügbar."
+  ],
+  "Confirmez que vous êtes une personne pour créer votre compte.": [
+    "Confirm you are human to create your account.",
+    "Confirma que eres una persona para crear tu cuenta.",
+    "Conferma di essere una persona per creare l'account.",
+    "Confirme que é uma pessoa para criar a conta.",
+    "Bestätigen Sie, dass Sie ein Mensch sind, um ein Konto zu erstellen."
+  ],
+  "Confirmez que vous êtes une personne pour recevoir un lien de réinitialisation.": [
+    "Confirm you are human to receive a reset link.",
+    "Confirma que eres una persona para recibir un enlace de restablecimiento.",
+    "Conferma di essere una persona per ricevere un link di reimpostazione.",
+    "Confirme que é uma pessoa para receber uma ligação de reposição.",
+    "Bestätigen Sie, dass Sie ein Mensch sind, um einen Rücksetzlink zu erhalten."
+  ],
+  "Confirmez que vous êtes une personne pour demander un nouveau lien.": [
+    "Confirm you are human to request a new link.",
+    "Confirma que eres una persona para solicitar otro enlace.",
+    "Conferma di essere una persona per richiedere un nuovo link.",
+    "Confirme que é uma pessoa para pedir uma nova ligação.",
+    "Bestätigen Sie, dass Sie ein Mensch sind, um einen neuen Link anzufordern."
+  ],
+  "Aucune autre session active. Votre session actuelle est conservée.": [
+    "No other active sessions. Your current session is retained.",
+    "No hay otras sesiones activas. Se conserva tu sesión actual.",
+    "Nessun'altra sessione attiva. La sessione corrente viene mantenuta.",
+    "Não existem outras sessões ativas. A sessão atual é mantida.",
+    "Keine weiteren aktiven Sitzungen. Ihre aktuelle Sitzung bleibt erhalten."
+  ],
+  "Non renseigné": [
+    "Not specified",
+    "No especificado",
+    "Non specificato",
+    "Não especificado",
+    "Nicht angegeben"
+  ],
+  "Projets IFC": [
+    "IFC projects",
+    "Proyectos IFC",
+    "Progetti IFC",
+    "Projetos IFC",
+    "IFC-Projekte"
+  ],
+  "Gestion des maquettes": [
+    "Model management",
+    "Gestión de modelos",
+    "Gestione modelli",
+    "Gestão de modelos",
+    "Modellverwaltung"
+  ],
+  "Visionneuse IFC": [
+    "IFC viewer",
+    "Visor IFC",
+    "Visualizzatore IFC",
+    "Visualizador IFC",
+    "IFC-Viewer"
+  ],
+  "Gestionnaire BCF": [
+    "BCF manager",
+    "Gestor BCF",
+    "Gestore BCF",
+    "Gestor BCF",
+    "BCF-Manager"
+  ],
+  "Contrôles BIM": [
+    "BIM checks",
+    "Controles BIM",
+    "Controlli BIM",
+    "Verificações BIM",
+    "BIM-Prüfungen"
+  ],
+  "Coordination avancée": [
+    "Advanced coordination",
+    "Coordinación avanzada",
+    "Coordinamento avanzato",
+    "Coordenação avançada",
+    "Erweiterte Koordination"
+  ],
+  "Comparaison de maquettes": [
+    "Model comparison",
+    "Comparación de modelos",
+    "Confronto modelli",
+    "Comparação de modelos",
+    "Modellvergleich"
+  ],
+  "Quantités et nomenclatures": [
+    "Quantities and schedules",
+    "Cantidades y tablas",
+    "Quantità e abachi",
+    "Quantidades e tabelas",
+    "Mengen und Listen"
+  ],
+  "Planification": [
+    "Planning",
+    "Planificación",
+    "Pianificazione",
+    "Planeamento",
+    "Planung"
+  ],
+  "Rapports": [
+    "Reports",
+    "Informes",
+    "Report",
+    "Relatórios",
+    "Berichte"
+  ],
+  "Personnalisation des rapports": [
+    "Report customization",
+    "Personalización de informes",
+    "Personalizzazione report",
+    "Personalização de relatórios",
+    "Berichtsanpassung"
+  ],
+  "Personnalisation de l’interface": [
+    "Interface customization",
+    "Personalización de interfaz",
+    "Personalizzazione interfaccia",
+    "Personalização da interface",
+    "Oberflächenanpassung"
+  ],
+  "Personnalisation de la visionneuse": [
+    "Viewer customization",
+    "Personalización del visor",
+    "Personalizzazione visualizzatore",
+    "Personalização do visualizador",
+    "Viewer-Anpassung"
+  ],
+  "Outils IFC": [
+    "IFC tools",
+    "Herramientas IFC",
+    "Strumenti IFC",
+    "Ferramentas IFC",
+    "IFC-Werkzeuge"
+  ],
+  "Administration": [
+    "Administration",
+    "Administración",
+    "Amministrazione",
+    "Administração",
+    "Verwaltung"
+  ],
+  "Remplissage des paramètres": [
+    "Parameter fill rate",
+    "Cumplimentación de parámetros",
+    "Compilazione parametri",
+    "Preenchimento de parâmetros",
+    "Parameterfüllgrad"
+  ],
+  "Contraintes": [
+    "Constraints",
+    "Restricciones",
+    "Vincoli",
+    "Restrições",
+    "Abhängigkeiten"
+  ],
+  "Sélection avancée": [
+    "Advanced selection",
+    "Selección avanzada",
+    "Selezione avanzata",
+    "Seleção avançada",
+    "Erweiterte Auswahl"
+  ],
+  "Informations": [
+    "Information",
+    "Información",
+    "Informazioni",
+    "Informações",
+    "Informationen"
+  ],
+  "Paramètres": [
+    "Settings",
+    "Configuración",
+    "Impostazioni",
+    "Definições",
+    "Einstellungen"
+  ],
+  "Livrables": [
+    "Deliverables",
+    "Entregables",
+    "Elaborati",
+    "Entregáveis",
+    "Lieferobjekte"
+  ],
+  "Gestionnaire de liens": [
+    "Links manager",
+    "Gestor de vínculos",
+    "Gestore collegamenti",
+    "Gestor de ligações",
+    "Verknüpfungsmanager"
+  ],
+  "Classification IFC": [
+    "IFC classification",
+    "Clasificación IFC",
+    "Classificazione IFC",
+    "Classificação IFC",
+    "IFC-Klassifizierung"
+  ],
+  "Coordonnées": [
+    "Coordinates",
+    "Coordenadas",
+    "Coordinate",
+    "Coordenadas",
+    "Koordinaten"
+  ],
+  "Transfert simple": [
+    "Single transfer",
+    "Transferencia simple",
+    "Trasferimento singolo",
+    "Transferência simples",
+    "Einzelübertragung"
+  ],
+  "Mapping des paramètres": [
+    "Parameter mapping",
+    "Mapeo de parámetros",
+    "Mappatura parametri",
+    "Mapeamento de parâmetros",
+    "Parameterzuordnung"
+  ],
+  "Enregistrement des familles": [
+    "Family saving",
+    "Guardado de familias",
+    "Salvataggio famiglie",
+    "Gravação de famílias",
+    "Familien speichern"
+  ],
+  "Paramètres partagés": [
+    "Shared parameters",
+    "Parámetros compartidos",
+    "Parametri condivisi",
+    "Parâmetros partilhados",
+    "Gemeinsam genutzte Parameter"
+  ],
+  "Microimplantation": [
+    "Micro-layout",
+    "Microimplantación",
+    "Microimpianto",
+    "Microimplantação",
+    "Feinabsteckung"
+  ],
+  "Hachures des pièces": [
+    "Room hatching",
+    "Sombreado de habitaciones",
+    "Retini locali",
+    "Tramas de compartimentos",
+    "Raumschraffuren"
+  ],
+  "Aucun module actif à afficher pour ce compte.": [
+    "No active modules to display for this account.",
+    "No hay módulos activos para esta cuenta.",
+    "Nessun modulo attivo da mostrare per questo account.",
+    "Não existem módulos ativos para esta conta.",
+    "Keine aktiven Module für dieses Konto."
+  ],
+  "Le détail des fonctionnalités est indisponible.": [
+    "Feature details are unavailable.",
+    "Los detalles de funciones no están disponibles.",
+    "I dettagli delle funzioni non sono disponibili.",
+    "Os detalhes das funcionalidades estão indisponíveis.",
+    "Funktionsdetails sind nicht verfügbar."
+  ],
+  "Détail des appareils indisponible": [
+    "Device details unavailable",
+    "Detalles de dispositivos no disponibles",
+    "Dettagli dispositivi non disponibili",
+    "Detalhes dos dispositivos indisponíveis",
+    "Gerätedetails nicht verfügbar"
+  ],
+  "Le détail des appareils n’est pas encore accessible dans le portail. Consultez le compteur d’activations de votre licence.": [
+    "Device details are not yet accessible in the portal. See your license activation count.",
+    "Los detalles de dispositivos aún no están disponibles. Consulta el contador de activaciones de tu licencia.",
+    "I dettagli dei dispositivi non sono ancora accessibili. Consulta il conteggio delle attivazioni della licenza.",
+    "Os detalhes dos dispositivos ainda não estão acessíveis. Consulte o contador de ativações da licença.",
+    "Gerätedetails sind im Portal noch nicht verfügbar. Siehe Aktivierungszähler Ihrer Lizenz."
+  ],
+  "Appareil sans nom": [
+    "Unnamed device",
+    "Dispositivo sin nombre",
+    "Dispositivo senza nome",
+    "Dispositivo sem nome",
+    "Unbenanntes Gerät"
+  ],
+  "PMB Bêta": [
+    "PMB Beta",
+    "PMB Beta",
+    "PMB Beta",
+    "PMB Beta",
+    "PMB Beta"
+  ],
+  "Licence active": [
+    "Active license",
+    "Licencia activa",
+    "Licenza attiva",
+    "Licença ativa",
+    "Aktive Lizenz"
+  ],
+  "Licence expirée": [
+    "Expired license",
+    "Licencia caducada",
+    "Licenza scaduta",
+    "Licença expirada",
+    "Abgelaufene Lizenz"
+  ],
+  "Licence révoquée": [
+    "Revoked license",
+    "Licencia revocada",
+    "Licenza revocata",
+    "Licença revogada",
+    "Widerrufene Lizenz"
+  ],
+  "Réessayez dans quelques instants.": [
+    "Try again in a moment.",
+    "Inténtalo de nuevo en unos instantes.",
+    "Riprova tra poco.",
+    "Tente novamente dentro de momentos.",
+    "Versuchen Sie es gleich erneut."
+  ],
+  "Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail.": [
+    "If this address can be verified, a link has been sent. Check your inbox.",
+    "Si esta dirección puede verificarse, se ha enviado un enlace. Consulta tu correo.",
+    "Se l'indirizzo può essere verificato, è stato inviato un link. Controlla la posta.",
+    "Se o endereço puder ser verificado, foi enviada uma ligação. Consulte o email.",
+    "Falls diese Adresse bestätigt werden kann, wurde ein Link gesendet. Prüfen Sie Ihr Postfach."
+  ],
+  "Complétez la vérification anti-robot, puis cliquez à nouveau sur « Renvoyer le lien ».": [
+    "Complete bot verification, then click Resend link again.",
+    "Completa la verificación antibots y pulsa Reenviar enlace de nuevo.",
+    "Completa la verifica anti-bot, poi premi di nuovo Invia link.",
+    "Conclua a verificação antirobô e volte a clicar em Reenviar ligação.",
+    "Schließen Sie die Botprüfung ab und klicken Sie erneut auf Link senden."
+  ],
+  "Complétez la vérification anti-robot avant de demander un nouveau lien.": [
+    "Complete bot verification before requesting a new link.",
+    "Completa la verificación antibots antes de solicitar otro enlace.",
+    "Completa la verifica anti-bot prima di richiedere un nuovo link.",
+    "Conclua a verificação antirobô antes de pedir uma nova ligação.",
+    "Schließen Sie die Botprüfung ab, bevor Sie einen neuen Link anfordern."
+  ],
+  "Si cette adresse peut être vérifiée, un lien vient d'être envoyé.": [
+    "If this address can be verified, a link has been sent.",
+    "Si esta dirección puede verificarse, se ha enviado un enlace.",
+    "Se l'indirizzo può essere verificato, è stato inviato un link.",
+    "Se o endereço puder ser verificado, foi enviada uma ligação.",
+    "Falls diese Adresse bestätigt werden kann, wurde ein Link gesendet."
+  ],
+  "Révoquer les jetons des autres sessions ? Votre session actuelle restera active. Les sessions révoquées perdront leur accès au prochain renouvellement ; un jeton d’accès déjà délivré reste valable jusqu’à son expiration.": [
+    "Revoke other session tokens? Your current session will remain active. Revoked sessions lose access at the next refresh; an issued access token remains valid until expiry.",
+    "¿Revocar los tokens de otras sesiones? Tu sesión actual seguirá activa. Las sesiones revocadas perderán acceso al renovar; un token de acceso emitido sigue siendo válido hasta caducar.",
+    "Revocare i token delle altre sessioni? La sessione corrente resterà attiva. Le sessioni revocate perderanno accesso al rinnovo; un token già emesso resta valido fino alla scadenza.",
+    "Revogar os tokens das outras sessões? A sessão atual continuará ativa. As sessões revogadas perdem acesso na renovação; um token emitido permanece válido até expirar.",
+    "Tokens anderer Sitzungen widerrufen? Ihre aktuelle Sitzung bleibt aktiv. Widerrufene Sitzungen verlieren beim nächsten Erneuern den Zugang; ein ausgestelltes Zugriffstoken bleibt bis zum Ablauf gültig."
+  ],
+  "Aucune autre session active à déconnecter.": [
+    "No other active sessions to sign out.",
+    "No hay otras sesiones activas que cerrar.",
+    "Nessun'altra sessione attiva da chiudere.",
+    "Não existem outras sessões ativas para terminar.",
+    "Keine weiteren aktiven Sitzungen zum Abmelden."
+  ],
+  "Ce lien est absent ou invalide. Connectez-vous pour demander un nouveau lien.": [
+    "This link is missing or invalid. Sign in to request a new link.",
+    "El enlace falta o no es válido. Inicia sesión para solicitar otro.",
+    "Il link è assente o non valido. Accedi per richiederne uno nuovo.",
+    "A ligação está ausente ou é inválida. Inicie sessão para pedir outra.",
+    "Dieser Link fehlt oder ist ungültig. Melden Sie sich an, um einen neuen anzufordern."
+  ],
+  "La vérification a échoué. Réessayez ou revenez à la connexion pour demander un nouveau lien.": [
+    "Verification failed. Try again or return to sign in to request a new link.",
+    "La verificación ha fallado. Inténtalo otra vez o vuelve al inicio de sesión para solicitar otro enlace.",
+    "Verifica non riuscita. Riprova o torna all'accesso per richiedere un nuovo link.",
+    "A verificação falhou. Tente novamente ou volte ao início de sessão para pedir outra ligação.",
+    "Bestätigung fehlgeschlagen. Versuchen Sie es erneut oder kehren Sie zur Anmeldung zurück, um einen neuen Link anzufordern."
+  ],
+  "Ce lien de réinitialisation est absent ou invalide. Demandez-en un nouveau.": [
+    "This reset link is missing or invalid. Request a new one.",
+    "El enlace de restablecimiento falta o no es válido. Solicita otro.",
+    "Il link di reimpostazione è assente o non valido. Richiedine uno nuovo.",
+    "A ligação de reposição está ausente ou é inválida. Peça uma nova.",
+    "Der Rücksetzlink fehlt oder ist ungültig. Fordern Sie einen neuen an."
+  ]
+});
