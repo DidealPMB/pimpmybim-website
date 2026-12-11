@@ -330,3 +330,114 @@ window.PMBTranslations = {
     "Das Erstinstallationsprogramm wird vorbereitet. Die Kompatibilität mit anderen Revit-Versionen wird noch geprüft."
   ]
 };
+
+Object.assign(window.PMBTranslations, {
+  "Answers before you get started.": [
+    "Respuestas antes de empezar.",
+    "Risposte prima di iniziare.",
+    "Respostas antes de começar.",
+    "Antworten für den Einstieg."
+  ],
+  "Installation, licensing, Revit, IFC, data and Pimp My BIM plans.": [
+    "Instalación, licencias, Revit, IFC, datos y planes de Pimp My BIM.",
+    "Installazione, licenze, Revit, IFC, dati e piani Pimp My BIM.",
+    "Instalação, licenças, Revit, IFC, dados e planos Pimp My BIM.",
+    "Installation, Lizenzen, Revit, IFC, Daten und Pimp My BIM-Tarife."
+  ],
+  "Are PMB Revit Plugin and PMB IFC Platform the same product?": [
+    "¿Son PMB Revit Plugin y PMB IFC Platform el mismo producto?",
+    "PMB Revit Plugin e PMB IFC Platform sono lo stesso prodotto?",
+    "O PMB Revit Plugin e o PMB IFC Platform são o mesmo produto?",
+    "Sind PMB Revit Plugin und PMB IFC Platform dasselbe Produkt?"
+  ],
+  "The plugin runs inside Autodesk Revit and provides production and automation tools. PMB IFC Platform is a Windows desktop application that processes files locally. The IFC beta can be downloaded with a free PMB account. The initial Revit installer is being prepared. Updates have been tested in Revit 2023.": [
+    "El plugin funciona dentro de Autodesk Revit y ofrece herramientas de producción y automatización. PMB IFC Platform es una aplicación de escritorio Windows que procesa archivos localmente. La beta IFC se puede descargar con una cuenta PMB gratuita. El instalador inicial de Revit está en preparación. Las actualizaciones se han probado en Revit 2023.",
+    "Il plugin funziona in Autodesk Revit e offre strumenti di produzione e automazione. PMB IFC Platform è un'applicazione desktop Windows che elabora i file localmente. La beta IFC è scaricabile con un account PMB gratuito. Il programma di installazione iniziale Revit è in preparazione. Gli aggiornamenti sono stati testati in Revit 2023.",
+    "O plugin funciona no Autodesk Revit e oferece ferramentas de produção e automação. O PMB IFC Platform é uma aplicação Windows que processa ficheiros localmente. A beta IFC pode ser transferida com uma conta PMB gratuita. O instalador inicial Revit está em preparação. As atualizações foram testadas no Revit 2023.",
+    "Das Plugin läuft in Autodesk Revit und bietet Werkzeuge für Produktion und Automatisierung. PMB IFC Platform ist eine Windows-Desktopanwendung, die Dateien lokal verarbeitet. Die IFC-Beta kann mit einem kostenlosen PMB-Konto heruntergeladen werden. Das Revit-Erstinstallationsprogramm wird vorbereitet. Updates wurden in Revit 2023 getestet."
+  ],
+  "Is the IFC viewer free?": [
+    "¿Es gratuito el visor IFC?",
+    "Il visualizzatore IFC è gratuito?",
+    "O visualizador IFC é gratuito?",
+    "Ist der IFC-Viewer kostenlos?"
+  ],
+  "Yes. The Windows beta includes a free IFC viewer. A free PMB account is required to download the installer, but not to use the viewer.": [
+    "Sí. La beta de Windows incluye un visor IFC gratuito. Se necesita una cuenta PMB gratuita para descargar el instalador, pero no para usar el visor.",
+    "Sì. La beta Windows include un visualizzatore IFC gratuito. Per scaricare il programma di installazione serve un account PMB gratuito, ma non per usare il visualizzatore.",
+    "Sim. A beta Windows inclui um visualizador IFC gratuito. É necessária uma conta PMB gratuita para transferir o instalador, mas não para utilizar o visualizador.",
+    "Ja. Die Windows-Beta enthält einen kostenlosen IFC-Viewer. Zum Herunterladen des Installationsprogramms ist ein kostenloses PMB-Konto erforderlich, nicht jedoch zur Nutzung des Viewers."
+  ],
+  "Which Revit versions are compatible?": [
+    "¿Qué versiones de Revit son compatibles?",
+    "Quali versioni di Revit sono compatibili?",
+    "Que versões do Revit são compatíveis?",
+    "Welche Revit-Versionen sind kompatibel?"
+  ],
+  "The target is Revit 2023–2027, depending on the build. Seven beta profiles have been compiled. Updates have been tested in Revit 2023; other profiles still require runtime validation.": [
+    "El objetivo es Revit 2023–2027, según la compilación. Se han compilado siete perfiles beta. Las actualizaciones se han probado en Revit 2023; los demás perfiles requieren validación en ejecución.",
+    "L'obiettivo è Revit 2023–2027, a seconda della build. Sono stati compilati sette profili beta. Gli aggiornamenti sono stati testati in Revit 2023; gli altri profili richiedono ancora una verifica in esecuzione.",
+    "O objetivo é Revit 2023–2027, dependendo da compilação. Foram compilados sete perfis beta. As atualizações foram testadas no Revit 2023; os restantes perfis ainda requerem validação em execução.",
+    "Angestrebt wird Revit 2023–2027, abhängig vom Build. Sieben Beta-Profile wurden kompiliert. Updates wurden in Revit 2023 getestet; die anderen Profile müssen noch zur Laufzeit geprüft werden."
+  ],
+  "Do I need to install IFC Platform?": [
+    "¿Tengo que instalar IFC Platform?",
+    "Devo installare IFC Platform?",
+    "Preciso de instalar o IFC Platform?",
+    "Muss ich IFC Platform installieren?"
+  ],
+  "Yes. PMB IFC Platform is a Windows desktop application that processes files locally. The beta installer is available on the Downloads page after signing in to a free PMB account.": [
+    "Sí. PMB IFC Platform es una aplicación de escritorio Windows que procesa archivos localmente. El instalador beta está disponible en Descargas tras iniciar sesión en una cuenta PMB gratuita.",
+    "Sì. PMB IFC Platform è un'applicazione desktop Windows che elabora i file localmente. Il programma di installazione beta è disponibile nella pagina Download dopo l'accesso a un account PMB gratuito.",
+    "Sim. O PMB IFC Platform é uma aplicação Windows que processa ficheiros localmente. O instalador beta está disponível na página Transferências após iniciar sessão numa conta PMB gratuita.",
+    "Ja. PMB IFC Platform ist eine Windows-Desktopanwendung, die Dateien lokal verarbeitet. Das Beta-Installationsprogramm ist nach Anmeldung mit einem kostenlosen PMB-Konto auf der Downloadseite verfügbar."
+  ],
+  "Can I buy a license online?": [
+    "¿Puedo comprar una licencia en línea?",
+    "Posso acquistare una licenza online?",
+    "Posso comprar uma licença online?",
+    "Kann ich eine Lizenz online kaufen?"
+  ],
+  "Not yet. Prices are indicative, and online payments and commercial activation are not available. The IFC beta is available; the initial Revit installer is being prepared.": [
+    "Todavía no. Los precios son orientativos y los pagos en línea y la activación comercial no están disponibles. La beta IFC está disponible; el instalador inicial Revit está en preparación.",
+    "Non ancora. I prezzi sono indicativi e i pagamenti online e l'attivazione commerciale non sono disponibili. La beta IFC è disponibile; il programma di installazione iniziale Revit è in preparazione.",
+    "Ainda não. Os preços são indicativos e os pagamentos online e a ativação comercial não estão disponíveis. A beta IFC está disponível; o instalador inicial Revit está em preparação.",
+    "Noch nicht. Die Preise sind unverbindlich; Online-Zahlung und kommerzielle Aktivierung sind noch nicht verfügbar. Die IFC-Beta ist verfügbar, das Revit-Erstinstallationsprogramm wird vorbereitet."
+  ],
+  "How will licensing work?": [
+    "¿Cómo funcionarán las licencias?",
+    "Come funzioneranno le licenze?",
+    "Como funcionarão as licenças?",
+    "Wie funktioniert die Lizenzierung?"
+  ],
+  "The planned tiers are Free / Pro / Premium for Revit and Viewer / Control / Pro for IFC. The account and licensing service already works for assigned access. Commercial payments through Stancer are not yet available.": [
+    "Los planes previstos son Free / Pro / Premium para Revit y Viewer / Control / Pro para IFC. El servicio de cuentas y licencias ya funciona para los accesos asignados. Los pagos comerciales mediante Stancer aún no están disponibles.",
+    "I piani previsti sono Free / Pro / Premium per Revit e Viewer / Control / Pro per IFC. Il servizio account e licenze funziona già per gli accessi assegnati. I pagamenti commerciali tramite Stancer non sono ancora disponibili.",
+    "Os planos previstos são Free / Pro / Premium para Revit e Viewer / Control / Pro para IFC. O serviço de contas e licenças já funciona para acessos atribuídos. Os pagamentos comerciais através da Stancer ainda não estão disponíveis.",
+    "Geplant sind Free / Pro / Premium für Revit und Viewer / Control / Pro für IFC. Der Konto- und Lizenzdienst funktioniert bereits für zugewiesene Zugänge. Kommerzielle Zahlungen über Stancer sind noch nicht verfügbar."
+  ],
+  "Which IFC checks are planned?": [
+    "¿Qué comprobaciones IFC están previstas?",
+    "Quali controlli IFC sono previsti?",
+    "Que verificações IFC estão previstas?",
+    "Welche IFC-Prüfungen sind geplant?"
+  ],
+  "Checks can target classes, attributes, property sets, allowed values, regular expressions, duplicates and numeric thresholds, with severity levels.": [
+    "Las comprobaciones pueden abarcar clases, atributos, conjuntos de propiedades, valores permitidos, expresiones regulares, duplicados y umbrales numéricos, con niveles de gravedad.",
+    "I controlli possono riguardare classi, attributi, insiemi di proprietà, valori ammessi, espressioni regolari, duplicati e soglie numeriche, con livelli di gravità.",
+    "As verificações podem abranger classes, atributos, conjuntos de propriedades, valores permitidos, expressões regulares, duplicados e limites numéricos, com níveis de gravidade.",
+    "Prüfungen können Klassen, Attribute, Eigenschaftssätze, zulässige Werte, reguläre Ausdrücke, Duplikate und numerische Schwellenwerte umfassen, jeweils mit Schweregraden."
+  ],
+  "Where can I report a bug or request a feature?": [
+    "¿Dónde puedo informar de un error o solicitar una función?",
+    "Dove posso segnalare un errore o richiedere una funzione?",
+    "Onde posso comunicar um erro ou pedir uma funcionalidade?",
+    "Wo kann ich einen Fehler melden oder eine Funktion anfragen?"
+  ],
+  "Support, bug report and feature request links are available in the footer. They open an email to the team with a pre-filled subject.": [
+    "Los enlaces de soporte, notificación de errores y solicitud de funciones están en el pie de página. Abren un correo al equipo con el asunto predefinido.",
+    "I link di supporto, segnalazione errori e richiesta funzioni sono nel piè di pagina. Aprono un'email al team con l'oggetto precompilato.",
+    "As ligações de suporte, comunicação de erros e pedidos de funcionalidades estão no rodapé. Abrem um email à equipa com o assunto preenchido.",
+    "Links für Support, Fehlermeldungen und Funktionswünsche befinden sich in der Fußzeile. Sie öffnen eine E-Mail an das Team mit vorausgefülltem Betreff."
+  ]
+});
