@@ -798,3 +798,276 @@ Object.assign(window.PMBTranslations,{
     "Viewer, BCF, Qualitätsprüfungen, Daten, Verlauf und Berichte."
   ]
 });
+
+Object.assign(window.PMBTranslations,{
+  "THE BIM SUITE BUILT TO INDUSTRIALIZE PRODUCTION": [
+    "LA SUITE BIM PARA INDUSTRIALIZAR LA PRODUCCIÓN",
+    "LA SUITE BIM PER INDUSTRIALIZZARE LA PRODUZIONE",
+    "A SUITE BIM PARA INDUSTRIALIZAR A PRODUÇÃO",
+    "DIE BIM-SUITE FÜR INDUSTRIALISIERTE PRODUKTION"
+  ],
+  "Automate Revit.": [
+    "Automatiza Revit.",
+    "Automatizza Revit.",
+    "Automatize o Revit.",
+    "Revit automatisieren."
+  ],
+  "Control your IFC.": [
+    "Controla tus IFC.",
+    "Controlla i tuoi IFC.",
+    "Controle os seus IFC.",
+    "IFC prüfen."
+  ],
+  "Pimp My BIM combines a Revit plugin and an IFC platform to speed up production, improve data reliability and make BIM quality control genuinely actionable.": [
+    "Pimp My BIM combina un plugin Revit y una plataforma IFC para acelerar la producción, mejorar la fiabilidad de los datos y facilitar el control de calidad BIM.",
+    "Pimp My BIM unisce un plugin Revit e una piattaforma IFC per accelerare la produzione, migliorare l'affidabilità dei dati e rendere operativo il controllo qualità BIM.",
+    "O Pimp My BIM combina um plugin Revit e uma plataforma IFC para acelerar a produção, melhorar a fiabilidade dos dados e tornar operacional o controlo de qualidade BIM.",
+    "Pimp My BIM vereint ein Revit-Plugin und eine IFC-Plattform, um die Produktion zu beschleunigen, die Datenzuverlässigkeit zu erhöhen und BIM-Qualitätsprüfungen praktisch nutzbar zu machen."
+  ],
+  "Download PMB": [
+    "Descargar PMB",
+    "Scarica PMB",
+    "Transferir PMB",
+    "PMB herunterladen"
+  ],
+  "View pricing": [
+    "Ver precios",
+    "Vedi prezzi",
+    "Ver preços",
+    "Preise ansehen"
+  ],
+  "2 products": [
+    "2 productos",
+    "2 prodotti",
+    "2 produtos",
+    "2 Produkte"
+  ],
+  "one BIM ecosystem": [
+    "un ecosistema BIM",
+    "un ecosistema BIM",
+    "um ecossistema BIM",
+    "ein BIM-Ökosystem"
+  ],
+  "native tools & automation": [
+    "herramientas nativas y automatización",
+    "strumenti nativi e automazione",
+    "ferramentas nativas e automação",
+    "native Werkzeuge & Automatisierung"
+  ],
+  "viewer, rules & quality control": [
+    "visor, reglas y control de calidad",
+    "visualizzatore, regole e controllo qualità",
+    "visualizador, regras e controlo de qualidade",
+    "Viewer, Regeln & Qualitätsprüfung"
+  ],
+  "6 Revit languages": [
+    "6 idiomas Revit",
+    "6 lingue Revit",
+    "6 idiomas Revit",
+    "6 Revit-Sprachen"
+  ],
+  "BIM tools directly where you produce.": [
+    "Herramientas BIM donde trabajas.",
+    "Strumenti BIM dove lavori.",
+    "Ferramentas BIM onde trabalha.",
+    "BIM-Werkzeuge direkt am Arbeitsplatz."
+  ],
+  "The plugin integrates directly into Revit through a Pimp My BIM ribbon and brings together control, data, coordination and automation modules designed to reduce repetitive work.": [
+    "El plugin se integra en Revit mediante una pestaña Pimp My BIM y reúne módulos de control, datos, coordinación y automatización para reducir tareas repetitivas.",
+    "Il plugin si integra in Revit tramite una scheda Pimp My BIM e riunisce moduli di controllo, dati, coordinamento e automazione per ridurre le attività ripetitive.",
+    "O plugin integra-se no Revit através de um separador Pimp My BIM e reúne módulos de controlo, dados, coordenação e automação para reduzir tarefas repetitivas.",
+    "Das Plugin integriert sich über eine Pimp My BIM-Multifunktionsleiste in Revit und vereint Prüf-, Daten-, Koordinations- und Automatisierungsmodule zur Reduzierung wiederkehrender Aufgaben."
+  ],
+  "Quickly assess model health and identify points that need attention.": [
+    "Evalúa rápidamente el estado del modelo e identifica puntos críticos.",
+    "Valuta rapidamente lo stato del modello e individua i punti critici.",
+    "Avalie rapidamente o estado do modelo e identifique pontos críticos.",
+    "Modellzustand schnell bewerten und kritische Punkte erkennen."
+  ],
+  "Centralize coordination topics and items to fix.": [
+    "Centraliza los temas de coordinación y las correcciones.",
+    "Centralizza i temi di coordinamento e le correzioni.",
+    "Centralize os temas de coordenação e as correções.",
+    "Koordinationsthemen und Korrekturen zentral verwalten."
+  ],
+  "Data, codification & Publisher": [
+    "Datos, codificación y Publisher",
+    "Dati, codifica e Publisher",
+    "Dados, codificação e Publisher",
+    "Daten, Codierung & Publisher"
+  ],
+  "Structure project data and publish sheets to PDF, DWG or DXF.": [
+    "Estructura los datos del proyecto y publica planos en PDF, DWG o DXF.",
+    "Struttura i dati di progetto e pubblica tavole in PDF, DWG o DXF.",
+    "Estruture os dados do projeto e publique folhas em PDF, DWG ou DXF.",
+    "Projektdaten strukturieren und Pläne als PDF, DWG oder DXF veröffentlichen."
+  ],
+  "Saved selections & PMB Live": [
+    "Selecciones guardadas y PMB Live",
+    "Selezioni salvate e PMB Live",
+    "Seleções guardadas e PMB Live",
+    "Gespeicherte Auswahlen & PMB Live"
+  ],
+  "Operational tools to work faster in the model.": [
+    "Herramientas para trabajar más rápido en el modelo.",
+    "Strumenti per lavorare più velocemente nel modello.",
+    "Ferramentas para trabalhar mais depressa no modelo.",
+    "Werkzeuge für schnelleres Arbeiten im Modell."
+  ],
+  "See beta access options": [
+    "Ver opciones de acceso beta",
+    "Vedi opzioni di accesso beta",
+    "Ver opções de acesso beta",
+    "Beta-Zugangsoptionen ansehen"
+  ],
+  "Documentation": [
+    "Documentación",
+    "Documentazione",
+    "Documentação",
+    "Dokumentation"
+  ],
+  "Inspect and validate IFC on your Windows workstation.": [
+    "Inspecciona y valida IFC en tu equipo Windows.",
+    "Esamina e verifica IFC sul tuo PC Windows.",
+    "Inspecione e valide IFC no seu computador Windows.",
+    "IFC auf Ihrem Windows-PC untersuchen und prüfen."
+  ],
+  "PMB IFC Platform is a Windows desktop application for viewing, checking and comparing IFC models. Files and BIM processing stay on your workstation. It includes rule-based quality checks, BCF issues, schedules, version comparison, geometry diagnostics and optimization, and IFC data editing.": [
+    "PMB IFC Platform es una aplicación Windows para visualizar, comprobar y comparar modelos IFC. Los archivos y procesos BIM permanecen en tu equipo. Incluye controles por reglas, incidencias BCF, tablas, comparación de versiones, diagnóstico y optimización geométrica y edición de datos IFC.",
+    "PMB IFC Platform è un'applicazione Windows per visualizzare, controllare e confrontare modelli IFC. File ed elaborazioni BIM restano sul PC. Include controlli basati su regole, segnalazioni BCF, abachi, confronto versioni, diagnostica e ottimizzazione geometrica e modifica dei dati IFC.",
+    "O PMB IFC Platform é uma aplicação Windows para visualizar, verificar e comparar modelos IFC. Os ficheiros e processos BIM permanecem no computador. Inclui verificações por regras, ocorrências BCF, tabelas, comparação de versões, diagnóstico e otimização geométrica e edição de dados IFC.",
+    "PMB IFC Platform ist eine Windows-Anwendung zur Anzeige, Prüfung und zum Vergleich von IFC-Modellen. Dateien und BIM-Verarbeitung bleiben lokal. Sie umfasst regelbasierte Prüfungen, BCF-Issues, Listen, Versionsvergleich, Geometriediagnose und -optimierung sowie IFC-Datenbearbeitung."
+  ],
+  "Availability: Windows beta available. A free PMB account is required to download; the viewer works without signing in.": [
+    "Disponibilidad: beta Windows disponible. Se requiere una cuenta PMB gratuita para descargar; el visor funciona sin iniciar sesión.",
+    "Disponibilità: beta Windows disponibile. Per scaricare serve un account PMB gratuito; il visualizzatore funziona senza accesso.",
+    "Disponibilidade: beta Windows disponível. É necessária uma conta PMB gratuita para transferir; o visualizador funciona sem sessão.",
+    "Verfügbarkeit: Windows-Beta verfügbar. Zum Download ist ein kostenloses PMB-Konto erforderlich; der Viewer funktioniert ohne Anmeldung."
+  ],
+  "Viewer & metadata": [
+    "Visor y metadatos",
+    "Visualizzatore e metadati",
+    "Visualizador e metadados",
+    "Viewer & Metadaten"
+  ],
+  "Explore IFC classes, properties and file structure.": [
+    "Explora clases IFC, propiedades y estructura del archivo.",
+    "Esplora classi IFC, proprietà e struttura del file.",
+    "Explore classes IFC, propriedades e estrutura do ficheiro.",
+    "IFC-Klassen, Eigenschaften und Dateistruktur erkunden."
+  ],
+  "Configurable rules": [
+    "Reglas configurables",
+    "Regole configurabili",
+    "Regras configuráveis",
+    "Konfigurierbare Regeln"
+  ],
+  "Create and adapt rule profiles to each project.": [
+    "Crea y adapta perfiles de reglas a cada proyecto.",
+    "Crea e adatta profili di regole a ogni progetto.",
+    "Crie e adapte perfis de regras a cada projeto.",
+    "Regelprofile für jedes Projekt erstellen und anpassen."
+  ],
+  "Quality checks": [
+    "Controles de calidad",
+    "Controlli qualità",
+    "Verificações de qualidade",
+    "Qualitätsprüfungen"
+  ],
+  "Apply severity levels to data and geometry checks.": [
+    "Aplica niveles de gravedad a controles de datos y geometría.",
+    "Applica livelli di gravità ai controlli di dati e geometria.",
+    "Aplique níveis de gravidade às verificações de dados e geometria.",
+    "Schweregrade für Daten- und Geometrieprüfungen anwenden."
+  ],
+  "Data & model changes": [
+    "Datos y cambios del modelo",
+    "Dati e modifiche del modello",
+    "Dados e alterações do modelo",
+    "Daten & Modelländerungen"
+  ],
+  "Compare versions, edit IFC data and track BCF issues.": [
+    "Compara versiones, edita datos IFC y sigue incidencias BCF.",
+    "Confronta versioni, modifica dati IFC e monitora segnalazioni BCF.",
+    "Compare versões, edite dados IFC e acompanhe ocorrências BCF.",
+    "Versionen vergleichen, IFC-Daten bearbeiten und BCF-Issues verfolgen."
+  ],
+  "Software also needs follow-up after installation.": [
+    "El software también requiere seguimiento tras la instalación.",
+    "Il software richiede assistenza anche dopo l'installazione.",
+    "O software também exige acompanhamento após a instalação.",
+    "Software braucht auch nach der Installation Betreuung."
+  ],
+  "Versions, compatibility, documentation and common questions are grouped into dedicated pages.": [
+    "Las versiones, compatibilidad, documentación y preguntas frecuentes se agrupan en páginas específicas.",
+    "Versioni, compatibilità, documentazione e domande frequenti sono raccolte in pagine dedicate.",
+    "Versões, compatibilidade, documentação e perguntas frequentes estão reunidas em páginas próprias.",
+    "Versionen, Kompatibilität, Dokumentation und häufige Fragen finden Sie auf eigenen Seiten."
+  ],
+  "Published versions, product status, Revit compatibility and release notes.": [
+    "Versiones publicadas, estado del producto, compatibilidad Revit y notas de versión.",
+    "Versioni pubblicate, stato del prodotto, compatibilità Revit e note di rilascio.",
+    "Versões publicadas, estado do produto, compatibilidade Revit e notas de versão.",
+    "Veröffentlichte Versionen, Produktstatus, Revit-Kompatibilität und Versionshinweise."
+  ],
+  "View updates →": [
+    "Ver actualizaciones →",
+    "Vedi aggiornamenti →",
+    "Ver atualizações →",
+    "Updates ansehen →"
+  ],
+  "Product FAQ": [
+    "Preguntas frecuentes",
+    "FAQ prodotto",
+    "FAQ do produto",
+    "Produkt-FAQ"
+  ],
+  "Licensing, installation, IFC, Revit and plan details.": [
+    "Licencias, instalación, IFC, Revit y detalles de planes.",
+    "Licenze, installazione, IFC, Revit e dettagli dei piani.",
+    "Licenças, instalação, IFC, Revit e detalhes dos planos.",
+    "Lizenzen, Installation, IFC, Revit und Tarifdetails."
+  ],
+  "Read FAQ →": [
+    "Leer FAQ →",
+    "Leggi FAQ →",
+    "Ler FAQ →",
+    "FAQ lesen →"
+  ],
+  "Get notified about upcoming releases.": [
+    "Recibe avisos de próximas versiones.",
+    "Ricevi notifiche sulle prossime versioni.",
+    "Receba avisos de próximas versões.",
+    "Über kommende Versionen informiert bleiben."
+  ],
+  "Until an automated newsletter is ready, leave your email and your mail client will open with a pre-filled subscription request.": [
+    "Hasta que esté lista la newsletter automática, indica tu correo y se abrirá tu cliente de correo con una solicitud de suscripción preparada.",
+    "In attesa della newsletter automatica, inserisci l'email: si aprirà il client di posta con una richiesta di iscrizione precompilata.",
+    "Até a newsletter automática estar pronta, indique o email: o cliente de correio abrirá com um pedido de subscrição preenchido.",
+    "Bis der automatische Newsletter verfügbar ist, öffnet sich nach Eingabe Ihrer E-Mail-Adresse das Mailprogramm mit einer vorbereiteten Anmeldeanfrage."
+  ],
+  "you@company.com": [
+    "tu@empresa.com",
+    "tu@azienda.it",
+    "voce@empresa.pt",
+    "sie@unternehmen.de"
+  ],
+  "Notify me →": [
+    "Avisarme →",
+    "Avvisami →",
+    "Avisar-me →",
+    "Benachrichtigen →"
+  ],
+  "Less repetitive work. More control over your BIM data.": [
+    "Menos tareas repetitivas. Más control de tus datos BIM.",
+    "Meno attività ripetitive. Più controllo sui dati BIM.",
+    "Menos tarefas repetitivas. Mais controlo dos dados BIM.",
+    "Weniger Routinearbeit. Mehr Kontrolle über BIM-Daten."
+  ],
+  "Read documentation": [
+    "Leer documentación",
+    "Leggi documentazione",
+    "Ler documentação",
+    "Dokumentation lesen"
+  ]
+});
