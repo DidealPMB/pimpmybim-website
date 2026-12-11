@@ -78,7 +78,7 @@
     el?.remove();
   }
 
-  const en=()=> (localStorage.getItem('pmb-site-lang')||document.documentElement.lang)==='en';
+  const en=()=> (localStorage.getItem('pmb-site-lang')||((navigator.language||'fr').toLowerCase().startsWith('fr')?'fr':'en'))==='en';
   function banner(force=false){
     if(document.querySelector('.pmbCookie'))return;
     const choice=read();
