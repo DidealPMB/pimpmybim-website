@@ -1,3 +1,4 @@
+const downloadEnglish = () => (localStorage.getItem('pmb-site-lang') || document.documentElement.lang) === 'en';
 const SESSION_KEY = "pmb-account-web-session-v1";
 const requestedVersion = new URLSearchParams(location.search).get("version");
 const versionPattern = /^\d+\.\d+\.\d+(?:-[\w.-]+)?$/;
@@ -59,9 +60,9 @@ async function showIfcRelease() {
     link.onclick = async event => {
       event.preventDefault();
       try { if (await requireSession()) location.assign(release.downloadUrl); }
-      catch { version.textContent = "Impossible de vérifier votre session. Réessayez."; }
+      catch { version.textContent = (downloadEnglish() ? "Unable to verify your session. Please try again." : "Impossible de vérifier votre session. Réessayez."); }
     };
-  } catch { version.textContent = "Téléchargement temporairement indisponible. Réessayez plus tard."; }
+  } catch { version.textContent = (downloadEnglish() ? "Download temporarily unavailable. Please try again later." : "Téléchargement temporairement indisponible. Réessayez plus tard."); }
 }
 async function bootDownloads() {
   const content = document.getElementById("downloadContent");
@@ -77,7 +78,7 @@ async function bootDownloads() {
     content.style.display = "";
     await showIfcRelease();
   } catch {
-    document.getElementById("downloadGateMessage").textContent = "Impossible de vérifier votre connexion. Actualisez la page pour réessayer.";
+    document.getElementById("downloadGateMessage").textContent = (downloadEnglish() ? "Unable to verify your connection. Refresh the page to try again." : "Impossible de vérifier votre connexion. Actualisez la page pour réessayer.");
   }
 }
 window.addEventListener("pageshow", bootDownloads);
