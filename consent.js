@@ -1,10 +1,3 @@
-(()=>{if(!window.__pmbDocsNavigationRequested){window.__pmbDocsNavigationRequested=true;const s=document.createElement('script');s.src='/docs-navigation.js?v=20261203-audit2';document.head.appendChild(s)}})();
-(()=>{if(!window.__pmbSeoRequested){window.__pmbSeoRequested=true;const s=document.createElement('script');s.src='/seo.js?v=20261203-audit2';document.head.appendChild(s)}})();
-(()=>{if(!window.__pmbShellRequested){window.__pmbShellRequested=true;const s=document.createElement('script');s.src='/site-shell.js?v=20260903-4';document.head.appendChild(s)}})();
-(()=>{if(!window.__pmbPricingRequested){window.__pmbPricingRequested=true;const s=document.createElement('script');s.src='/pricing-v2.js?v=20261203-audit';document.head.appendChild(s)}})();
-(()=>{if(!window.__pmbIfcVideoFixRequested){window.__pmbIfcVideoFixRequested=true;const s=document.createElement('script');s.src='/ifc-video-fix.js?v=20260903-1';document.head.appendChild(s)}})();
-(()=>{if(!window.__pmbIfcLayoutRequested){window.__pmbIfcLayoutRequested=true;const s=document.createElement('script');s.src='/ifc-layout-fix.js?v=20260903-1';document.head.appendChild(s)}})();
-
 (()=>{
   const ID='G-KD5YMHQ4V8';
   const KEY='pmb-analytics-consent-v2';
@@ -84,6 +77,7 @@
     el?.remove();
   }
 
+  const en=()=> (localStorage.getItem('pmb-site-lang')||document.documentElement.lang)==='en';
   function banner(force=false){
     if(document.querySelector('.pmbCookie'))return;
     const choice=read();
@@ -92,8 +86,8 @@
     const el=document.createElement('div');
     el.className='pmbCookie';
     el.setAttribute('role','dialog');
-    el.setAttribute('aria-label','Préférences de confidentialité');
-    el.innerHTML=`<strong>Vos préférences de confidentialité</strong><p>Les éléments nécessaires au fonctionnement et à la mémorisation de votre choix restent actifs. Avec votre accord, Google Analytics 4 nous aide à mesurer l’audience. <a href="/legal.html#cookies">En savoir plus</a>.</p><div class="pmbCookieBtns"><button class="necessary" type="button">Nécessaires uniquement</button><button class="accept" type="button">Accepter tout</button><button class="customize" type="button">Personnaliser</button></div>`;
+    el.setAttribute('aria-label',en()?'Privacy preferences':'Préférences de confidentialité');
+    el.innerHTML=`<strong>${en()?'Your privacy preferences':'Vos préférences de confidentialité'}</strong><p>${en()?'Essential storage and your saved preferences remain enabled. With your consent, Google Analytics 4 helps us measure website traffic.':'Les éléments nécessaires au fonctionnement et à la mémorisation de votre choix restent actifs. Avec votre accord, Google Analytics 4 nous aide à mesurer l’audience.'} <a href="/legal.html#cookies">${en()?'Learn more':'En savoir plus'}</a>.</p><div class="pmbCookieBtns"><button class="necessary" type="button">${en()?'Essential only':'Nécessaires uniquement'}</button><button class="accept" type="button">${en()?'Accept all':'Accepter tout'}</button><button class="customize" type="button">${en()?'Customize':'Personnaliser'}</button></div>`;
     document.body.appendChild(el);
 
     el.querySelector('.accept').onclick=()=>apply(true,el);
@@ -102,7 +96,7 @@
       if(el.querySelector('.pmbCookiePanel'))return;
       const panel=document.createElement('div');
       panel.className='pmbCookiePanel';
-      panel.innerHTML=`<div class="pmbCookieRow"><div><b>Nécessaires</b><span>Fonctionnement du site et mémorisation de votre choix.</span></div><input type="checkbox" checked disabled aria-label="Cookies nécessaires toujours actifs"></div><div class="pmbCookieRow"><div><b>Mesure d’audience</b><span>Google Analytics 4 — statistiques de fréquentation.</span></div><input id="pmbAnalyticsChoice" type="checkbox" ${read()===true?'checked':''} aria-label="Autoriser Google Analytics"></div><button class="savePrefs" type="button">Enregistrer mes choix</button>`;
+      panel.innerHTML=`<div class="pmbCookieRow"><div><b>${en()?'Essential':'Nécessaires'}</b><span>${en()?'Website operation and saved preferences.':'Fonctionnement du site et mémorisation de votre choix.'}</span></div><input type="checkbox" checked disabled aria-label="${en()?'Essential cookies always enabled':'Cookies nécessaires toujours actifs'}"></div><div class="pmbCookieRow"><div><b>${en()?'Analytics':'Mesure d’audience'}</b><span>${en()?'Google Analytics 4 — website traffic statistics.':'Google Analytics 4 — statistiques de fréquentation.'}</span></div><input id="pmbAnalyticsChoice" type="checkbox" ${read()===true?'checked':''} aria-label="${en()?'Allow Google Analytics':'Autoriser Google Analytics'}"></div><button class="savePrefs" type="button">${en()?'Save preferences':'Enregistrer mes choix'}</button>`;
       el.appendChild(panel);
       panel.querySelector('.savePrefs').onclick=()=>apply(panel.querySelector('#pmbAnalyticsChoice').checked,el);
     };
@@ -114,7 +108,7 @@
     b.className='pmbCookiePrefs';
     b.type='button';
     b.textContent='Cookies';
-    b.setAttribute('aria-label','Gérer mes préférences cookies');
+    b.setAttribute('aria-label',en()?'Manage cookie preferences':'Gérer mes préférences cookies');
     b.onclick=()=>banner(true);
     document.body.appendChild(b);
   }
