@@ -11,11 +11,11 @@
   });
   async function init() {
     await load('/translations-ui.js');
+    await load('/consent.js');
     await load('/site-shell.js');
     await load('/docs-navigation.js');
     if (document.querySelector('#pricing')) await load('/pricing-v2.js');
   }
-  load('/consent.js');
   load('/seo.js');
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, {once:true});
   else init();
