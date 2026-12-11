@@ -10,6 +10,7 @@
     document.head.appendChild(script);
   });
   async function init() {
+    await load('/translations-ui.js');
     await load('/site-shell.js');
     await load('/docs-navigation.js');
     if (document.querySelector('#pricing')) await load('/pricing-v2.js');
