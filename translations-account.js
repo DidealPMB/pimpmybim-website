@@ -805,3 +805,475 @@ window.PMBAccountTranslations = {
     "Melden Sie sich nach der Änderung erneut an. Andere Geräte müssen ihre Sitzung ebenfalls erneuern."
   ]
 };
+
+Object.assign(window.PMBAccountTranslations,{
+  "La vérification anti-robot a échoué. Réessayez.": [
+    "Bot verification failed. Try again.",
+    "La verificación antibots ha fallado. Inténtalo de nuevo.",
+    "Verifica anti-bot non riuscita. Riprova.",
+    "A verificação antirobô falhou. Tente novamente.",
+    "Botprüfung fehlgeschlagen. Versuchen Sie es erneut."
+  ],
+  "Compte désactivé ou adresse e-mail non vérifiée.": [
+    "Account disabled or email not verified.",
+    "Cuenta desactivada o correo sin verificar.",
+    "Account disattivato o email non verificata.",
+    "Conta desativada ou email não verificado.",
+    "Konto deaktiviert oder E-Mail nicht bestätigt."
+  ],
+  "Connexion du ": [
+    "Signed in on ",
+    "Conexión del ",
+    "Accesso del ",
+    "Sessão de ",
+    "Anmeldung am "
+  ],
+  "Expire le ": [
+    "Expires on ",
+    "Caduca el ",
+    "Scade il ",
+    "Expira em ",
+    "Läuft ab am "
+  ],
+  "Active": [
+    "Active",
+    "Activa",
+    "Attiva",
+    "Ativa",
+    "Aktiv"
+  ],
+  "Plan ": [
+    "Plan ",
+    "Plan ",
+    "Piano ",
+    "Plano ",
+    "Tarif "
+  ],
+  "Activé le ": [
+    "Activated on ",
+    "Activado el ",
+    "Attivato il ",
+    "Ativado em ",
+    "Aktiviert am "
+  ],
+  "Désactivé le ": [
+    "Deactivated on ",
+    "Desactivado el ",
+    "Disattivato il ",
+    "Desativado em ",
+    "Deaktiviert am "
+  ],
+  "Inactif": [
+    "Inactive",
+    "Inactivo",
+    "Inattivo",
+    "Inativo",
+    "Inaktiv"
+  ],
+  "Bonjour ": [
+    "Hello ",
+    "Hola ",
+    "Ciao ",
+    "Olá ",
+    "Hallo "
+  ],
+  "Désactivé": [
+    "Disabled",
+    "Desactivado",
+    "Disattivato",
+    "Desativado",
+    "Deaktiviert"
+  ],
+  "Compte actif": [
+    "Active account",
+    "Cuenta activa",
+    "Account attivo",
+    "Conta ativa",
+    "Aktives Konto"
+  ],
+  "Indisponible": [
+    "Unavailable",
+    "No disponible",
+    "Non disponibile",
+    "Indisponível",
+    "Nicht verfügbar"
+  ],
+  "Licence inactive": [
+    "Inactive license",
+    "Licencia inactiva",
+    "Licenza inattiva",
+    "Licença inativa",
+    "Inaktive Lizenz"
+  ],
+  "Droits liés à un appareil": [
+    "Device-linked entitlements",
+    "Derechos vinculados a un dispositivo",
+    "Diritti associati a un dispositivo",
+    "Direitos associados a um dispositivo",
+    "Gerätegebundene Berechtigungen"
+  ],
+  " activations": [
+    " activations",
+    " activaciones",
+    " attivazioni",
+    " ativações",
+    " Aktivierungen"
+  ],
+  "Aucune": [
+    "None",
+    "Ninguna",
+    "Nessuna",
+    "Nenhuma",
+    "Keine"
+  ],
+  "date d'expiration": [
+    "expiry date",
+    "fecha de caducidad",
+    "data di scadenza",
+    "data de expiração",
+    "Ablaufdatum"
+  ],
+  "aucune expiration": [
+    "no expiry",
+    "sin caducidad",
+    "nessuna scadenza",
+    "sem expiração",
+    "kein Ablauf"
+  ],
+  "Détails liés à l'appareil": [
+    "Device-linked details",
+    "Detalles vinculados al dispositivo",
+    "Dettagli associati al dispositivo",
+    "Detalhes associados ao dispositivo",
+    "Gerätebezogene Details"
+  ],
+  "Aucune licence nominative attribuée. Le socle gratuit dépend du produit.": [
+    "No named license assigned. Free features depend on the product.",
+    "No hay licencia nominativa asignada. Las funciones gratuitas dependen del producto.",
+    "Nessuna licenza nominativa assegnata. Le funzioni gratuite dipendono dal prodotto.",
+    "Nenhuma licença nominativa atribuída. As funções gratuitas dependem do produto.",
+    "Keine namentliche Lizenz zugewiesen. Kostenlose Funktionen hängen vom Produkt ab."
+  ],
+  "Informations indisponibles.": [
+    "Information unavailable.",
+    "Información no disponible.",
+    "Informazioni non disponibili.",
+    "Informações indisponíveis.",
+    "Informationen nicht verfügbar."
+  ],
+  "Bêta privée": [
+    "Private beta",
+    "Beta privada",
+    "Beta privata",
+    "Beta privada",
+    "Private Beta"
+  ],
+  "Expirée": [
+    "Expired",
+    "Caducada",
+    "Scaduta",
+    "Expirada",
+    "Abgelaufen"
+  ],
+  "Révoquée": [
+    "Revoked",
+    "Revocada",
+    "Revocata",
+    "Revogada",
+    "Widerrufen"
+  ],
+  "Statut inconnu": [
+    "Unknown status",
+    "Estado desconocido",
+    "Stato sconosciuto",
+    "Estado desconhecido",
+    "Unbekannter Status"
+  ],
+  "Activations : ": [
+    "Activations: ",
+    "Activaciones: ",
+    "Attivazioni: ",
+    "Ativações: ",
+    "Aktivierungen: "
+  ],
+  " · Expiration : ": [
+    " · Expiry: ",
+    " · Caducidad: ",
+    " · Scadenza: ",
+    " · Expiração: ",
+    " · Ablauf: "
+  ],
+  "Compte gratuit": [
+    "Free account",
+    "Cuenta gratuita",
+    "Account gratuito",
+    "Conta gratuita",
+    "Kostenloses Konto"
+  ],
+  "Aucune licence nominative": [
+    "No named license",
+    "Sin licencia nominativa",
+    "Nessuna licenza nominativa",
+    "Sem licença nominativa",
+    "Keine namentliche Lizenz"
+  ],
+  "Les détails de cette licence ne sont pas disponibles sur le portail.": [
+    "Details for this license are unavailable in the portal.",
+    "Los detalles de esta licencia no están disponibles en el portal.",
+    "I dettagli di questa licenza non sono disponibili nel portale.",
+    "Os detalhes desta licença não estão disponíveis no portal.",
+    "Details dieser Lizenz sind im Portal nicht verfügbar."
+  ],
+  "Créez votre compte PMB Free en quelques secondes.": [
+    "Create your PMB Free account in seconds.",
+    "Crea tu cuenta PMB Free en segundos.",
+    "Crea il tuo account PMB Free in pochi secondi.",
+    "Crie a sua conta PMB Free em segundos.",
+    "Erstellen Sie Ihr PMB Free-Konto in wenigen Sekunden."
+  ],
+  "Offre bientôt disponible": [
+    "Plan coming soon",
+    "Plan disponible próximamente",
+    "Piano in arrivo",
+    "Plano disponível em breve",
+    "Tarif bald verfügbar"
+  ],
+  "Complétez la vérification anti-robot avant de demander le lien.": [
+    "Complete bot verification before requesting the link.",
+    "Completa la verificación antibots antes de solicitar el enlace.",
+    "Completa la verifica anti-bot prima di richiedere il link.",
+    "Conclua a verificação antirobô antes de pedir a ligação.",
+    "Schließen Sie die Botprüfung ab, bevor Sie den Link anfordern."
+  ],
+  "Si un compte correspond à cette adresse, un lien de réinitialisation a été envoyé.": [
+    "If an account matches this address, a reset link has been sent.",
+    "Si existe una cuenta con esta dirección, se ha enviado un enlace de restablecimiento.",
+    "Se esiste un account associato a questo indirizzo, è stato inviato un link di reimpostazione.",
+    "Se existir uma conta associada a este endereço, foi enviada uma ligação de reposição.",
+    "Falls ein Konto zu dieser Adresse existiert, wurde ein Link zum Zurücksetzen gesendet."
+  ],
+  "Les conditions d’utilisation ont changé. Rechargez la page ou réessayez ultérieurement.": [
+    "The terms of use have changed. Reload the page or try again later.",
+    "Las condiciones de uso han cambiado. Recarga la página o inténtalo más tarde.",
+    "Le condizioni d'uso sono cambiate. Ricarica la pagina o riprova più tardi.",
+    "Os termos de utilização mudaram. Recarregue a página ou tente mais tarde.",
+    "Die Nutzungsbedingungen wurden geändert. Laden Sie die Seite neu oder versuchen Sie es später."
+  ],
+  "Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.": [
+    "This password is too common or appears in a known breach. Choose another.",
+    "Esta contraseña es demasiado común o aparece en una filtración conocida. Elige otra.",
+    "Questa password è troppo comune o compare in una violazione nota. Scegline un'altra.",
+    "Esta palavra-passe é demasiado comum ou consta de uma fuga conhecida. Escolha outra.",
+    "Dieses Passwort ist zu häufig oder in einem bekannten Datenleck enthalten. Wählen Sie ein anderes."
+  ],
+  "Les inscriptions sont temporairement suspendues.": [
+    "Registration is temporarily suspended.",
+    "El registro está suspendido temporalmente.",
+    "Le registrazioni sono temporaneamente sospese.",
+    "Os registos estão temporariamente suspensos.",
+    "Die Registrierung ist vorübergehend ausgesetzt."
+  ],
+  "Le service de vérification est temporairement indisponible. Réessayez ultérieurement.": [
+    "Verification is temporarily unavailable. Try again later.",
+    "El servicio de verificación no está disponible temporalmente. Inténtalo más tarde.",
+    "Il servizio di verifica non è temporaneamente disponibile. Riprova più tardi.",
+    "O serviço de verificação está temporariamente indisponível. Tente mais tarde.",
+    "Der Prüfdienst ist vorübergehend nicht verfügbar. Versuchen Sie es später."
+  ],
+  "Le mot de passe ne respecte pas les critères indiqués.": [
+    "The password does not meet the stated requirements.",
+    "La contraseña no cumple los requisitos indicados.",
+    "La password non soddisfa i requisiti indicati.",
+    "A palavra-passe não cumpre os requisitos indicados.",
+    "Das Passwort erfüllt die angegebenen Anforderungen nicht."
+  ],
+  "Les conditions d’utilisation doivent être acceptées dans leur version actuelle. Rechargez la page.": [
+    "You must accept the current terms of use. Reload the page.",
+    "Debes aceptar la versión actual de las condiciones de uso. Recarga la página.",
+    "Devi accettare le condizioni d'uso attuali. Ricarica la pagina.",
+    "Deve aceitar a versão atual dos termos de utilização. Recarregue a página.",
+    "Sie müssen die aktuellen Nutzungsbedingungen akzeptieren. Laden Sie die Seite neu."
+  ],
+  "256 caractères maximum": [
+    "Up to 256 characters",
+    "Máximo 256 caracteres",
+    "Massimo 256 caratteri",
+    "Máximo de 256 caracteres",
+    "Maximal 256 Zeichen"
+  ],
+  "Une majuscule": [
+    "One uppercase letter",
+    "Una mayúscula",
+    "Una maiuscola",
+    "Uma maiúscula",
+    "Ein Großbuchstabe"
+  ],
+  "Une minuscule": [
+    "One lowercase letter",
+    "Una minúscula",
+    "Una minuscola",
+    "Uma minúscula",
+    "Ein Kleinbuchstabe"
+  ],
+  "Un chiffre": [
+    "One digit",
+    "Un dígito",
+    "Una cifra",
+    "Um algarismo",
+    "Eine Ziffer"
+  ],
+  "Un caractère spécial": [
+    "One special character",
+    "Un carácter especial",
+    "Un carattere speciale",
+    "Um caráter especial",
+    "Ein Sonderzeichen"
+  ],
+  "Afficher le mot de passe": [
+    "Show password",
+    "Mostrar contraseña",
+    "Mostra password",
+    "Mostrar palavra-passe",
+    "Passwort anzeigen"
+  ],
+  "Masquer le mot de passe": [
+    "Hide password",
+    "Ocultar contraseña",
+    "Nascondi password",
+    "Ocultar palavra-passe",
+    "Passwort ausblenden"
+  ],
+  "Critères respectés.": [
+    "Requirements met.",
+    "Requisitos cumplidos.",
+    "Requisiti soddisfatti.",
+    "Requisitos cumpridos.",
+    "Anforderungen erfüllt."
+  ],
+  "Critères : ": [
+    "Requirements: ",
+    "Requisitos: ",
+    "Requisiti: ",
+    "Requisitos: ",
+    "Anforderungen: "
+  ],
+  "Les deux mots de passe ne correspondent pas.": [
+    "Passwords do not match.",
+    "Las contraseñas no coinciden.",
+    "Le password non coincidono.",
+    "As palavras-passe não coincidem.",
+    "Die Passwörter stimmen nicht überein."
+  ],
+  "Ce lien de réinitialisation est absent ou a expiré. Demandez-en un nouveau.": [
+    "This reset link is missing or expired. Request a new one.",
+    "El enlace de restablecimiento falta o ha caducado. Solicita otro.",
+    "Il link di reimpostazione è assente o scaduto. Richiedine uno nuovo.",
+    "A ligação de reposição está ausente ou expirou. Peça uma nova.",
+    "Der Link zum Zurücksetzen fehlt oder ist abgelaufen. Fordern Sie einen neuen an."
+  ],
+  "Votre mot de passe a été modifié. Vous pouvez vous connecter.": [
+    "Your password has been changed. You can sign in.",
+    "Tu contraseña se ha cambiado. Puedes iniciar sesión.",
+    "La password è stata modificata. Puoi accedere.",
+    "A palavra-passe foi alterada. Pode iniciar sessão.",
+    "Ihr Passwort wurde geändert. Sie können sich anmelden."
+  ],
+  "Cette adresse n'est pas encore vérifiée. Consultez votre boîte mail ou demandez un nouveau lien.": [
+    "This address is not verified yet. Check your inbox or request a new link.",
+    "Esta dirección aún no se ha verificado. Consulta tu correo o solicita otro enlace.",
+    "L'indirizzo non è ancora verificato. Controlla la posta o richiedi un nuovo link.",
+    "Este endereço ainda não foi verificado. Consulte o email ou peça uma nova ligação.",
+    "Diese Adresse ist noch nicht bestätigt. Prüfen Sie Ihr Postfach oder fordern Sie einen neuen Link an."
+  ],
+  "Email ou mot de passe incorrect.": [
+    "Incorrect email or password.",
+    "Correo o contraseña incorrectos.",
+    "Email o password errati.",
+    "Email ou palavra-passe incorretos.",
+    "E-Mail oder Passwort falsch."
+  ],
+  "Vous devez accepter les conditions générales d’utilisation.": [
+    "You must accept the terms of use.",
+    "Debes aceptar las condiciones de uso.",
+    "Devi accettare le condizioni d'uso.",
+    "Deve aceitar os termos de utilização.",
+    "Sie müssen die Nutzungsbedingungen akzeptieren."
+  ],
+  "Complétez la vérification anti-robot avant de créer votre compte.": [
+    "Complete bot verification before creating your account.",
+    "Completa la verificación antibots antes de crear tu cuenta.",
+    "Completa la verifica anti-bot prima di creare l'account.",
+    "Conclua a verificação antirobô antes de criar a conta.",
+    "Schließen Sie die Botprüfung ab, bevor Sie ein Konto erstellen."
+  ],
+  "Les deux nouveaux mots de passe ne correspondent pas.": [
+    "The new passwords do not match.",
+    "Las nuevas contraseñas no coinciden.",
+    "Le nuove password non coincidono.",
+    "As novas palavras-passe não coincidem.",
+    "Die neuen Passwörter stimmen nicht überein."
+  ],
+  "Choisissez un mot de passe différent de l’actuel.": [
+    "Choose a password different from your current one.",
+    "Elige una contraseña distinta de la actual.",
+    "Scegli una password diversa da quella attuale.",
+    "Escolha uma palavra-passe diferente da atual.",
+    "Wählen Sie ein anderes Passwort als das aktuelle."
+  ],
+  "Mot de passe modifié. Reconnectez-vous avec votre nouveau mot de passe.": [
+    "Password changed. Sign in again with your new password.",
+    "Contraseña cambiada. Inicia sesión con la nueva contraseña.",
+    "Password modificata. Accedi con la nuova password.",
+    "Palavra-passe alterada. Inicie sessão com a nova palavra-passe.",
+    "Passwort geändert. Melden Sie sich mit dem neuen Passwort erneut an."
+  ],
+  "Compte et droits actualisés.": [
+    "Account and entitlements refreshed.",
+    "Cuenta y derechos actualizados.",
+    "Account e diritti aggiornati.",
+    "Conta e direitos atualizados.",
+    "Konto und Berechtigungen aktualisiert."
+  ],
+  "Vous êtes déconnecté.": [
+    "You are signed out.",
+    "Has cerrado sesión.",
+    "Hai effettuato la disconnessione.",
+    "Terminou a sessão.",
+    "Sie sind abgemeldet."
+  ],
+  "Confirmez votre adresse e-mail": [
+    "Confirm your email address",
+    "Confirma tu correo electrónico",
+    "Conferma il tuo indirizzo email",
+    "Confirme o seu email",
+    "E-Mail-Adresse bestätigen"
+  ],
+  "Confirmez votre adresse pour activer votre compte Pimp My BIM.": [
+    "Confirm your address to activate your Pimp My BIM account.",
+    "Confirma tu dirección para activar tu cuenta Pimp My BIM.",
+    "Conferma l'indirizzo per attivare il tuo account Pimp My BIM.",
+    "Confirme o endereço para ativar a sua conta Pimp My BIM.",
+    "Bestätigen Sie Ihre Adresse, um Ihr Pimp My BIM-Konto zu aktivieren."
+  ],
+  "Adresse vérifiée. Vous pouvez maintenant vous connecter.": [
+    "Email verified. You can now sign in.",
+    "Correo verificado. Ya puedes iniciar sesión.",
+    "Email verificata. Ora puoi accedere.",
+    "Email verificado. Pode iniciar sessão.",
+    "E-Mail bestätigt. Sie können sich jetzt anmelden."
+  ],
+  "Connectez-vous ou créez un compte gratuit pour accéder aux téléchargements.": [
+    "Sign in or create a free account to access downloads.",
+    "Inicia sesión o crea una cuenta gratuita para acceder a las descargas.",
+    "Accedi o crea un account gratuito per accedere ai download.",
+    "Inicie sessão ou crie uma conta gratuita para aceder às transferências.",
+    "Melden Sie sich an oder erstellen Sie ein kostenloses Konto für Downloads."
+  ],
+  "Votre session a expiré. Connectez-vous à nouveau.": [
+    "Your session has expired. Sign in again.",
+    "Tu sesión ha caducado. Inicia sesión de nuevo.",
+    "La sessione è scaduta. Accedi di nuovo.",
+    "A sessão expirou. Inicie sessão novamente.",
+    "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an."
+  ]
+});
