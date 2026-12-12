@@ -8,7 +8,7 @@ function setup(choice){
  if(choice!==undefined)storage.set("pmb-analytics-consent-v2",JSON.stringify({analytics:choice,ts:Date.now()}));
  function element(tag){return {tag,children:[],appendChild(n){this.children.push(n);return n},setAttribute(){},querySelector(s){return this.children.find(x=>x.className===s.slice(1))||this.controls?.[s]||null},remove(){const i=nodes.indexOf(this);if(i>=0)nodes.splice(i,1)},set innerHTML(value){this.controls={".accept":{},".necessary":{},".customize":{}}}}}
  const window={};const document={readyState:"complete",cookie:"",createElement:element,getElementById:()=>null,querySelector:s=>nodes.find(x=>x.className===s.slice(1))||null,head:{appendChild(n){if(n.src)scripts.push(n.src)}},body:{appendChild:n=>nodes.push(n)}};
- const c=vm.createContext({window,document,localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},location:{hostname:"pimpmybim.fr",reload(){reloads++}}});
+ const c=vm.createContext({window,document,navigator:{language:'fr-FR'},localStorage:{getItem:k=>storage.get(k)||null,setItem:(k,v)=>storage.set(k,v)},location:{hostname:"pimpmybim.fr",reload(){reloads++}}});
  Object.defineProperty(c,"gtag",{get:()=>window.gtag});
  vm.runInContext(source,c);
  const count=()=>scripts.filter(s=>s.includes("googletagmanager.com")).length;
