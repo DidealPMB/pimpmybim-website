@@ -4259,3 +4259,76 @@ Object.assign(window.PMBDocTranslations, {
     "Einem vernetzten Dienst anvertraute BIM-Daten dürfen nur zur Bereitstellung, Absicherung und Verwaltung dieses Dienstes verwendet werden, sofern keine andere Rechtsgrundlage klar angegeben ist. Jede spätere Nutzung zum Training oder zur Anreicherung eines separaten Systems würde vor ihrer Umsetzung eine spezifische Prüfung und Information erfordern."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Sécurité, incidents & responsabilité": [
+    "Security, incidents & liability",
+    "Seguridad, incidentes y responsabilidad",
+    "Sicurezza, incidenti e responsabilità",
+    "Segurança, incidentes e responsabilidade",
+    "Sicherheit, Vorfälle und Haftung"
+  ],
+  "Pimp My BIM applique des mesures techniques et organisationnelles proportionnées aux services effectivement exploités. Le système de comptes utilise une API authentifiée par jetons, des refresh tokens, des mots de passe hachés côté serveur, des jetons de licence signés et, sur Windows, un stockage local des jetons de session protégé par DPAPI. Les origines web autorisées sont restreintes au portail officiel lorsque l’API est appelée depuis un navigateur. Les secrets d’administration, de base de données et de signature ne sont pas exposés dans les interfaces clientes. Aucune certification de sécurité n’est revendiquée sans l’avoir obtenue.": [
+    "Pimp My BIM applies technical and organisational measures proportionate to the services actually operated. The account system uses a token-authenticated API, refresh tokens, server-side password hashing, signed licence tokens and, on Windows, local session token storage protected by DPAPI. Allowed web origins are restricted to the official portal when the API is called from a browser. Administration, database and signing secrets are not exposed in client interfaces. No security certification is claimed unless obtained.",
+    "Pimp My BIM aplica medidas técnicas y organizativas proporcionales a los servicios efectivamente explotados. El sistema de cuentas utiliza una API autenticada mediante tokens, tokens de renovación, contraseñas sometidas a hash en el servidor, tokens de licencia firmados y, en Windows, almacenamiento local de tokens de sesión protegido por DPAPI. Los orígenes web autorizados se limitan al portal oficial cuando se llama a la API desde un navegador. Los secretos de administración, base de datos y firma no se exponen en las interfaces cliente. No se reivindica ninguna certificación de seguridad sin haberla obtenido.",
+    "Pimp My BIM applica misure tecniche e organizzative proporzionate ai servizi effettivamente gestiti. Il sistema account usa un’API autenticata tramite token, refresh token, password sottoposte a hashing lato server, token di licenza firmati e, su Windows, archiviazione locale dei token di sessione protetta da DPAPI. Le origini web autorizzate sono limitate al portale ufficiale quando l’API è chiamata da un browser. I segreti di amministrazione, database e firma non sono esposti nelle interfacce client. Nessuna certificazione di sicurezza è rivendicata senza averla ottenuta.",
+    "O Pimp My BIM aplica medidas técnicas e organizativas proporcionais aos serviços efetivamente explorados. O sistema de contas utiliza uma API autenticada por tokens, refresh tokens, palavras-passe sujeitas a hash no servidor, tokens de licença assinados e, no Windows, armazenamento local de tokens de sessão protegido por DPAPI. As origens web autorizadas são limitadas ao portal oficial quando a API é chamada a partir de um navegador. Os segredos de administração, base de dados e assinatura não são expostos nas interfaces cliente. Nenhuma certificação de segurança é reivindicada sem ter sido obtida.",
+    "Pimp My BIM setzt technische und organisatorische Maßnahmen ein, die den tatsächlich betriebenen Diensten angemessen sind. Das Kontosystem verwendet eine tokenauthentifizierte API, Refresh-Token, serverseitig gehashte Passwörter, signierte Lizenztoken und unter Windows eine durch DPAPI geschützte lokale Speicherung von Sitzungstoken. Bei API-Aufrufen aus einem Browser sind zulässige Web-Ursprünge auf das offizielle Portal beschränkt. Administrations-, Datenbank- und Signaturgeheimnisse werden nicht in Client-Oberflächen offengelegt. Eine Sicherheitszertifizierung wird nur beansprucht, wenn sie erlangt wurde."
+  ],
+  "Incidents": [
+    "Incidents",
+    "Incidentes",
+    "Incidenti",
+    "Incidentes",
+    "Vorfälle"
+  ],
+  "Les incidents de sécurité affectant des données personnelles seront analysés selon les obligations applicables. Les procédures de notification à l’autorité de contrôle et, lorsque requis, aux personnes concernées seront intégrées à l’exploitation des services connectés.": [
+    "Security incidents affecting personal data will be assessed under applicable obligations. Procedures for notifying the supervisory authority and, where required, data subjects will be incorporated into connected service operations.",
+    "Los incidentes de seguridad que afecten a datos personales se analizarán según las obligaciones aplicables. Los procedimientos de notificación a la autoridad de control y, cuando proceda, a los interesados se integrarán en la explotación de los servicios conectados.",
+    "Gli incidenti di sicurezza che interessano dati personali saranno analizzati secondo gli obblighi applicabili. Le procedure di notifica all’autorità di controllo e, ove richiesto, agli interessati saranno integrate nella gestione dei servizi connessi.",
+    "Os incidentes de segurança que afetem dados pessoais serão analisados segundo as obrigações aplicáveis. Os procedimentos de notificação à autoridade de controlo e, quando exigido, aos titulares dos dados serão integrados na exploração dos serviços ligados.",
+    "Sicherheitsvorfälle, die personenbezogene Daten betreffen, werden gemäß den geltenden Pflichten analysiert. Verfahren zur Benachrichtigung der Aufsichtsbehörde und, soweit erforderlich, der betroffenen Personen werden in den Betrieb vernetzter Dienste integriert."
+  ],
+  "Responsabilité BIM": [
+    "BIM liability",
+    "Responsabilidad BIM",
+    "Responsabilità BIM",
+    "Responsabilidade BIM",
+    "BIM-Haftung"
+  ],
+  "L’utilisateur reste responsable de ses sauvegardes, de ses choix de modélisation, du respect de la convention BIM et de la validation professionnelle des résultats. Une limitation contractuelle de responsabilité ne s’applique que dans les limites permises par la loi et ne saurait écarter les responsabilités qui ne peuvent légalement être exclues.": [
+    "Users remain responsible for backups, modelling choices, compliance with the BIM execution plan and professional validation of results. Contractual limitations of liability apply only to the extent permitted by law and cannot exclude liabilities that cannot lawfully be excluded.",
+    "El usuario sigue siendo responsable de sus copias de seguridad, decisiones de modelado, cumplimiento del plan de ejecución BIM y validación profesional de resultados. Una limitación contractual de responsabilidad solo se aplica dentro de los límites legales y no puede excluir responsabilidades legalmente inexcluibles.",
+    "L’utente resta responsabile dei backup, delle scelte di modellazione, del rispetto del piano di gestione BIM e della validazione professionale dei risultati. Una limitazione contrattuale di responsabilità si applica solo nei limiti consentiti dalla legge e non può escludere responsabilità legalmente non escludibili.",
+    "O utilizador continua responsável pelas cópias de segurança, escolhas de modelação, cumprimento do plano de execução BIM e validação profissional dos resultados. Uma limitação contratual de responsabilidade só se aplica nos limites permitidos pela lei e não pode excluir responsabilidades legalmente não excluíveis.",
+    "Der Benutzer bleibt für Datensicherungen, Modellierungsentscheidungen, Einhaltung des BIM-Abwicklungsplans und fachliche Validierung der Ergebnisse verantwortlich. Eine vertragliche Haftungsbeschränkung gilt nur im gesetzlich zulässigen Umfang und kann gesetzlich nicht ausschließbare Haftung nicht ausschließen."
+  ],
+  "Droit applicable": [
+    "Applicable law",
+    "Derecho aplicable",
+    "Legge applicabile",
+    "Lei aplicável",
+    "Anwendbares Recht"
+  ],
+  "Le droit français s’applique sous réserve des règles impératives applicables au cocontractant. Les clauses de juridiction définitives seront adaptées au statut professionnel ou consommateur du client.": [
+    "French law applies subject to mandatory rules applicable to the contracting party. Final jurisdiction clauses will be adapted to the customer's professional or consumer status.",
+    "Se aplica el derecho francés sin perjuicio de las normas imperativas aplicables a la contraparte. Las cláusulas de jurisdicción definitivas se adaptarán a la condición profesional o de consumidor del cliente.",
+    "Si applica la legge francese, fatte salve le norme inderogabili applicabili alla controparte. Le clausole definitive di giurisdizione saranno adattate allo status professionale o di consumatore del cliente.",
+    "Aplica-se a lei francesa, sem prejuízo das normas imperativas aplicáveis à contraparte. As cláusulas definitivas de jurisdição serão adaptadas ao estatuto profissional ou de consumidor do cliente.",
+    "Es gilt französisches Recht vorbehaltlich der für den Vertragspartner geltenden zwingenden Vorschriften. Die endgültigen Gerichtsstandsklauseln werden an den Status des Kunden als Unternehmer oder Verbraucher angepasst."
+  ],
+  "Avant l’ouverture commerciale": [
+    "Before commercial launch",
+    "Antes de la apertura comercial",
+    "Prima dell’apertura commerciale",
+    "Antes da abertura comercial",
+    "Vor Vertriebsbeginn"
+  ],
+  "À confirmer avant l’ouverture des ventes : immatriculation RCS actualisée et validation du numéro de TVA, durées de conservation, liste finale des sous-traitants, coordonnées contractuelles des hébergeurs et conditions B2B/B2C. Les clauses contractuelles finales méritent une validation juridique professionnelle avant les premières ventes.": [
+    "To be confirmed before sales open: updated RCS registration and VAT number validation, retention periods, final list of processors, contractual contact details of hosting providers and B2B/B2C terms. Final contractual clauses warrant professional legal review before the first sales.",
+    "Por confirmar antes de abrir las ventas: inscripción RCS actualizada y validación del número de IVA, plazos de conservación, lista final de encargados, datos contractuales de proveedores de alojamiento y condiciones B2B/B2C. Las cláusulas contractuales finales merecen revisión jurídica profesional antes de las primeras ventas.",
+    "Da confermare prima dell’apertura delle vendite: iscrizione RCS aggiornata e validazione del numero IVA, periodi di conservazione, elenco finale dei responsabili del trattamento, recapiti contrattuali degli hosting provider e condizioni B2B/B2C. Le clausole contrattuali finali meritano una verifica legale professionale prima delle prime vendite.",
+    "A confirmar antes da abertura das vendas: registo RCS atualizado e validação do número de IVA, prazos de conservação, lista final de subcontratantes, contactos contratuais dos prestadores de alojamento e condições B2B/B2C. As cláusulas contratuais finais merecem validação jurídica profissional antes das primeiras vendas.",
+    "Vor Vertriebsbeginn zu bestätigen: aktualisierte RCS-Registrierung und Validierung der Umsatzsteuer-ID, Speicherfristen, endgültige Liste der Auftragsverarbeiter, vertragliche Kontaktdaten der Hostinganbieter und B2B/B2C-Bedingungen. Die endgültigen Vertragsklauseln sollten vor den ersten Verkäufen professionell rechtlich geprüft werden."
+  ]
+});
