@@ -9,7 +9,7 @@
  const root=document.querySelector('main');
  if(!root)return;
  document.documentElement.lang=locale;
- const article=root.querySelector('.docArticle');
+ const article=root.querySelector('.docArticle, article');
  if(article)article.lang=locale;
  if(idx<0){window.dispatchEvent(new Event('pmb:documentation-translated'));return;}
  const dict=window.PMBDocTranslations||{};
@@ -47,5 +47,6 @@
  if(!missing.size)return;
  console.warn('[PMB documentation] Missing translations',locale,[...missing]);
  const note=document.createElement('p');note.className='docNote';note.lang=locale;note.textContent=labels[idx];
- root.querySelector('.resourceHero .wrap')?.append(note);
+ const noticeHost=root.querySelector('.resourceHero .wrap, .blogHero .wrap, .articleHero .wrap, .articleHero');
+ noticeHost?.append(note);
 })();
