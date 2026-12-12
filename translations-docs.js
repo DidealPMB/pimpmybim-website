@@ -1063,3 +1063,356 @@ Object.assign(window.PMBDocTranslations,{
     "Bericht · HTML · PDF"
   ]
 });
+
+Object.assign(window.PMBDocTranslations,{
+  "COMPTE UTILISATEUR": [
+    "USER ACCOUNT",
+    "CUENTA DE USUARIO",
+    "ACCOUNT UTENTE",
+    "CONTA DE UTILIZADOR",
+    "BENUTZERKONTO"
+  ],
+  "L’application intègre le client du service centralisé de comptes et de licences PMB. La création de comptes gratuits est ouverte via le portail PMB. Les offres payantes et les achats en ligne ne sont pas encore disponibles.": [
+    "The application integrates the client for PMB's centralized account and licensing service. Free account registration is open via the PMB portal. Paid plans and online purchases are not yet available.",
+    "La aplicación integra el cliente del servicio centralizado de cuentas y licencias PMB. El registro de cuentas gratuitas está abierto mediante el portal PMB. Los planes de pago y las compras en línea aún no están disponibles.",
+    "L'applicazione integra il client del servizio centralizzato di account e licenze PMB. La registrazione di account gratuiti è aperta tramite il portale PMB. I piani a pagamento e gli acquisti online non sono ancora disponibili.",
+    "A aplicação integra o cliente do serviço centralizado de contas e licenças PMB. O registo de contas gratuitas está aberto através do portal PMB. Os planos pagos e as compras online ainda não estão disponíveis.",
+    "Die Anwendung integriert den Client des zentralen PMB-Konto- und Lizenzdienstes. Kostenlose Konten können über das PMB-Portal erstellt werden. Kostenpflichtige Tarife und Online-Käufe sind noch nicht verfügbar."
+  ],
+  "L’inscription utilise une adresse email, un mot de passe et un nom affiché. Un nouveau compte sans licence payante reçoit automatiquement les droits Free.": [
+    "Registration uses an email address, password and display name. A new account without a paid license automatically receives Free entitlements.",
+    "El registro utiliza correo electrónico, contraseña y nombre visible. Una cuenta nueva sin licencia de pago recibe automáticamente derechos Free.",
+    "La registrazione usa indirizzo email, password e nome visualizzato. Un nuovo account senza licenza a pagamento riceve automaticamente i diritti Free.",
+    "O registo utiliza email, palavra-passe e nome apresentado. Uma nova conta sem licença paga recebe automaticamente os direitos Free.",
+    "Für die Registrierung werden E-Mail-Adresse, Passwort und Anzeigename verwendet. Ein neues Konto ohne kostenpflichtige Lizenz erhält automatisch Free-Berechtigungen."
+  ],
+  "L’API délivre un access token à durée courte et un refresh token permettant de renouveler la session sans redemander le mot de passe à chaque appel.": [
+    "The API issues a short-lived access token and a refresh token to renew the session without requesting the password on every call.",
+    "La API emite un token de acceso de corta duración y un token de renovación para renovar la sesión sin solicitar la contraseña en cada llamada.",
+    "L'API emette un access token di breve durata e un refresh token per rinnovare la sessione senza richiedere la password a ogni chiamata.",
+    "A API emite um access token de curta duração e um refresh token para renovar a sessão sem pedir a palavra-passe em cada chamada.",
+    "Die API stellt ein kurzlebiges Zugriffstoken und ein Refresh-Token zur Sitzungserneuerung aus, ohne bei jedem Aufruf das Passwort anzufordern."
+  ],
+  "La déconnexion révoque le refresh token utilisé par la session et retire la session locale de l’application.": [
+    "Signing out revokes the refresh token used by the session and removes the local application session.",
+    "Cerrar sesión revoca el token de renovación utilizado y elimina la sesión local de la aplicación.",
+    "La disconnessione revoca il refresh token della sessione e rimuove la sessione locale dell'applicazione.",
+    "Terminar sessão revoga o refresh token utilizado e remove a sessão local da aplicação.",
+    "Beim Abmelden wird das Refresh-Token der Sitzung widerrufen und die lokale Anwendungssitzung entfernt."
+  ],
+  "Endpoints de compte": [
+    "Account endpoints",
+    "Endpoints de cuenta",
+    "Endpoint account",
+    "Endpoints de conta",
+    "Konto-Endpunkte"
+  ],
+  "Le backend expose notamment l’inscription, la connexion, le renouvellement de token, la déconnexion, le profil courant et les entitlements sous": [
+    "The backend exposes registration, sign-in, token refresh, sign-out, current profile and entitlements under",
+    "El backend ofrece registro, inicio de sesión, renovación de tokens, cierre de sesión, perfil actual y derechos en",
+    "Il backend espone registrazione, accesso, rinnovo token, disconnessione, profilo corrente e diritti sotto",
+    "O backend disponibiliza registo, início de sessão, renovação de tokens, fim de sessão, perfil atual e direitos em",
+    "Das Backend stellt Registrierung, Anmeldung, Token-Erneuerung, Abmeldung, aktuelles Profil und Berechtigungen bereit unter"
+  ],
+  "Portail compte disponible": [
+    "Account portal available",
+    "Portal de cuenta disponible",
+    "Portale account disponibile",
+    "Portal de conta disponível",
+    "Kontoportal verfügbar"
+  ],
+  "Le portail permet de consulter les licences attribuées, les droits et les compteurs d’activations. Le détail des machines reste à raccorder.": [
+    "The portal displays assigned licenses, entitlements and activation counts. Machine details still need to be connected.",
+    "El portal muestra licencias asignadas, derechos y contadores de activación. Los detalles de equipos aún deben conectarse.",
+    "Il portale mostra licenze assegnate, diritti e contatori di attivazione. I dettagli delle macchine devono ancora essere collegati.",
+    "O portal apresenta licenças atribuídas, direitos e contadores de ativações. Os detalhes das máquinas ainda precisam de integração.",
+    "Das Portal zeigt zugewiesene Lizenzen, Berechtigungen und Aktivierungszähler. Maschinendetails müssen noch angebunden werden."
+  ],
+  "Identité stable": [
+    "Stable identity",
+    "Identidad estable",
+    "Identità stabile",
+    "Identidade estável",
+    "Stabile Identität"
+  ],
+  "L’adresse email sert à l’authentification, tandis que les relations techniques entre utilisateur, licence et activations sont rattachées à l’identifiant utilisateur du compte.": [
+    "The email address is used for authentication, while technical relationships between user, license and activations are tied to the account user ID.",
+    "El correo se utiliza para autenticación, mientras que las relaciones técnicas entre usuario, licencia y activaciones se vinculan al identificador de usuario de la cuenta.",
+    "L'indirizzo email serve per l'autenticazione, mentre le relazioni tecniche tra utente, licenza e attivazioni sono associate all'identificativo utente dell'account.",
+    "O email é utilizado na autenticação, enquanto as relações técnicas entre utilizador, licença e ativações estão associadas ao identificador do utilizador da conta.",
+    "Die E-Mail-Adresse dient zur Authentifizierung; technische Beziehungen zwischen Benutzer, Lizenz und Aktivierungen sind an die Benutzer-ID des Kontos gebunden."
+  ],
+  "Mot de passe :": [
+    "Password:",
+    "Contraseña:",
+    "Password:",
+    "Palavra-passe:",
+    "Passwort:"
+  ],
+  "il n’est pas stocké dans le frontend ni dans le portail web. Les opérations de connexion et de réinitialisation transmettent le mot de passe uniquement à l’API sécurisée.": [
+    "It is not stored in the frontend or web portal. Sign-in and reset operations transmit the password only to the secured API.",
+    "No se almacena en el frontend ni en el portal web. El inicio de sesión y el restablecimiento transmiten la contraseña únicamente a la API segura.",
+    "Non viene memorizzata nel frontend o nel portale web. Accesso e reimpostazione trasmettono la password solo all'API protetta.",
+    "Não é guardada no frontend nem no portal web. O início de sessão e a reposição transmitem a palavra-passe apenas à API segura.",
+    "Es wird weder im Frontend noch im Webportal gespeichert. Anmeldung und Zurücksetzen übertragen das Passwort ausschließlich an die gesicherte API."
+  ],
+  "LICENCES & ENTITLEMENTS": [
+    "LICENSES & ENTITLEMENTS",
+    "LICENCIAS Y DERECHOS",
+    "LICENZE E DIRITTI",
+    "LICENÇAS E DIREITOS",
+    "LIZENZEN & BERECHTIGUNGEN"
+  ],
+  "Plans, droits et limites": [
+    "Plans, entitlements and limits",
+    "Planes, derechos y límites",
+    "Piani, diritti e limiti",
+    "Planos, direitos e limites",
+    "Tarife, Berechtigungen und Grenzen"
+  ],
+  "Les fonctionnalités de PMB IFC Platform sont pilotées par des entitlements calculés côté serveur. L’application ne se contente donc pas d’un simple numéro de licence : elle récupère le plan actif, son état, son expiration, la liste des fonctionnalités autorisées et les limites associées.": [
+    "PMB IFC Platform features are governed by server-calculated entitlements. The application does not rely on a simple license number: it retrieves the active plan, status, expiry, authorized features and associated limits.",
+    "Las funciones de PMB IFC Platform se rigen por derechos calculados en el servidor. La aplicación no depende de un simple número de licencia: recupera el plan activo, estado, caducidad, funciones autorizadas y límites asociados.",
+    "Le funzionalità di PMB IFC Platform sono governate da diritti calcolati lato server. L'applicazione non si basa su un semplice numero di licenza: recupera piano attivo, stato, scadenza, funzioni autorizzate e limiti associati.",
+    "As funcionalidades do PMB IFC Platform são controladas por direitos calculados no servidor. A aplicação não depende de um simples número de licença: obtém plano ativo, estado, expiração, funcionalidades autorizadas e limites associados.",
+    "Die Funktionen von PMB IFC Platform werden durch serverseitig berechnete Berechtigungen gesteuert. Die Anwendung nutzt nicht nur eine Lizenznummer, sondern ruft aktiven Tarif, Status, Ablauf, freigegebene Funktionen und zugehörige Grenzen ab."
+  ],
+  "Offre": [
+    "Plan",
+    "Plan",
+    "Piano",
+    "Plano",
+    "Tarif"
+  ],
+  "Code technique": [
+    "Technical code",
+    "Código técnico",
+    "Codice tecnico",
+    "Código técnico",
+    "Technischer Code"
+  ],
+  "Accès principal": [
+    "Main access",
+    "Acceso principal",
+    "Accesso principale",
+    "Acesso principal",
+    "Hauptzugang"
+  ],
+  "Limite projets": [
+    "Project limit",
+    "Límite de proyectos",
+    "Limite progetti",
+    "Limite de projetos",
+    "Projektlimit"
+  ],
+  "Pas d’activation payante": [
+    "No paid activation",
+    "Sin activación de pago",
+    "Nessuna attivazione a pagamento",
+    "Sem ativação paga",
+    "Keine kostenpflichtige Aktivierung"
+  ],
+  "IFC Control — 19,90 €/mois ou 199 €/an": [
+    "IFC Control — €19.90/month or €199/year",
+    "IFC Control — 19,90 €/mes o 199 €/año",
+    "IFC Control — 19,90 €/mese o 199 €/anno",
+    "IFC Control — 19,90 €/mês ou 199 €/ano",
+    "IFC Control — 19,90 €/Monat oder 199 €/Jahr"
+  ],
+  "2 maximum": [
+    "2 maximum",
+    "2 como máximo",
+    "Massimo 2",
+    "Máximo 2",
+    "Maximal 2"
+  ],
+  "IFC Pro — 29,90 €/mois ou 299 €/an": [
+    "IFC Pro — €29.90/month or €299/year",
+    "IFC Pro — 29,90 €/mes o 299 €/año",
+    "IFC Pro — 29,90 €/mese o 299 €/anno",
+    "IFC Pro — 29,90 €/mês ou 299 €/ano",
+    "IFC Pro — 29,90 €/Monat oder 299 €/Jahr"
+  ],
+  "Pro + coordination avancée, comparaison, quantités, planning, reporting, personnalisations, outils IFC/Revit": [
+    "Pro + advanced coordination, comparison, quantities, planning, reporting, customization, IFC/Revit tools",
+    "Pro + coordinación avanzada, comparación, cantidades, planificación, informes, personalización, herramientas IFC/Revit",
+    "Pro + coordinamento avanzato, confronto, quantità, pianificazione, report, personalizzazione, strumenti IFC/Revit",
+    "Pro + coordenação avançada, comparação, quantidades, planeamento, relatórios, personalização, ferramentas IFC/Revit",
+    "Pro + erweiterte Koordination, Vergleich, Mengen, Planung, Berichte, Anpassungen, IFC/Revit-Werkzeuge"
+  ],
+  "Illimité": [
+    "Unlimited",
+    "Ilimitado",
+    "Illimitato",
+    "Ilimitado",
+    "Unbegrenzt"
+  ],
+  "3 maximum": [
+    "3 maximum",
+    "3 como máximo",
+    "Massimo 3",
+    "Máximo 3",
+    "Maximal 3"
+  ],
+  "Droits fonctionnels équivalents à Pro": [
+    "Feature entitlements equivalent to Pro",
+    "Derechos funcionales equivalentes a Pro",
+    "Diritti funzionali equivalenti a Pro",
+    "Direitos funcionais equivalentes a Pro",
+    "Funktionsberechtigungen entsprechend Pro"
+  ],
+  "1 maximum": [
+    "1 maximum",
+    "1 como máximo",
+    "Massimo 1",
+    "Máximo 1",
+    "Maximal 1"
+  ],
+  "Fallback Free automatique": [
+    "Automatic Free fallback",
+    "Retorno automático a Free",
+    "Fallback automatico a Free",
+    "Retorno automático a Free",
+    "Automatischer Rückfall auf Free"
+  ],
+  "Un utilisateur authentifié sans licence payante active reçoit les entitlements Free. Une licence expirée ou révoquée n’accorde pas les fonctionnalités payantes.": [
+    "An authenticated user without an active paid license receives Free entitlements. An expired or revoked license does not grant paid features.",
+    "Un usuario autenticado sin licencia de pago activa recibe derechos Free. Una licencia caducada o revocada no concede funciones de pago.",
+    "Un utente autenticato senza licenza a pagamento attiva riceve i diritti Free. Una licenza scaduta o revocata non concede funzionalità a pagamento.",
+    "Um utilizador autenticado sem licença paga ativa recebe direitos Free. Uma licença expirada ou revogada não concede funcionalidades pagas.",
+    "Ein authentifizierter Benutzer ohne aktive kostenpflichtige Lizenz erhält Free-Berechtigungen. Abgelaufene oder widerrufene Lizenzen gewähren keine kostenpflichtigen Funktionen."
+  ],
+  "Le frontend normalise l’état d’entitlement et contrôle l’accès aux modules à partir des codes de fonctionnalités retournés par le serveur.": [
+    "The frontend normalizes entitlement status and controls module access using feature codes returned by the server.",
+    "El frontend normaliza el estado de derechos y controla el acceso a módulos mediante códigos de funciones devueltos por el servidor.",
+    "Il frontend normalizza lo stato dei diritti e controlla l'accesso ai moduli tramite i codici delle funzionalità restituiti dal server.",
+    "O frontend normaliza o estado dos direitos e controla o acesso aos módulos através dos códigos de funcionalidades devolvidos pelo servidor.",
+    "Das Frontend normalisiert den Berechtigungsstatus und steuert den Modulzugriff anhand der vom Server gelieferten Funktionscodes."
+  ],
+  "Activations par machine": [
+    "Activations per machine",
+    "Activaciones por equipo",
+    "Attivazioni per macchina",
+    "Ativações por máquina",
+    "Aktivierungen pro Gerät"
+  ],
+  "L’API d’entitlements accepte un identifiant technique de machine et un nom d’affichage. Lorsqu’ils sont fournis, le serveur peut créer ou réutiliser l’activation correspondante et appliquer la limite du plan sans dupliquer une même machine.": [
+    "The entitlement API accepts a technical machine identifier and display name. When provided, the server can create or reuse the corresponding activation and enforce plan limits without duplicating a machine.",
+    "La API de derechos acepta un identificador técnico de equipo y un nombre visible. Si se proporcionan, el servidor puede crear o reutilizar la activación correspondiente y aplicar el límite del plan sin duplicar el equipo.",
+    "L'API dei diritti accetta un identificativo tecnico della macchina e un nome visualizzato. Se forniti, il server può creare o riutilizzare l'attivazione corrispondente e applicare il limite del piano senza duplicare la macchina.",
+    "A API de direitos aceita um identificador técnico de máquina e um nome apresentado. Quando fornecidos, o servidor pode criar ou reutilizar a ativação correspondente e aplicar o limite do plano sem duplicar a máquina.",
+    "Die Berechtigungs-API akzeptiert eine technische Maschinenkennung und einen Anzeigenamen. Werden diese angegeben, kann der Server die entsprechende Aktivierung erstellen oder wiederverwenden und das Tariflimit ohne Duplizierung des Geräts durchsetzen."
+  ],
+  "Liste des appareils": [
+    "Device list",
+    "Lista de dispositivos",
+    "Elenco dispositivi",
+    "Lista de dispositivos",
+    "Geräteliste"
+  ],
+  "Le portail affiche les compteurs d’activations ; le détail des machines reste à raccorder.": [
+    "The portal displays activation counts; machine details still need to be connected.",
+    "El portal muestra contadores de activación; los detalles de equipos aún deben conectarse.",
+    "Il portale mostra i contatori di attivazione; i dettagli delle macchine devono ancora essere collegati.",
+    "O portal apresenta contadores de ativações; os detalhes das máquinas ainda precisam de integração.",
+    "Das Portal zeigt Aktivierungszähler; Maschinendetails müssen noch angebunden werden."
+  ],
+  "La liste détaillée des machines n’est pas encore proposée par l’API publique de compte actuelle.": [
+    "The detailed machine list is not yet provided by the current public account API.",
+    "La API pública de cuentas actual aún no ofrece la lista detallada de equipos.",
+    "L'attuale API account pubblica non offre ancora l'elenco dettagliato delle macchine.",
+    "A API pública de contas atual ainda não disponibiliza a lista detalhada de máquinas.",
+    "Die aktuelle öffentliche Konto-API stellt noch keine detaillierte Geräteliste bereit."
+  ],
+  "SESSION & SÉCURITÉ": [
+    "SESSION & SECURITY",
+    "SESIÓN Y SEGURIDAD",
+    "SESSIONE E SICUREZZA",
+    "SESSÃO E SEGURANÇA",
+    "SITZUNG & SICHERHEIT"
+  ],
+  "Session locale et fonctionnement hors ligne": [
+    "Local session and offline operation",
+    "Sesión local y funcionamiento sin conexión",
+    "Sessione locale e funzionamento offline",
+    "Sessão local e funcionamento offline",
+    "Lokale Sitzung und Offline-Betrieb"
+  ],
+  "L’application Windows conserve les éléments de session nécessaires au fonctionnement du compte sans stocker le mot de passe. Les données sensibles de session sont protégées localement avec Windows DPAPI dans le contexte de l’utilisateur Windows courant.": [
+    "The Windows application retains session data needed for account operation without storing the password. Sensitive session data is protected locally with Windows DPAPI in the current Windows user context.",
+    "La aplicación Windows conserva los datos de sesión necesarios sin almacenar la contraseña. Los datos sensibles de sesión se protegen localmente con Windows DPAPI en el contexto del usuario Windows actual.",
+    "L'applicazione Windows conserva i dati di sessione necessari senza memorizzare la password. I dati sensibili della sessione sono protetti localmente con Windows DPAPI nel contesto dell'utente Windows corrente.",
+    "A aplicação Windows conserva os dados de sessão necessários sem guardar a palavra-passe. Os dados sensíveis da sessão são protegidos localmente com Windows DPAPI no contexto do utilizador Windows atual.",
+    "Die Windows-Anwendung speichert erforderliche Sitzungsdaten, ohne das Passwort zu speichern. Sensible Sitzungsdaten werden lokal mit Windows DPAPI im Kontext des aktuellen Windows-Benutzers geschützt."
+  ],
+  "Access token et refresh token sont sérialisés puis chiffrés via": [
+    "Access and refresh tokens are serialized and then encrypted using",
+    "Los tokens de acceso y renovación se serializan y después se cifran mediante",
+    "Access token e refresh token vengono serializzati e poi cifrati tramite",
+    "Os tokens de acesso e renovação são serializados e depois cifrados através de",
+    "Zugriffs- und Refresh-Tokens werden serialisiert und anschließend verschlüsselt mit"
+  ],
+  ". Le fichier de session ne peut pas être relu comme du texte brut.": [
+    ". The session file cannot be read as plain text.",
+    ". El archivo de sesión no puede leerse como texto plano.",
+    ". Il file di sessione non può essere letto come testo semplice.",
+    ". O ficheiro de sessão não pode ser lido como texto simples.",
+    ". Die Sitzungsdatei kann nicht als Klartext gelesen werden."
+  ],
+  "Renouvellement de session": [
+    "Session renewal",
+    "Renovación de sesión",
+    "Rinnovo sessione",
+    "Renovação de sessão",
+    "Sitzungserneuerung"
+  ],
+  "Lorsque l’access token arrive à expiration, le service de compte peut utiliser le refresh token pour obtenir une nouvelle session sans redemander immédiatement les identifiants.": [
+    "When the access token expires, the account service can use the refresh token to obtain a new session without immediately requesting credentials again.",
+    "Cuando caduca el token de acceso, el servicio de cuentas puede utilizar el token de renovación para obtener una nueva sesión sin volver a pedir inmediatamente las credenciales.",
+    "Quando l'access token scade, il servizio account può usare il refresh token per ottenere una nuova sessione senza richiedere subito le credenziali.",
+    "Quando o access token expira, o serviço de contas pode usar o refresh token para obter uma nova sessão sem pedir imediatamente as credenciais.",
+    "Wenn das Zugriffstoken abläuft, kann der Kontodienst das Refresh-Token verwenden, um eine neue Sitzung zu erhalten, ohne sofort erneut Zugangsdaten anzufordern."
+  ],
+  "Jeton de licence signé": [
+    "Signed license token",
+    "Token de licencia firmado",
+    "Token di licenza firmato",
+    "Token de licença assinado",
+    "Signiertes Lizenztoken"
+  ],
+  "Les entitlements payants peuvent inclure un jeton de licence signé. L’application valide et importe ce jeton dans son gestionnaire local pour conserver un état de licence exploitable hors ligne selon la durée de validité prévue.": [
+    "Paid entitlements may include a signed license token. The application validates and imports this token into its local manager to retain an offline-usable license state for the specified validity period.",
+    "Los derechos de pago pueden incluir un token de licencia firmado. La aplicación valida e importa el token en su gestor local para conservar un estado de licencia utilizable sin conexión durante el período de validez previsto.",
+    "I diritti a pagamento possono includere un token di licenza firmato. L'applicazione valida e importa il token nel gestore locale per conservare uno stato di licenza utilizzabile offline per il periodo di validità previsto.",
+    "Os direitos pagos podem incluir um token de licença assinado. A aplicação valida e importa o token no gestor local para conservar um estado de licença utilizável offline durante o período de validade previsto.",
+    "Kostenpflichtige Berechtigungen können ein signiertes Lizenztoken enthalten. Die Anwendung validiert und importiert dieses Token in ihre lokale Verwaltung, um für die vorgesehene Gültigkeitsdauer einen offline nutzbaren Lizenzstatus zu behalten."
+  ],
+  "Interface Windows intégrée": [
+    "Integrated Windows interface",
+    "Interfaz Windows integrada",
+    "Interfaccia Windows integrata",
+    "Interface Windows integrada",
+    "Integrierte Windows-Oberfläche"
+  ],
+  "Le portail officiel utilise le proxy HTTPS du site et une authentification Bearer. L’interface de l’application Windows s’exécute localement.": [
+    "The official portal uses the website's HTTPS proxy and Bearer authentication. The Windows application interface runs locally.",
+    "El portal oficial utiliza el proxy HTTPS del sitio y autenticación Bearer. La interfaz de la aplicación Windows se ejecuta localmente.",
+    "Il portale ufficiale usa il proxy HTTPS del sito e autenticazione Bearer. L'interfaccia dell'applicazione Windows viene eseguita localmente.",
+    "O portal oficial utiliza o proxy HTTPS do site e autenticação Bearer. A interface da aplicação Windows é executada localmente.",
+    "Das offizielle Portal nutzt den HTTPS-Proxy der Website und Bearer-Authentifizierung. Die Oberfläche der Windows-Anwendung läuft lokal."
+  ],
+  "Principe de sécurité :": [
+    "Security principle:",
+    "Principio de seguridad:",
+    "Principio di sicurezza:",
+    "Princípio de segurança:",
+    "Sicherheitsprinzip:"
+  ],
+  "les clés privées de signature, mots de passe de base de données et clés administrateur restent côté serveur et ne sont jamais distribués dans le frontend ou le portail utilisateur.": [
+    "Private signing keys, database passwords and administrator keys remain server-side and are never distributed in the frontend or user portal.",
+    "Las claves privadas de firma, contraseñas de base de datos y claves de administrador permanecen en el servidor y nunca se distribuyen en el frontend ni en el portal de usuario.",
+    "Le chiavi private di firma, le password del database e le chiavi amministratore restano sul server e non vengono mai distribuite nel frontend o nel portale utente.",
+    "As chaves privadas de assinatura, palavras-passe da base de dados e chaves de administrador permanecem no servidor e nunca são distribuídas no frontend ou portal de utilizador.",
+    "Private Signaturschlüssel, Datenbankpasswörter und Administratorschlüssel bleiben serverseitig und werden niemals im Frontend oder Benutzerportal verteilt."
+  ]
+});
