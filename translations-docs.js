@@ -2705,3 +2705,69 @@ Object.assign(window.PMBDocTranslations, {
     "CryptProtectData"
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Icône Tableau de bord IFC": [
+    "IFC dashboard icon",
+    "Icono del panel IFC",
+    "Icona dashboard IFC",
+    "Ícone do painel IFC",
+    "IFC-Dashboard-Symbol"
+  ],
+  "Icône Projet IFC": [
+    "IFC project icon",
+    "Icono de proyecto IFC",
+    "Icona progetto IFC",
+    "Ícone de projeto IFC",
+    "IFC-Projektsymbol"
+  ],
+  "Icône Viewer IFC": [
+    "IFC viewer icon",
+    "Icono del visor IFC",
+    "Icona visualizzatore IFC",
+    "Ícone do visualizador IFC",
+    "IFC-Viewer-Symbol"
+  ],
+  "Icône BCF": [
+    "BCF icon",
+    "Icono BCF",
+    "Icona BCF",
+    "Ícone BCF",
+    "BCF-Symbol"
+  ],
+  "Icône Contrôle IFC": [
+    "IFC check icon",
+    "Icono de control IFC",
+    "Icona controllo IFC",
+    "Ícone de controlo IFC",
+    "IFC-Prüfsymbol"
+  ],
+  "Icône Nomenclatures IFC": [
+    "IFC schedules icon",
+    "Icono de tablas IFC",
+    "Icona abachi IFC",
+    "Ícone de tabelas IFC",
+    "IFC-Listensymbol"
+  ],
+  "Icône Planification IFC": [
+    "IFC planning icon",
+    "Icono de planificación IFC",
+    "Icona pianificazione IFC",
+    "Ícone de planeamento IFC",
+    "IFC-Planungssymbol"
+  ],
+  "Documentation Application IFC — Pimp My BIM": [
+    "IFC Application Documentation — Pimp My BIM",
+    "Documentación de la aplicación IFC — Pimp My BIM",
+    "Documentazione applicazione IFC — Pimp My BIM",
+    "Documentação da aplicação IFC — Pimp My BIM",
+    "Dokumentation der IFC-Anwendung — Pimp My BIM"
+  ],
+  "Documentation produit PMB IFC Platform : projets IFC, viewer, BCF, contrôle qualité, comptes utilisateurs, licences, droits, activations, historique et reporting.": [
+    "PMB IFC Platform product documentation: IFC projects, viewer, BCF, quality control, user accounts, licenses, permissions, activations, history and reporting.",
+    "Documentación de PMB IFC Platform: proyectos IFC, visor, BCF, control de calidad, cuentas de usuario, licencias, permisos, activaciones, historial e informes.",
+    "Documentazione di PMB IFC Platform: progetti IFC, visualizzatore, BCF, controllo qualità, account utente, licenze, autorizzazioni, attivazioni, cronologia e reporting.",
+    "Documentação da PMB IFC Platform: projetos IFC, visualizador, BCF, controlo de qualidade, contas de utilizador, licenças, permissões, ativações, histórico e relatórios.",
+    "Produktdokumentation der PMB IFC Platform: IFC-Projekte, Viewer, BCF, Qualitätskontrolle, Benutzerkonten, Lizenzen, Berechtigungen, Aktivierungen, Historie und Berichte."
+  ]
+});
