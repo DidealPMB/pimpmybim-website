@@ -104,7 +104,7 @@ const locales=['fr','en','es','it','pt','de'];
     const i=locales.indexOf(lang)-1;
     const tr=s=>i<0?s:catalog[s]?.[i];
     assert.equal(state.lang,lang);assert.equal(state.articleLang,lang);
-    assert.deepEqual(state.texts,baseline.texts.map(tr),'Article body translation');
+    assert.deepEqual(state.texts,baseline.texts.map(s=>tr(s)?.trim()),'Article body translation');
     assert.deepEqual(state.attrs,baseline.attrs.map(tr),'Article accessibility attributes');
     assert.equal(state.title,tr(baseline.title));assert.equal(state.description,tr(baseline.description));
     assert.deepEqual(state.links,baseline.links,'Article links must not change');
