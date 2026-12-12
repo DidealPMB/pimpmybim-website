@@ -3910,3 +3910,153 @@ Object.assign(window.PMBDocTranslations, {
     "Über die Schaltfläche „Cookies“ am Seitenende können die Einstellungen jederzeit erneut geöffnet werden. Bei Widerruf werden die für die Website zugänglichen Analytics-Cookies gelöscht und Analytics wird beim Neuladen nicht mehr geladen."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Conditions générales d’utilisation": [
+    "Terms of use",
+    "Condiciones generales de uso",
+    "Condizioni generali d’uso",
+    "Condições gerais de utilização",
+    "Allgemeine Nutzungsbedingungen"
+  ],
+  "Version : CGU-2026-12-06.": [
+    "Version: CGU-2026-12-06.",
+    "Versión: CGU-2026-12-06.",
+    "Versione: CGU-2026-12-06.",
+    "Versão: CGU-2026-12-06.",
+    "Version: CGU-2026-12-06."
+  ],
+  "Objet": [
+    "Purpose",
+    "Objeto",
+    "Oggetto",
+    "Objeto",
+    "Gegenstand"
+  ],
+  "Les présentes conditions encadrent l’accès au site, à la documentation et aux logiciels distribués sous la marque Pimp My BIM. Les fonctions payantes sont également soumises aux conditions de licence et de vente applicables.": [
+    "These terms govern access to the website, documentation and software distributed under the Pimp My BIM brand. Paid features are also subject to applicable licence and sales terms.",
+    "Estas condiciones regulan el acceso al sitio, la documentación y el software distribuido bajo la marca Pimp My BIM. Las funciones de pago también están sujetas a las condiciones de licencia y venta aplicables.",
+    "Le presenti condizioni disciplinano l’accesso al sito, alla documentazione e ai software distribuiti con il marchio Pimp My BIM. Le funzioni a pagamento sono inoltre soggette alle condizioni di licenza e vendita applicabili.",
+    "Estas condições regulam o acesso ao site, à documentação e aos softwares distribuídos sob a marca Pimp My BIM. As funções pagas estão também sujeitas às condições de licença e venda aplicáveis.",
+    "Diese Bedingungen regeln den Zugang zur Website, Dokumentation und unter der Marke Pimp My BIM vertriebenen Software. Kostenpflichtige Funktionen unterliegen zusätzlich den geltenden Lizenz- und Verkaufsbedingungen."
+  ],
+  "Environnement technique": [
+    "Technical environment",
+    "Entorno técnico",
+    "Ambiente tecnico",
+    "Ambiente técnico",
+    "Technische Umgebung"
+  ],
+  "Les versions Revit, Windows et composants supportés sont ceux indiqués dans la documentation ou la page de compatibilité au moment de l’utilisation. Une mise à jour d’un composant tiers peut nécessiter une adaptation de Pimp My BIM.": [
+    "Supported Revit and Windows versions and components are those indicated in the documentation or compatibility page at the time of use. An update to a third-party component may require adaptation of Pimp My BIM.",
+    "Las versiones de Revit, Windows y los componentes compatibles son los indicados en la documentación o página de compatibilidad en el momento del uso. Una actualización de un componente de terceros puede requerir una adaptación de Pimp My BIM.",
+    "Le versioni di Revit, Windows e i componenti supportati sono quelli indicati nella documentazione o nella pagina di compatibilità al momento dell’uso. Un aggiornamento di un componente di terzi può richiedere un adattamento di Pimp My BIM.",
+    "As versões do Revit, Windows e componentes suportados são os indicados na documentação ou página de compatibilidade no momento da utilização. Uma atualização de um componente de terceiros pode exigir uma adaptação do Pimp My BIM.",
+    "Unterstützte Revit- und Windows-Versionen sowie Komponenten sind diejenigen, die zum Nutzungszeitpunkt in der Dokumentation oder auf der Kompatibilitätsseite angegeben sind. Ein Update einer Drittanbieterkomponente kann eine Anpassung von Pimp My BIM erfordern."
+  ],
+  "Sauvegardes": [
+    "Backups",
+    "Copias de seguridad",
+    "Backup",
+    "Cópias de segurança",
+    "Datensicherungen"
+  ],
+  "Certaines commandes peuvent modifier une maquette, ses familles, paramètres, vues ou données. L’utilisateur reste responsable de ses sauvegardes et de la vérification des opérations. Les traitements sensibles doivent être testés sur une copie lorsqu’un risque de modification du fichier de production existe.": [
+    "Some commands may modify a model, its families, parameters, views or data. Users remain responsible for their backups and verification of operations. Sensitive operations must be tested on a copy when there is a risk of modifying the production file.",
+    "Algunos comandos pueden modificar un modelo, sus familias, parámetros, vistas o datos. El usuario sigue siendo responsable de sus copias de seguridad y de verificar las operaciones. Los tratamientos sensibles deben probarse en una copia cuando exista riesgo de modificar el archivo de producción.",
+    "Alcuni comandi possono modificare un modello, le sue famiglie, parametri, viste o dati. L’utente resta responsabile dei backup e della verifica delle operazioni. Le elaborazioni sensibili devono essere testate su una copia quando esiste il rischio di modificare il file di produzione.",
+    "Alguns comandos podem modificar um modelo, as suas famílias, parâmetros, vistas ou dados. O utilizador continua responsável pelas cópias de segurança e pela verificação das operações. Os tratamentos sensíveis devem ser testados numa cópia quando exista risco de modificar o ficheiro de produção.",
+    "Einige Befehle können ein Modell, seine Familien, Parameter, Ansichten oder Daten ändern. Der Benutzer bleibt für Datensicherungen und die Überprüfung der Vorgänge verantwortlich. Kritische Verarbeitungsvorgänge müssen an einer Kopie getestet werden, wenn eine Änderung der Produktionsdatei droht."
+  ],
+  "Assistance à la décision": [
+    "Decision support",
+    "Apoyo a la toma de decisiones",
+    "Supporto decisionale",
+    "Apoio à decisão",
+    "Entscheidungsunterstützung"
+  ],
+  "Les contrôles, audits, indicateurs, calculs et recommandations Pimp My BIM sont des outils d’assistance. Ils ne constituent pas à eux seuls un visa, une certification, une validation réglementaire ou contractuelle, ni une étude d’ingénierie. Le professionnel conserve la responsabilité de l’interprétation et de la validation des résultats.": [
+    "Pimp My BIM checks, audits, indicators, calculations and recommendations are assistance tools. They do not in themselves constitute formal approval, certification, regulatory or contractual validation, or an engineering study. The professional remains responsible for interpreting and validating results.",
+    "Los controles, auditorías, indicadores, cálculos y recomendaciones de Pimp My BIM son herramientas de asistencia. No constituyen por sí solos una aprobación formal, certificación, validación normativa o contractual ni un estudio de ingeniería. El profesional conserva la responsabilidad de interpretar y validar los resultados.",
+    "I controlli, audit, indicatori, calcoli e raccomandazioni di Pimp My BIM sono strumenti di assistenza. Non costituiscono di per sé un visto di approvazione, una certificazione, una validazione normativa o contrattuale né uno studio ingegneristico. Il professionista resta responsabile dell’interpretazione e della validazione dei risultati.",
+    "Os controlos, auditorias, indicadores, cálculos e recomendações do Pimp My BIM são ferramentas de assistência. Não constituem por si só uma aprovação formal, certificação, validação regulamentar ou contratual nem um estudo de engenharia. O profissional mantém a responsabilidade pela interpretação e validação dos resultados.",
+    "Prüfungen, Audits, Kennzahlen, Berechnungen und Empfehlungen von Pimp My BIM sind Hilfsmittel. Sie stellen für sich allein keine formelle Freigabe, Zertifizierung, regulatorische oder vertragliche Validierung oder ingenieurtechnische Untersuchung dar. Der Fachmann bleibt für die Interpretation und Validierung der Ergebnisse verantwortlich."
+  ],
+  "Disponibilité": [
+    "Availability",
+    "Disponibilidad",
+    "Disponibilità",
+    "Disponibilidade",
+    "Verfügbarkeit"
+  ],
+  "Pimp My BIM peut corriger, sécuriser ou faire évoluer ses produits. Une disponibilité permanente, une absence totale d’erreurs ou une compatibilité perpétuelle avec tous les environnements tiers ne peuvent être garanties.": [
+    "Pimp My BIM may correct, secure or develop its products. Permanent availability, complete absence of errors or perpetual compatibility with all third-party environments cannot be guaranteed.",
+    "Pimp My BIM puede corregir, proteger o evolucionar sus productos. No se puede garantizar disponibilidad permanente, ausencia total de errores ni compatibilidad perpetua con todos los entornos de terceros.",
+    "Pimp My BIM può correggere, mettere in sicurezza o far evolvere i propri prodotti. Non possono essere garantite disponibilità permanente, totale assenza di errori o compatibilità perpetua con tutti gli ambienti di terzi.",
+    "O Pimp My BIM pode corrigir, proteger ou evoluir os seus produtos. Não podem ser garantidas disponibilidade permanente, ausência total de erros ou compatibilidade perpétua com todos os ambientes de terceiros.",
+    "Pimp My BIM kann seine Produkte korrigieren, absichern oder weiterentwickeln. Eine dauerhafte Verfügbarkeit, vollständige Fehlerfreiheit oder unbegrenzte Kompatibilität mit allen Drittanbieterumgebungen kann nicht garantiert werden."
+  ],
+  "Licence logiciel (EULA / CLUF)": [
+    "Software licence (EULA / CLUF)",
+    "Licencia de software (EULA / CLUF)",
+    "Licenza software (EULA / CLUF)",
+    "Licença de software (EULA / CLUF)",
+    "Softwarelizenz (EULA / CLUF)"
+  ],
+  "Nature de la licence": [
+    "Nature of the licence",
+    "Naturaleza de la licencia",
+    "Natura della licenza",
+    "Natureza da licença",
+    "Art der Lizenz"
+  ],
+  "Le logiciel n’est pas vendu comme un bien transférant son code source : une licence confère un droit d’utilisation limité aux fonctions et à la durée de l’offre souscrite. Tous les droits non expressément accordés restent réservés à Pimp My BIM ou à leurs titulaires respectifs.": [
+    "The software is not sold as an asset transferring its source code: a licence grants a right of use limited to the features and duration of the subscribed offer. All rights not expressly granted remain reserved to Pimp My BIM or their respective holders.",
+    "El software no se vende como un bien que transfiera su código fuente: una licencia concede un derecho de uso limitado a las funciones y duración de la oferta contratada. Todos los derechos no concedidos expresamente quedan reservados a Pimp My BIM o a sus respectivos titulares.",
+    "Il software non è venduto come bene che trasferisce il codice sorgente: una licenza conferisce un diritto d’uso limitato alle funzioni e alla durata dell’offerta sottoscritta. Tutti i diritti non espressamente concessi restano riservati a Pimp My BIM o ai rispettivi titolari.",
+    "O software não é vendido como um bem que transfere o código-fonte: uma licença confere um direito de utilização limitado às funções e à duração da oferta subscrita. Todos os direitos não expressamente concedidos ficam reservados ao Pimp My BIM ou aos respetivos titulares.",
+    "Die Software wird nicht als Vermögensgegenstand unter Übertragung ihres Quellcodes verkauft: Eine Lizenz gewährt ein auf Funktionen und Laufzeit des gebuchten Angebots beschränktes Nutzungsrecht. Alle nicht ausdrücklich gewährten Rechte bleiben Pimp My BIM oder den jeweiligen Rechteinhabern vorbehalten."
+  ],
+  "Périmètre utilisateur et postes": [
+    "User and workstation scope",
+    "Ámbito de usuarios y equipos",
+    "Ambito utenti e postazioni",
+    "Âmbito de utilizadores e postos",
+    "Benutzer- und Arbeitsplatzumfang"
+  ],
+  "Le nombre de projets et d’activations dépend du plan actif. Les limites sont propres au produit et au plan attribué. Les conditions commerciales définitives seront harmonisées avec le catalogue de licences avant l’ouverture des ventes. Les caractéristiques commerciales affichées lors de la souscription prévalent en cas d’évolution ultérieure des offres.": [
+    "The number of projects and activations depends on the active plan. Limits are specific to the product and assigned plan. Final commercial terms will be aligned with the licence catalogue before sales open. Commercial characteristics displayed at subscription prevail if offers subsequently change.",
+    "El número de proyectos y activaciones depende del plan activo. Los límites son específicos del producto y plan asignado. Las condiciones comerciales definitivas se armonizarán con el catálogo de licencias antes de abrir las ventas. Las características comerciales mostradas al contratar prevalecen si las ofertas cambian posteriormente.",
+    "Il numero di progetti e attivazioni dipende dal piano attivo. I limiti sono specifici del prodotto e del piano assegnato. Le condizioni commerciali definitive saranno armonizzate con il catalogo licenze prima dell’apertura delle vendite. Le caratteristiche commerciali mostrate alla sottoscrizione prevalgono in caso di successive modifiche delle offerte.",
+    "O número de projetos e ativações depende do plano ativo. Os limites são específicos do produto e plano atribuído. As condições comerciais definitivas serão harmonizadas com o catálogo de licenças antes da abertura das vendas. As características comerciais apresentadas na subscrição prevalecem em caso de evolução posterior das ofertas.",
+    "Die Anzahl der Projekte und Aktivierungen hängt vom aktiven Tarif ab. Die Grenzen sind produkt- und tarifspezifisch. Die endgültigen Geschäftsbedingungen werden vor Vertriebsbeginn mit dem Lizenzkatalog abgestimmt. Bei späteren Angebotsänderungen gelten vorrangig die bei Vertragsabschluss angezeigten kommerziellen Merkmale."
+  ],
+  "Restrictions": [
+    "Restrictions",
+    "Restricciones",
+    "Restrizioni",
+    "Restrições",
+    "Beschränkungen"
+  ],
+  "Sous réserve des droits impératifs prévus par la loi, il est interdit de redistribuer le logiciel comme son propre produit, revendre ou partager illicitement une licence, contourner les mécanismes d’activation, ou fournir à des tiers des moyens destinés à contourner les restrictions d’accès. Les exceptions légales, notamment celles nécessaires à l’interopérabilité lorsqu’elles sont applicables, demeurent réservées.": [
+    "Subject to mandatory statutory rights, it is prohibited to redistribute the software as one's own product, unlawfully resell or share a licence, circumvent activation mechanisms, or provide third parties with means intended to bypass access restrictions. Statutory exceptions, particularly those necessary for interoperability where applicable, remain reserved.",
+    "Sin perjuicio de los derechos imperativos previstos por la ley, se prohíbe redistribuir el software como producto propio, revender o compartir ilícitamente una licencia, eludir los mecanismos de activación o proporcionar a terceros medios destinados a eludir las restricciones de acceso. Se mantienen las excepciones legales, en particular las necesarias para la interoperabilidad cuando sean aplicables.",
+    "Fatti salvi i diritti inderogabili previsti dalla legge, è vietato ridistribuire il software come prodotto proprio, rivendere o condividere illecitamente una licenza, aggirare i meccanismi di attivazione o fornire a terzi mezzi destinati ad aggirare le restrizioni di accesso. Restano salve le eccezioni legali, in particolare quelle necessarie all’interoperabilità ove applicabili.",
+    "Sem prejuízo dos direitos imperativos previstos na lei, é proibido redistribuir o software como produto próprio, revender ou partilhar ilicitamente uma licença, contornar os mecanismos de ativação ou fornecer a terceiros meios destinados a contornar restrições de acesso. Mantêm-se as exceções legais, nomeadamente as necessárias à interoperabilidade quando aplicáveis.",
+    "Vorbehaltlich zwingender gesetzlicher Rechte ist es untersagt, die Software als eigenes Produkt weiterzuvertreiben, eine Lizenz rechtswidrig weiterzuverkaufen oder zu teilen, Aktivierungsmechanismen zu umgehen oder Dritten Mittel zur Umgehung von Zugangsbeschränkungen bereitzustellen. Gesetzliche Ausnahmen, insbesondere die für Interoperabilität erforderlichen, soweit anwendbar, bleiben unberührt."
+  ],
+  "Mises à jour": [
+    "Updates",
+    "Actualizaciones",
+    "Aggiornamenti",
+    "Atualizações",
+    "Updates"
+  ],
+  "Les mises à jour peuvent corriger des anomalies, modifier une interface, ajouter ou retirer une fonction devenue incompatible ou répondre à une évolution de Revit, de ses API ou d’un composant tiers. Les conditions d’accès aux versions majeures seront précisées par l’offre commerciale concernée.": [
+    "Updates may fix defects, change an interface, add or remove a feature that has become incompatible, or address changes to Revit, its APIs or a third-party component. Access conditions for major versions will be specified by the relevant commercial offer.",
+    "Las actualizaciones pueden corregir anomalías, modificar una interfaz, añadir o retirar una función que se haya vuelto incompatible o responder a cambios de Revit, sus API o un componente de terceros. Las condiciones de acceso a versiones principales se especificarán en la oferta comercial correspondiente.",
+    "Gli aggiornamenti possono correggere anomalie, modificare un’interfaccia, aggiungere o rimuovere una funzione divenuta incompatibile o rispondere a evoluzioni di Revit, delle sue API o di un componente di terzi. Le condizioni di accesso alle versioni principali saranno precisate dall’offerta commerciale interessata.",
+    "As atualizações podem corrigir anomalias, modificar uma interface, adicionar ou retirar uma função que se tornou incompatível ou responder a evoluções do Revit, das suas API ou de um componente de terceiros. As condições de acesso às versões principais serão especificadas pela oferta comercial em causa.",
+    "Updates können Fehler beheben, eine Oberfläche ändern, eine inkompatibel gewordene Funktion hinzufügen oder entfernen oder auf Änderungen von Revit, seinen APIs oder einer Drittanbieterkomponente reagieren. Die Zugangsbedingungen für Hauptversionen werden im jeweiligen kommerziellen Angebot festgelegt."
+  ]
+});
