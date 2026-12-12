@@ -58,6 +58,68 @@ const locales=['fr','en','es','it','pt','de'];
   }catch(e){failures.push(lang+' '+width+': '+e.message);console.error('FAIL blog index',lang,width,e.message)}
   finally{await context.close()}
  }
+
+ // Test each article for which a complete dictionary has been committed and enabled.
+ for(const articlePath of articles){
+  const filename=articlePath.replace(/^blog\//,'').replace(/\.html$/,'');
+  const catalogPath=join(root,'blog','translations-'+filename+'.js');
+  if(!fs.existsSync(catalogPath))continue;
+  const sourceHtml=fs.readFileSync(join(root,articlePath),'utf8');
+  assert.ok(sourceHtml.includes('/blog/translations-'+filename+'.js'),articlePath+' dictionary not enabled');
+  const articleSandbox={window:{}};
+  vm.runInNewContext(fs.readFileSync(catalogPath,'utf8'),articleSandbox);
+  const catalog=articleSandbox.window.PMBDocTranslations;
+  let baseline;
+  for(const lang of locales)for(const width of [390,1440]){
+   const context=await browser.newContext({viewport:{width,height:900}});
+   await context.addInitScript(l=>localStorage.setItem('pmb-site-lang',l),lang);
+   const page=await context.newPage();
+   const errors=[];
+   page.on('pageerror',e=>errors.push(e.message));
+   page.on('console',m=>{if(m.text().includes('[PMB documentation] Missing translations'))errors.push(m.text())});
+   try{
+    await page.goto('http://127.0.0.1:8765/'+articlePath,{waitUntil:'load'});
+    await page.waitForFunction(()=>document.querySelector('select#langToggle')&&document.querySelector('meta[property="og:title"]')?.content===document.title);
+    const state=await page.evaluate(()=>{
+     const root=document.querySelector('main');
+     const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+     const texts=[];
+     while(walker.nextNode()){
+      const n=walker.currentNode;
+      if(n.parentElement.closest('script,style,code,pre,.docSwitch'))continue;
+      if(n.nodeValue.trim())texts.push(n.nodeValue.trim());
+     }
+     return {texts,title:document.title,description:document.querySelector('meta[name="description"]').content,
+      articleLang:root.querySelector('article').lang,lang:document.documentElement.lang,
+      attrs:[...root.querySelectorAll('[alt],[title],[aria-label]')].flatMap(e=>['alt','title','aria-label'].map(a=>e.getAttribute(a)).filter(v=>v?.trim())),
+      links:[...root.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')),
+      anchors:[...root.querySelectorAll('a[href^="#"]')].every(a=>a.hash===''||document.getElementById(a.hash.slice(1))),
+      og:document.querySelector('meta[property="og:locale"]').content,
+      schema:JSON.parse(document.head.querySelector('script[type="application/ld+json"]').textContent),
+      h1:root.querySelector('h1').textContent.trim(),
+      overflow:document.documentElement.scrollWidth>innerWidth+2};
+    });
+    if(lang==='fr'&&width===390)baseline=state;
+    assert.ok(baseline,'French baseline unavailable');
+    const i=locales.indexOf(lang)-1;
+    const tr=s=>i<0?s:catalog[s]?.[i];
+    assert.equal(state.lang,lang);assert.equal(state.articleLang,lang);
+    assert.deepEqual(state.texts,baseline.texts.map(tr),'Article body translation');
+    assert.deepEqual(state.attrs,baseline.attrs.map(tr),'Article accessibility attributes');
+    assert.equal(state.title,tr(baseline.title));assert.equal(state.description,tr(baseline.description));
+    assert.deepEqual(state.links,baseline.links,'Article links must not change');
+    assert.equal(state.anchors,true);
+    assert.equal(state.og,({fr:'fr_FR',en:'en_GB',es:'es_ES',it:'it_IT',pt:'pt_PT',de:'de_DE'})[lang]);
+    assert.equal(state.schema.headline,state.h1);assert.equal(state.schema.description,state.description);
+    assert.equal(state.schema.inLanguage,lang);
+    assert.deepEqual(errors,[]);
+    if(state.overflow)console.error('Overflow',await page.evaluate(()=>[...document.querySelectorAll('main *')].map(e=>({tag:e.tagName,cls:String(e.className),right:e.getBoundingClientRect().right})).filter(e=>e.right>innerWidth+2).slice(0,20)));
+    assert.equal(state.overflow,false,'Horizontal viewport overflow');
+    console.log('PASS blog article',articlePath,lang,width);
+   }catch(e){failures.push(articlePath+' '+lang+' '+width+': '+e.message);console.error('FAIL blog article',articlePath,lang,width,e.message)}
+   finally{await context.close()}
+  }
+ }
  }finally{await browser.close()}
  assert.deepEqual(failures,[]);
 })().catch(e=>{console.error(e);process.exitCode=1});
