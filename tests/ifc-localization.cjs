@@ -22,7 +22,7 @@ const assert = require('node:assert/strict');
     });
     assert.equal(state.lang,lang);assert.equal(state.article,lang);
     assert.equal(state.warning,false,'Unexpected translation warning');
-    if(state.overflow)console.error('Overflow elements',await page.evaluate(()=>[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,cls:String(e.className),right:e.getBoundingClientRect().right,left:e.getBoundingClientRect().left,width:e.getBoundingClientRect().width})).filter(e=>e.right>innerWidth+2||e.left< -2).slice(0,30)));
+    if(state.overflow)console.error('Overflow elements',await page.evaluate(()=>[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,cls:String(e.className),right:e.getBoundingClientRect().right,left:e.getBoundingClientRect().left,width:e.getBoundingClientRect().width,scrollWidth:e.scrollWidth,clientWidth:e.clientWidth,overflowX:getComputedStyle(e).overflowX})).filter(e=>e.right>innerWidth+2||e.left< -2||(e.clientWidth>0&&e.scrollWidth>e.clientWidth+2&&e.overflowX==='visible')).slice(0,30)));
     assert.equal(state.overflow,false,'Horizontal viewport overflow');
     assert.equal(state.anchors,true);assert.equal(state.og,({fr:'fr_FR',en:'en_GB',es:'es_ES',it:'it_IT',pt:'pt_PT',de:'de_DE'})[lang]);
     if(lang!=='fr')assert.notEqual(state.title,'Documentation Application IFC — Pimp My BIM');
