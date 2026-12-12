@@ -1785,3 +1785,209 @@ Object.assign(window.PMBDocTranslations, {
     "Issues können im BCF-Workflow ausgetauscht werden. Auffälligkeiten bleiben zudem in den Prüfberichten verfügbar, um die Rückverfolgbarkeit zwischen QA und Koordination sicherzustellen."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "QUALITY CONTROL": [
+    "QUALITY CONTROL",
+    "CONTROL DE CALIDAD",
+    "CONTROLLO QUALITÀ",
+    "CONTROLO DE QUALIDADE",
+    "QUALITÄTSKONTROLLE"
+  ],
+  "Paramètres": [
+    "Parameters",
+    "Parámetros",
+    "Parametri",
+    "Parâmetros",
+    "Parameter"
+  ],
+  "Structure IFC": [
+    "IFC structure",
+    "Estructura IFC",
+    "Struttura IFC",
+    "Estrutura IFC",
+    "IFC-Struktur"
+  ],
+  "Critical / Warning / Info": [
+    "Critical / Warning / Info",
+    "Crítico / Advertencia / Info",
+    "Critico / Avviso / Info",
+    "Crítico / Aviso / Info",
+    "Kritisch / Warnung / Info"
+  ],
+  "RAPPORT XLSX": [
+    "XLSX REPORT",
+    "INFORME XLSX",
+    "REPORT XLSX",
+    "RELATÓRIO XLSX",
+    "XLSX-BERICHT"
+  ],
+  "Le module Contrôle est le cœur QA/QC de la plateforme. Il ne se limite pas aux propriétés IFC : il regroupe les contrôles informationnels, géométriques et les contrôles d’évolution du modèle dans un même environnement.": [
+    "The Control module is the platform’s QA/QC core. It goes beyond IFC properties, combining information, geometry and model evolution checks in one environment.",
+    "El módulo Control es el núcleo QA/QC de la plataforma. No se limita a las propiedades IFC: reúne controles de información, geometría y evolución del modelo en un mismo entorno.",
+    "Il modulo Controllo è il cuore QA/QC della piattaforma. Non si limita alle proprietà IFC: riunisce controlli informativi, geometrici e di evoluzione del modello in un unico ambiente.",
+    "O módulo Controlo é o núcleo QA/QC da plataforma. Não se limita às propriedades IFC: reúne controlos de informação, geometria e evolução do modelo num único ambiente.",
+    "Das Kontrollmodul ist der QA/QC-Kern der Plattform. Es geht über IFC-Eigenschaften hinaus und vereint Informations-, Geometrie- und Modelländerungsprüfungen in einer Umgebung."
+  ],
+  "Paramètres & données": [
+    "Parameters & data",
+    "Parámetros y datos",
+    "Parametri e dati",
+    "Parâmetros e dados",
+    "Parameter & Daten"
+  ],
+  "Contrôle de la complétude, de la cohérence et de la conformité des informations portées par le modèle.": [
+    "Check the completeness, consistency and compliance of information carried by the model.",
+    "Control de la integridad, coherencia y conformidad de la información del modelo.",
+    "Controllo della completezza, coerenza e conformità delle informazioni del modello.",
+    "Controlo da completude, coerência e conformidade da informação do modelo.",
+    "Prüfung der Vollständigkeit, Konsistenz und Konformität der Modellinformationen."
+  ],
+  "Attribut / Pset / propriété obligatoire": [
+    "Mandatory attribute / Pset / property",
+    "Atributo / Pset / propiedad obligatorios",
+    "Attributo / Pset / proprietà obbligatori",
+    "Atributo / Pset / propriedade obrigatórios",
+    "Pflichtattribut / Pset / Eigenschaft"
+  ],
+  "Présence et renseignement des données attendues.": [
+    "Presence and population of expected data.",
+    "Presencia y cumplimentación de los datos esperados.",
+    "Presenza e compilazione dei dati attesi.",
+    "Presença e preenchimento dos dados esperados.",
+    "Vorhandensein und Befüllung der erwarteten Daten."
+  ],
+  "Valeurs autorisées ou interdites": [
+    "Allowed or prohibited values",
+    "Valores permitidos o prohibidos",
+    "Valori consentiti o vietati",
+    "Valores permitidos ou proibidos",
+    "Zulässige oder unzulässige Werte"
+  ],
+  "Comparaison à un référentiel métier ou client.": [
+    "Comparison against a domain-specific or client reference.",
+    "Comparación con un referencial sectorial o del cliente.",
+    "Confronto con un riferimento di settore o del cliente.",
+    "Comparação com um referencial setorial ou do cliente.",
+    "Abgleich mit fachlichen oder kundenspezifischen Vorgaben."
+  ],
+  "Regex & codification": [
+    "Regex & coding conventions",
+    "Regex y codificación",
+    "Regex e codifica",
+    "Regex e codificação",
+    "Regex & Kodierung"
+  ],
+  "Validation de la structure des identifiants et chaînes normalisées.": [
+    "Validate the structure of identifiers and standardized strings.",
+    "Validación de la estructura de identificadores y cadenas normalizadas.",
+    "Validazione della struttura degli identificativi e delle stringhe standardizzate.",
+    "Validação da estrutura dos identificadores e das cadeias normalizadas.",
+    "Validierung der Struktur von Kennungen und standardisierten Zeichenketten."
+  ],
+  "Doublons & unicité": [
+    "Duplicates & uniqueness",
+    "Duplicados y unicidad",
+    "Duplicati e univocità",
+    "Duplicados e unicidade",
+    "Duplikate & Eindeutigkeit"
+  ],
+  "Détection des valeurs qui doivent rester uniques.": [
+    "Detect values that must remain unique.",
+    "Detección de valores que deben ser únicos.",
+    "Rilevamento dei valori che devono essere univoci.",
+    "Deteção de valores que devem permanecer únicos.",
+    "Erkennung von Werten, die eindeutig sein müssen."
+  ],
+  "Seuils numériques": [
+    "Numeric thresholds",
+    "Umbrales numéricos",
+    "Soglie numeriche",
+    "Limiares numéricos",
+    "Numerische Grenzwerte"
+  ],
+  "Contrôles min/max sur les valeurs numériques.": [
+    "Min/max checks on numeric values.",
+    "Controles mín./máx. de valores numéricos.",
+    "Controlli min/max sui valori numerici.",
+    "Controlos mín./máx. dos valores numéricos.",
+    "Min-/Max-Prüfungen numerischer Werte."
+  ],
+  "Référentiels Excel / CSV": [
+    "Excel / CSV reference lists",
+    "Referenciales Excel / CSV",
+    "Elenchi di riferimento Excel / CSV",
+    "Referenciais Excel / CSV",
+    "Excel-/CSV-Referenzlisten"
+  ],
+  "Import de listes de valeurs pour réutiliser les nomenclatures et codifications existantes.": [
+    "Import value lists to reuse existing schedules and coding conventions.",
+    "Importación de listas de valores para reutilizar nomenclaturas y codificaciones existentes.",
+    "Importazione di elenchi di valori per riutilizzare abachi e codifiche esistenti.",
+    "Importação de listas de valores para reutilizar nomenclaturas e codificações existentes.",
+    "Import von Wertelisten zur Wiederverwendung bestehender Listen und Kodierungen."
+  ],
+  "Structure & classification IFC": [
+    "IFC structure & classification",
+    "Estructura y clasificación IFC",
+    "Struttura e classificazione IFC",
+    "Estrutura e classificação IFC",
+    "IFC-Struktur & Klassifizierung"
+  ],
+  "Vérification du schéma, des classes, du périmètre d’objets, de la présence des Psets et de la cohérence de la structure informationnelle du fichier.": [
+    "Check the schema, classes, object scope, presence of Psets and consistency of the file’s information structure.",
+    "Verificación del esquema, las clases, el alcance de objetos, la presencia de Psets y la coherencia de la estructura de información del archivo.",
+    "Verifica dello schema, delle classi, dell'ambito degli oggetti, della presenza dei Psets e della coerenza della struttura informativa del file.",
+    "Verificação do esquema, das classes, do âmbito dos objetos, da presença de Psets e da coerência da estrutura de informação do ficheiro.",
+    "Prüfung des Schemas, der Klassen, des Objektumfangs, vorhandener Psets und der Konsistenz der Informationsstruktur der Datei."
+  ],
+  "Contrôles géométriques": [
+    "Geometry checks",
+    "Controles geométricos",
+    "Controlli geometrici",
+    "Controlos geométricos",
+    "Geometrieprüfungen"
+  ],
+  "Contrôle de critères géométriques et spatiaux du modèle afin de détecter des incohérences qui ne peuvent pas être identifiées par la seule lecture des paramètres. Les résultats restent rattachés aux objets concernés pour permettre leur localisation et leur traitement.": [
+    "Check geometric and spatial model criteria to detect inconsistencies that cannot be identified from parameters alone. Results remain linked to the relevant objects for localization and resolution.",
+    "Control de criterios geométricos y espaciales del modelo para detectar incoherencias que no pueden identificarse solo mediante los parámetros. Los resultados permanecen vinculados a los objetos afectados para permitir su localización y tratamiento.",
+    "Controllo dei criteri geometrici e spaziali del modello per rilevare incoerenze non identificabili dalla sola lettura dei parametri. I risultati restano associati agli oggetti interessati per consentirne la localizzazione e la risoluzione.",
+    "Controlo de critérios geométricos e espaciais do modelo para detetar incoerências que não podem ser identificadas apenas pela leitura dos parâmetros. Os resultados permanecem associados aos objetos em causa para permitir a sua localização e resolução.",
+    "Prüfung geometrischer und räumlicher Modellkriterien zur Erkennung von Inkonsistenzen, die allein anhand der Parameter nicht feststellbar sind. Die Ergebnisse bleiben zur Lokalisierung und Bearbeitung mit den betroffenen Objekten verknüpft."
+  ],
+  "Couverture, conformité & sévérité": [
+    "Coverage, compliance & severity",
+    "Cobertura, conformidad y gravedad",
+    "Copertura, conformità e gravità",
+    "Cobertura, conformidade e gravidade",
+    "Abdeckung, Konformität & Schweregrad"
+  ],
+  "Chaque contrôle est qualifié par statut et sévérité. PMB distingue PASS, FAIL, NOT_APPLICABLE et ERROR, calcule la couverture du périmètre réellement contrôlé et consolide les résultats en indicateurs de conformité.": [
+    "Each check is classified by status and severity. PMB distinguishes PASS, FAIL, NOT_APPLICABLE and ERROR, calculates coverage of the scope actually checked and consolidates results into compliance indicators.",
+    "Cada control se clasifica por estado y gravedad. PMB distingue PASS, FAIL, NOT_APPLICABLE y ERROR, calcula la cobertura del alcance realmente controlado y consolida los resultados en indicadores de conformidad.",
+    "Ogni controllo è classificato per stato e gravità. PMB distingue PASS, FAIL, NOT_APPLICABLE ed ERROR, calcola la copertura dell'ambito effettivamente controllato e consolida i risultati in indicatori di conformità.",
+    "Cada controlo é classificado por estado e gravidade. PMB distingue PASS, FAIL, NOT_APPLICABLE e ERROR, calcula a cobertura do âmbito efetivamente controlado e consolida os resultados em indicadores de conformidade.",
+    "Jede Prüfung wird nach Status und Schweregrad klassifiziert. PMB unterscheidet PASS, FAIL, NOT_APPLICABLE und ERROR, berechnet die Abdeckung des tatsächlich geprüften Umfangs und fasst die Ergebnisse zu Konformitätskennzahlen zusammen."
+  ],
+  "Objet & preuve de contrôle": [
+    "Object & check evidence",
+    "Objeto y evidencia de control",
+    "Oggetto ed evidenza del controllo",
+    "Objeto e evidência do controlo",
+    "Objekt & Prüfnachweis"
+  ],
+  "Les résultats détaillés conservent classe IFC, GlobalId, nom d’objet, source contrôlée, valeur actuelle, valeur attendue, règle, message et sévérité. On peut donc justifier précisément pourquoi un objet est conforme ou non conforme.": [
+    "Detailed results retain IFC class, GlobalId, object name, checked source, current value, expected value, rule, message and severity. This makes it possible to explain precisely why an object is compliant or non-compliant.",
+    "Los resultados detallados conservan la clase IFC, GlobalId, nombre del objeto, fuente controlada, valor actual, valor esperado, regla, mensaje y gravedad. Así se puede justificar con precisión por qué un objeto es conforme o no conforme.",
+    "I risultati dettagliati conservano classe IFC, GlobalId, nome dell'oggetto, fonte controllata, valore attuale, valore atteso, regola, messaggio e gravità. È quindi possibile motivare con precisione la conformità o non conformità di un oggetto.",
+    "Os resultados detalhados conservam classe IFC, GlobalId, nome do objeto, fonte controlada, valor atual, valor esperado, regra, mensagem e gravidade. É assim possível justificar precisamente a conformidade ou não conformidade de um objeto.",
+    "Detaillierte Ergebnisse enthalten IFC-Klasse, GlobalId, Objektname, geprüfte Quelle, Istwert, Sollwert, Regel, Meldung und Schweregrad. So lässt sich genau begründen, warum ein Objekt konform oder nicht konform ist."
+  ],
+  "Le contrôle génère un rapport Excel complet : couverture, synthèse, résultats par règle, contrôles détaillés objet par objet, anomalies, valeurs attendues, règles appliquées et répartition des classes IFC. Les anomalies restent exportées intégralement même sur les gros modèles.": [
+    "The check generates a comprehensive Excel report: coverage, summary, results by rule, detailed object-by-object checks, anomalies, expected values, applied rules and IFC class distribution. All anomalies are exported even for large models.",
+    "El control genera un informe Excel completo: cobertura, resumen, resultados por regla, controles detallados objeto por objeto, anomalías, valores esperados, reglas aplicadas y distribución de clases IFC. Todas las anomalías se exportan incluso en modelos grandes.",
+    "Il controllo genera un report Excel completo: copertura, sintesi, risultati per regola, controlli dettagliati oggetto per oggetto, anomalie, valori attesi, regole applicate e distribuzione delle classi IFC. Tutte le anomalie vengono esportate anche nei modelli di grandi dimensioni.",
+    "O controlo gera um relatório Excel completo: cobertura, síntese, resultados por regra, controlos detalhados objeto a objeto, anomalias, valores esperados, regras aplicadas e distribuição das classes IFC. Todas as anomalias são exportadas mesmo em modelos de grandes dimensões.",
+    "Die Prüfung erzeugt einen umfassenden Excel-Bericht: Abdeckung, Zusammenfassung, Ergebnisse je Regel, detaillierte objektweise Prüfungen, Auffälligkeiten, Sollwerte, angewandte Regeln und Verteilung der IFC-Klassen. Auch bei großen Modellen werden alle Auffälligkeiten vollständig exportiert."
+  ]
+});
