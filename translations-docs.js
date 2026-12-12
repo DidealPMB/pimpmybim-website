@@ -3725,3 +3725,188 @@ Object.assign(window.PMBDocTranslations, {
     "Impressum, Datenschutz, Cookies, Nutzungsbedingungen, Softwarelizenzen, Sicherheit und BIM-Datenverarbeitung von Pimp My BIM."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Politique de confidentialité": [
+    "Privacy policy",
+    "Política de privacidad",
+    "Informativa sulla privacy",
+    "Política de privacidade",
+    "Datenschutzerklärung"
+  ],
+  "Responsable du traitement": [
+    "Data controller",
+    "Responsable del tratamiento",
+    "Titolare del trattamento",
+    "Responsável pelo tratamento",
+    "Verantwortlicher"
+  ],
+  ". Contact données personnelles :": [
+    ". Personal data contact:",
+    ". Contacto de datos personales:",
+    ". Contatto per i dati personali:",
+    ". Contacto de dados pessoais:",
+    ". Kontakt für personenbezogene Daten:"
+  ],
+  "Données et finalités": [
+    "Data and purposes",
+    "Datos y finalidades",
+    "Dati e finalità",
+    "Dados e finalidades",
+    "Daten und Zwecke"
+  ],
+  "Pimp My BIM traite notamment les données nécessaires au fonctionnement des comptes et licences : adresse email, nom affiché, identifiant utilisateur, état du compte, données de licence, plan, expiration, droits fonctionnels, activations d’appareils et informations techniques associées à la session. Les mots de passe ne sont pas stockés en clair. Les données de navigation liées à Google Analytics 4 ne sont activées qu’après accord sur le site.": [
+    "Pimp My BIM processes data necessary for accounts and licences, including email address, display name, user ID, account status, licence data, plan, expiry, feature entitlements, device activations and session-related technical information. Passwords are not stored in plain text. Google Analytics 4 browsing data is enabled only after consent on the website.",
+    "Pimp My BIM trata los datos necesarios para cuentas y licencias, entre ellos correo electrónico, nombre visible, identificador de usuario, estado de cuenta, datos de licencia, plan, caducidad, derechos funcionales, activaciones de dispositivos e información técnica de sesión. Las contraseñas no se almacenan en texto claro. Los datos de navegación de Google Analytics 4 solo se activan tras el consentimiento en el sitio.",
+    "Pimp My BIM tratta i dati necessari per account e licenze, tra cui email, nome visualizzato, identificativo utente, stato account, dati di licenza, piano, scadenza, diritti funzionali, attivazioni dei dispositivi e informazioni tecniche di sessione. Le password non sono memorizzate in chiaro. I dati di navigazione di Google Analytics 4 sono attivati solo dopo il consenso sul sito.",
+    "O Pimp My BIM trata os dados necessários às contas e licenças, incluindo email, nome apresentado, identificador de utilizador, estado da conta, dados de licença, plano, expiração, direitos funcionais, ativações de dispositivos e informações técnicas da sessão. As palavras-passe não são armazenadas em texto simples. Os dados de navegação do Google Analytics 4 só são ativados após consentimento no site.",
+    "Pimp My BIM verarbeitet insbesondere für Konten und Lizenzen erforderliche Daten: E-Mail-Adresse, Anzeigename, Benutzer-ID, Kontostatus, Lizenzdaten, Tarif, Ablaufdatum, Funktionsrechte, Geräteaktivierungen und sitzungsbezogene technische Informationen. Passwörter werden nicht im Klartext gespeichert. Google-Analytics-4-Navigationsdaten werden erst nach Einwilligung auf der Website aktiviert."
+  ],
+  "Ces données servent notamment à créer et authentifier les comptes, renouveler les sessions, délivrer et administrer les droits de licence, appliquer les limites de plans et d’activations, afficher les appareils liés au compte, assurer le support et la sécurité, respecter les obligations légales et comptables et, avec consentement lorsque requis, mesurer l’audience.": [
+    "These data are used in particular to create and authenticate accounts, renew sessions, issue and administer licence rights, enforce plan and activation limits, display linked devices, provide support and security, comply with legal and accounting obligations and, with consent where required, measure audiences.",
+    "Estos datos sirven para crear y autenticar cuentas, renovar sesiones, conceder y administrar derechos de licencia, aplicar límites de planes y activaciones, mostrar dispositivos vinculados, prestar soporte y seguridad, cumplir obligaciones legales y contables y, con consentimiento cuando proceda, medir la audiencia.",
+    "Questi dati servono in particolare a creare e autenticare account, rinnovare sessioni, attribuire e amministrare diritti di licenza, applicare limiti di piano e attivazione, mostrare dispositivi associati, garantire supporto e sicurezza, rispettare obblighi legali e contabili e, con consenso ove richiesto, misurare il pubblico.",
+    "Estes dados servem para criar e autenticar contas, renovar sessões, atribuir e administrar direitos de licença, aplicar limites de planos e ativações, mostrar dispositivos associados, assegurar suporte e segurança, cumprir obrigações legais e contabilísticas e, com consentimento quando exigido, medir a audiência.",
+    "Diese Daten dienen insbesondere der Kontoerstellung und -authentifizierung, Sitzungsverlängerung, Vergabe und Verwaltung von Lizenzrechten, Durchsetzung von Tarif- und Aktivierungsgrenzen, Anzeige verknüpfter Geräte, Support und Sicherheit, Erfüllung gesetzlicher und buchhalterischer Pflichten sowie, bei erforderlicher Einwilligung, der Reichweitenmessung."
+  ],
+  "Bases juridiques": [
+    "Legal bases",
+    "Bases jurídicas",
+    "Basi giuridiche",
+    "Bases jurídicas",
+    "Rechtsgrundlagen"
+  ],
+  "Selon la finalité : mesures précontractuelles, exécution du contrat, obligation légale, intérêt légitime dûment apprécié ou consentement. Le caractère obligatoire ou facultatif des informations collectées est indiqué ou doit être indiqué au point de collecte selon la fonctionnalité concernée.": [
+    "Depending on the purpose: pre-contractual measures, performance of a contract, legal obligation, duly assessed legitimate interest or consent. Whether collected information is mandatory or optional is or must be indicated at collection, depending on the feature.",
+    "Según la finalidad: medidas precontractuales, ejecución del contrato, obligación legal, interés legítimo debidamente evaluado o consentimiento. El carácter obligatorio u opcional de la información recogida se indica o debe indicarse en el punto de recogida según la función.",
+    "Secondo la finalità: misure precontrattuali, esecuzione del contratto, obbligo legale, interesse legittimo debitamente valutato o consenso. Il carattere obbligatorio o facoltativo delle informazioni raccolte è o deve essere indicato al momento della raccolta secondo la funzione.",
+    "Consoante a finalidade: medidas pré-contratuais, execução do contrato, obrigação legal, interesse legítimo devidamente avaliado ou consentimento. O caráter obrigatório ou facultativo das informações recolhidas é ou deve ser indicado no ponto de recolha conforme a função.",
+    "Je nach Zweck: vorvertragliche Maßnahmen, Vertragserfüllung, gesetzliche Verpflichtung, angemessen geprüftes berechtigtes Interesse oder Einwilligung. Ob erhobene Angaben verpflichtend oder freiwillig sind, wird oder muss je nach Funktion bei der Erhebung angegeben werden."
+  ],
+  "Conservation": [
+    "Retention",
+    "Conservación",
+    "Conservazione",
+    "Conservação",
+    "Speicherdauer"
+  ],
+  "Les données personnelles ne sont pas conservées indéfiniment. Une durée ou un critère de conservation doit être défini pour chaque traitement. Les durées exactes de conservation par catégorie de données doivent encore être formalisées avant l’ouverture commerciale complète. Les données de session et de sécurité ne sont conservées que pour la durée nécessaire à leur finalité technique et contractuelle.": [
+    "Personal data are not retained indefinitely. A retention period or criterion must be defined for each processing activity. Exact retention periods by data category still need to be formalised before full commercial launch. Session and security data are retained only as long as necessary for their technical and contractual purpose.",
+    "Los datos personales no se conservan indefinidamente. Debe definirse un plazo o criterio de conservación para cada tratamiento. Los plazos exactos por categoría aún deben formalizarse antes de la apertura comercial completa. Los datos de sesión y seguridad solo se conservan durante el tiempo necesario para su finalidad técnica y contractual.",
+    "I dati personali non sono conservati indefinitamente. Per ogni trattamento deve essere definito un periodo o criterio di conservazione. I periodi esatti per categoria devono ancora essere formalizzati prima della piena apertura commerciale. I dati di sessione e sicurezza sono conservati solo per il tempo necessario alla finalità tecnica e contrattuale.",
+    "Os dados pessoais não são conservados indefinidamente. Deve ser definido um prazo ou critério de conservação para cada tratamento. Os prazos exatos por categoria ainda devem ser formalizados antes da abertura comercial completa. Os dados de sessão e segurança são conservados apenas durante o tempo necessário à finalidade técnica e contratual.",
+    "Personenbezogene Daten werden nicht unbegrenzt gespeichert. Für jede Verarbeitung muss eine Speicherdauer oder ein Kriterium festgelegt werden. Die genauen Fristen je Datenkategorie sind vor dem vollständigen Vertriebsstart noch zu formalisieren. Sitzungs- und Sicherheitsdaten werden nur so lange gespeichert, wie es für ihren technischen und vertraglichen Zweck erforderlich ist."
+  ],
+  "Destinataires, sous-traitants et transferts": [
+    "Recipients, processors and transfers",
+    "Destinatarios, encargados y transferencias",
+    "Destinatari, responsabili del trattamento e trasferimenti",
+    "Destinatários, subcontratantes e transferências",
+    "Empfänger, Auftragsverarbeiter und Übermittlungen"
+  ],
+  "Les données sont accessibles uniquement aux personnes et prestataires nécessaires à la finalité concernée. Les services utilisés comprennent Cloudflare (publication, réseau, stockage et protection anti-robot Turnstile), OVHcloud (domaine et serveur de licences), Brevo (e-mails transactionnels), Microsoft 365 (messagerie professionnelle) et Google Analytics 4 (mesure d’audience sous réserve de consentement). Stancer est le prestataire de paiement retenu pour la future ouverture des ventes. Les paiements en ligne ne sont pas encore ouverts. Tout transfert hors Espace économique européen sera encadré selon le mécanisme juridique applicable au prestataire concerné ; aucune garantie de localisation n’est annoncée sans vérification préalable.": [
+    "Data are accessible only to persons and providers necessary for the relevant purpose. Services include Cloudflare (publishing, network, storage and Turnstile bot protection), OVHcloud (domain and licence server), Brevo (transactional emails), Microsoft 365 (business email) and Google Analytics 4 (audience measurement subject to consent). Stancer is the payment provider selected for the future sales launch. Online payments are not yet open. Any transfer outside the European Economic Area will be governed by the legal mechanism applicable to the provider concerned; no location guarantee is announced without prior verification.",
+    "Los datos solo son accesibles a las personas y proveedores necesarios para la finalidad correspondiente. Los servicios incluyen Cloudflare (publicación, red, almacenamiento y protección antibots Turnstile), OVHcloud (dominio y servidor de licencias), Brevo (correos transaccionales), Microsoft 365 (correo profesional) y Google Analytics 4 (medición de audiencia sujeta a consentimiento). Stancer es el proveedor de pagos elegido para la futura apertura de ventas. Los pagos en línea aún no están abiertos. Toda transferencia fuera del Espacio Económico Europeo se regirá por el mecanismo jurídico aplicable al proveedor; no se anuncia ninguna garantía de localización sin verificación previa.",
+    "I dati sono accessibili solo alle persone e ai fornitori necessari alla finalità interessata. I servizi includono Cloudflare (pubblicazione, rete, archiviazione e protezione anti-bot Turnstile), OVHcloud (dominio e server licenze), Brevo (email transazionali), Microsoft 365 (posta professionale) e Google Analytics 4 (misurazione del pubblico subordinata al consenso). Stancer è il prestatore di pagamento scelto per la futura apertura delle vendite. I pagamenti online non sono ancora attivi. Ogni trasferimento fuori dallo Spazio economico europeo sarà disciplinato dal meccanismo giuridico applicabile al fornitore; nessuna garanzia di localizzazione è annunciata senza verifica preventiva.",
+    "Os dados são acessíveis apenas às pessoas e prestadores necessários à finalidade em causa. Os serviços incluem Cloudflare (publicação, rede, armazenamento e proteção anti-bot Turnstile), OVHcloud (domínio e servidor de licenças), Brevo (emails transacionais), Microsoft 365 (correio profissional) e Google Analytics 4 (medição de audiência sujeita a consentimento). A Stancer é o prestador de pagamentos escolhido para a futura abertura das vendas. Os pagamentos online ainda não estão abertos. Qualquer transferência para fora do Espaço Económico Europeu será enquadrada pelo mecanismo jurídico aplicável ao prestador; nenhuma garantia de localização é anunciada sem verificação prévia.",
+    "Daten sind nur den für den jeweiligen Zweck erforderlichen Personen und Dienstleistern zugänglich. Die Dienste umfassen Cloudflare (Veröffentlichung, Netzwerk, Speicherung und Turnstile-Bot-Schutz), OVHcloud (Domain und Lizenzserver), Brevo (Transaktions-E-Mails), Microsoft 365 (geschäftliche E-Mail) und Google Analytics 4 (Reichweitenmessung vorbehaltlich Einwilligung). Stancer ist der für den künftigen Vertriebsstart ausgewählte Zahlungsdienstleister. Online-Zahlungen sind noch nicht freigeschaltet. Jede Übermittlung außerhalb des Europäischen Wirtschaftsraums wird nach dem für den jeweiligen Anbieter geltenden Rechtsmechanismus geregelt; ohne vorherige Prüfung wird keine Standortgarantie abgegeben."
+  ],
+  "Vos droits": [
+    "Your rights",
+    "Sus derechos",
+    "I vostri diritti",
+    "Os seus direitos",
+    "Ihre Rechte"
+  ],
+  "Dans les conditions prévues par le RGPD, vous pouvez notamment demander l’accès, la rectification, l’effacement ou la limitation de vos données et, lorsque les conditions sont réunies, exercer vos droits d’opposition et de portabilité. Un consentement peut être retiré à tout moment sans remettre en cause la licéité du traitement antérieur. Vous pouvez adresser une demande relative à vos données, notamment une demande d’effacement, à": [
+    "Under the conditions of the GDPR, you may request access, rectification, erasure or restriction of your data and, where applicable, exercise your rights to object and to data portability. Consent may be withdrawn at any time without affecting the lawfulness of prior processing. You may send a request concerning your data, including an erasure request, to",
+    "En las condiciones del RGPD, puede solicitar acceso, rectificación, supresión o limitación de sus datos y, cuando proceda, ejercer sus derechos de oposición y portabilidad. El consentimiento puede retirarse en cualquier momento sin afectar a la licitud del tratamiento anterior. Puede enviar una solicitud relativa a sus datos, incluida una solicitud de supresión, a",
+    "Alle condizioni del GDPR, potete chiedere accesso, rettifica, cancellazione o limitazione dei dati e, ove applicabile, esercitare i diritti di opposizione e portabilità. Il consenso può essere revocato in qualsiasi momento senza pregiudicare la liceità del trattamento precedente. Potete inviare una richiesta relativa ai dati, inclusa la cancellazione, a",
+    "Nas condições do RGPD, pode solicitar acesso, retificação, apagamento ou limitação dos dados e, quando aplicável, exercer os direitos de oposição e portabilidade. O consentimento pode ser retirado a qualquer momento sem afetar a licitude do tratamento anterior. Pode enviar um pedido relativo aos dados, incluindo apagamento, para",
+    "Unter den Voraussetzungen der DSGVO können Sie insbesondere Auskunft, Berichtigung, Löschung oder Einschränkung Ihrer Daten verlangen und gegebenenfalls Ihre Rechte auf Widerspruch und Datenübertragbarkeit ausüben. Eine Einwilligung kann jederzeit widerrufen werden, ohne die Rechtmäßigkeit der vorherigen Verarbeitung zu berühren. Anfragen zu Ihren Daten, insbesondere Löschanträge, können Sie richten an"
+  ],
+  ". Vous pouvez également introduire une réclamation auprès de la": [
+    ". You may also lodge a complaint with the",
+    ". También puede presentar una reclamación ante la",
+    ". Potete inoltre presentare un reclamo presso la",
+    ". Pode também apresentar uma reclamação junto da",
+    ". Sie können auch eine Beschwerde einreichen bei der"
+  ],
+  "Cookies & mesure d’audience": [
+    "Cookies & audience measurement",
+    "Cookies y medición de audiencia",
+    "Cookie e misurazione del pubblico",
+    "Cookies e medição de audiência",
+    "Cookies und Reichweitenmessung"
+  ],
+  "Nécessaires": [
+    "Necessary",
+    "Necesarias",
+    "Necessari",
+    "Necessários",
+    "Notwendig"
+  ],
+  "Les mécanismes strictement nécessaires au fonctionnement du site et à la mémorisation de vos préférences restent actifs. Ils ne servent pas à la mesure d’audience.": [
+    "Mechanisms strictly necessary for website operation and remembering your preferences remain active. They are not used for audience measurement.",
+    "Los mecanismos estrictamente necesarios para el funcionamiento del sitio y recordar sus preferencias permanecen activos. No se utilizan para medir la audiencia.",
+    "I meccanismi strettamente necessari al funzionamento del sito e alla memorizzazione delle preferenze restano attivi. Non servono a misurare il pubblico.",
+    "Os mecanismos estritamente necessários ao funcionamento do site e à memorização das preferências permanecem ativos. Não servem para medir a audiência.",
+    "Für den Betrieb der Website und die Speicherung Ihrer Einstellungen unbedingt erforderliche Mechanismen bleiben aktiv. Sie dienen nicht der Reichweitenmessung."
+  ],
+  "Pimp My BIM utilise Google Analytics 4 pour mesurer la fréquentation. Sur ce site, Analytics est désactivé par défaut et n’est chargé qu’après un choix positif. Le refus n’empêche pas l’accès au site.": [
+    "Pimp My BIM uses Google Analytics 4 to measure visits. Analytics is disabled by default on this website and is loaded only after an affirmative choice. Refusal does not prevent website access.",
+    "Pimp My BIM utiliza Google Analytics 4 para medir las visitas. Analytics está desactivado por defecto y solo se carga tras una elección afirmativa. El rechazo no impide acceder al sitio.",
+    "Pimp My BIM utilizza Google Analytics 4 per misurare le visite. Analytics è disattivato per impostazione predefinita e viene caricato solo dopo una scelta positiva. Il rifiuto non impedisce l’accesso al sito.",
+    "O Pimp My BIM utiliza Google Analytics 4 para medir as visitas. O Analytics está desativado por predefinição e só é carregado após uma escolha positiva. A recusa não impede o acesso ao site.",
+    "Pimp My BIM nutzt Google Analytics 4 zur Besuchsmessung. Analytics ist standardmäßig deaktiviert und wird erst nach einer positiven Entscheidung geladen. Eine Ablehnung verhindert den Websitezugriff nicht."
+  ],
+  "Le panneau propose": [
+    "The panel offers",
+    "El panel ofrece",
+    "Il pannello propone",
+    "O painel oferece",
+    "Das Fenster bietet"
+  ],
+  "Nécessaires uniquement": [
+    "Necessary only",
+    "Solo necesarias",
+    "Solo necessari",
+    "Apenas necessários",
+    "Nur notwendige"
+  ],
+  "Accepter tout": [
+    "Accept all",
+    "Aceptar todo",
+    "Accetta tutto",
+    "Aceitar tudo",
+    "Alle akzeptieren"
+  ],
+  "Personnaliser": [
+    "Customise",
+    "Personalizar",
+    "Personalizza",
+    "Personalizar",
+    "Anpassen"
+  ],
+  ". Dans les préférences, les éléments nécessaires restent actifs et la mesure d’audience peut être activée ou désactivée séparément. Le choix est conservé localement pendant six mois au maximum.": [
+    ". In preferences, necessary items remain active and audience measurement can be enabled or disabled separately. The choice is stored locally for a maximum of six months.",
+    ". En las preferencias, los elementos necesarios permanecen activos y la medición de audiencia puede activarse o desactivarse por separado. La elección se conserva localmente durante seis meses como máximo.",
+    ". Nelle preferenze, gli elementi necessari restano attivi e la misurazione del pubblico può essere attivata o disattivata separatamente. La scelta è conservata localmente per un massimo di sei mesi.",
+    ". Nas preferências, os elementos necessários permanecem ativos e a medição de audiência pode ser ativada ou desativada separadamente. A escolha é conservada localmente durante seis meses, no máximo.",
+    ". In den Einstellungen bleiben notwendige Elemente aktiv; die Reichweitenmessung kann separat aktiviert oder deaktiviert werden. Die Auswahl wird höchstens sechs Monate lokal gespeichert."
+  ],
+  "Retirer ou modifier votre choix": [
+    "Withdraw or change your choice",
+    "Retirar o modificar su elección",
+    "Revocare o modificare la scelta",
+    "Retirar ou alterar a escolha",
+    "Auswahl widerrufen oder ändern"
+  ],
+  "Le bouton « Cookies » en bas du site permet de rouvrir les préférences à tout moment. En cas de retrait, les cookies Analytics accessibles au site sont supprimés et Analytics n’est plus chargé lors du rechargement.": [
+    "The “Cookies” button at the bottom of the website lets you reopen preferences at any time. Upon withdrawal, Analytics cookies accessible to the website are deleted and Analytics is no longer loaded when the page reloads.",
+    "El botón «Cookies» al pie del sitio permite reabrir las preferencias en cualquier momento. Al retirar el consentimiento, se eliminan las cookies Analytics accesibles al sitio y Analytics deja de cargarse al recargar la página.",
+    "Il pulsante «Cookie» in fondo al sito consente di riaprire le preferenze in qualsiasi momento. In caso di revoca, i cookie Analytics accessibili al sito vengono eliminati e Analytics non viene più caricato al ricaricamento.",
+    "O botão «Cookies» no fundo do site permite reabrir as preferências a qualquer momento. Em caso de retirada, os cookies Analytics acessíveis ao site são eliminados e o Analytics deixa de ser carregado ao recarregar a página.",
+    "Über die Schaltfläche „Cookies“ am Seitenende können die Einstellungen jederzeit erneut geöffnet werden. Bei Widerruf werden die für die Website zugänglichen Analytics-Cookies gelöscht und Analytics wird beim Neuladen nicht mehr geladen."
+  ]
+});
