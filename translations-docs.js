@@ -1416,3 +1416,90 @@ Object.assign(window.PMBDocTranslations,{
     "Private Signaturschlüssel, Datenbankpasswörter und Administratorschlüssel bleiben serverseitig und werden niemals im Frontend oder Benutzerportal verteilt."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Pilotage": [
+    "Management",
+    "Gestión",
+    "Gestione",
+    "Gestão",
+    "Steuerung"
+  ],
+  "KPI": [
+    "KPI",
+    "KPI",
+    "KPI",
+    "KPI",
+    "KPI"
+  ],
+  "Projets": [
+    "Projects",
+    "Proyectos",
+    "Progetti",
+    "Projetos",
+    "Projekte"
+  ],
+  "Activité": [
+    "Activity",
+    "Actividad",
+    "Attività",
+    "Atividade",
+    "Aktivität"
+  ],
+  "Le tableau de bord donne une lecture rapide du portefeuille IFC et des contrôles réalisés. Il sert de point d’entrée vers les projets, les versions de maquettes, les analyses et leurs restitutions.": [
+    "The dashboard provides a quick overview of the IFC portfolio and completed checks. It is the entry point to projects, model versions, analyses and their results.",
+    "El panel ofrece una visión rápida de la cartera IFC y los controles realizados. Es el punto de acceso a proyectos, versiones de modelos, análisis y resultados.",
+    "La dashboard offre una panoramica rapida del portafoglio IFC e dei controlli eseguiti. È il punto di accesso a progetti, versioni dei modelli, analisi e risultati.",
+    "O painel apresenta uma visão rápida da carteira IFC e dos controlos realizados. É o ponto de acesso aos projetos, versões dos modelos, análises e resultados.",
+    "Das Dashboard bietet einen schnellen Überblick über das IFC-Portfolio und die durchgeführten Prüfungen. Es dient als Einstieg zu Projekten, Modellversionen, Analysen und deren Ergebnissen."
+  ],
+  "Portefeuille de projets": [
+    "Project portfolio",
+    "Cartera de proyectos",
+    "Portafoglio progetti",
+    "Carteira de projetos",
+    "Projektportfolio"
+  ],
+  "Accès centralisé aux espaces projet et à leurs informations principales.": [
+    "Centralized access to project workspaces and their key information.",
+    "Acceso centralizado a los espacios de proyecto y su información principal.",
+    "Accesso centralizzato agli spazi di progetto e alle informazioni principali.",
+    "Acesso centralizado aos espaços de projeto e às suas informações principais.",
+    "Zentraler Zugriff auf Projektbereiche und deren wichtigste Informationen."
+  ],
+  "Lecture qualité": [
+    "Quality overview",
+    "Visión de calidad",
+    "Panoramica della qualità",
+    "Visão da qualidade",
+    "Qualitätsübersicht"
+  ],
+  "Visualisation des analyses disponibles, des anomalies et de l’état des livraisons contrôlées.": [
+    "View available analyses, anomalies and the status of checked deliveries.",
+    "Visualización de los análisis disponibles, las anomalías y el estado de las entregas controladas.",
+    "Visualizzazione delle analisi disponibili, delle anomalie e dello stato delle consegne controllate.",
+    "Visualização das análises disponíveis, das anomalias e do estado das entregas verificadas.",
+    "Anzeige verfügbarer Analysen, Auffälligkeiten und des Status geprüfter Lieferungen."
+  ],
+  "Versions & activité": [
+    "Versions & activity",
+    "Versiones y actividad",
+    "Versioni e attività",
+    "Versões e atividade",
+    "Versionen & Aktivität"
+  ],
+  "Accès aux fichiers IFC successifs, à leurs dates d’import et aux contrôles associés.": [
+    "Access successive IFC files, their import dates and associated checks.",
+    "Acceso a los archivos IFC sucesivos, sus fechas de importación y los controles asociados.",
+    "Accesso ai file IFC successivi, alle date di importazione e ai controlli associati.",
+    "Acesso aos ficheiros IFC sucessivos, às datas de importação e aos controlos associados.",
+    "Zugriff auf aufeinanderfolgende IFC-Dateien, ihre Importdaten und zugehörigen Prüfungen."
+  ],
+  "Le tableau de bord s’appuie sur les synthèses produites par les analyses : KPI qualité, conformité, couverture, anomalies et rapports associés peuvent être repris dans les restitutions projet.": [
+    "The dashboard draws on analysis summaries: quality KPIs, compliance, coverage, anomalies and associated reports can be included in project deliverables.",
+    "El panel se basa en los resúmenes de los análisis: los KPI de calidad, la conformidad, la cobertura, las anomalías y los informes asociados pueden incorporarse a los entregables del proyecto.",
+    "La dashboard si basa sulle sintesi delle analisi: KPI di qualità, conformità, copertura, anomalie e report associati possono essere inclusi negli elaborati di progetto.",
+    "O painel baseia-se nas sínteses das análises: KPI de qualidade, conformidade, cobertura, anomalias e relatórios associados podem integrar os entregáveis do projeto.",
+    "Das Dashboard basiert auf Analysezusammenfassungen: Qualitäts-KPI, Konformität, Abdeckung, Auffälligkeiten und zugehörige Berichte können in Projektergebnisse übernommen werden."
+  ]
+});
