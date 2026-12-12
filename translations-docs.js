@@ -2308,3 +2308,90 @@ Object.assign(window.PMBDocTranslations, {
     "Bauteil- und Referenzlisten können in Tabellenform genutzt werden, um in Excel/CSV zu arbeiten, einen Datenexport weiterzugeben oder eine Referenzliste für Prüfungen vorzubereiten."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "PILOTAGE": [
+    "PROJECT MANAGEMENT",
+    "GESTIÓN",
+    "GESTIONE",
+    "GESTÃO",
+    "PROJEKTSTEUERUNG"
+  ],
+  "Jalons": [
+    "Milestones",
+    "Hitos",
+    "Milestone",
+    "Marcos",
+    "Meilensteine"
+  ],
+  "Contrôles": [
+    "Checks",
+    "Controles",
+    "Controlli",
+    "Controlos",
+    "Prüfungen"
+  ],
+  "Suivi": [
+    "Tracking",
+    "Seguimiento",
+    "Monitoraggio",
+    "Acompanhamento",
+    "Nachverfolgung"
+  ],
+  "La planification relie les versions IFC et les contrôles au cycle du projet. Elle permet de structurer la logique livraison → contrôle → correction → nouvelle livraison et de suivre l’avancement des revues.": [
+    "Planning links IFC versions and checks to the project cycle. It structures the delivery → check → correction → new delivery process and tracks review progress.",
+    "La planificación vincula las versiones IFC y los controles al ciclo del proyecto. Permite estructurar el proceso entrega → control → corrección → nueva entrega y seguir el avance de las revisiones.",
+    "La pianificazione collega le versioni IFC e i controlli al ciclo del progetto. Struttura il processo consegna → controllo → correzione → nuova consegna e consente di monitorare l'avanzamento delle revisioni.",
+    "O planeamento associa as versões IFC e os controlos ao ciclo do projeto. Permite estruturar o processo entrega → controlo → correção → nova entrega e acompanhar o progresso das revisões.",
+    "Die Planung verknüpft IFC-Versionen und Prüfungen mit dem Projektzyklus. Sie strukturiert den Ablauf Lieferung → Prüfung → Korrektur → neue Lieferung und verfolgt den Prüfungsfortschritt."
+  ],
+  "Livraison": [
+    "Delivery",
+    "Entrega",
+    "Consegna",
+    "Entrega",
+    "Lieferung"
+  ],
+  "Réception d’une nouvelle version IFC.": [
+    "Receipt of a new IFC version.",
+    "Recepción de una nueva versión IFC.",
+    "Ricezione di una nuova versione IFC.",
+    "Receção de uma nova versão IFC.",
+    "Empfang einer neuen IFC-Version."
+  ],
+  "QA / QC": [
+    "QA / QC",
+    "QA / QC",
+    "QA / QC",
+    "QA / QC",
+    "QA / QC"
+  ],
+  "Contrôles données, géométrie et évolution du modèle.": [
+    "Data, geometry and model evolution checks.",
+    "Controles de datos, geometría y evolución del modelo.",
+    "Controlli dei dati, della geometria e dell'evoluzione del modello.",
+    "Controlos de dados, geometria e evolução do modelo.",
+    "Daten-, Geometrie- und Modelländerungsprüfungen."
+  ],
+  "Mise à jour": [
+    "Update",
+    "Actualización",
+    "Aggiornamento",
+    "Atualização",
+    "Aktualisierung"
+  ],
+  "Correction, nouvelle version et comparaison avec la livraison précédente.": [
+    "Correction, new version and comparison with the previous delivery.",
+    "Corrección, nueva versión y comparación con la entrega anterior.",
+    "Correzione, nuova versione e confronto con la consegna precedente.",
+    "Correção, nova versão e comparação com a entrega anterior.",
+    "Korrektur, neue Version und Vergleich mit der vorherigen Lieferung."
+  ],
+  "Le suivi de planification peut être restitué dans les synthèses projet avec les versions contrôlées, jalons, états d’analyse et résultats associés.": [
+    "Planning progress can be included in project summaries with checked versions, milestones, analysis statuses and associated results.",
+    "El seguimiento de la planificación puede reflejarse en los resúmenes del proyecto con las versiones controladas, los hitos, los estados de análisis y los resultados asociados.",
+    "Il monitoraggio della pianificazione può essere riportato nelle sintesi di progetto con le versioni controllate, le milestone, gli stati delle analisi e i risultati associati.",
+    "O acompanhamento do planeamento pode ser apresentado nas sínteses do projeto com as versões controladas, os marcos, os estados das análises e os resultados associados.",
+    "Der Planungsfortschritt kann in Projektübersichten mit geprüften Versionen, Meilensteinen, Analysestatus und zugehörigen Ergebnissen dargestellt werden."
+  ]
+});
