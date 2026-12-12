@@ -418,7 +418,7 @@ window.PMBDocTranslations = {
     "actualización acelerada y trazable",
     "aggiornamento accelerato e tracciabile",
     "atualização acelerada e rastreável",
-    "beschleunigten und nachvollziehbaren Aktualisierung sprechen"
+    "beschleunigten und nachvollziehbaren Aktualisierung zu sprechen"
   ],
   "L’objectif est de réduire le temps entre une modification de conception et son analyse économique, pas de supprimer le contrôle humain.": [
     "The aim is to reduce the time between design changes and economic analysis, not eliminate human checking.",
