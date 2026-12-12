@@ -1684,3 +1684,104 @@ Object.assign(window.PMBDocTranslations, {
     "Strukturierte Modelldaten fließen in Bauteillisten und Prüfberichte ein: Klassen, Eigenschaften, Werte und Kennungen können in tabellarische Exporte und QA-Lieferunterlagen übernommen werden."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "COORDINATION": [
+    "COORDINATION",
+    "COORDINACIÓN",
+    "COORDINAMENTO",
+    "COORDENAÇÃO",
+    "KOORDINATION"
+  ],
+  "BCF / Issues": [
+    "BCF / Issues",
+    "BCF / Incidencias",
+    "BCF / Issue",
+    "BCF / Ocorrências",
+    "BCF / Issues"
+  ],
+  "Coordination": [
+    "Coordination",
+    "Coordinación",
+    "Coordinamento",
+    "Coordenação",
+    "Koordination"
+  ],
+  "Issues": [
+    "Issues",
+    "Incidencias",
+    "Issue",
+    "Ocorrências",
+    "Issues"
+  ],
+  "GlobalId": [
+    "GlobalId",
+    "GlobalId",
+    "GlobalId",
+    "GlobalId",
+    "GlobalId"
+  ],
+  "ÉCHANGE BCF": [
+    "BCF EXCHANGE",
+    "INTERCAMBIO BCF",
+    "SCAMBIO BCF",
+    "INTERCÂMBIO BCF",
+    "BCF-AUSTAUSCH"
+  ],
+  "Le module BCF transforme les constats de contrôle en sujets de coordination. Chaque issue peut conserver le contexte nécessaire au traitement : objet, GlobalId, sévérité, règle concernée, valeur observée, valeur attendue et commentaire de diagnostic.": [
+    "The BCF module turns check findings into coordination issues. Each issue can retain the context needed for resolution: object, GlobalId, severity, applicable rule, observed value, expected value and diagnostic comment.",
+    "El módulo BCF convierte los resultados de control en incidencias de coordinación. Cada incidencia puede conservar el contexto necesario para su resolución: objeto, GlobalId, gravedad, regla aplicable, valor observado, valor esperado y comentario de diagnóstico.",
+    "Il modulo BCF trasforma gli esiti dei controlli in issue di coordinamento. Ogni issue può conservare il contesto necessario alla risoluzione: oggetto, GlobalId, gravità, regola interessata, valore rilevato, valore atteso e commento diagnostico.",
+    "O módulo BCF transforma os resultados dos controlos em ocorrências de coordenação. Cada ocorrência pode conservar o contexto necessário à resolução: objeto, GlobalId, gravidade, regra aplicável, valor observado, valor esperado e comentário de diagnóstico.",
+    "Das BCF-Modul überführt Prüfbefunde in Koordinationsaufgaben. Jede Issue kann den für die Bearbeitung erforderlichen Kontext enthalten: Objekt, GlobalId, Schweregrad, betroffene Regel, Istwert, Sollwert und Diagnosekommentar."
+  ],
+  "Issues liées aux objets": [
+    "Object-linked issues",
+    "Incidencias vinculadas a objetos",
+    "Issue associate agli oggetti",
+    "Ocorrências associadas a objetos",
+    "Objektbezogene Issues"
+  ],
+  "Association des écarts aux objets IFC afin de retrouver rapidement le contexte dans la maquette.": [
+    "Link deviations to IFC objects to quickly locate their context in the model.",
+    "Asociación de las desviaciones a los objetos IFC para localizar rápidamente su contexto en el modelo.",
+    "Associazione degli scostamenti agli oggetti IFC per ritrovare rapidamente il contesto nel modello.",
+    "Associação dos desvios aos objetos IFC para localizar rapidamente o contexto no modelo.",
+    "Zuordnung von Abweichungen zu IFC-Objekten, um ihren Kontext im Modell schnell wiederzufinden."
+  ],
+  "Qualification & priorisation": [
+    "Classification & prioritization",
+    "Clasificación y priorización",
+    "Classificazione e definizione delle priorità",
+    "Classificação e priorização",
+    "Klassifizierung & Priorisierung"
+  ],
+  "Organisation des sujets par sévérité et contexte de correction.": [
+    "Organize issues by severity and correction context.",
+    "Organización de las incidencias por gravedad y contexto de corrección.",
+    "Organizzazione delle issue per gravità e contesto di correzione.",
+    "Organização das ocorrências por gravidade e contexto de correção.",
+    "Organisation der Issues nach Schweregrad und Korrekturkontext."
+  ],
+  "Coordination openBIM": [
+    "openBIM coordination",
+    "Coordinación openBIM",
+    "Coordinamento openBIM",
+    "Coordenação openBIM",
+    "openBIM-Koordination"
+  ],
+  "Le BCF permet de sortir l’écart du seul rapport de contrôle pour l’intégrer au circuit de coordination entre équipes.": [
+    "BCF allows deviations to be taken beyond the check report and integrated into the coordination workflow between teams.",
+    "BCF permite trasladar las desviaciones del informe de control al flujo de coordinación entre equipos.",
+    "Il BCF consente di trasferire gli scostamenti dal report di controllo al flusso di coordinamento tra i team.",
+    "O BCF permite transferir os desvios do relatório de controlo para o fluxo de coordenação entre equipas.",
+    "BCF ermöglicht es, Abweichungen aus dem Prüfbericht in den teamübergreifenden Koordinationsprozess zu übernehmen."
+  ],
+  "Les sujets peuvent être échangés dans le workflow BCF et les anomalies restent également disponibles dans les rapports de contrôle pour assurer la traçabilité entre QA et coordination.": [
+    "Issues can be exchanged through the BCF workflow, while anomalies also remain available in check reports to ensure traceability between QA and coordination.",
+    "Las incidencias pueden intercambiarse mediante el flujo BCF y las anomalías siguen disponibles en los informes de control para garantizar la trazabilidad entre QA y coordinación.",
+    "Le issue possono essere scambiate nel flusso BCF e le anomalie restano disponibili anche nei report di controllo per garantire la tracciabilità tra QA e coordinamento.",
+    "As ocorrências podem ser partilhadas através do fluxo BCF e as anomalias permanecem disponíveis nos relatórios de controlo para assegurar a rastreabilidade entre QA e coordenação.",
+    "Issues können im BCF-Workflow ausgetauscht werden. Auffälligkeiten bleiben zudem in den Prüfberichten verfügbar, um die Rückverfolgbarkeit zwischen QA und Koordination sicherzustellen."
+  ]
+});
