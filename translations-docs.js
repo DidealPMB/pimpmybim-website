@@ -3547,3 +3547,181 @@ Object.assign(window.PMBDocTranslations, {
     "Pimp My BIM Enterprise-Dokumentation: Sicherheit, Daten, Netzwerk, Speicherung, Protokolle und Vorbereitung der IT-Bereitstellung."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Informations légales & confidentialité.": [
+    "Legal information & privacy.",
+    "Información legal y privacidad.",
+    "Informazioni legali e privacy.",
+    "Informações legais e privacidade.",
+    "Rechtliche Informationen und Datenschutz."
+  ],
+  "Cadre du site, des logiciels Pimp My BIM, des licences et du traitement des données BIM.": [
+    "Framework for the website, Pimp My BIM software, licences and BIM data processing.",
+    "Marco del sitio, del software Pimp My BIM, las licencias y el tratamiento de datos BIM.",
+    "Quadro del sito, dei software Pimp My BIM, delle licenze e del trattamento dei dati BIM.",
+    "Enquadramento do site, dos softwares Pimp My BIM, das licenças e do tratamento de dados BIM.",
+    "Rahmenbedingungen für Website, Pimp My BIM-Software, Lizenzen und BIM-Datenverarbeitung."
+  ],
+  "Sommaire juridique": [
+    "Legal contents",
+    "Índice jurídico",
+    "Indice legale",
+    "Índice jurídico",
+    "Rechtliches Inhaltsverzeichnis"
+  ],
+  "Mentions légales": [
+    "Legal notice",
+    "Aviso legal",
+    "Note legali",
+    "Aviso legal",
+    "Impressum"
+  ],
+  "Confidentialité": [
+    "Privacy",
+    "Privacidad",
+    "Privacy",
+    "Privacidade",
+    "Datenschutz"
+  ],
+  "CGU": [
+    "Terms of use",
+    "Condiciones de uso",
+    "Condizioni d’uso",
+    "Condições de utilização",
+    "Nutzungsbedingungen"
+  ],
+  "Licence logiciel": [
+    "Software licence",
+    "Licencia de software",
+    "Licenza software",
+    "Licença de software",
+    "Softwarelizenz"
+  ],
+  "CGV": [
+    "Terms of sale",
+    "Condiciones de venta",
+    "Condizioni di vendita",
+    "Condições de venda",
+    "Verkaufsbedingungen"
+  ],
+  "Données BIM": [
+    "BIM data",
+    "Datos BIM",
+    "Dati BIM",
+    "Dados BIM",
+    "BIM-Daten"
+  ],
+  "Sécurité": [
+    "Security",
+    "Seguridad",
+    "Sicurezza",
+    "Segurança",
+    "Sicherheit"
+  ],
+  "Éditeur": [
+    "Publisher",
+    "Editor",
+    "Editore",
+    "Editor",
+    "Herausgeber"
+  ],
+  "Le site et les logiciels sont édités par PIMP MY BIM.": [
+    "The website and software are published by PIMP MY BIM.",
+    "El sitio y el software son publicados por PIMP MY BIM.",
+    "Il sito e i software sono pubblicati da PIMP MY BIM.",
+    "O site e os softwares são publicados pela PIMP MY BIM.",
+    "Website und Software werden von PIMP MY BIM herausgegeben."
+  ],
+  "Forme juridique :": [
+    "Legal form:",
+    "Forma jurídica:",
+    "Forma giuridica:",
+    "Forma jurídica:",
+    "Rechtsform:"
+  ],
+  "SASU au capital de 1 000 €": [
+    "French SASU with share capital of €1,000",
+    "SASU francesa con capital social de 1 000 €",
+    "SASU francese con capitale sociale di 1 000 €",
+    "SASU francesa com capital social de 1 000 €",
+    "Französische SASU mit einem Stammkapital von 1.000 €"
+  ],
+  "Siège social :": [
+    "Registered office:",
+    "Domicilio social:",
+    "Sede legale:",
+    "Sede social:",
+    "Sitz:"
+  ],
+  "SIRET du siège :": [
+    "Registered office SIRET:",
+    "SIRET de la sede:",
+    "SIRET della sede:",
+    "SIRET da sede:",
+    "SIRET des Hauptsitzes:"
+  ],
+  "TVA intracommunautaire :": [
+    "EU VAT number:",
+    "IVA intracomunitario:",
+    "Partita IVA intracomunitaria:",
+    "IVA intracomunitário:",
+    "EU-Umsatzsteuer-ID:"
+  ],
+  "Directeur de la publication :": [
+    "Publication director:",
+    "Director de publicación:",
+    "Direttore della pubblicazione:",
+    "Diretor de publicação:",
+    "Verantwortlicher für die Veröffentlichung:"
+  ],
+  "Hébergement et domaine": [
+    "Hosting and domain",
+    "Alojamiento y dominio",
+    "Hosting e dominio",
+    "Alojamento e domínio",
+    "Hosting und Domain"
+  ],
+  "Le site est publié via Cloudflare Pages et Workers. Cloudflare R2 héberge les fichiers de distribution. Le domaine est enregistré auprès d’OVHcloud, qui héberge également le serveur de comptes et de licences. GitHub assure la gestion du code source. Coordonnées publiques : Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, États-Unis ; OVH SAS, 2 rue Kellermann, 59100 Roubaix, France. Les entités contractuelles exactes restent à confirmer.": [
+    "The website is published via Cloudflare Pages and Workers. Cloudflare R2 hosts distribution files. The domain is registered with OVHcloud, which also hosts the account and licence server. GitHub manages source code. Public contact details: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA; OVH SAS, 2 rue Kellermann, 59100 Roubaix, France. The exact contracting entities remain to be confirmed.",
+    "El sitio se publica mediante Cloudflare Pages y Workers. Cloudflare R2 aloja los archivos de distribución. El dominio está registrado en OVHcloud, que también aloja el servidor de cuentas y licencias. GitHub gestiona el código fuente. Datos públicos: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, Estados Unidos; OVH SAS, 2 rue Kellermann, 59100 Roubaix, Francia. Las entidades contractuales exactas están pendientes de confirmación.",
+    "Il sito è pubblicato tramite Cloudflare Pages e Workers. Cloudflare R2 ospita i file di distribuzione. Il dominio è registrato presso OVHcloud, che ospita anche il server account e licenze. GitHub gestisce il codice sorgente. Recapiti pubblici: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, Stati Uniti; OVH SAS, 2 rue Kellermann, 59100 Roubaix, Francia. Le esatte entità contrattuali restano da confermare.",
+    "O site é publicado através de Cloudflare Pages e Workers. Cloudflare R2 aloja os ficheiros de distribuição. O domínio está registado na OVHcloud, que também aloja o servidor de contas e licenças. GitHub gere o código-fonte. Contactos públicos: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, Estados Unidos; OVH SAS, 2 rue Kellermann, 59100 Roubaix, França. As entidades contratuais exatas estão por confirmar.",
+    "Die Website wird über Cloudflare Pages und Workers veröffentlicht. Cloudflare R2 hostet die Distributionsdateien. Die Domain ist bei OVHcloud registriert, wo auch der Konto- und Lizenzserver gehostet wird. GitHub verwaltet den Quellcode. Öffentliche Kontaktdaten: Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA; OVH SAS, 2 rue Kellermann, 59100 Roubaix, Frankreich. Die genauen Vertragsparteien sind noch zu bestätigen."
+  ],
+  "Propriété intellectuelle": [
+    "Intellectual property",
+    "Propiedad intelectual",
+    "Proprietà intellettuale",
+    "Propriedade intelectual",
+    "Geistiges Eigentum"
+  ],
+  "Sauf mention contraire, les textes, interfaces, éléments graphiques, captures, documentation, identité visuelle et composants logiciels propres à Pimp My BIM sont protégés par les droits applicables. La consultation du site n’emporte aucun transfert de propriété.": [
+    "Unless otherwise stated, Pimp My BIM's own texts, interfaces, graphics, screenshots, documentation, visual identity and software components are protected by applicable rights. Browsing the website does not transfer ownership.",
+    "Salvo indicación contraria, los textos, interfaces, gráficos, capturas, documentación, identidad visual y componentes de software propios de Pimp My BIM están protegidos por los derechos aplicables. Consultar el sitio no implica transferencia de propiedad.",
+    "Salvo diversa indicazione, testi, interfacce, elementi grafici, schermate, documentazione, identità visiva e componenti software propri di Pimp My BIM sono protetti dai diritti applicabili. La consultazione del sito non comporta alcun trasferimento di proprietà.",
+    "Salvo indicação em contrário, os textos, interfaces, elementos gráficos, capturas, documentação, identidade visual e componentes de software próprios da Pimp My BIM estão protegidos pelos direitos aplicáveis. A consulta do site não implica transferência de propriedade.",
+    "Sofern nicht anders angegeben, sind eigene Texte, Oberflächen, Grafiken, Screenshots, Dokumentation, visuelle Identität und Softwarekomponenten von Pimp My BIM durch die geltenden Rechte geschützt. Der Besuch der Website bewirkt keine Eigentumsübertragung."
+  ],
+  "Autodesk et Revit sont des marques de leurs titulaires respectifs. Pimp My BIM est un produit indépendant et n’est pas présenté comme un produit édité ou certifié par Autodesk, sauf mention expresse contraire.": [
+    "Autodesk and Revit are trademarks of their respective owners. Pimp My BIM is an independent product and is not presented as published or certified by Autodesk unless expressly stated otherwise.",
+    "Autodesk y Revit son marcas de sus respectivos titulares. Pimp My BIM es un producto independiente y no se presenta como publicado o certificado por Autodesk, salvo indicación expresa en contrario.",
+    "Autodesk e Revit sono marchi dei rispettivi titolari. Pimp My BIM è un prodotto indipendente e non è presentato come pubblicato o certificato da Autodesk, salvo espressa indicazione contraria.",
+    "Autodesk e Revit são marcas dos respetivos titulares. Pimp My BIM é um produto independente e não é apresentado como publicado ou certificado pela Autodesk, salvo indicação expressa em contrário.",
+    "Autodesk und Revit sind Marken ihrer jeweiligen Inhaber. Pimp My BIM ist ein unabhängiges Produkt und wird nicht als von Autodesk herausgegeben oder zertifiziert dargestellt, sofern nicht ausdrücklich anders angegeben."
+  ],
+  "Informations légales & confidentialité — Pimp My BIM": [
+    "Legal information & privacy — Pimp My BIM",
+    "Información legal y privacidad — Pimp My BIM",
+    "Informazioni legali e privacy — Pimp My BIM",
+    "Informações legais e privacidade — Pimp My BIM",
+    "Rechtliche Informationen und Datenschutz — Pimp My BIM"
+  ],
+  "Mentions légales, confidentialité, cookies, CGU, licences logicielles, sécurité et traitement des données BIM de Pimp My BIM.": [
+    "Pimp My BIM legal notice, privacy, cookies, terms of use, software licences, security and BIM data processing.",
+    "Aviso legal, privacidad, cookies, condiciones de uso, licencias de software, seguridad y tratamiento de datos BIM de Pimp My BIM.",
+    "Note legali, privacy, cookie, condizioni d’uso, licenze software, sicurezza e trattamento dei dati BIM di Pimp My BIM.",
+    "Aviso legal, privacidade, cookies, condições de utilização, licenças de software, segurança e tratamento de dados BIM da Pimp My BIM.",
+    "Impressum, Datenschutz, Cookies, Nutzungsbedingungen, Softwarelizenzen, Sicherheit und BIM-Datenverarbeitung von Pimp My BIM."
+  ]
+});
