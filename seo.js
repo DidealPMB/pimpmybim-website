@@ -47,6 +47,17 @@
     for(const selector of ['meta[property="og:description"]','meta[name="twitter:description"]'])
       document.querySelector(selector)?.setAttribute('content',currentDescription);
     document.querySelector('meta[property="og:locale"]')?.setAttribute('content',localeMap[document.documentElement.lang]||'fr_FR');
+    if(isBlogArticle&&document.querySelector('main article[lang]')){
+      const script=document.head.querySelector('script[type="application/ld+json"]');
+      try{
+        const data=JSON.parse(script.textContent);
+        if(['Article','BlogPosting','NewsArticle'].includes(data['@type'])){
+          data.headline=(document.querySelector('main h1')?.textContent||currentTitle).trim();
+          data.description=currentDescription;data.inLanguage=document.documentElement.lang;
+          script.textContent=JSON.stringify(data);
+        }
+      }catch{}
+    }
     if(/^\/docs-app(?:\.html)?\/?$/.test(path)){
       const script=document.head.querySelector('script[type="application/ld+json"]');
       try{
