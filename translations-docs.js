@@ -2771,3 +2771,314 @@ Object.assign(window.PMBDocTranslations, {
     "Produktdokumentation der PMB IFC Platform: IFC-Projekte, Viewer, BCF, Qualitätskontrolle, Benutzerkonten, Lizenzen, Berechtigungen, Aktivierungen, Historie und Berichte."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "PMB · ARCHITECTURE": [
+    "PMB · ARCHITECTURE",
+    "PMB · ARQUITECTURA",
+    "PMB · ARCHITETTURA",
+    "PMB · ARQUITETURA",
+    "PMB · ARCHITEKTUR"
+  ],
+  "Architecture technique.": [
+    "Technical architecture.",
+    "Arquitectura técnica.",
+    "Architettura tecnica.",
+    "Arquitetura técnica.",
+    "Technische Architektur."
+  ],
+  "Une vue d’exploitation du plugin Revit : composants, Revit API, stockage local, transactions, dépendances, logs et reporting.": [
+    "An operational overview of the Revit plugin: components, Revit API, local storage, transactions, dependencies, logs and reporting.",
+    "Una visión operativa del plugin Revit: componentes, API Revit, almacenamiento local, transacciones, dependencias, registros e informes.",
+    "Una panoramica operativa del plugin Revit: componenti, API Revit, archiviazione locale, transazioni, dipendenze, log e report.",
+    "Uma visão operacional do plugin Revit: componentes, API Revit, armazenamento local, transações, dependências, registos e relatórios.",
+    "Ein Betriebsüberblick über das Revit-Plugin: Komponenten, Revit API, lokale Speicherung, Transaktionen, Abhängigkeiten, Protokolle und Berichte."
+  ],
+  "Architecture générale": [
+    "General architecture",
+    "Arquitectura general",
+    "Architettura generale",
+    "Arquitetura geral",
+    "Allgemeine Architektur"
+  ],
+  "PMB est chargé dans Autodesk Revit comme add-in .NET. Les commandes du ruban appellent une couche de services spécialisée ; celle-ci lit ou modifie le document via l’API Revit et alimente les moteurs de contrôle, de données, de coordination et de reporting.": [
+    "PMB is loaded into Autodesk Revit as a .NET add-in. Ribbon commands call a specialised service layer that reads or modifies the document through the Revit API and feeds the checking, data, coordination and reporting engines.",
+    "PMB se carga en Autodesk Revit como complemento .NET. Los comandos de la cinta llaman a una capa de servicios especializada que lee o modifica el documento mediante la API Revit y alimenta los motores de control, datos, coordinación e informes.",
+    "PMB viene caricato in Autodesk Revit come add-in .NET. I comandi della barra multifunzione richiamano uno strato di servizi specializzato che legge o modifica il documento tramite l’API Revit e alimenta i motori di controllo, dati, coordinamento e report.",
+    "O PMB é carregado no Autodesk Revit como add-in .NET. Os comandos do friso chamam uma camada de serviços especializada que lê ou modifica o documento através da API Revit e alimenta os motores de controlo, dados, coordenação e relatórios.",
+    "PMB wird als .NET-Add-in in Autodesk Revit geladen. Die Menübandbefehle rufen eine spezialisierte Dienstschicht auf, die das Dokument über die Revit API liest oder ändert und die Prüf-, Daten-, Koordinations- und Berichtsmodule versorgt."
+  ],
+  "Autodesk Revit + Revit API": [
+    "Autodesk Revit + Revit API",
+    "Autodesk Revit + Revit API",
+    "Autodesk Revit + Revit API",
+    "Autodesk Revit + Revit API",
+    "Autodesk Revit + Revit API"
+  ],
+  "↓": [
+    "↓",
+    "↓",
+    "↓",
+    "↓",
+    "↓"
+  ],
+  "PMB Add-in · commandes · ruban · fenêtres WPF / panneaux": [
+    "PMB Add-in · commands · ribbon · WPF windows / panels",
+    "PMB Add-in · comandos · cinta · ventanas WPF / paneles",
+    "PMB Add-in · comandi · barra multifunzione · finestre WPF / pannelli",
+    "PMB Add-in · comandos · friso · janelas WPF / painéis",
+    "PMB Add-in · Befehle · Menüband · WPF-Fenster / Bereiche"
+  ],
+  "Services PMB · Data · QA · Coordination · IFC · Productivité": [
+    "PMB services · Data · QA · Coordination · IFC · Productivity",
+    "Servicios PMB · Datos · QA · Coordinación · IFC · Productividad",
+    "Servizi PMB · Dati · QA · Coordinamento · IFC · Produttività",
+    "Serviços PMB · Dados · QA · Coordenação · IFC · Produtividade",
+    "PMB-Dienste · Daten · QA · Koordination · IFC · Produktivität"
+  ],
+  "Revit Document / fichiers locaux / BCF / Excel / reporting": [
+    "Revit Document / local files / BCF / Excel / reporting",
+    "Revit Document / archivos locales / BCF / Excel / informes",
+    "Revit Document / file locali / BCF / Excel / report",
+    "Revit Document / ficheiros locais / BCF / Excel / relatórios",
+    "Revit Document / lokale Dateien / BCF / Excel / Berichte"
+  ],
+  "Runtime & dépendances": [
+    "Runtime & dependencies",
+    "Runtime y dependencias",
+    "Runtime e dipendenze",
+    "Runtime e dependências",
+    "Laufzeit und Abhängigkeiten"
+  ],
+  "Revit 2023–2024": [
+    "Revit 2023–2024",
+    "Revit 2023–2024",
+    "Revit 2023–2024",
+    "Revit 2023–2024",
+    "Revit 2023–2024"
+  ],
+  "La branche Revit 2023 est compilée en x64 sur .NET Framework 4.8 et référence directement RevitAPI et RevitAPIUI. La matrice PMB adapte le runtime aux générations de Revit supportées.": [
+    "The Revit 2023 branch is compiled for x64 on .NET Framework 4.8 and directly references RevitAPI and RevitAPIUI. The PMB matrix adapts the runtime to supported Revit generations.",
+    "La rama Revit 2023 se compila para x64 en .NET Framework 4.8 y referencia directamente RevitAPI y RevitAPIUI. La matriz PMB adapta el runtime a las generaciones de Revit compatibles.",
+    "Il ramo Revit 2023 è compilato per x64 su .NET Framework 4.8 e fa riferimento direttamente a RevitAPI e RevitAPIUI. La matrice PMB adatta il runtime alle generazioni di Revit supportate.",
+    "O ramo Revit 2023 é compilado para x64 em .NET Framework 4.8 e referencia diretamente RevitAPI e RevitAPIUI. A matriz PMB adapta o runtime às gerações do Revit suportadas.",
+    "Der Revit-2023-Zweig wird für x64 unter .NET Framework 4.8 kompiliert und referenziert RevitAPI und RevitAPIUI direkt. Die PMB-Matrix passt die Laufzeit an die unterstützten Revit-Generationen an."
+  ],
+  "Bibliothèques": [
+    "Libraries",
+    "Bibliotecas",
+    "Librerie",
+    "Bibliotecas",
+    "Bibliotheken"
+  ],
+  "Le build utilise notamment ClosedXML / OpenXML pour les workflows Excel et PDFsharp pour la génération PDF. Les dépendances sont résolues avec l’assembly PMB au runtime.": [
+    "The build uses ClosedXML / OpenXML for Excel workflows and PDFsharp for PDF generation, among other libraries. Dependencies are resolved with the PMB assembly at runtime.",
+    "La compilación utiliza, entre otras bibliotecas, ClosedXML / OpenXML para flujos Excel y PDFsharp para generar PDF. Las dependencias se resuelven con el ensamblado PMB en tiempo de ejecución.",
+    "La build utilizza tra l’altro ClosedXML / OpenXML per i flussi Excel e PDFsharp per generare PDF. Le dipendenze vengono risolte con l’assembly PMB a runtime.",
+    "A compilação utiliza, entre outras bibliotecas, ClosedXML / OpenXML para fluxos Excel e PDFsharp para gerar PDF. As dependências são resolvidas com o assembly PMB em runtime.",
+    "Der Build nutzt unter anderem ClosedXML / OpenXML für Excel-Workflows und PDFsharp zur PDF-Erzeugung. Abhängigkeiten werden zur Laufzeit mit der PMB-Assembly aufgelöst."
+  ],
+  "Accès au modèle Revit": [
+    "Revit model access",
+    "Acceso al modelo Revit",
+    "Accesso al modello Revit",
+    "Acesso ao modelo Revit",
+    "Zugriff auf das Revit-Modell"
+  ],
+  "Les modules séparent l’interface, les commandes et les services métier. Les opérations de lecture exploitent les objets et collecteurs de l’API Revit. Lorsqu’une fonction modifie le document — paramètres, familles, espaces, sous-projets ou autres données — l’écriture est exécutée dans le contexte transactionnel imposé par Revit. Une opération non validée n’est pas présentée comme une modification persistée.": [
+    "Modules separate the interface, commands and business services. Read operations use Revit API objects and collectors. When a function modifies the document — parameters, families, spaces, worksets or other data — writes take place within the transaction context required by Revit. An uncommitted operation is not presented as a persisted change.",
+    "Los módulos separan la interfaz, los comandos y los servicios de negocio. Las lecturas utilizan objetos y colectores de la API Revit. Cuando una función modifica el documento — parámetros, familias, espacios, subproyectos u otros datos — la escritura se realiza en el contexto transaccional exigido por Revit. Una operación no confirmada no se presenta como un cambio persistente.",
+    "I moduli separano interfaccia, comandi e servizi applicativi. Le letture utilizzano oggetti e collector dell’API Revit. Quando una funzione modifica il documento — parametri, famiglie, spazi, workset o altri dati — la scrittura avviene nel contesto transazionale richiesto da Revit. Un’operazione non confermata non viene presentata come modifica persistente.",
+    "Os módulos separam a interface, os comandos e os serviços de negócio. As leituras utilizam objetos e coletores da API Revit. Quando uma função modifica o documento — parâmetros, famílias, espaços, worksets ou outros dados — a escrita ocorre no contexto transacional exigido pelo Revit. Uma operação não confirmada não é apresentada como alteração persistente.",
+    "Die Module trennen Oberfläche, Befehle und Fachdienste. Lesevorgänge nutzen Objekte und Kollektoren der Revit API. Ändert eine Funktion das Dokument — Parameter, Familien, MEP-Räume, Bearbeitungsbereiche oder andere Daten — erfolgt der Schreibvorgang im von Revit vorgeschriebenen Transaktionskontext. Ein nicht bestätigter Vorgang wird nicht als dauerhaft gespeicherte Änderung dargestellt."
+  ],
+  "Les modules qui proposent une prévisualisation ou un dry-run permettent de contrôler le périmètre avant l’écriture lorsque cette fonction est disponible.": [
+    "Modules offering a preview or dry run allow the scope to be checked before writing, where this feature is available.",
+    "Los módulos con vista previa o dry-run permiten comprobar el alcance antes de escribir cuando esta función está disponible.",
+    "I moduli con anteprima o dry-run consentono di verificare l’ambito prima della scrittura, quando la funzione è disponibile.",
+    "Os módulos com pré-visualização ou dry-run permitem verificar o âmbito antes da escrita, quando esta função está disponível.",
+    "Module mit Vorschau oder Dry-Run ermöglichen die Prüfung des Umfangs vor dem Schreiben, sofern diese Funktion verfügbar ist."
+  ],
+  "Stockage local": [
+    "Local storage",
+    "Almacenamiento local",
+    "Archiviazione locale",
+    "Armazenamento local",
+    "Lokale Speicherung"
+  ],
+  "Donnée": [
+    "Data",
+    "Dato",
+    "Dato",
+    "Dado",
+    "Daten"
+  ],
+  "Emplacement / comportement": [
+    "Location / behaviour",
+    "Ubicación / comportamiento",
+    "Posizione / comportamento",
+    "Localização / comportamento",
+    "Speicherort / Verhalten"
+  ],
+  "Finalité": [
+    "Purpose",
+    "Finalidad",
+    "Finalità",
+    "Finalidade",
+    "Zweck"
+  ],
+  "Paramètres PMB": [
+    "PMB settings",
+    "Configuración PMB",
+    "Impostazioni PMB",
+    "Definições PMB",
+    "PMB-Einstellungen"
+  ],
+  "Langue, thème, options de reporting, branding et préférences.": [
+    "Language, theme, reporting options, branding and preferences.",
+    "Idioma, tema, opciones de informes, identidad visual y preferencias.",
+    "Lingua, tema, opzioni di report, branding e preferenze.",
+    "Idioma, tema, opções de relatórios, branding e preferências.",
+    "Sprache, Design, Berichtsoptionen, Branding und Einstellungen."
+  ],
+  "Logs": [
+    "Logs",
+    "Registros",
+    "Log",
+    "Registos",
+    "Protokolle"
+  ],
+  "Diagnostic local. Les entrées peuvent contenir utilisateur Windows, nom de machine, version PMB, niveau et contexte d’erreur.": [
+    "Local diagnostics. Entries may contain Windows user, machine name, PMB version, level and error context.",
+    "Diagnóstico local. Las entradas pueden contener usuario de Windows, nombre del equipo, versión PMB, nivel y contexto del error.",
+    "Diagnostica locale. Le voci possono contenere utente Windows, nome del computer, versione PMB, livello e contesto dell’errore.",
+    "Diagnóstico local. As entradas podem conter utilizador Windows, nome do computador, versão PMB, nível e contexto do erro.",
+    "Lokale Diagnose. Einträge können Windows-Benutzer, Rechnernamen, PMB-Version, Stufe und Fehlerkontext enthalten."
+  ],
+  "Session mémorisée": [
+    "Remembered session",
+    "Sesión recordada",
+    "Sessione memorizzata",
+    "Sessão memorizada",
+    "Gespeicherte Sitzung"
+  ],
+  "Session locale lorsque « se souvenir de moi » est utilisé. Le contenu est protégé par Windows DPAPI pour l’utilisateur courant.": [
+    "Local session when “remember me” is used. Content is protected by Windows DPAPI for the current user.",
+    "Sesión local al usar «recordarme». El contenido está protegido por Windows DPAPI para el usuario actual.",
+    "Sessione locale quando si usa «ricordami». Il contenuto è protetto da Windows DPAPI per l’utente corrente.",
+    "Sessão local ao utilizar «lembrar-me». O conteúdo é protegido pelo Windows DPAPI para o utilizador atual.",
+    "Lokale Sitzung bei Verwendung von „Angemeldet bleiben“. Der Inhalt wird durch Windows DPAPI für den aktuellen Benutzer geschützt."
+  ],
+  "Exports": [
+    "Exports",
+    "Exportaciones",
+    "Esportazioni",
+    "Exportações",
+    "Exporte"
+  ],
+  "Emplacement choisi par l’utilisateur": [
+    "Location selected by the user",
+    "Ubicación elegida por el usuario",
+    "Posizione scelta dall’utente",
+    "Localização escolhida pelo utilizador",
+    "Vom Benutzer gewählter Speicherort"
+  ],
+  "Excel, CSV, HTML, PDF et BCF selon le module.": [
+    "Excel, CSV, HTML, PDF and BCF depending on the module.",
+    "Excel, CSV, HTML, PDF y BCF según el módulo.",
+    "Excel, CSV, HTML, PDF e BCF secondo il modulo.",
+    "Excel, CSV, HTML, PDF e BCF conforme o módulo.",
+    "Excel, CSV, HTML, PDF und BCF je nach Modul."
+  ],
+  "Authentification & protection locale": [
+    "Authentication & local protection",
+    "Autenticación y protección local",
+    "Autenticazione e protezione locale",
+    "Autenticação e proteção local",
+    "Authentifizierung und lokaler Schutz"
+  ],
+  "Le dépôt Revit intègre PMB License V2, qui utilise le service HTTPS license.pimpmybim.fr pour authentifier les comptes et délivrer les droits par produit. Les mots de passe sont hachés côté serveur. Les sessions mémorisées sont protégées localement par Windows DPAPI, portée utilisateur courant. Les jetons de licence signés permettent de vérifier les droits hors ligne pendant leur durée de validité.": [
+    "The Revit repository integrates PMB License V2, which uses the HTTPS service license.pimpmybim.fr to authenticate accounts and grant product-specific entitlements. Passwords are hashed server-side. Remembered sessions are protected locally by Windows DPAPI with current-user scope. Signed licence tokens allow offline entitlement verification during their validity period.",
+    "El repositorio Revit integra PMB License V2, que utiliza el servicio HTTPS license.pimpmybim.fr para autenticar cuentas y conceder derechos por producto. Las contraseñas se someten a hash en el servidor. Las sesiones recordadas se protegen localmente con Windows DPAPI, con ámbito del usuario actual. Los tokens de licencia firmados permiten verificar derechos sin conexión durante su periodo de validez.",
+    "Il repository Revit integra PMB License V2, che usa il servizio HTTPS license.pimpmybim.fr per autenticare gli account e assegnare diritti per prodotto. Le password sono sottoposte a hashing lato server. Le sessioni memorizzate sono protette localmente da Windows DPAPI nell’ambito dell’utente corrente. I token di licenza firmati consentono di verificare i diritti offline durante la loro validità.",
+    "O repositório Revit integra PMB License V2, que utiliza o serviço HTTPS license.pimpmybim.fr para autenticar contas e atribuir direitos por produto. As palavras-passe são sujeitas a hash no servidor. As sessões memorizadas são protegidas localmente pelo Windows DPAPI no âmbito do utilizador atual. Os tokens de licença assinados permitem verificar direitos offline durante a sua validade.",
+    "Das Revit-Repository integriert PMB License V2, das den HTTPS-Dienst license.pimpmybim.fr zur Kontoauthentifizierung und Vergabe produktbezogener Rechte nutzt. Passwörter werden serverseitig gehasht. Gespeicherte Sitzungen werden lokal durch Windows DPAPI im Geltungsbereich des aktuellen Benutzers geschützt. Signierte Lizenztoken ermöglichen die Offline-Prüfung der Rechte während ihrer Gültigkeit."
+  ],
+  "Le portail web et les applications utilisent un service de comptes commun, distinct des traitements BIM locaux. L’API de licences est hébergée sur OVHcloud avec PostgreSQL. Le site et les fichiers de distribution utilisent Cloudflare Pages, Workers et R2. Les mises à jour Revit utilisent des manifests signés ECDSA P-256, une vérification SHA-256 et un updater externe avec installation côte à côte et retour arrière. Le parcours beta.37 → beta.38 a été testé sur Revit 2023. Les autres profils et le déploiement en entreprise restent à qualifier.": [
+    "The web portal and applications use a shared account service separate from local BIM processing. The licensing API is hosted on OVHcloud with PostgreSQL. The website and distribution files use Cloudflare Pages, Workers and R2. Revit updates use ECDSA P-256 signed manifests, SHA-256 verification and an external updater with side-by-side installation and rollback. The beta.37 → beta.38 path was tested on Revit 2023. Other profiles and enterprise deployment remain to be qualified.",
+    "El portal web y las aplicaciones utilizan un servicio de cuentas común, separado del procesamiento BIM local. La API de licencias se aloja en OVHcloud con PostgreSQL. El sitio y los archivos de distribución utilizan Cloudflare Pages, Workers y R2. Las actualizaciones Revit usan manifiestos firmados ECDSA P-256, verificación SHA-256 y un actualizador externo con instalación en paralelo y reversión. Se probó el recorrido beta.37 → beta.38 en Revit 2023. Los demás perfiles y el despliegue empresarial quedan por cualificar.",
+    "Il portale web e le applicazioni usano un servizio account comune, distinto dalle elaborazioni BIM locali. L’API delle licenze è ospitata su OVHcloud con PostgreSQL. Il sito e i file di distribuzione usano Cloudflare Pages, Workers e R2. Gli aggiornamenti Revit utilizzano manifest firmati ECDSA P-256, verifica SHA-256 e un updater esterno con installazione affiancata e rollback. Il percorso beta.37 → beta.38 è stato testato su Revit 2023. Gli altri profili e il deployment aziendale restano da qualificare.",
+    "O portal web e as aplicações utilizam um serviço de contas comum, separado do processamento BIM local. A API de licenças está alojada na OVHcloud com PostgreSQL. O site e os ficheiros de distribuição utilizam Cloudflare Pages, Workers e R2. As atualizações Revit usam manifestos assinados ECDSA P-256, verificação SHA-256 e um atualizador externo com instalação lado a lado e reversão. O percurso beta.37 → beta.38 foi testado no Revit 2023. Os restantes perfis e a implementação empresarial ainda carecem de qualificação.",
+    "Webportal und Anwendungen nutzen einen gemeinsamen Kontodienst, getrennt von der lokalen BIM-Verarbeitung. Die Lizenz-API wird bei OVHcloud mit PostgreSQL gehostet. Website und Distributionsdateien nutzen Cloudflare Pages, Workers und R2. Revit-Updates verwenden ECDSA P-256-signierte Manifeste, SHA-256-Prüfung und einen externen Updater mit paralleler Installation und Rollback. Der Pfad beta.37 → beta.38 wurde unter Revit 2023 getestet. Andere Profile und die Unternehmensbereitstellung sind noch zu qualifizieren."
+  ],
+  "Logs & gestion des erreurs": [
+    "Logs & error handling",
+    "Registros y gestión de errores",
+    "Log e gestione degli errori",
+    "Registos e gestão de erros",
+    "Protokolle und Fehlerbehandlung"
+  ],
+  "PMB dispose d’un logger local INFO / WARN / ERROR. Le logger est conçu pour ne pas provoquer l’arrêt de Revit en cas d’échec d’écriture du journal. Les exceptions gérées peuvent être consignées avec leur contexte technique afin de faciliter le support.": [
+    "PMB has a local INFO / WARN / ERROR logger. It is designed not to cause Revit to stop if log writing fails. Handled exceptions may be recorded with their technical context to facilitate support.",
+    "PMB dispone de un registrador local INFO / WARN / ERROR. Está diseñado para no detener Revit si falla la escritura del registro. Las excepciones gestionadas pueden registrarse con su contexto técnico para facilitar el soporte.",
+    "PMB dispone di un logger locale INFO / WARN / ERROR. È progettato per non arrestare Revit in caso di errore di scrittura del log. Le eccezioni gestite possono essere registrate con il contesto tecnico per facilitare il supporto.",
+    "O PMB dispõe de um logger local INFO / WARN / ERROR. Foi concebido para não parar o Revit se a escrita do registo falhar. As exceções tratadas podem ser registadas com o contexto técnico para facilitar o suporte.",
+    "PMB verfügt über einen lokalen INFO / WARN / ERROR-Logger. Er ist so ausgelegt, dass Revit bei einem Fehler beim Schreiben des Protokolls nicht beendet wird. Behandelte Ausnahmen können mit ihrem technischen Kontext zur Unterstützung des Supports protokolliert werden."
+  ],
+  "Les fichiers de logs restent locaux au poste dans l’implémentation auditée ; aucune transmission automatique de ces journaux n’est documentée ici.": [
+    "Log files remain local to the workstation in the audited implementation; no automatic transmission of these logs is documented here.",
+    "Los archivos de registro permanecen en el equipo local en la implementación auditada; aquí no se documenta ninguna transmisión automática de estos registros.",
+    "I file di log restano locali alla postazione nell’implementazione verificata; qui non è documentata alcuna trasmissione automatica dei log.",
+    "Os ficheiros de registo permanecem locais ao posto de trabalho na implementação auditada; não está documentada aqui qualquer transmissão automática destes registos.",
+    "Die Protokolldateien bleiben in der geprüften Implementierung lokal auf dem Arbeitsplatzrechner; eine automatische Übertragung dieser Protokolle ist hier nicht dokumentiert."
+  ],
+  "Le moteur de reporting constitue une couche transverse utilisée par plusieurs modules. Les sorties disponibles dépendent du module et de l’édition : HTML, PDF, Excel, CSV et BCF. Le branding est configurable avec le nom de société, un logo, un template et des couleurs principales, secondaires et de sévérité afin d’adapter les livrables à l’identité du client ou du projet.": [
+    "The reporting engine is a shared layer used by several modules. Available outputs depend on the module and edition: HTML, PDF, Excel, CSV and BCF. Branding can be configured with a company name, logo, template and primary, secondary and severity colours to adapt deliverables to the client or project identity.",
+    "El motor de informes es una capa transversal utilizada por varios módulos. Las salidas disponibles dependen del módulo y la edición: HTML, PDF, Excel, CSV y BCF. La identidad visual se configura con nombre de empresa, logotipo, plantilla y colores primarios, secundarios y de gravedad para adaptar los entregables al cliente o proyecto.",
+    "Il motore di report è uno strato trasversale usato da diversi moduli. Gli output disponibili dipendono dal modulo e dall’edizione: HTML, PDF, Excel, CSV e BCF. Il branding è configurabile con nome aziendale, logo, template e colori primari, secondari e di gravità per adattare i deliverable al cliente o progetto.",
+    "O motor de relatórios é uma camada transversal utilizada por vários módulos. Os formatos disponíveis dependem do módulo e da edição: HTML, PDF, Excel, CSV e BCF. O branding é configurável com nome da empresa, logótipo, modelo e cores primárias, secundárias e de gravidade para adaptar os entregáveis ao cliente ou projeto.",
+    "Die Berichtsengine ist eine modulübergreifende Schicht. Verfügbare Ausgaben hängen von Modul und Edition ab: HTML, PDF, Excel, CSV und BCF. Das Branding lässt sich mit Firmenname, Logo, Vorlage sowie Primär-, Sekundär- und Schweregradfarben an die Identität des Kunden oder Projekts anpassen."
+  ],
+  "Limites de cette documentation": [
+    "Documentation limitations",
+    "Límites de esta documentación",
+    "Limiti della documentazione",
+    "Limites desta documentação",
+    "Grenzen dieser Dokumentation"
+  ],
+  "Cette page documente uniquement les comportements vérifiés dans le dépôt PMB audité. Elle n’affirme pas la compatibilité d’un environnement d’entreprise, d’un mode de déploiement ou d’un service réseau tant que celui-ci n’a pas été validé. Les exigences DSI/RSSI sont regroupées dans la documentation Enterprise.": [
+    "This page documents only behaviour verified in the audited PMB repository. It does not claim compatibility with an enterprise environment, deployment method or network service until validated. IT and information security requirements are grouped in the Enterprise documentation.",
+    "Esta página documenta únicamente los comportamientos verificados en el repositorio PMB auditado. No afirma la compatibilidad con un entorno empresarial, método de despliegue o servicio de red hasta su validación. Los requisitos de TI y seguridad de la información se agrupan en la documentación Enterprise.",
+    "Questa pagina documenta solo i comportamenti verificati nel repository PMB esaminato. Non afferma la compatibilità con ambienti aziendali, modalità di deployment o servizi di rete finché non siano validati. I requisiti IT e di sicurezza informatica sono raccolti nella documentazione Enterprise.",
+    "Esta página documenta apenas os comportamentos verificados no repositório PMB auditado. Não afirma a compatibilidade com ambientes empresariais, modos de implementação ou serviços de rede até à sua validação. Os requisitos de TI e segurança da informação estão reunidos na documentação Enterprise.",
+    "Diese Seite dokumentiert ausschließlich im geprüften PMB-Repository verifiziertes Verhalten. Sie behauptet keine Kompatibilität mit Unternehmensumgebungen, Bereitstellungsverfahren oder Netzwerkdiensten, solange diese nicht validiert sind. IT- und Informationssicherheitsanforderungen sind in der Enterprise-Dokumentation zusammengefasst."
+  ],
+  "Sécurité & déploiement →": [
+    "Security & deployment →",
+    "Seguridad y despliegue →",
+    "Sicurezza e deployment →",
+    "Segurança e implementação →",
+    "Sicherheit und Bereitstellung →"
+  ],
+  "Modules du plugin": [
+    "Plugin modules",
+    "Módulos del plugin",
+    "Moduli del plugin",
+    "Módulos do plugin",
+    "Plugin-Module"
+  ],
+  "Architecture technique — Pimp My BIM": [
+    "Technical architecture — Pimp My BIM",
+    "Arquitectura técnica — Pimp My BIM",
+    "Architettura tecnica — Pimp My BIM",
+    "Arquitetura técnica — Pimp My BIM",
+    "Technische Architektur — Pimp My BIM"
+  ],
+  "Architecture technique du plugin Pimp My BIM : Revit API, services, stockage local, transactions, logs, dépendances et reporting.": [
+    "Technical architecture of the Pimp My BIM plugin: Revit API, services, local storage, transactions, logs, dependencies and reporting.",
+    "Arquitectura técnica del plugin Pimp My BIM: API Revit, servicios, almacenamiento local, transacciones, registros, dependencias e informes.",
+    "Architettura tecnica del plugin Pimp My BIM: API Revit, servizi, archiviazione locale, transazioni, log, dipendenze e report.",
+    "Arquitetura técnica do plugin Pimp My BIM: API Revit, serviços, armazenamento local, transações, registos, dependências e relatórios.",
+    "Technische Architektur des Pimp My BIM-Plugins: Revit API, Dienste, lokale Speicherung, Transaktionen, Protokolle, Abhängigkeiten und Berichte."
+  ]
+});
