@@ -4332,3 +4332,139 @@ Object.assign(window.PMBDocTranslations, {
     "Vor Vertriebsbeginn zu bestätigen: aktualisierte RCS-Registrierung und Validierung der Umsatzsteuer-ID, Speicherfristen, endgültige Liste der Auftragsverarbeiter, vertragliche Kontaktdaten der Hostinganbieter und B2B/B2C-Bedingungen. Die endgültigen Vertragsklauseln sollten vor den ersten Verkäufen professionell rechtlich geprüft werden."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "LEGAL CENTER": [
+    "LEGAL CENTER",
+    "CENTRO LEGAL",
+    "CENTRO LEGALE",
+    "CENTRO LEGAL",
+    "RECHTLICHES"
+  ],
+  "Cookies": [
+    "Cookies",
+    "Cookies",
+    "Cookie",
+    "Cookies",
+    "Cookies"
+  ],
+  "Contact :": [
+    "Contact:",
+    "Contacto:",
+    "Contatto:",
+    "Contacto:",
+    "Kontakt:"
+  ],
+  "et": [
+    "and",
+    "y",
+    "e",
+    "e",
+    "und"
+  ],
+  "65 rue de la Chasse, 93130 Noisy-le-Sec, France": [
+    "65 rue de la Chasse, 93130 Noisy-le-Sec, France",
+    "65 rue de la Chasse, 93130 Noisy-le-Sec, France",
+    "65 rue de la Chasse, 93130 Noisy-le-Sec, France",
+    "65 rue de la Chasse, 93130 Noisy-le-Sec, France",
+    "65 rue de la Chasse, 93130 Noisy-le-Sec, France"
+  ],
+  "SIREN :": [
+    "SIREN :",
+    "SIREN :",
+    "SIREN :",
+    "SIREN :",
+    "SIREN :"
+  ],
+  "891 644 940": [
+    "891 644 940",
+    "891 644 940",
+    "891 644 940",
+    "891 644 940",
+    "891 644 940"
+  ],
+  "891 644 940 00027": [
+    "891 644 940 00027",
+    "891 644 940 00027",
+    "891 644 940 00027",
+    "891 644 940 00027",
+    "891 644 940 00027"
+  ],
+  "FR73891644940": [
+    "FR73891644940",
+    "FR73891644940",
+    "FR73891644940",
+    "FR73891644940",
+    "FR73891644940"
+  ],
+  "support@pimpmybim.fr": [
+    "support@pimpmybim.fr",
+    "support@pimpmybim.fr",
+    "support@pimpmybim.fr",
+    "support@pimpmybim.fr",
+    "support@pimpmybim.fr"
+  ],
+  "Virgile Prezeau": [
+    "Virgile Prezeau",
+    "Virgile Prezeau",
+    "Virgile Prezeau",
+    "Virgile Prezeau",
+    "Virgile Prezeau"
+  ],
+  "PIMP MY BIM, SASU — 65 rue de la Chasse, 93130 Noisy-le-Sec, France": [
+    "PIMP MY BIM, SASU — 65 rue de la Chasse, 93130 Noisy-le-Sec, France",
+    "PIMP MY BIM, SASU — 65 rue de la Chasse, 93130 Noisy-le-Sec, France",
+    "PIMP MY BIM, SASU — 65 rue de la Chasse, 93130 Noisy-le-Sec, France",
+    "PIMP MY BIM, SASU — 65 rue de la Chasse, 93130 Noisy-le-Sec, France",
+    "PIMP MY BIM, SASU — 65 rue de la Chasse, 93130 Noisy-le-Sec, France"
+  ],
+  "CNIL": [
+    "CNIL",
+    "CNIL",
+    "CNIL",
+    "CNIL",
+    "CNIL"
+  ],
+  "Google Analytics 4": [
+    "Google Analytics 4",
+    "Google Analytics 4",
+    "Google Analytics 4",
+    "Google Analytics 4",
+    "Google Analytics 4"
+  ],
+  ",": [
+    ",",
+    ",",
+    ",",
+    ",",
+    ","
+  ],
+  "PMB Free": [
+    "PMB Free",
+    "PMB Free",
+    "PMB Free",
+    "PMB Free",
+    "PMB Free"
+  ],
+  "PMB Pro": [
+    "PMB Pro",
+    "PMB Pro",
+    "PMB Pro",
+    "PMB Pro",
+    "PMB Pro"
+  ],
+  "PMB Premium": [
+    "PMB Premium",
+    "PMB Premium",
+    "PMB Premium",
+    "PMB Premium",
+    "PMB Premium"
+  ],
+  "Stancer": [
+    "Stancer",
+    "Stancer",
+    "Stancer",
+    "Stancer",
+    "Stancer"
+  ]
+});
