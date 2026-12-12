@@ -95,6 +95,26 @@ const locales=['fr','en','es','it','pt','de'];
   finally{await context.close()}
  }
 
+
+ // Exercise the real language selector and same-origin navigation, rather than only seeding storage.
+ const navContext=await browser.newContext({viewport:{width:1440,height:900}});
+ try{
+  const page=await navContext.newPage();
+  const target='blog/bim-dans-le-monde-normes-strategies-nationales.html';
+  for(const lang of locales){
+   await page.goto('http://127.0.0.1:8765/blog/',{waitUntil:'load'});
+   await page.waitForSelector('select#langToggle');
+   if(await page.locator('#langToggle').inputValue()!==lang){
+    await Promise.all([page.waitForNavigation({waitUntil:'load'}),page.locator('#langToggle').selectOption(lang)]);
+   }
+   await page.waitForFunction(l=>document.documentElement.lang===l&&document.querySelector('select#langToggle')?.value===l&&localStorage.getItem('pmb-site-lang')===l,lang);
+   await Promise.all([page.waitForURL('**/'+target),page.locator('main a[href="/'+target+'"]').first().click()]);
+   await page.waitForFunction(l=>document.documentElement.lang===l&&document.querySelector('select#langToggle')?.value===l&&localStorage.getItem('pmb-site-lang')===l,lang);
+   await page.reload({waitUntil:'load'});
+   await page.waitForFunction(l=>document.documentElement.lang===l&&document.querySelector('select#langToggle')?.value===l&&localStorage.getItem('pmb-site-lang')===l,lang);
+   console.log('PASS blog navigation',lang);
+  }
+ }finally{await navContext.close()}
  // Test each article for which a complete dictionary has been committed and enabled.
  for(const articlePath of articles){
   const filename=articlePath.replace(/^blog\//,'').replace(/\.html$/,'');
