@@ -42,9 +42,10 @@
  const description=document.querySelector('meta[name="description"]');
  if(description?.content)description.content=tr(description.content);
  window.dispatchEvent(new Event('pmb:documentation-translated'));
- // Retain the notice until browser coverage is verified; unknown keys are logged.
+ // Display the partial-translation notice only when a required translation is missing.
  const labels=['Documentation partially translated. Some technical content remains in French.','Documentación parcialmente traducida. Parte del contenido técnico sigue en francés.','Documentazione parzialmente tradotta. Parte del contenuto tecnico resta in francese.','Documentação parcialmente traduzida. Parte do conteúdo técnico permanece em francês.','Dokumentation teilweise übersetzt. Einige technische Inhalte sind weiterhin auf Französisch.'];
- if(missing.size)console.warn('[PMB documentation] Missing translations',locale,[...missing]);
+ if(!missing.size)return;
+ console.warn('[PMB documentation] Missing translations',locale,[...missing]);
  const note=document.createElement('p');note.className='docNote';note.lang=locale;note.textContent=labels[idx];
  root.querySelector('.resourceHero .wrap')?.append(note);
 })();
