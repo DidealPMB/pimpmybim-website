@@ -218,11 +218,11 @@ window.PMBDocTranslations = {
     "Um ein Modell auf der Baustelle darzustellen, müssen zwei Bezugssysteme verknüpft werden: das des Modells und das der realen Welt. Im Außenbereich kann dies über GNSS und eine kontrollierte Georeferenzierung erfolgen. Im Innenbereich können Marker, Kontrollpunkte oder Platzierungsverfahren erforderlich sein."
   ],
   "La qualité du modèle source doit donc être contrôlée avant l’expérience XR. Coordonnées, unités, orientation, niveaux et découpage doivent être cohérents. Le sujet rejoint directement notre article sur l’": [
-    "The quality of the source model must therefore be checked before the XR experience. Coordinates, units, orientation, levels and segmentation must be consistent. This topic ties directly into our article on",
-    "Por tanto, la calidad del modelo de origen debe comprobarse antes de la experiencia XR. Coordenadas, unidades, orientación, niveles y división deben ser coherentes. El tema está directamente relacionado con nuestro artículo sobre",
-    "La qualità del modello sorgente va quindi controllata prima dell'esperienza XR. Coordinate, unità, orientamento, livelli e suddivisione devono essere coerenti. Il tema si collega direttamente al nostro articolo su",
-    "A qualidade do modelo de origem deve, portanto, ser verificada antes da experiência XR. Coordenadas, unidades, orientação, níveis e subdivisão devem ser coerentes. O tema relaciona-se diretamente com o nosso artigo sobre",
-    "Die Qualität des Ausgangsmodells muss deshalb vor der XR-Anwendung geprüft werden. Koordinaten, Einheiten, Orientierung, Ebenen und Aufteilung müssen konsistent sein. Das Thema knüpft unmittelbar an unseren Artikel an über"
+    "The quality of the source model must therefore be checked before the XR experience. Coordinates, units, orientation, levels and segmentation must be consistent. This topic ties directly into our article on ",
+    "Por tanto, la calidad del modelo de origen debe comprobarse antes de la experiencia XR. Coordenadas, unidades, orientación, niveles y división deben ser coherentes. El tema está directamente relacionado con nuestro artículo sobre ",
+    "La qualità del modello sorgente va quindi controllata prima dell'esperienza XR. Coordinate, unità, orientamento, livelli e suddivisione devono essere coerenti. Il tema si collega direttamente al nostro articolo su ",
+    "A qualidade do modelo de origem deve, portanto, ser verificada antes da experiência XR. Coordenadas, unidades, orientação, níveis e subdivisão devem ser coerentes. O tema relaciona-se diretamente com o nosso artigo sobre ",
+    "Die Qualität des Ausgangsmodells muss deshalb vor der XR-Anwendung geprüft werden. Koordinaten, Einheiten, Orientierung, Ebenen und Aufteilung müssen konsistent sein. Das Thema steht in direktem Zusammenhang mit unserem Artikel über "
   ],
   "interopérabilité et le géoréférencement": [
     "interoperability and georeferencing",
