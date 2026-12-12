@@ -2562,3 +2562,146 @@ Object.assign(window.PMBDocTranslations, {
     "die erzeugte Arbeitsmappe enthält neun Tabellenblätter — Cover, Synthèse, Résultats règles, Contrôles détaillés, Anomalies, Référentiel valeurs, Règles appliquées, Couverture contrôle und Classes IFC. Die Rohdetails sind zum Schutz der Excel-Leistung auf 50.000 Zeilen begrenzt; Auffälligkeiten werden stets vollständig exportiert."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "1": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "5": [
+    "5",
+    "5",
+    "5",
+    "5",
+    "5"
+  ],
+  "PMB IFC PLATFORM": [
+    "PMB IFC PLATFORM",
+    "PLATAFORMA IFC PMB",
+    "PIATTAFORMA IFC PMB",
+    "PLATAFORMA IFC PMB",
+    "PMB IFC-PLATTFORM"
+  ],
+  "Plugin Revit": [
+    "Revit plugin",
+    "Plugin Revit",
+    "Plugin Revit",
+    "Plugin Revit",
+    "Revit-Plugin"
+  ],
+  "Application IFC": [
+    "IFC application",
+    "Aplicación IFC",
+    "Applicazione IFC",
+    "Aplicação IFC",
+    "IFC-Anwendung"
+  ],
+  "Viewer": [
+    "Viewer",
+    "Visor",
+    "Visualizzatore",
+    "Visualizador",
+    "Viewer"
+  ],
+  "Reporting": [
+    "Reporting",
+    "Informes",
+    "Reporting",
+    "Relatórios",
+    "Berichte"
+  ],
+  "IFC Viewer — 0 €": [
+    "IFC Viewer — €0",
+    "Visor IFC — 0 €",
+    "Visualizzatore IFC — 0 €",
+    "Visualizador IFC — 0 €",
+    "IFC-Viewer — 0 €"
+  ],
+  "Projects, Model Management, Viewer, BCF Manager": [
+    "Projects, Model Management, Viewer, BCF Manager",
+    "Proyectos, gestión de modelos, visor, gestor BCF",
+    "Progetti, gestione modelli, visualizzatore, gestore BCF",
+    "Projetos, gestão de modelos, visualizador, gestor BCF",
+    "Projekte, Modellverwaltung, Viewer, BCF-Manager"
+  ],
+  "Free + BIM Audit": [
+    "Free + BIM Audit",
+    "Free + auditoría BIM",
+    "Free + audit BIM",
+    "Free + auditoria BIM",
+    "Free + BIM-Audit"
+  ],
+  "Trial": [
+    "Trial",
+    "Prueba",
+    "Prova",
+    "Teste",
+    "Testversion"
+  ],
+  "TRIAL": [
+    "TRIAL",
+    "PRUEBA",
+    "PROVA",
+    "TESTE",
+    "TESTVERSION"
+  ],
+  "Feature gating": [
+    "Feature access control",
+    "Control de acceso a funciones",
+    "Controllo accesso alle funzionalità",
+    "Controlo de acesso a funcionalidades",
+    "Funktionszugriffskontrolle"
+  ],
+  "/api/account/*": [
+    "/api/account/*",
+    "/api/account/*",
+    "/api/account/*",
+    "/api/account/*",
+    "/api/account/*"
+  ],
+  ".": [
+    ".",
+    ".",
+    ".",
+    ".",
+    "."
+  ],
+  "FREE": [
+    "FREE",
+    "FREE",
+    "FREE",
+    "FREE",
+    "FREE"
+  ],
+  "PRO": [
+    "PRO",
+    "PRO",
+    "PRO",
+    "PRO",
+    "PRO"
+  ],
+  "PREMIUM": [
+    "PREMIUM",
+    "PREMIUM",
+    "PREMIUM",
+    "PREMIUM",
+    "PREMIUM"
+  ],
+  "DPAPI Windows": [
+    "DPAPI Windows",
+    "DPAPI Windows",
+    "DPAPI Windows",
+    "DPAPI Windows",
+    "DPAPI Windows"
+  ],
+  "CryptProtectData": [
+    "CryptProtectData",
+    "CryptProtectData",
+    "CryptProtectData",
+    "CryptProtectData",
+    "CryptProtectData"
+  ]
+});
