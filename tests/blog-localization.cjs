@@ -20,6 +20,42 @@ const locales=['fr','en','es','it','pt','de'];
  const browser=await chromium.launch();
  const failures=[];
  try{
+
+ // Audit all source articles, including those still awaiting translation.
+ const inventoryPage=await browser.newPage();
+ const sourceCache=new Map();
+ const missingLinks=[],externalLinks=new Set(),images=[];
+ let localLinks=0;
+ const readPage=async file=>{
+  if(sourceCache.has(file))return sourceCache.get(file);
+  const html=fs.readFileSync(join(root,file),'utf8');
+  const data=await inventoryPage.evaluate(html=>{
+   const d=new DOMParser().parseFromString(html,'text/html');
+   return {ids:[...d.querySelectorAll('[id]')].map(e=>e.id),
+    links:[...d.querySelectorAll('main a[href]')].map(e=>e.getAttribute('href')),
+    images:[...d.querySelectorAll('main img')].map(e=>({src:e.getAttribute('src'),alt:e.getAttribute('alt')}))};
+  },html);
+  sourceCache.set(file,data);return data;
+ };
+ for(const file of ['blog/index.html',...articles]){
+  const data=await readPage(file);
+  for(const image of data.images)images.push({file,...image});
+  for(const href of data.links){
+   let url;
+   try{url=new URL(href,'https://pimpmybim.fr/'+file)}catch{missingLinks.push({file,href,reason:'Invalid URL'});continue}
+   if(!['http:','https:'].includes(url.protocol))continue;
+   if(url.hostname!=='pimpmybim.fr'){externalLinks.add(url.href);continue}
+   localLinks++;
+   const pathname=decodeURIComponent(url.pathname).replace(/^\//,'');
+   const candidates=pathname.endsWith('/')||!pathname?[pathname+'index.html']:[pathname,pathname+'.html',pathname+'/index.html'];
+   const target=candidates.find(p=>{try{return fs.statSync(join(root,p)).isFile()}catch{return false}});
+   if(!target){missingLinks.push({file,href,reason:'Missing local file'});continue}
+   if(url.hash&&target.endsWith('.html')&&!(await readPage(target)).ids.includes(decodeURIComponent(url.hash.slice(1))))missingLinks.push({file,href,reason:'Missing fragment'});
+  }
+ }
+ console.log('BLOG INVENTORY',JSON.stringify({articles:articles.length,localLinks,externalLinks:externalLinks.size,images,missingLinks}));
+ assert.deepEqual(missingLinks,[],'Internal article links and fragments');
+ await inventoryPage.close();
  for(const lang of locales)for(const width of [390,1440]){
   const context=await browser.newContext({viewport:{width,height:900}});
   await context.addInitScript(l=>localStorage.setItem('pmb-site-lang',l),lang);
