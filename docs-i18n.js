@@ -11,7 +11,7 @@
  document.documentElement.lang=locale;
  const article=root.querySelector('.docArticle');
  if(article)article.lang=locale;
- if(idx<0)return;
+ if(idx<0){window.dispatchEvent(new Event('pmb:documentation-translated'));return;}
  const dict=window.PMBDocTranslations||{};
  const account=window.PMBAccountTranslations||{};
  const missing=new Set();
@@ -41,6 +41,7 @@
  document.title=tr(document.title);
  const description=document.querySelector('meta[name="description"]');
  if(description?.content)description.content=tr(description.content);
+ window.dispatchEvent(new Event('pmb:documentation-translated'));
  // Retain the notice until browser coverage is verified; unknown keys are logged.
  const labels=['Documentation partially translated. Some technical content remains in French.','Documentación parcialmente traducida. Parte del contenido técnico sigue en francés.','Documentazione parzialmente tradotta. Parte del contenuto tecnico resta in francese.','Documentação parcialmente traduzida. Parte do conteúdo técnico permanece em francês.','Dokumentation teilweise übersetzt. Einige technische Inhalte sind weiterhin auf Französisch.'];
  if(missing.size)console.warn('[PMB documentation] Missing translations',locale,[...missing]);
