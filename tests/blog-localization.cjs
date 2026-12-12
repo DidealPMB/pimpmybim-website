@@ -24,7 +24,7 @@ const locales=['fr','en','es','it','pt','de'];
  // Audit all source articles, including those still awaiting translation.
  const inventoryPage=await browser.newPage();
  const sourceCache=new Map();
- const missingLinks=[],externalLinks=new Set(),images=[];
+ const missingLinks=[],externalLinks=new Set(),images=[],captions=[];
  let localLinks=0;
  const readPage=async file=>{
   if(sourceCache.has(file))return sourceCache.get(file);
@@ -33,13 +33,15 @@ const locales=['fr','en','es','it','pt','de'];
    const d=new DOMParser().parseFromString(html,'text/html');
    return {ids:[...d.querySelectorAll('[id]')].map(e=>e.id),
     links:[...d.querySelectorAll('main a[href]')].map(e=>e.getAttribute('href')),
-    images:[...d.querySelectorAll('main img')].map(e=>({src:e.getAttribute('src'),alt:e.getAttribute('alt')}))};
+    images:[...d.querySelectorAll('main img')].map(e=>({src:e.getAttribute('src'),alt:e.getAttribute('alt')})),
+    captions:[...d.querySelectorAll('main figcaption')].map(e=>e.textContent.trim())};
   },html);
   sourceCache.set(file,data);return data;
  };
  for(const file of ['blog/index.html',...articles]){
   const data=await readPage(file);
   for(const image of data.images)images.push({file,...image});
+  for(const caption of data.captions)captions.push({file,caption});
   for(const href of data.links){
    let url;
    try{url=new URL(href,'https://pimpmybim.fr/'+file)}catch{missingLinks.push({file,href,reason:'Invalid URL'});continue}
@@ -53,7 +55,10 @@ const locales=['fr','en','es','it','pt','de'];
    if(url.hash&&target.endsWith('.html')&&!(await readPage(target)).ids.includes(decodeURIComponent(url.hash.slice(1))))missingLinks.push({file,href,reason:'Missing fragment'});
   }
  }
- console.log('BLOG INVENTORY',JSON.stringify({articles:articles.length,localLinks,externalLinks:externalLinks.size,images,missingLinks}));
+ const translated=articles.filter(file=>fs.existsSync(join(root,'blog','translations-'+file.replace(/^blog\//,'').replace(/\.html$/,'')+'.js')));
+ const remaining=articles.filter(file=>!translated.includes(file));
+ console.log('BLOG INVENTORY',JSON.stringify({articles:articles.length,translated:translated.length,remaining,localLinks,externalLinks:externalLinks.size,images,captions,missingLinks}));
+ if(process.env.PMB_REQUIRE_FULL_BLOG==='1')assert.deepEqual(remaining,[],'Every article must have a complete localization dictionary');
  assert.deepEqual(missingLinks,[],'Internal article links and fragments');
  await inventoryPage.close();
  for(const lang of locales)for(const width of [390,1440]){
@@ -145,7 +150,7 @@ const locales=['fr','en','es','it','pt','de'];
       if(n.parentElement.closest('script,style,code,pre,.docSwitch'))continue;
       if(n.nodeValue.trim())texts.push(n.nodeValue.trim());
      }
-     return {texts,title:document.title,description:document.querySelector('meta[name="description"]').content,
+     return {texts,code:[...root.querySelectorAll('pre,code')].map(e=>e.textContent),title:document.title,description:document.querySelector('meta[name="description"]').content,
       articleLang:root.querySelector('article').lang,lang:document.documentElement.lang,
       attrs:[...root.querySelectorAll('[alt],[title],[aria-label]')].flatMap(e=>['alt','title','aria-label'].map(a=>e.getAttribute(a)).filter(v=>v?.trim())),
       links:[...root.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')),
@@ -162,6 +167,7 @@ const locales=['fr','en','es','it','pt','de'];
     assert.equal(state.lang,lang);assert.equal(state.articleLang,lang);
     assert.deepEqual(state.texts,baseline.texts.map(s=>tr(s)?.trim()),'Article body translation');
     assert.deepEqual(state.attrs,baseline.attrs.map(tr),'Article accessibility attributes');
+    assert.deepEqual(state.code,baseline.code,'Technical code and parameter identifiers must not change');
     assert.equal(state.title,tr(baseline.title));assert.equal(state.description,tr(baseline.description));
     assert.deepEqual(state.links,baseline.links,'Article links must not change');
     assert.equal(state.anchors,true);
