@@ -1,4 +1,7 @@
 (()=>{"use strict";
+const accountLocales=['fr','en','es','it','pt','de'];
+const accountLocale=()=>{const l=localStorage.getItem('pmb-site-lang')||(navigator.language||'fr').slice(0,2).toLowerCase();return accountLocales.includes(l)?l:'en';};
+const accountTr=s=>typeof s==='string'?(window.PMBAccountTranslations?.[s]?.[accountLocales.indexOf(accountLocale())-1]||s):s;
 const API="";
 const SESSION_KEY="pmb-account-web-session-v1";
 let turnstileWidgetId=null;
@@ -20,20 +23,20 @@ function saveSession(value){session=value;if(value)sessionStorage.setItem(SESSIO
 function token(){return session?.accessToken||session?.AccessToken||""}
 function refreshToken(){return session?.refreshToken||session?.RefreshToken||""}
 function get(obj,...keys){for(const k of keys){if(obj&&obj[k]!==undefined)return obj[k]}return null}
-function showNotice(message,type=""){notice.textContent=message;notice.className="accountNotice"+(type?" "+type:"");notice.hidden=false}
+function showNotice(message,type=""){notice.textContent=accountTr(message);notice.className="accountNotice"+(type?" "+type:"");notice.hidden=false}
 function clearNotice(){notice.hidden=true;notice.textContent="";notice.className="accountNotice"}
 function setBusy(el,busy){el?.classList.toggle("accountBusy",busy)}
 function loadTurnstile(){
   const siteKey=window.PMB_ACCOUNT_CONFIG?.turnstileSiteKey||"";
-  if(!siteKey)return Promise.reject(new Error("La protection anti-robot du site n'est pas encore configurée."));
+  if(!siteKey)return Promise.reject(new Error(accountTr("La protection anti-robot du site n'est pas encore configurée.")));
   if(window.turnstile)return Promise.resolve();
   if(!turnstileLoadPromise){
     turnstileLoadPromise=new Promise((resolve,reject)=>{
       const script=document.createElement("script");
       script.src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
       script.async=true;script.defer=true;
-      script.onload=()=>window.turnstile?resolve():reject(new Error("Cloudflare Turnstile n'a pas pu démarrer."));
-      script.onerror=()=>reject(new Error("Le service anti-robot Cloudflare est inaccessible."));
+      script.onload=()=>window.turnstile?resolve():reject(new Error(accountTr("Cloudflare Turnstile n'a pas pu démarrer.")));
+      script.onerror=()=>reject(new Error(accountTr("Le service anti-robot Cloudflare est inaccessible.")));
       document.head.appendChild(script)
     })
   }
@@ -49,17 +52,18 @@ function setTurnstileMode(mode){
     return
   }
   $("turnstileHelp").textContent=mode==="register"
-    ?"Confirmez que vous êtes une personne pour créer votre compte."
+    ?accountTr("Confirmez que vous êtes une personne pour créer votre compte.")
     :mode==="password-reset"
-      ?"Confirmez que vous êtes une personne pour recevoir un lien de réinitialisation."
-      :"Confirmez que vous êtes une personne pour demander un nouveau lien.";
+      ?accountTr("Confirmez que vous êtes une personne pour recevoir un lien de réinitialisation.")
+      :accountTr("Confirmez que vous êtes une personne pour demander un nouveau lien.");
   loadTurnstile().then(()=>{
     if(turnstileWidgetId!==null){window.turnstile.reset(turnstileWidgetId);return}
     turnstileWidgetId=window.turnstile.render("#turnstileWidget",{
       sitekey:window.PMB_ACCOUNT_CONFIG.turnstileSiteKey,
+      language:accountLocale(),
       callback:value=>{turnstileToken=value},
       "expired-callback":()=>{turnstileToken=""},
-      "error-callback":()=>{turnstileToken="";showNotice("La vérification anti-robot a échoué. Réessayez.","error")}
+      "error-callback":()=>{turnstileToken="";showNotice(accountTr("La vérification anti-robot a échoué. Réessayez."),"error")}
     })
   }).catch(error=>showNotice(accountSecurityError(error),"error"))
 }
@@ -94,12 +98,12 @@ async function authorized(path,options={}){
 async function activeProfile(){
   const profile=await authorized("/api/account/me");
   if(String(get(profile,"status","Status")||"").toLowerCase()!=="active" || get(profile,"emailVerified","EmailVerified")!==true){
-    saveSession(null);showGuest();throw new Error("Compte désactivé ou adresse e-mail non vérifiée.");
+    saveSession(null);showGuest();throw new Error(accountTr("Compte désactivé ou adresse e-mail non vérifiée."));
   }
   return profile;
 }
-function formatDate(value){if(!value)return"—";const d=new Date(value);return Number.isNaN(d.getTime())?"—":new Intl.DateTimeFormat("fr-FR",{day:"2-digit",month:"2-digit",year:"numeric"}).format(d)}
-function formatDateTime(value){if(!value)return"—";const d=new Date(value);return Number.isNaN(d.getTime())?"—":new Intl.DateTimeFormat("fr-FR",{day:"2-digit",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"}).format(d)}
+function formatDate(value){if(!value)return"—";const d=new Date(value);return Number.isNaN(d.getTime())?"—":new Intl.DateTimeFormat(accountLocale(),{day:"2-digit",month:"2-digit",year:"numeric"}).format(d)}
+function formatDateTime(value){if(!value)return"—";const d=new Date(value);return Number.isNaN(d.getTime())?"—":new Intl.DateTimeFormat(accountLocale(),{day:"2-digit",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"}).format(d)}
 async function manageAccountSessions(revokeOthers=false){
   const run=()=>request("/api/account/sessions/manage",{
     method:"POST",
@@ -118,91 +122,91 @@ function renderOtherSessions(snapshot){
   const list=$("otherSessionsList");list.innerHTML="";
   $("sessionsSummary").textContent=sessions.length
     ?sessions.length+" autre"+(sessions.length>1?"s":"")+" session"+(sessions.length>1?"s":"")+" active"+(sessions.length>1?"s":"")+". Votre session actuelle est conservée."
-    :"Aucune autre session active. Votre session actuelle est conservée.";
+    :accountTr("Aucune autre session active. Votre session actuelle est conservée.");
   $("revokeOtherSessionsButton").disabled=sessions.length===0;
   sessions.forEach(item=>{
     const row=document.createElement("div");row.className="accountDevice";
     const info=document.createElement("div");
     const title=document.createElement("strong");
-    title.textContent="Connexion du "+formatDateTime(get(item,"createdAtUtc","CreatedAtUtc"));
+    title.textContent=accountTr("Connexion du ")+formatDateTime(get(item,"createdAtUtc","CreatedAtUtc"));
     const meta=document.createElement("div");meta.className="accountDeviceMeta";
-    const expires=document.createElement("span");expires.textContent="Expire le "+formatDateTime(get(item,"expiresAtUtc","ExpiresAtUtc"));
+    const expires=document.createElement("span");expires.textContent=accountTr("Expire le ")+formatDateTime(get(item,"expiresAtUtc","ExpiresAtUtc"));
     meta.append(expires);info.append(title,meta);
-    const status=document.createElement("span");status.className="accountDeviceStatus active";status.textContent="Active";
+    const status=document.createElement("span");status.className="accountDeviceStatus active";status.textContent=accountTr("Active");
     row.append(info,status);list.appendChild(row)
   })
 }
 function planLabel(code,name,product){if(product==="PMB-REVIT")return name||("Revit "+(code||"Free"));const c=String(code||"FREE").toUpperCase();if(c==="PREMIUM")return"IFC Pro";if(c==="PRO")return"IFC Control";if(c==="FREE")return"IFC Viewer";if(c==="TRIAL")return"IFC Trial";if(c==="OWNER"||c==="PROMAX")return"PMB Owner";return name||("PMB "+c)}
-function projectLimitText(value){return value===null||value===undefined?"Non renseigné":String(value)}
+function projectLimitText(value){return value===null||value===undefined?accountTr("Non renseigné"):String(value)}
 function initials(name){const parts=String(name||"P").trim().split(/\s+/).filter(Boolean);return (parts[0]?.[0]||"P")+(parts.length>1?(parts.at(-1)?.[0]||""):"")}
 const featureCatalog = {
   "PMB-PLATFORM": [
     [
       "PROJECTS",
-      "Projets IFC",
+      accountTr("Projets IFC"),
       "ifc/02-Projet IFC.png"
     ],
     [
       "MODEL_MANAGEMENT",
-      "Gestion des maquettes",
+      accountTr("Gestion des maquettes"),
       "ifc/02-Projet IFC.png"
     ],
     [
       "VIEWER",
-      "Visionneuse IFC",
+      accountTr("Visionneuse IFC"),
       "ifc/03-Viewer.png"
     ],
     [
       "BCF_MANAGER",
-      "Gestionnaire BCF",
+      accountTr("Gestionnaire BCF"),
       "ifc/04-BCF.png"
     ],
     [
       "BIM_AUDIT",
-      "Contrôles BIM",
+      accountTr("Contrôles BIM"),
       "ifc/05-Contrôle.png"
     ],
     [
       "ADVANCED_COORDINATION",
-      "Coordination avancée",
+      accountTr("Coordination avancée"),
       "ifc/05-Contrôle.png"
     ],
     [
       "MODEL_COMPARISON",
-      "Comparaison de maquettes",
+      accountTr("Comparaison de maquettes"),
       "ifc/03-Viewer.png"
     ],
     [
       "QUANTITIES",
-      "Quantités et nomenclatures",
+      accountTr("Quantités et nomenclatures"),
       "ifc/06-Nomenclatures.png"
     ],
     [
       "PLANNING",
-      "Planification",
+      accountTr("Planification"),
       "ifc/07-Planification.png"
     ],
     [
       "REPORTING",
-      "Rapports",
+      accountTr("Rapports"),
       "ifc/01-Tableau de bord.png"
     ],
     [
       "REPORT_CUSTOMIZATION",
-      "Personnalisation des rapports"
+      accountTr("Personnalisation des rapports")
     ],
     [
       "INTERFACE_CUSTOMIZATION",
-      "Personnalisation de l’interface"
+      accountTr("Personnalisation de l’interface")
     ],
     [
       "VIEWER_CUSTOMIZATION",
-      "Personnalisation de la visionneuse",
+      accountTr("Personnalisation de la visionneuse"),
       "ifc/03-Viewer.png"
     ],
     [
       "IFC_TOOLS",
-      "Outils IFC",
+      accountTr("Outils IFC"),
       "ifc/optimizer.svg"
     ],
     [
@@ -218,12 +222,12 @@ const featureCatalog = {
   "PMB-REVIT": [
     [
       "BCF_MANAGER",
-      "Gestionnaire BCF",
+      accountTr("Gestionnaire BCF"),
       "PMB_PimpMyBCF_32x32.png"
     ],
     [
       "PARAM_FILL_RATE",
-      "Remplissage des paramètres",
+      accountTr("Remplissage des paramètres"),
       "PMB_ParameterFillRate_32x32_v2.png"
     ],
     [
@@ -238,21 +242,21 @@ const featureCatalog = {
     ],
     [
       "CONSTRAINTS",
-      "Contraintes"
+      accountTr("Contraintes")
     ],
     [
       "ADVANCED_SELECTION",
-      "Sélection avancée",
+      accountTr("Sélection avancée"),
       "PMB_AdvancedSelection_32x32.png"
     ],
     [
       "INFORMATION",
-      "Informations",
+      accountTr("Informations"),
       "PMB_Icon_Informations_32x32.png"
     ],
     [
       "SETTINGS",
-      "Paramètres",
+      accountTr("Paramètres"),
       "PMB_Icon_Settings_32x32.png"
     ],
     [
@@ -267,7 +271,7 @@ const featureCatalog = {
     ],
     [
       "DELIVERABLES",
-      "Livrables"
+      accountTr("Livrables")
     ],
     [
       "FAMILY_CLEANER",
@@ -281,17 +285,17 @@ const featureCatalog = {
     ],
     [
       "LINKS_MANAGER",
-      "Gestionnaire de liens",
+      accountTr("Gestionnaire de liens"),
       "PMB_LinksManager_32x32.png"
     ],
     [
       "IFC_CLASSIFICATION",
-      "Classification IFC",
+      accountTr("Classification IFC"),
       "PMB_PimpMyIFC_32x32.png"
     ],
     [
       "COORDINATES",
-      "Coordonnées",
+      accountTr("Coordonnées"),
       "PMB_Coordinates_32x32.png"
     ],
     [
@@ -316,12 +320,12 @@ const featureCatalog = {
     ],
     [
       "TRANSFER_SINGLE",
-      "Transfert simple",
+      accountTr("Transfert simple"),
       "PMB_TransferSingle_32x32.png"
     ],
     [
       "PARAM_MAPPING",
-      "Mapping des paramètres",
+      accountTr("Mapping des paramètres"),
       "PMB_ParameterMapping_32x32.png"
     ],
     [
@@ -331,12 +335,12 @@ const featureCatalog = {
     ],
     [
       "BULK_FAMILY_SAVE",
-      "Enregistrement des familles",
+      accountTr("Enregistrement des familles"),
       "PMB_Familysave_32x32.png"
     ],
     [
       "SHARED_PARAMS",
-      "Paramètres partagés",
+      accountTr("Paramètres partagés"),
       "PMB_SharedParams_32x32.png"
     ],
     [
@@ -351,12 +355,12 @@ const featureCatalog = {
     ],
     [
       "MICRO_IMPLANTATION",
-      "Microimplantation",
+      accountTr("Microimplantation"),
       "PMB_MicroImplantation_32x32.png"
     ],
     [
       "ROOM_HATCH",
-      "Hachures des pièces",
+      accountTr("Hachures des pièces"),
       "PMB_RoomHatchPro_32x32.png"
     ],
     [
@@ -410,7 +414,7 @@ function renderFeatures(profile, entitlement){
         image.loading="lazy";
         item.append(image);
       }
-      item.append(name);
+      item.append(accountTr(name));
       list.append(item);
     }
     section.append(heading,list);
@@ -421,8 +425,8 @@ function renderFeatures(profile, entitlement){
     const message=document.createElement("p");
     message.className="accountMuted";
     message.textContent=Array.isArray(licenses)
-      ? "Aucun module actif à afficher pour ce compte."
-      : "Le détail des fonctionnalités est indisponible.";
+      ? accountTr("Aucun module actif à afficher pour ce compte.")
+      : accountTr("Le détail des fonctionnalités est indisponible.");
     root.append(message);
   }
 }
@@ -432,7 +436,7 @@ function renderDevices(devices){
   if(!list.length){root.innerHTML='<div class="accountDeviceEmpty"><span class="accountDeviceEmptyIcon" aria-hidden="true">⌘</span><strong>Détail des appareils indisponible</strong><span>Le détail des appareils n’est pas encore accessible dans le portail. Consultez le compteur d’activations de votre licence.</span></div>';return}
   list.forEach(device=>{
     const active=Boolean(get(device,"isActive","IsActive"));
-    const name=get(device,"machineName","MachineName")||"Appareil sans nom";
+    const name=get(device,"machineName","MachineName")||accountTr("Appareil sans nom");
     const plan=get(device,"planCode","PlanCode")||"—";
     const activated=get(device,"activatedAtUtc","ActivatedAtUtc");
     const deactivated=get(device,"deactivatedAtUtc","DeactivatedAtUtc");
@@ -440,10 +444,10 @@ function renderDevices(devices){
     const info=document.createElement("div");
     const title=document.createElement("strong");title.textContent=name;
     const meta=document.createElement("div");meta.className="accountDeviceMeta";
-    const planMeta=document.createElement("span");planMeta.textContent="Plan "+plan;
-    const dateMeta=document.createElement("span");dateMeta.textContent=active?"Activé le "+formatDate(activated):"Désactivé le "+formatDate(deactivated);
+    const planMeta=document.createElement("span");planMeta.textContent=accountTr("Plan ")+plan;
+    const dateMeta=document.createElement("span");dateMeta.textContent=active?accountTr("Activé le ")+formatDate(activated):accountTr("Désactivé le ")+formatDate(deactivated);
     meta.append(planMeta,dateMeta);info.append(title,meta);
-    const status=document.createElement("span");status.className="accountDeviceStatus "+(active?"active":"inactive");status.textContent=active?"Actif":"Inactif";
+    const status=document.createElement("span");status.className="accountDeviceStatus "+(active?"active":"inactive");status.textContent=accountTr(active?"Actif":"Inactif");
     row.append(info,status);root.appendChild(row)
   })
 }
@@ -454,7 +458,7 @@ function renderDashboard(profile,ent,devices){
   currentPlanCode=String(code).toUpperCase();
   const name=get(ent,"planName","PlanName");
   const limits=get(ent,"limits","Limits")||{};
-  const acts=get(ent,"activations","Activations")||{};
+  const acts=get(ent,"activations",accountTr("Activations"))||{};
   const active=get(acts,"active","Active"),max=get(acts,"max","Max");
   const expires=get(ent,"expiresAtUtc","ExpiresAtUtc");
   const licenseActive=get(ent,"licenseActive","LicenseActive");
@@ -463,21 +467,21 @@ function renderDashboard(profile,ent,devices){
   const disabled=String(get(profile,"status","Status")||"").toLowerCase()!=="active";
   const detailsAvailable=Boolean(ent);
   const isSummary=ent?.isAccountSummary===true;
-  $("welcomeTitle").textContent="Bonjour "+display;
+  $("welcomeTitle").textContent=accountTr("Bonjour ")+display;
   $("sidebarName").textContent=display;
   $("sidebarEmail").textContent=email;
   $("accountAvatar").textContent=initials(display).toUpperCase();
   $("profileName").textContent=display;
   $("profileEmail").textContent=email||"—";
-  $("profileStatus").textContent=disabled?"Désactivé":"Actif";
-  $("profileStatusBadge").textContent=disabled?"Désactivé":"Compte actif";
-  $("planName").textContent=detailsAvailable?planLabel(code,name,ent?.productCode):"Indisponible";
-  $("licenseStatus").textContent=detailsAvailable?(licenseActive===false&&currentPlanCode!=="FREE"?"Licence inactive":String(licenseStatus)):"Droits liés à un appareil";
-  $("projectLimit").textContent=detailsAvailable&&!isSummary?projectLimitText(get(limits,"maxProjects","MaxProjects")):"Indisponible";
-  $("activationCount").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max):"Indisponible";
-  $("activationBadge").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max)+" activations":"Indisponible";
-  $("expiresAt").textContent=detailsAvailable?(expires?formatDate(expires):"Aucune"):"Indisponible";
-  $("expiryCaption").textContent=detailsAvailable?(expires?"date d'expiration":"aucune expiration"):"Détails liés à l'appareil";
+  $("profileStatus").textContent=disabled?accountTr("Désactivé"):accountTr("Actif");
+  $("profileStatusBadge").textContent=disabled?accountTr("Désactivé"):accountTr("Compte actif");
+  $("planName").textContent=detailsAvailable?planLabel(code,name,ent?.productCode):accountTr("Indisponible");
+  $("licenseStatus").textContent=detailsAvailable?(licenseActive===false&&currentPlanCode!=="FREE"?accountTr("Licence inactive"):String(licenseStatus)):accountTr("Droits liés à un appareil");
+  $("projectLimit").textContent=detailsAvailable&&!isSummary?projectLimitText(get(limits,"maxProjects","MaxProjects")):accountTr("Indisponible");
+  $("activationCount").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max):accountTr("Indisponible");
+  $("activationBadge").textContent=detailsAvailable&&active!==null&&max!==null?String(active)+" / "+String(max)+accountTr(" activations"):accountTr("Indisponible");
+  $("expiresAt").textContent=detailsAvailable?(expires?formatDate(expires):accountTr("Aucune")):accountTr("Indisponible");
+  $("expiryCaption").textContent=detailsAvailable?(expires?accountTr("date d'expiration"):accountTr("aucune expiration")):accountTr("Détails liés à l'appareil");
   document.querySelectorAll(".accountStat").forEach(card=>card.classList.toggle("isUnavailable",!detailsAvailable));
   renderLicenseSummaries(profile);
   renderFeatures(profile,ent);
@@ -499,17 +503,17 @@ function renderLicenseSummaries(profile){
     const rows=Array.isArray(licenses)?licenses.filter(item=>item.productCode===productCode):[];
     if(!rows.length){
       const p=document.createElement("p");p.className="accountMuted";
-      p.textContent=Array.isArray(licenses)?"Aucune licence nominative attribuée. Le socle gratuit dépend du produit.":"Informations indisponibles.";
+      p.textContent=Array.isArray(licenses)?accountTr("Aucune licence nominative attribuée. Le socle gratuit dépend du produit."):accountTr("Informations indisponibles.");
       section.append(p);
     }
     for(const license of rows){
       const row=document.createElement("div");row.className="accountLicenseSummary";
       const label=document.createElement("strong");
-      label.textContent=license.isBetaAccess?"Bêta privée":planLabel(license.planCode,license.planName,productCode);
+      label.textContent=license.isBetaAccess?accountTr("Bêta privée"):planLabel(license.planCode,license.planName,productCode);
       const details=document.createElement("span");
-      details.textContent=({Active:"Active",Expired:"Expirée",Revoked:"Révoquée"})[license.status]||license.status||"Statut inconnu";
+      details.textContent=({Active:"Active",Expired:accountTr("Expirée"),Revoked:accountTr("Révoquée")})[license.status]||license.status||accountTr("Statut inconnu");
       const count=document.createElement("small");
-      count.textContent="Activations : "+(license.activeActivations??"—")+" / "+(license.maxActivations??"—")+" · Expiration : "+(license.expiresAtUtc?formatDate(license.expiresAtUtc):"Aucune");
+      count.textContent=accountTr("Activations : ")+(license.activeActivations??"—")+" / "+(license.maxActivations??"—")+accountTr(" · Expiration : ")+(license.expiresAtUtc?formatDate(license.expiresAtUtc):accountTr("Aucune"));
       row.append(label,details,count);section.append(row);
     }
     root.append(section);
@@ -530,18 +534,18 @@ async function loadDashboard(){
       planCode:license.planCode,
       productCode:license.productCode,
       planName:license.isBetaAccess?"PMB Bêta":license.planName,
-      licenseStatus:({Active:"Licence active",Expired:"Licence expirée",Revoked:"Licence révoquée"})[license.status]||license.status,
+      licenseStatus:({Active:accountTr("Licence active"),Expired:accountTr("Licence expirée"),Revoked:accountTr("Licence révoquée")})[license.status]||license.status,
       expiresAtUtc:license.expiresAtUtc,
       activations:{active:license.activeActivations,max:license.maxActivations}
     },[]);
     return true;
   }
-  if(Array.isArray(licenses)&&!licenses.length){renderDashboard(profile,null,[]);$("planName").textContent="Compte gratuit";$("licenseStatus").textContent="Aucune licence nominative";return true;}
+  if(Array.isArray(licenses)&&!licenses.length){renderDashboard(profile,null,[]);$("planName").textContent=accountTr("Compte gratuit");$("licenseStatus").textContent=accountTr("Aucune licence nominative");return true;}
   let ent=null;
   try{ent=await authorized("/api/account/entitlements")}
   catch(error){if(!isMachineIdRequired(error))throw error}
   renderDashboard(profile,ent,[]);
-  if(!ent)showNotice("Les détails de cette licence ne sont pas disponibles sur le portail.","info");
+  if(!ent)showNotice(accountTr("Les détails de cette licence ne sont pas disponibles sur le portail."),"info");
   return Boolean(ent)
 }
 async function authenticate(path,payload){
@@ -558,8 +562,8 @@ function switchAuth(mode){
   $("showRegister").classList.toggle("active",!login);
   $("showLogin").setAttribute("aria-selected",String(login));
   $("showRegister").setAttribute("aria-selected",String(!login));
-  $("authTitle").textContent=login?"Connexion":"Créer un compte";
-  $("authSubtitle").textContent=login?"Retrouvez vos licences, appareils et droits PMB.":"Créez votre compte PMB Free en quelques secondes.";
+  $("authTitle").textContent=login?accountTr("Connexion"):accountTr("Créer un compte");
+  $("authSubtitle").textContent=login?accountTr("Retrouvez vos licences, appareils et droits PMB."):accountTr("Créez votre compte PMB Free en quelques secondes.");
   if(login)$("resendVerificationButton").hidden=true;
   setTurnstileMode(login?"":"register")
 }
@@ -581,13 +585,13 @@ function renderPlanState(){
     card.classList.toggle("current",current);
     const badge=card.querySelector(".accountPlanCurrent");if(badge)badge.hidden=!current;
     const button=card.querySelector(".choosePlanButton");
-    if(button){button.disabled=true;button.textContent=current?"Plan actuel":"Offre bientôt disponible"}
+    if(button){button.disabled=true;button.textContent=current?accountTr("Plan actuel"):accountTr("Offre bientôt disponible")}
   })
 }
 function renderBillingCycle(){
   $("billingMonthly")?.classList.toggle("active",billingCycle==="monthly");
   $("billingYearly")?.classList.toggle("active",billingCycle==="yearly");
-  document.querySelectorAll(".accountPlanPrice [data-monthly][data-yearly]").forEach(el=>{el.textContent=el.dataset[billingCycle]||el.textContent})
+  document.querySelectorAll(".accountPlanPrice [data-monthly][data-yearly]").forEach(el=>{el.textContent=accountTr(el.dataset[billingCycle]||el.textContent)})
 }
 function choosePlan(plan){
   const status=$("planChoiceStatus"),label=plan==="PRO"?"IFC Control":plan==="PREMIUM"?"IFC Pro":"IFC Viewer",cycle=billingCycle==="yearly"?"annuel":"mensuel";
@@ -608,7 +612,7 @@ $("forgotPasswordForm")?.addEventListener("submit",async e=>{
   const captchaToken=currentTurnstileToken();
   if(!captchaToken){
     setTurnstileMode("password-reset");
-    showNotice("Complétez la vérification anti-robot avant de demander le lien.","error");
+    showNotice(accountTr("Complétez la vérification anti-robot avant de demander le lien."),"error");
     return
   }
   setBusy(authView,true);
@@ -617,7 +621,7 @@ $("forgotPasswordForm")?.addEventListener("submit",async e=>{
       method:"POST",
       body:JSON.stringify({email:$("forgotEmail").value.trim(),turnstileToken:captchaToken})
     });
-    showNotice(result.message||"Si un compte correspond à cette adresse, un lien de réinitialisation a été envoyé.","success");
+    showNotice(result.message||accountTr("Si un compte correspond à cette adresse, un lien de réinitialisation a été envoyé."),"success");
     resetTurnstile()
   }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
@@ -636,7 +640,7 @@ function validateNewPassword(value){
 async function registrationTermsVersion(){
   const current=await request("/api/account/terms/current",{cache:"no-store"});
   if(get(current,"currentVersion","CurrentVersion")!==displayedTermsVersion){
-    throw new Error("Les conditions d’utilisation ont changé. Rechargez la page ou réessayez ultérieurement.");
+    throw new Error(accountTr("Les conditions d’utilisation ont changé. Rechargez la page ou réessayez ultérieurement."));
   }
   return displayedTermsVersion;
 }
@@ -644,20 +648,20 @@ function accountSecurityError(err){
   const code=get(err.data,"code","Code");
   if(err.status===429){
     const seconds=Number(err.retryAfter);
-    return "Trop de tentatives de connexion. "+(Number.isFinite(seconds)&&seconds>0?"Réessayez dans "+Math.ceil(seconds)+" seconde(s).":"Réessayez dans quelques instants.");
+    return "Trop de tentatives de connexion. "+(Number.isFinite(seconds)&&seconds>0?"Réessayez dans "+Math.ceil(seconds)+" seconde(s).":accountTr("Réessayez dans quelques instants."));
   }
-  if(code==="PASSWORD_TOO_COMMON"||code==="PASSWORD_COMPROMISED")return "Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.";
-  if(code==="REGISTRATION_TEMPORARILY_DISABLED")return "Les inscriptions sont temporairement suspendues.";
-  if(code==="PASSWORD_CHECK_UNAVAILABLE"||err.status===503)return "Le service de vérification est temporairement indisponible. Réessayez ultérieurement.";
-  if(code==="PASSWORD_POLICY_VIOLATION")return "Le mot de passe ne respecte pas les critères indiqués.";
+  if(code==="PASSWORD_TOO_COMMON"||code==="PASSWORD_COMPROMISED")return accountTr("Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.");
+  if(code==="REGISTRATION_TEMPORARILY_DISABLED")return accountTr("Les inscriptions sont temporairement suspendues.");
+  if(code==="PASSWORD_CHECK_UNAVAILABLE"||err.status===503)return accountTr("Le service de vérification est temporairement indisponible. Réessayez ultérieurement.");
+  if(code==="PASSWORD_POLICY_VIOLATION")return accountTr("Le mot de passe ne respecte pas les critères indiqués.");
   const errors=get(err.data,"errors","Errors")||{};
-  if(code==="TERMS_NOT_ACCEPTED"||code==="TERMS_VERSION_INVALID"||Object.keys(errors).some(key=>/^(acceptedTerms|termsVersion)$/i.test(key)))return "Les conditions d’utilisation doivent être acceptées dans leur version actuelle. Rechargez la page.";
-  if(Object.keys(errors).some(key=>/^(password|newPassword)$/i.test(key)))return "Le mot de passe ne respecte pas les critères indiqués.";
+  if(code==="TERMS_NOT_ACCEPTED"||code==="TERMS_VERSION_INVALID"||Object.keys(errors).some(key=>/^(acceptedTerms|termsVersion)$/i.test(key)))return accountTr("Les conditions d’utilisation doivent être acceptées dans leur version actuelle. Rechargez la page.");
+  if(Object.keys(errors).some(key=>/^(password|newPassword)$/i.test(key)))return accountTr("Le mot de passe ne respecte pas les critères indiqués.");
   return err.message;
 }
 
 function setupPasswordGuidance(){
-  const labels=["12 caractères minimum","256 caractères maximum","Une majuscule","Une minuscule","Un chiffre","Un caractère spécial"];
+  const labels=[accountTr("12 caractères minimum"),accountTr("256 caractères maximum"),accountTr("Une majuscule"),accountTr("Une minuscule"),accountTr("Un chiffre"),accountTr("Un caractère spécial")];
   for(const id of ["registerPassword","resetPassword","newPassword"]){
     const input=$(id);
     if(!input)continue;
@@ -682,12 +686,12 @@ function setupPasswordGuidance(){
     label.after(panel);
     const toggle=document.createElement("button");
     toggle.type="button";toggle.className="authTextButton passwordToggle";
-    toggle.textContent="Afficher le mot de passe";toggle.setAttribute("aria-controls",id);
-    toggle.addEventListener("click",()=>{const show=input.type==="password";input.type=show?"text":"password";toggle.textContent=show?"Masquer le mot de passe":"Afficher le mot de passe"});
+    toggle.textContent=accountTr("Afficher le mot de passe");toggle.setAttribute("aria-controls",id);
+    toggle.addEventListener("click",()=>{const show=input.type==="password";input.type=show?"text":"password";toggle.textContent=show?accountTr("Masquer le mot de passe"):accountTr("Afficher le mot de passe")});
     label.append(toggle);
-    const update=()=>{const checks=passwordChecks(input.value);const count=checks.filter(Boolean).length;rows.forEach((row,i)=>{row.classList.toggle("valid",checks[i]);row.textContent=(checks[i]?"✓ ":"○ ")+labels[i]});bar.style.width=(100*count/checks.length)+"%";status.textContent=validateNewPassword(input.value)?"Critères respectés.":"Critères : "+count+"/"+checks.length;};
+    const update=()=>{const checks=passwordChecks(input.value);const count=checks.filter(Boolean).length;rows.forEach((row,i)=>{row.classList.toggle("valid",checks[i]);row.textContent=(checks[i]?"✓ ":"○ ")+labels[i]});bar.style.width=(100*count/checks.length)+"%";status.textContent=validateNewPassword(input.value)?accountTr("Critères respectés."):accountTr("Critères : ")+count+"/"+checks.length;};
     input.addEventListener("input",update);
-    input.form?.addEventListener("reset",()=>queueMicrotask(()=>{input.type="password";toggle.textContent="Afficher le mot de passe";update()}));
+    input.form?.addEventListener("reset",()=>queueMicrotask(()=>{input.type="password";toggle.textContent=accountTr("Afficher le mot de passe");update()}));
     update();
   }
 }
@@ -696,12 +700,12 @@ setupPasswordGuidance();
 $("resetPasswordForm")?.addEventListener("submit",async e=>{
   e.preventDefault();clearNotice();
   const password=$("resetPassword").value;
-  if(!validateNewPassword(password)){showNotice("Le mot de passe ne respecte pas les critères indiqués.","error");return}
+  if(!validateNewPassword(password)){showNotice(accountTr("Le mot de passe ne respecte pas les critères indiqués."),"error");return}
   if(password!==$("resetPasswordConfirm").value){
-    showNotice("Les deux mots de passe ne correspondent pas.","error");return
+    showNotice(accountTr("Les deux mots de passe ne correspondent pas."),"error");return
   }
   if(!passwordResetToken){
-    showNotice("Ce lien de réinitialisation est absent ou a expiré. Demandez-en un nouveau.","error");return
+    showNotice(accountTr("Ce lien de réinitialisation est absent ou a expiré. Demandez-en un nouveau."),"error");return
   }
   setBusy(authView,true);
   try{
@@ -711,7 +715,7 @@ $("resetPasswordForm")?.addEventListener("submit",async e=>{
     });
     passwordResetToken="";saveSession(null);$("resetPasswordForm").reset();
     setAuthStage("login");
-    showNotice("Votre mot de passe a été modifié. Vous pouvez vous connecter.","success")
+    showNotice(accountTr("Votre mot de passe a été modifié. Vous pouvez vous connecter."),"success")
   }catch(err){showNotice(accountSecurityError(err),"error")}
   finally{setBusy(authView,false)}
 });
@@ -724,21 +728,21 @@ $("loginForm")?.addEventListener("submit",async e=>{
     const code=get(err.data,"code","Code");
     if(err.status===403&&code==="EMAIL_NOT_VERIFIED"){
       $("resendVerificationButton").hidden=false;
-      showNotice("Cette adresse n'est pas encore vérifiée. Consultez votre boîte mail ou demandez un nouveau lien.","error")
-    }else showNotice(err.status===401?"Email ou mot de passe incorrect.":accountSecurityError(err),"error")
+      showNotice(accountTr("Cette adresse n'est pas encore vérifiée. Consultez votre boîte mail ou demandez un nouveau lien."),"error")
+    }else showNotice(err.status===401?accountTr("Email ou mot de passe incorrect."):accountSecurityError(err),"error")
   }
   finally{setBusy(authView,false)}
 });
 $("registerForm")?.addEventListener("submit",async e=>{
   e.preventDefault();clearNotice();
   const password=$("registerPassword").value;
-  if(!validateNewPassword(password)){showNotice("Le mot de passe ne respecte pas les critères indiqués.","error");return}
-  if(password!==$("registerPasswordConfirm").value){showNotice("Les deux mots de passe ne correspondent pas.","error");return}
-  if(!$("registerTerms").checked){showNotice("Vous devez accepter les conditions générales d’utilisation.","error");return}
+  if(!validateNewPassword(password)){showNotice(accountTr("Le mot de passe ne respecte pas les critères indiqués."),"error");return}
+  if(password!==$("registerPasswordConfirm").value){showNotice(accountTr("Les deux mots de passe ne correspondent pas."),"error");return}
+  if(!$("registerTerms").checked){showNotice(accountTr("Vous devez accepter les conditions générales d’utilisation."),"error");return}
   const captchaToken=currentTurnstileToken();
   if(!captchaToken){
     setTurnstileMode("register");
-    showNotice("Complétez la vérification anti-robot avant de créer votre compte.","error");
+    showNotice(accountTr("Complétez la vérification anti-robot avant de créer votre compte."),"error");
     return
   }
   setBusy(authView,true);
@@ -756,7 +760,7 @@ $("registerForm")?.addEventListener("submit",async e=>{
       })
     });
     $("registerForm").reset();saveSession(null);switchAuth("login");
-    showNotice(result.message||"Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail.","success")
+    showNotice(result.message||accountTr("Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail."),"success")
   }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
 });
@@ -766,18 +770,18 @@ $("resendVerificationButton")?.addEventListener("click",async()=>{
   if(!email){showNotice("Saisissez votre adresse e-mail dans le champ de connexion.","error");$("loginEmail").focus();return}
   if(turnstileAction!=="resend"){
     setTurnstileMode("resend");
-    showNotice("Complétez la vérification anti-robot, puis cliquez à nouveau sur « Renvoyer le lien ».","");
+    showNotice(accountTr("Complétez la vérification anti-robot, puis cliquez à nouveau sur « Renvoyer le lien »."),"");
     return
   }
   const captchaToken=currentTurnstileToken();
-  if(!captchaToken){showNotice("Complétez la vérification anti-robot avant de demander un nouveau lien.","error");return}
+  if(!captchaToken){showNotice(accountTr("Complétez la vérification anti-robot avant de demander un nouveau lien."),"error");return}
   setBusy(authView,true);
   try{
     const result=await request("/api/account/email/resend",{
       method:"POST",
       body:JSON.stringify({email,turnstileToken:captchaToken})
     });
-    showNotice(result.message||"Si cette adresse peut être vérifiée, un lien vient d'être envoyé.","success");
+    showNotice(result.message||accountTr("Si cette adresse peut être vérifiée, un lien vient d'être envoyé."),"success");
     resetTurnstile()
   }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
@@ -796,12 +800,12 @@ $("changePasswordForm")?.addEventListener("submit",async e=>{
   e.preventDefault();clearNotice();
   const currentPassword=$("currentPassword").value;
   const newPassword=$("newPassword").value;
-  if(!validateNewPassword(newPassword)){showNotice("Le mot de passe ne respecte pas les critères indiqués.","error");return}
+  if(!validateNewPassword(newPassword)){showNotice(accountTr("Le mot de passe ne respecte pas les critères indiqués."),"error");return}
   if(newPassword!==$("confirmNewPassword").value){
-    showNotice("Les deux nouveaux mots de passe ne correspondent pas.","error");return
+    showNotice(accountTr("Les deux nouveaux mots de passe ne correspondent pas."),"error");return
   }
   if(newPassword===currentPassword){
-    showNotice("Choisissez un mot de passe différent de l’actuel.","error");return
+    showNotice(accountTr("Choisissez un mot de passe différent de l’actuel."),"error");return
   }
   setBusy(dashboardView,true);
   try{
@@ -815,13 +819,13 @@ $("changePasswordForm")?.addEventListener("submit",async e=>{
     saveSession(null);showGuest();switchAuth("login");
     $("loginEmail").value=email;
     $("loginPassword").value="";
-    showNotice("Mot de passe modifié. Reconnectez-vous avec votre nouveau mot de passe.","success")
+    showNotice(accountTr("Mot de passe modifié. Reconnectez-vous avec votre nouveau mot de passe."),"success")
   }catch(error){showNotice(accountSecurityError(error),"error")}
   finally{setBusy(dashboardView,false)}
 });
 $("manageSessionsButton")?.addEventListener("click",async()=>{
   $("sessionsManager").hidden=false;
-  $("sessionsSummary").textContent="Chargement des sessions…";
+  $("sessionsSummary").textContent=accountTr("Chargement des sessions…");
   $("otherSessionsList").innerHTML="";
   $("revokeOtherSessionsButton").disabled=true;
   setBusy(dashboardView,true);clearNotice();
@@ -830,7 +834,7 @@ $("manageSessionsButton")?.addEventListener("click",async()=>{
   finally{setBusy(dashboardView,false)}
 });
 $("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
-  if(!window.confirm("Révoquer les jetons des autres sessions ? Votre session actuelle restera active. Les sessions révoquées perdront leur accès au prochain renouvellement ; un jeton d’accès déjà délivré reste valable jusqu’à son expiration."))return;
+  if(!window.confirm(accountTr("Révoquer les jetons des autres sessions ? Votre session actuelle restera active. Les sessions révoquées perdront leur accès au prochain renouvellement ; un jeton d’accès déjà délivré reste valable jusqu’à son expiration.")))return;
   setBusy(dashboardView,true);clearNotice();
   try{
     const result=await manageAccountSessions(true);
@@ -838,21 +842,21 @@ $("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
     const count=get(result,"revokedCount","RevokedCount")||0;
     showNotice(count
       ?"Les jetons de renouvellement de "+count+" autre"+(count>1?"s":"")+" session"+(count>1?"s":"")+" ont été révoqués."
-      :"Aucune autre session active à déconnecter.","success")
+      :accountTr("Aucune autre session active à déconnecter."),"success")
   }catch(error){showNotice(accountSecurityError(error),"error")}
   finally{setBusy(dashboardView,false)}
 });
 document.querySelectorAll(".accountMenuItem").forEach(btn=>btn.addEventListener("click",()=>activatePanel(btn.dataset.section)));
 $("refreshAccount")?.addEventListener("click",async()=>{
   setBusy(dashboardView,true);clearNotice();
-  try{if(await loadDashboard())showNotice("Compte et droits actualisés.","success")}
+  try{if(await loadDashboard())showNotice(accountTr("Compte et droits actualisés."),"success")}
   catch(err){showNotice(accountSecurityError(err),"error")}
   finally{setBusy(dashboardView,false)}
 });
 $("logoutButton")?.addEventListener("click",async()=>{
   const rt=refreshToken();
   try{if(token()&&rt)await authorized("/api/account/logout",{method:"POST",body:JSON.stringify({refreshToken:rt})})}catch{}
-  saveSession(null);clearNotice();switchAuth("login");showGuest();showNotice("Vous êtes déconnecté.","success")
+  saveSession(null);clearNotice();switchAuth("login");showGuest();showNotice(accountTr("Vous êtes déconnecté."),"success")
 });
 $("billingMonthly")?.addEventListener("click",()=>{billingCycle="monthly";renderBillingCycle()});
 $("billingYearly")?.addEventListener("click",()=>{billingCycle="yearly";renderBillingCycle()});
@@ -865,15 +869,15 @@ async function handleVerificationLink(){
   if(verificationToken===null)return false;
   history.replaceState(null,"",location.pathname+location.hash);
   saveSession(null);showGuest();setAuthStage("verify");
-  $("authTitle").textContent="Confirmez votre adresse e-mail";
-  $("authSubtitle").textContent="Confirmez votre adresse pour activer votre compte Pimp My BIM.";
+  $("authTitle").textContent=accountTr("Confirmez votre adresse e-mail");
+  $("authSubtitle").textContent=accountTr("Confirmez votre adresse pour activer votre compte Pimp My BIM.");
   const button=$("confirmVerificationButton"),back=$("backToLoginFromVerify");
   let pending=false,active=true;
   const leave=()=>{active=false;verificationToken="";setAuthStage("login")};
   back.addEventListener("click",()=>{if(!pending){leave();clearNotice()}});
   if(!verificationToken){
     button.disabled=true;
-    showNotice("Ce lien est absent ou invalide. Connectez-vous pour demander un nouveau lien.","error");
+    showNotice(accountTr("Ce lien est absent ou invalide. Connectez-vous pour demander un nouveau lien."),"error");
     return true
   }
   $("verifyEmailForm").addEventListener("submit",async e=>{
@@ -885,9 +889,9 @@ async function handleVerificationLink(){
         method:"POST",body:JSON.stringify({token:verificationToken})
       });
       leave();
-      showNotice(result?.message||"Adresse vérifiée. Vous pouvez maintenant vous connecter.","success")
+      showNotice(result?.message||accountTr("Adresse vérifiée. Vous pouvez maintenant vous connecter."),"success")
     }catch(err){
-      showNotice("La vérification a échoué. Réessayez ou revenez à la connexion pour demander un nouveau lien.","error")
+      showNotice(accountTr("La vérification a échoué. Réessayez ou revenez à la connexion pour demander un nouveau lien."),"error")
     }finally{
       pending=false;button.disabled=!active;back.disabled=false;setBusy(authView,false)
     }
@@ -903,15 +907,15 @@ async function handlePasswordResetLink(){
   history.replaceState(null,"",location.pathname+location.hash);
   passwordResetToken=resetToken;
   saveSession(null);showGuest();setAuthStage("reset");
-  if(!passwordResetToken)showNotice("Ce lien de réinitialisation est absent ou invalide. Demandez-en un nouveau.","error");
+  if(!passwordResetToken)showNotice(accountTr("Ce lien de réinitialisation est absent ou invalide. Demandez-en un nouveau."),"error");
   return true
 }
 
 (async function boot(){
   if(await handleVerificationLink())return;
   if(await handlePasswordResetLink())return;
-  if(!session){showGuest();if(returnToDownloads)showNotice("Connectez-vous ou créez un compte gratuit pour accéder aux téléchargements.","info");return}
+  if(!session){showGuest();if(returnToDownloads)showNotice(accountTr("Connectez-vous ou créez un compte gratuit pour accéder aux téléchargements."),"info");return}
   try{if(returnToDownloads){await activeProfile();location.replace(downloadsReturnUrl);return;}await loadDashboard()}
-  catch{saveSession(null);showGuest();showNotice("Votre session a expiré. Connectez-vous à nouveau.","error")}
+  catch{saveSession(null);showGuest();showNotice(accountTr("Votre session a expiré. Connectez-vous à nouveau."),"error")}
 })();
 })();

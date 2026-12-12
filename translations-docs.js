@@ -1,0 +1,1578 @@
+window.PMBDocTranslations = {
+  "Documentation technique du plugin.": [
+    "Plugin technical documentation.",
+    "Documentación técnica del plugin.",
+    "Documentazione tecnica del plugin.",
+    "Documentação técnica do plugin.",
+    "Technische Plugin-Dokumentation."
+  ],
+  "Installation, fonctionnement, workflows, exports et rapports des outils Pimp My BIM pour Autodesk Revit.": [
+    "Installation, operation, workflows, exports and reports for Pimp My BIM tools for Autodesk Revit.",
+    "Instalación, funcionamiento, flujos de trabajo, exportaciones e informes de las herramientas Pimp My BIM para Autodesk Revit.",
+    "Installazione, funzionamento, flussi di lavoro, esportazioni e report degli strumenti Pimp My BIM per Autodesk Revit.",
+    "Instalação, funcionamento, fluxos de trabalho, exportações e relatórios das ferramentas Pimp My BIM para Autodesk Revit.",
+    "Installation, Funktionsweise, Workflows, Exporte und Berichte der Pimp My BIM-Werkzeuge für Autodesk Revit."
+  ],
+  "PRISE EN MAIN": [
+    "GETTING STARTED",
+    "PRIMEROS PASOS",
+    "GUIDA INTRODUTTIVA",
+    "PRIMEIROS PASSOS",
+    "ERSTE SCHRITTE"
+  ],
+  "Vue d’ensemble": [
+    "Overview",
+    "Vista general",
+    "Panoramica",
+    "Visão geral",
+    "Übersicht"
+  ],
+  "Installation & compatibilité": [
+    "Installation & compatibility",
+    "Instalación y compatibilidad",
+    "Installazione e compatibilità",
+    "Instalação e compatibilidade",
+    "Installation & Kompatibilität"
+  ],
+  "Compte & services connectés": [
+    "Account & connected services",
+    "Cuenta y servicios conectados",
+    "Account e servizi connessi",
+    "Conta e serviços ligados",
+    "Konto & verbundene Dienste"
+  ],
+  "QUALITÉ & COORDINATION": [
+    "QUALITY & COORDINATION",
+    "CALIDAD Y COORDINACIÓN",
+    "QUALITÀ E COORDINAMENTO",
+    "QUALIDADE E COORDENAÇÃO",
+    "QUALITÄT & KOORDINATION"
+  ],
+  "PRODUCTIVITÉ": [
+    "PRODUCTIVITY",
+    "PRODUCTIVIDAD",
+    "PRODUTTIVITÀ",
+    "PRODUTIVIDADE",
+    "PRODUKTIVITÄT"
+  ],
+  "PUBLICATION & REPORTING": [
+    "PUBLISHING & REPORTING",
+    "PUBLICACIÓN E INFORMES",
+    "PUBBLICAZIONE E REPORT",
+    "PUBLICAÇÃO E RELATÓRIOS",
+    "PUBLIZIEREN & BERICHTE"
+  ],
+  "Exports & rapports": [
+    "Exports & reports",
+    "Exportaciones e informes",
+    "Esportazioni e report",
+    "Exportações e relatórios",
+    "Exporte & Berichte"
+  ],
+  "Pimp My BIM est un add-in Autodesk Revit organisé en modules spécialisés pour l’audit de maquette, la coordination, la qualité des données, la gestion du modèle, la productivité et la préparation des livrables.": [
+    "Pimp My BIM is an Autodesk Revit add-in with specialized modules for model auditing, coordination, data quality, model management, productivity and deliverable preparation.",
+    "Pimp My BIM es un complemento de Autodesk Revit con módulos especializados para auditoría de modelos, coordinación, calidad de datos, gestión del modelo, productividad y preparación de entregables.",
+    "Pimp My BIM è un add-in Autodesk Revit con moduli specializzati per audit del modello, coordinamento, qualità dei dati, gestione del modello, produttività e preparazione degli elaborati.",
+    "O Pimp My BIM é um add-in Autodesk Revit com módulos especializados para auditoria de modelos, coordenação, qualidade dos dados, gestão do modelo, produtividade e preparação de entregáveis.",
+    "Pimp My BIM ist ein Autodesk-Revit-Add-in mit spezialisierten Modulen für Modellprüfung, Koordination, Datenqualität, Modellverwaltung, Produktivität und Erstellung von Lieferobjekten."
+  ],
+  "Les commandes sont regroupées dans l’onglet": [
+    "Commands are grouped in the",
+    "Los comandos se agrupan en la pestaña",
+    "I comandi sono raggruppati nella scheda",
+    "Os comandos estão agrupados no separador",
+    "Die Befehle befinden sich auf der Registerkarte"
+  ],
+  "du ruban Revit. Une part importante des modules ne se limite pas à l’analyse à l’écran : PMB génère également des exports et rapports exploitables pour le contrôle qualité, les revues BIM et les livrables.": [
+    "in the Revit ribbon. Many modules go beyond on-screen analysis: PMB also generates exports and reports for quality control, BIM reviews and deliverables.",
+    "de la cinta de Revit. Muchos módulos van más allá del análisis en pantalla: PMB también genera exportaciones e informes para controles de calidad, revisiones BIM y entregables.",
+    "della barra multifunzione Revit. Molti moduli vanno oltre l'analisi a schermo: PMB genera anche esportazioni e report per controllo qualità, revisioni BIM ed elaborati.",
+    "do friso Revit. Muitos módulos vão além da análise no ecrã: o PMB também gera exportações e relatórios para controlo de qualidade, revisões BIM e entregáveis.",
+    "im Revit-Menüband. Viele Module gehen über die Bildschirmanalyse hinaus: PMB erzeugt auch Exporte und Berichte für Qualitätsprüfungen, BIM-Reviews und Lieferobjekte."
+  ],
+  "Pimp My BIM cible Autodesk Revit 2023 à 2027 sous Windows 64 bits. La mise à jour beta.37 vers beta.38 a été validée dans Revit 2023 ; les autres profils restent à qualifier en conditions réelles. Chaque version utilise le runtime adapté à sa génération de Revit.": [
+    "Pimp My BIM targets Autodesk Revit 2023 through 2027 on 64-bit Windows. The beta.37 to beta.38 update was validated in Revit 2023; other profiles still require real-world validation. Each version uses the runtime appropriate to its Revit generation.",
+    "Pimp My BIM está destinado a Autodesk Revit 2023–2027 en Windows de 64 bits. La actualización de beta.37 a beta.38 se validó en Revit 2023; los demás perfiles requieren validación en condiciones reales. Cada versión utiliza el entorno de ejecución adecuado a su generación de Revit.",
+    "Pimp My BIM è destinato ad Autodesk Revit 2023–2027 su Windows a 64 bit. L'aggiornamento da beta.37 a beta.38 è stato validato in Revit 2023; gli altri profili richiedono ancora verifiche in condizioni reali. Ogni versione usa il runtime adatto alla generazione Revit.",
+    "O Pimp My BIM destina-se ao Autodesk Revit 2023–2027 em Windows de 64 bits. A atualização de beta.37 para beta.38 foi validada no Revit 2023; os restantes perfis requerem validação em condições reais. Cada versão utiliza o runtime adequado à geração Revit.",
+    "Pimp My BIM zielt auf Autodesk Revit 2023–2027 unter 64-Bit-Windows ab. Das Update von beta.37 auf beta.38 wurde in Revit 2023 validiert; weitere Profile müssen noch unter realen Bedingungen geprüft werden. Jede Version nutzt die passende Laufzeitumgebung."
+  ],
+  "Utilisez l’installateur correspondant à votre environnement Revit lorsqu’il vous est fourni.": [
+    "Use the installer matching your Revit environment when it is provided.",
+    "Utiliza el instalador correspondiente a tu entorno Revit cuando se facilite.",
+    "Usa il programma di installazione adatto al tuo ambiente Revit quando viene fornito.",
+    "Utilize o instalador correspondente ao seu ambiente Revit quando for disponibilizado.",
+    "Verwenden Sie das zu Ihrer Revit-Umgebung passende Installationsprogramm, sobald es bereitgestellt wird."
+  ],
+  "Installez PMB puis démarrez ou redémarrez Revit.": [
+    "Install PMB, then start or restart Revit.",
+    "Instala PMB y abre o reinicia Revit.",
+    "Installa PMB, quindi avvia o riavvia Revit.",
+    "Instale o PMB e inicie ou reinicie o Revit.",
+    "Installieren Sie PMB und starten Sie Revit oder starten Sie es neu."
+  ],
+  "Ouvrez l’onglet": [
+    "Open the",
+    "Abre la pestaña",
+    "Apri la scheda",
+    "Abra o separador",
+    "Öffnen Sie die Registerkarte"
+  ],
+  "dans le ruban Revit.": [
+    "tab in the Revit ribbon.",
+    "en la cinta de Revit.",
+    "nella barra multifunzione Revit.",
+    "no friso Revit.",
+    "im Revit-Menüband."
+  ],
+  "Revit 2023 et 2024 utilisent .NET Framework 4.8 ; Revit 2025.0–2025.4 et 2026.0–2026.4 ciblent .NET 8 ; Revit 2025.5+, 2026.5+ et 2027 ciblent .NET 10, selon la matrice de compilation du dépôt. Les sept profils beta.38 sont compilés et publiés pour les mises à jour. L’installateur initial public reste à publier. Dans Paramètres → Mises à jour, recherchez une version compatible, téléchargez-la puis fermez Revit normalement. Attendez la confirmation de réussite avant de relancer Revit.": [
+    "According to the repository build matrix, Revit 2023 and 2024 use .NET Framework 4.8; Revit 2025.0–2025.4 and 2026.0–2026.4 target .NET 8; Revit 2025.5+, 2026.5+ and 2027 target .NET 10. All seven beta.38 profiles are compiled and published for updates. The public initial installer has yet to be released. In Settings → Updates, search for a compatible version, download it and close Revit normally. Wait for confirmation of success before restarting Revit.",
+    "Según la matriz de compilación del repositorio, Revit 2023 y 2024 utilizan .NET Framework 4.8; Revit 2025.0–2025.4 y 2026.0–2026.4 usan .NET 8; Revit 2025.5+, 2026.5+ y 2027 usan .NET 10. Los siete perfiles beta.38 están compilados y publicados para actualizaciones. El instalador inicial público aún no se ha publicado. En Configuración → Actualizaciones, busca una versión compatible, descárgala y cierra Revit normalmente. Espera la confirmación de éxito antes de reiniciarlo.",
+    "Secondo la matrice di compilazione del repository, Revit 2023 e 2024 usano .NET Framework 4.8; Revit 2025.0–2025.4 e 2026.0–2026.4 usano .NET 8; Revit 2025.5+, 2026.5+ e 2027 usano .NET 10. Tutti i sette profili beta.38 sono compilati e pubblicati per gli aggiornamenti. L'installatore iniziale pubblico non è ancora pubblicato. In Impostazioni → Aggiornamenti, cerca una versione compatibile, scaricala e chiudi Revit normalmente. Attendi la conferma di riuscita prima di riavviare Revit.",
+    "Segundo a matriz de compilação do repositório, Revit 2023 e 2024 utilizam .NET Framework 4.8; Revit 2025.0–2025.4 e 2026.0–2026.4 utilizam .NET 8; Revit 2025.5+, 2026.5+ e 2027 utilizam .NET 10. Os sete perfis beta.38 estão compilados e publicados para atualizações. O instalador inicial público ainda não foi publicado. Em Definições → Atualizações, procure uma versão compatível, transfira-a e feche o Revit normalmente. Aguarde a confirmação de sucesso antes de reiniciar o Revit.",
+    "Gemäß der Build-Matrix des Repositorys verwenden Revit 2023 und 2024 .NET Framework 4.8; Revit 2025.0–2025.4 und 2026.0–2026.4 zielen auf .NET 8; Revit 2025.5+, 2026.5+ und 2027 auf .NET 10. Alle sieben beta.38-Profile sind kompiliert und für Updates veröffentlicht. Der öffentliche Erstinstaller steht noch aus. Suchen Sie unter Einstellungen → Updates nach einer kompatiblen Version, laden Sie sie herunter und schließen Sie Revit normal. Warten Sie auf die Erfolgsbestätigung, bevor Sie Revit neu starten."
+  ],
+  "Compte PMB & services connectés": [
+    "PMB account & connected services",
+    "Cuenta PMB y servicios conectados",
+    "Account PMB e servizi connessi",
+    "Conta PMB e serviços ligados",
+    "PMB-Konto & verbundene Dienste"
+  ],
+  "Documentation produit de l’application IFC.": [
+    "IFC application product documentation.",
+    "Documentación de la aplicación IFC.",
+    "Documentazione dell'applicazione IFC.",
+    "Documentação da aplicação IFC.",
+    "Produktdokumentation der IFC-Anwendung."
+  ],
+  "Visualisation, coordination, contrôle des paramètres et de la géométrie, comparaison de versions, données, historique et reporting.": [
+    "Viewing, coordination, parameter and geometry checks, version comparison, data, history and reporting.",
+    "Visualización, coordinación, comprobación de parámetros y geometría, comparación de versiones, datos, historial e informes.",
+    "Visualizzazione, coordinamento, controllo parametri e geometria, confronto versioni, dati, storico e report.",
+    "Visualização, coordenação, verificação de parâmetros e geometria, comparação de versões, dados, histórico e relatórios.",
+    "Visualisierung, Koordination, Parameter- und Geometrieprüfung, Versionsvergleich, Daten, Verlauf und Berichte."
+  ],
+  "Compte & authentification": [
+    "Account & authentication",
+    "Cuenta y autenticación",
+    "Account e autenticazione",
+    "Conta e autenticação",
+    "Konto & Authentifizierung"
+  ],
+  "Licences & droits": [
+    "Licenses & entitlements",
+    "Licencias y derechos",
+    "Licenze e diritti",
+    "Licenças e direitos",
+    "Lizenzen & Berechtigungen"
+  ],
+  "Session & sécurité": [
+    "Session & security",
+    "Sesión y seguridad",
+    "Sessione e sicurezza",
+    "Sessão e segurança",
+    "Sitzung & Sicherheit"
+  ],
+  "ESPACE PROJET": [
+    "PROJECT AREA",
+    "ÁREA DE PROYECTO",
+    "AREA PROGETTO",
+    "ÁREA DE PROJETO",
+    "PROJEKTBEREICH"
+  ],
+  "Tableau de bord": [
+    "Dashboard",
+    "Panel de control",
+    "Dashboard",
+    "Painel de controlo",
+    "Dashboard"
+  ],
+  "Projet IFC": [
+    "IFC project",
+    "Proyecto IFC",
+    "Progetto IFC",
+    "Projeto IFC",
+    "IFC-Projekt"
+  ],
+  "COORDINATION & QUALITÉ": [
+    "COORDINATION & QUALITY",
+    "COORDINACIÓN Y CALIDAD",
+    "COORDINAMENTO E QUALITÀ",
+    "COORDENAÇÃO E QUALIDADE",
+    "KOORDINATION & QUALITÄT"
+  ],
+  "Contrôle IFC": [
+    "IFC quality control",
+    "Control IFC",
+    "Controllo IFC",
+    "Controlo IFC",
+    "IFC-Prüfung"
+  ],
+  "Optimisation IFC": [
+    "IFC optimization",
+    "Optimización IFC",
+    "Ottimizzazione IFC",
+    "Otimização IFC",
+    "IFC-Optimierung"
+  ],
+  "Mises à jour & comparaison": [
+    "Updates & comparison",
+    "Actualizaciones y comparación",
+    "Aggiornamenti e confronto",
+    "Atualizações e comparação",
+    "Updates & Vergleich"
+  ],
+  "DONNÉES & PILOTAGE": [
+    "DATA & MANAGEMENT",
+    "DATOS Y GESTIÓN",
+    "DATI E GESTIONE",
+    "DADOS E GESTÃO",
+    "DATEN & STEUERUNG"
+  ],
+  "Nomenclatures": [
+    "Schedules",
+    "Tablas",
+    "Abachi",
+    "Tabelas",
+    "Listen"
+  ],
+  "Planification": [
+    "Planning",
+    "Planificación",
+    "Pianificazione",
+    "Planeamento",
+    "Planung"
+  ],
+  "TRAÇABILITÉ": [
+    "TRACEABILITY",
+    "TRAZABILIDAD",
+    "TRACCIABILITÀ",
+    "RASTREABILIDADE",
+    "NACHVERFOLGBARKEIT"
+  ],
+  "Historique": [
+    "History",
+    "Historial",
+    "Storico",
+    "Histórico",
+    "Verlauf"
+  ],
+  "PMB IFC Platform est une application Windows de bureau pour explorer, contrôler et comparer des maquettes IFC. Les projets, fichiers, analyses et exports sont gérés localement sur le poste. La version actuellement disponible est une bêta Windows, téléchargeable avec un compte PMB gratuit. Le viewer peut ensuite être utilisé sans connexion à un compte ; les fonctionnalités soumises à licence nécessitent les droits correspondants.": [
+    "PMB IFC Platform is a Windows desktop application for exploring, checking and comparing IFC models. Projects, files, analyses and exports are managed locally. The available version is a Windows beta downloadable with a free PMB account. The viewer can then be used without signing in; licensed features require the corresponding entitlements.",
+    "PMB IFC Platform es una aplicación Windows para explorar, comprobar y comparar modelos IFC. Los proyectos, archivos, análisis y exportaciones se gestionan localmente. La versión disponible es una beta Windows descargable con una cuenta PMB gratuita. El visor funciona después sin iniciar sesión; las funciones con licencia requieren los derechos correspondientes.",
+    "PMB IFC Platform è un'applicazione desktop Windows per esplorare, controllare e confrontare modelli IFC. Progetti, file, analisi ed esportazioni sono gestiti localmente. La versione disponibile è una beta Windows scaricabile con un account PMB gratuito. Il visualizzatore funziona poi senza accesso; le funzioni soggette a licenza richiedono i relativi diritti.",
+    "O PMB IFC Platform é uma aplicação Windows para explorar, verificar e comparar modelos IFC. Projetos, ficheiros, análises e exportações são geridos localmente. A versão disponível é uma beta Windows transferível com uma conta PMB gratuita. O visualizador pode depois ser utilizado sem iniciar sessão; as funcionalidades licenciadas exigem os direitos correspondentes.",
+    "PMB IFC Platform ist eine Windows-Desktopanwendung zum Untersuchen, Prüfen und Vergleichen von IFC-Modellen. Projekte, Dateien, Analysen und Exporte werden lokal verwaltet. Die verfügbare Windows-Beta kann mit einem kostenlosen PMB-Konto heruntergeladen werden. Der Viewer ist anschließend ohne Anmeldung nutzbar; lizenzpflichtige Funktionen erfordern die entsprechenden Berechtigungen."
+  ],
+  "Centraliser": [
+    "Centralize",
+    "Centralizar",
+    "Centralizzare",
+    "Centralizar",
+    "Zentralisieren"
+  ],
+  "Créer le projet, intégrer les IFC et conserver les versions successives.": [
+    "Create the project, add IFC files and retain successive versions.",
+    "Crea el proyecto, incorpora los IFC y conserva las versiones sucesivas.",
+    "Crea il progetto, integra gli IFC e conserva le versioni successive.",
+    "Crie o projeto, integre os IFC e conserve as versões sucessivas.",
+    "Projekt erstellen, IFC-Dateien integrieren und aufeinanderfolgende Versionen behalten."
+  ],
+  "Contrôler": [
+    "Check",
+    "Comprobar",
+    "Controllare",
+    "Verificar",
+    "Prüfen"
+  ],
+  "Vérifier paramètres, structure IFC, géométrie et évolutions du modèle.": [
+    "Check parameters, IFC structure, geometry and model changes.",
+    "Comprueba parámetros, estructura IFC, geometría y cambios del modelo.",
+    "Verifica parametri, struttura IFC, geometria e modifiche del modello.",
+    "Verifique parâmetros, estrutura IFC, geometria e alterações do modelo.",
+    "Parameter, IFC-Struktur, Geometrie und Modelländerungen prüfen."
+  ],
+  "Piloter": [
+    "Manage",
+    "Gestionar",
+    "Gestire",
+    "Gerir",
+    "Steuern"
+  ],
+  "Transformer les écarts en issues, suivre l’historique et exporter les résultats.": [
+    "Turn discrepancies into issues, track history and export results.",
+    "Convierte discrepancias en incidencias, sigue el historial y exporta resultados.",
+    "Trasforma gli scostamenti in segnalazioni, segui lo storico ed esporta i risultati.",
+    "Transforme desvios em ocorrências, acompanhe o histórico e exporte resultados.",
+    "Abweichungen in Issues umwandeln, Verlauf verfolgen und Ergebnisse exportieren."
+  ],
+  "QUALITÉ": [
+    "QUALITY",
+    "CALIDAD",
+    "QUALITÀ",
+    "QUALIDADE",
+    "QUALITÄT"
+  ],
+  "QUALITÉ DES DONNÉES": [
+    "DATA QUALITY",
+    "CALIDAD DE DATOS",
+    "QUALITÀ DEI DATI",
+    "QUALIDADE DOS DADOS",
+    "DATENQUALITÄT"
+  ],
+  "Rapport :": [
+    "Report:",
+    "Informe:",
+    "Report:",
+    "Relatório:",
+    "Bericht:"
+  ],
+  "Échanges :": [
+    "Exchange:",
+    "Intercambio:",
+    "Scambio:",
+    "Intercâmbio:",
+    "Austausch:"
+  ],
+  "Export :": [
+    "Export:",
+    "Exportación:",
+    "Esportazione:",
+    "Exportação:",
+    "Export:"
+  ],
+  "Exports & restitutions": [
+    "Exports & deliverables",
+    "Exportaciones y entregables",
+    "Esportazioni ed elaborati",
+    "Exportações e entregáveis",
+    "Exporte & Ergebnisberichte"
+  ],
+  "Complétude": [
+    "Completeness",
+    "Completitud",
+    "Completezza",
+    "Completude",
+    "Vollständigkeit"
+  ],
+  "Catégories": [
+    "Categories",
+    "Categorías",
+    "Categorie",
+    "Categorias",
+    "Kategorien"
+  ],
+  "Familles": [
+    "Families",
+    "Familias",
+    "Famiglie",
+    "Famílias",
+    "Familien"
+  ],
+  "Données IFC": [
+    "IFC data",
+    "Datos IFC",
+    "Dati IFC",
+    "Dados IFC",
+    "IFC-Daten"
+  ],
+  "Géométrie": [
+    "Geometry",
+    "Geometría",
+    "Geometria",
+    "Geometria",
+    "Geometrie"
+  ],
+  "Propriétés": [
+    "Properties",
+    "Propiedades",
+    "Proprietà",
+    "Propriedades",
+    "Eigenschaften"
+  ],
+  "Métadonnées": [
+    "Metadata",
+    "Metadatos",
+    "Metadati",
+    "Metadados",
+    "Metadaten"
+  ],
+  "Filtres": [
+    "Filters",
+    "Filtros",
+    "Filtri",
+    "Filtros",
+    "Filter"
+  ],
+  "Analyses": [
+    "Analyses",
+    "Análisis",
+    "Analisi",
+    "Análises",
+    "Analysen"
+  ],
+  "Comparaison": [
+    "Comparison",
+    "Comparación",
+    "Confronto",
+    "Comparação",
+    "Vergleich"
+  ]
+};
+
+Object.assign(window.PMBDocTranslations,{
+  "Model Insights fournit une lecture synthétique du contenu du projet Revit à travers des KPI, les principales catégories, les familles les plus représentées et des statistiques documentaires.": [
+    "Model Insights summarizes Revit project content through KPIs, main categories, most common families and document statistics.",
+    "Model Insights resume el contenido del proyecto Revit mediante KPI, categorías principales, familias más frecuentes y estadísticas documentales.",
+    "Model Insights sintetizza il contenuto del progetto Revit tramite KPI, categorie principali, famiglie più rappresentate e statistiche documentali.",
+    "O Model Insights sintetiza o conteúdo do projeto Revit através de KPI, categorias principais, famílias mais representadas e estatísticas documentais.",
+    "Model Insights fasst Revit-Projektinhalte anhand von KPIs, Hauptkategorien, häufigsten Familien und Dokumentstatistiken zusammen."
+  ],
+  "les statistiques du modèle peuvent être exportées en CSV pour analyse ou consolidation externe.": [
+    "Model statistics can be exported to CSV for external analysis or consolidation.",
+    "Las estadísticas del modelo pueden exportarse a CSV para análisis o consolidación externa.",
+    "Le statistiche del modello possono essere esportate in CSV per analisi o consolidamento esterno.",
+    "As estatísticas do modelo podem ser exportadas para CSV para análise ou consolidação externa.",
+    "Modellstatistiken können zur externen Analyse oder Konsolidierung als CSV exportiert werden."
+  ],
+  "Sources multiples": [
+    "Multiple sources",
+    "Múltiples fuentes",
+    "Fonti multiple",
+    "Múltiplas fontes",
+    "Mehrere Quellen"
+  ],
+  "Cible": [
+    "Target",
+    "Destino",
+    "Destinazione",
+    "Destino",
+    "Ziel"
+  ],
+  "Parameter Mapping analyse les paramètres disponibles sur les éléments puis permet d’associer une ou plusieurs sources à un paramètre cible avec prévisualisation avant transfert.": [
+    "Parameter Mapping scans available element parameters and maps one or more sources to a target parameter, with a preview before transfer.",
+    "Parameter Mapping analiza los parámetros disponibles de los elementos y permite asignar una o varias fuentes a un parámetro de destino con vista previa antes de transferir.",
+    "Parameter Mapping analizza i parametri disponibili degli elementi e associa una o più fonti a un parametro di destinazione con anteprima prima del trasferimento.",
+    "O Parameter Mapping analisa os parâmetros disponíveis dos elementos e permite associar uma ou várias fontes a um parâmetro de destino com pré-visualização antes da transferência.",
+    "Parameter Mapping analysiert verfügbare Elementparameter und ordnet eine oder mehrere Quellen einem Zielparameter zu, mit Vorschau vor der Übertragung."
+  ],
+  "Sélection active": [
+    "Active selection",
+    "Selección activa",
+    "Selezione attiva",
+    "Seleção ativa",
+    "Aktive Auswahl"
+  ],
+  "Synchronisation": [
+    "Synchronization",
+    "Sincronización",
+    "Sincronizzazione",
+    "Sincronização",
+    "Synchronisierung"
+  ],
+  "PMB Live est un panneau dockable synchronisé avec la sélection Revit. Il fournit un retour contextuel immédiat sur les éléments sélectionnés sans multiplier les boîtes de dialogue.": [
+    "PMB Live is a dockable pane synchronized with the Revit selection. It provides immediate contextual feedback on selected elements without opening numerous dialogs.",
+    "PMB Live es un panel acoplable sincronizado con la selección de Revit. Ofrece información contextual inmediata sobre los elementos seleccionados sin abrir múltiples diálogos.",
+    "PMB Live è un pannello ancorabile sincronizzato con la selezione Revit. Fornisce informazioni contestuali immediate sugli elementi selezionati senza moltiplicare le finestre di dialogo.",
+    "O PMB Live é um painel acoplável sincronizado com a seleção Revit. Fornece informação contextual imediata sobre os elementos selecionados sem multiplicar caixas de diálogo.",
+    "PMB Live ist ein andockbares Fenster, das mit der Revit-Auswahl synchronisiert wird. Es liefert unmittelbar Kontextinformationen zu ausgewählten Elementen ohne zahlreiche Dialogfenster."
+  ],
+  "Activity Tracker centralise l’activité des commandes PMB et les principaux événements Revit afin de fournir une lecture temporelle de l’utilisation du plugin et des projets manipulés.": [
+    "Activity Tracker centralizes PMB command activity and key Revit events to provide a timeline of plugin usage and the projects involved.",
+    "Activity Tracker centraliza la actividad de comandos PMB y los principales eventos Revit para ofrecer una cronología del uso del plugin y de los proyectos utilizados.",
+    "Activity Tracker centralizza l'attività dei comandi PMB e i principali eventi Revit per fornire una cronologia dell'uso del plugin e dei progetti coinvolti.",
+    "O Activity Tracker centraliza a atividade dos comandos PMB e os principais eventos Revit para fornecer uma cronologia da utilização do plugin e dos projetos envolvidos.",
+    "Activity Tracker erfasst PMB-Befehlsaktivitäten und wichtige Revit-Ereignisse zentral, um Plugin-Nutzung und bearbeitete Projekte zeitlich darzustellen."
+  ],
+  "l’historique peut être exporté en CSV, Excel, HTML ou PDF.": [
+    "History can be exported to CSV, Excel, HTML or PDF.",
+    "El historial puede exportarse a CSV, Excel, HTML o PDF.",
+    "Lo storico può essere esportato in CSV, Excel, HTML o PDF.",
+    "O histórico pode ser exportado para CSV, Excel, HTML ou PDF.",
+    "Der Verlauf kann als CSV, Excel, HTML oder PDF exportiert werden."
+  ],
+  "Pimp My Links centralise l’audit des références externes du projet : liens Revit, liens IFC ainsi que liens et imports DWG. La liste filtrée peut être exportée pour conserver ou transmettre l’état des références du projet.": [
+    "Pimp My Links centralizes auditing of external project references: Revit links, IFC links, and DWG links and imports. The filtered list can be exported to retain or share the status of project references.",
+    "Pimp My Links centraliza la auditoría de referencias externas: vínculos Revit, IFC y vínculos e importaciones DWG. La lista filtrada puede exportarse para conservar o compartir el estado de las referencias.",
+    "Pimp My Links centralizza l'audit dei riferimenti esterni: collegamenti Revit, IFC e collegamenti e importazioni DWG. L'elenco filtrato può essere esportato per conservare o condividere lo stato dei riferimenti.",
+    "O Pimp My Links centraliza a auditoria das referências externas: ligações Revit, IFC e ligações e importações DWG. A lista filtrada pode ser exportada para conservar ou partilhar o estado das referências.",
+    "Pimp My Links bündelt die Prüfung externer Projektreferenzen: Revit- und IFC-Verknüpfungen sowie DWG-Verknüpfungen und -Importe. Die gefilterte Liste kann exportiert werden, um den Referenzstatus zu archivieren oder weiterzugeben."
+  ],
+  "Fichier SPF": [
+    "SPF file",
+    "Archivo SPF",
+    "File SPF",
+    "Ficheiro SPF",
+    "SPF-Datei"
+  ],
+  "Liaisons": [
+    "Bindings",
+    "Vinculaciones",
+    "Associazioni",
+    "Associações",
+    "Bindungen"
+  ],
+  "Shared Params Manager centralise les paramètres partagés, leurs définitions et leurs liaisons au projet afin de faciliter le déploiement et le contrôle d’un référentiel de paramètres.": [
+    "Shared Params Manager centralizes shared parameters, their definitions and project bindings to simplify deployment and verification of a parameter reference set.",
+    "Shared Params Manager centraliza parámetros compartidos, definiciones y vinculaciones al proyecto para facilitar la implantación y comprobación de un catálogo de parámetros.",
+    "Shared Params Manager centralizza parametri condivisi, definizioni e associazioni al progetto per facilitare la distribuzione e verifica di un repertorio di parametri.",
+    "O Shared Params Manager centraliza parâmetros partilhados, definições e associações ao projeto para facilitar a implementação e verificação de um referencial de parâmetros.",
+    "Shared Params Manager verwaltet gemeinsam genutzte Parameter, Definitionen und Projektbindungen zentral, um Bereitstellung und Prüfung eines Parameterstandards zu vereinfachen."
+  ],
+  "Création en masse": [
+    "Bulk creation",
+    "Creación masiva",
+    "Creazione in massa",
+    "Criação em massa",
+    "Massenerstellung"
+  ],
+  "Parameter Manager crée et gère en masse les paramètres liés au projet avec sélection des catégories, type de paramètre, liaison instance ou type, groupe et validation avant application.": [
+    "Parameter Manager creates and manages project-bound parameters in bulk, with category selection, parameter type, instance or type binding, group and validation before applying changes.",
+    "Parameter Manager crea y gestiona en masa parámetros vinculados al proyecto, con selección de categorías, tipo de parámetro, vinculación de ejemplar o tipo, grupo y validación antes de aplicar.",
+    "Parameter Manager crea e gestisce in massa parametri associati al progetto, con selezione categorie, tipo di parametro, associazione istanza o tipo, gruppo e validazione prima dell'applicazione.",
+    "O Parameter Manager cria e gere em massa parâmetros associados ao projeto, com seleção de categorias, tipo de parâmetro, associação de instância ou tipo, grupo e validação antes da aplicação.",
+    "Parameter Manager erstellt und verwaltet projektgebundene Parameter stapelweise, mit Kategorieauswahl, Parametertyp, Exemplar- oder Typbindung, Gruppe und Prüfung vor der Anwendung."
+  ],
+  "les données du gestionnaire peuvent être produites en CSV, Excel, HTML ou PDF.": [
+    "Manager data can be exported to CSV, Excel, HTML or PDF.",
+    "Los datos del gestor pueden exportarse a CSV, Excel, HTML o PDF.",
+    "I dati del gestore possono essere esportati in CSV, Excel, HTML o PDF.",
+    "Os dados do gestor podem ser exportados para CSV, Excel, HTML ou PDF.",
+    "Die Verwaltungsdaten können als CSV, Excel, HTML oder PDF ausgegeben werden."
+  ],
+  "Classe IFC": [
+    "IFC class",
+    "Clase IFC",
+    "Classe IFC",
+    "Classe IFC",
+    "IFC-Klasse"
+  ],
+  "Pimp My IFC analyse catégories, familles et types Revit afin d’assister la préparation de la classification IFC et du Predefined Type avant export IFC.": [
+    "Pimp My IFC analyzes Revit categories, families and types to assist with IFC classification and Predefined Type preparation before IFC export.",
+    "Pimp My IFC analiza categorías, familias y tipos de Revit para preparar la clasificación IFC y el Predefined Type antes de exportar IFC.",
+    "Pimp My IFC analizza categorie, famiglie e tipi Revit per preparare la classificazione IFC e il Predefined Type prima dell'esportazione IFC.",
+    "O Pimp My IFC analisa categorias, famílias e tipos Revit para apoiar a preparação da classificação IFC e do Predefined Type antes da exportação IFC.",
+    "Pimp My IFC analysiert Revit-Kategorien, Familien und Typen, um IFC-Klassifizierung und Predefined Type vor dem IFC-Export vorzubereiten."
+  ],
+  "Rapport de classification :": [
+    "Classification report:",
+    "Informe de clasificación:",
+    "Report di classificazione:",
+    "Relatório de classificação:",
+    "Klassifizierungsbericht:"
+  ],
+  "la revue des classifications peut être exportée en CSV, Excel, HTML ou PDF pour validation et traçabilité.": [
+    "The classification review can be exported to CSV, Excel, HTML or PDF for validation and traceability.",
+    "La revisión de clasificaciones puede exportarse a CSV, Excel, HTML o PDF para validación y trazabilidad.",
+    "La revisione delle classificazioni può essere esportata in CSV, Excel, HTML o PDF per validazione e tracciabilità.",
+    "A revisão das classificações pode ser exportada para CSV, Excel, HTML ou PDF para validação e rastreabilidade.",
+    "Die Klassifizierungsprüfung kann zur Validierung und Nachverfolgbarkeit als CSV, Excel, HTML oder PDF exportiert werden."
+  ],
+  "PMB Coordinates calcule et exploite les coordonnées d’éléments selon les différents référentiels Revit et les coordonnées géographiques WGS84.": [
+    "PMB Coordinates calculates and uses element coordinates in the different Revit coordinate systems and WGS84 geographic coordinates.",
+    "PMB Coordinates calcula y utiliza coordenadas de elementos según los distintos sistemas de referencia Revit y las coordenadas geográficas WGS84.",
+    "PMB Coordinates calcola e utilizza le coordinate degli elementi nei diversi sistemi di riferimento Revit e nelle coordinate geografiche WGS84.",
+    "O PMB Coordinates calcula e utiliza coordenadas dos elementos nos diferentes referenciais Revit e nas coordenadas geográficas WGS84.",
+    "PMB Coordinates berechnet und nutzt Elementkoordinaten in den verschiedenen Revit-Koordinatensystemen sowie geografische WGS84-Koordinaten."
+  ],
+  "les coordonnées calculées peuvent être livrées en CSV, Excel, HTML ou PDF.": [
+    "Calculated coordinates can be delivered in CSV, Excel, HTML or PDF.",
+    "Las coordenadas calculadas pueden entregarse en CSV, Excel, HTML o PDF.",
+    "Le coordinate calcolate possono essere fornite in CSV, Excel, HTML o PDF.",
+    "As coordenadas calculadas podem ser entregues em CSV, Excel, HTML ou PDF.",
+    "Berechnete Koordinaten können als CSV, Excel, HTML oder PDF bereitgestellt werden."
+  ],
+  "RÉÉCRITURE DES PARAMÈTRES REVIT": [
+    "REVIT PARAMETER WRITE-BACK",
+    "REESCRITURA DE PARÁMETROS REVIT",
+    "RISCRITTURA PARAMETRI REVIT",
+    "REESCRITA DE PARÂMETROS REVIT",
+    "REVIT-PARAMETER ZURÜCKSCHREIBEN"
+  ],
+  "Data Manager transforme Excel en interface d’édition massive des données Revit. Le module exporte les paramètres du modèle vers un fichier Excel structuré, permet de modifier ou compléter les valeurs hors de Revit, puis réimporte le fichier afin de réécrire les paramètres correspondants dans la maquette.": [
+    "Data Manager turns Excel into a bulk Revit data editing interface. It exports model parameters to a structured Excel file, allows values to be edited or completed outside Revit, then reimports the file to write the corresponding parameters back into the model.",
+    "Data Manager convierte Excel en una interfaz de edición masiva de datos Revit. Exporta parámetros del modelo a un archivo Excel estructurado, permite modificar o completar valores fuera de Revit y reimporta el archivo para reescribir los parámetros correspondientes en el modelo.",
+    "Data Manager trasforma Excel in un'interfaccia di modifica massiva dei dati Revit. Esporta i parametri del modello in un file Excel strutturato, consente di modificare o completare i valori fuori da Revit e reimporta il file per riscrivere i parametri corrispondenti nel modello.",
+    "O Data Manager transforma o Excel numa interface de edição em massa de dados Revit. Exporta parâmetros do modelo para um ficheiro Excel estruturado, permite alterar ou completar valores fora do Revit e reimporta o ficheiro para reescrever os parâmetros correspondentes no modelo.",
+    "Data Manager macht Excel zur Oberfläche für die Massenbearbeitung von Revit-Daten. Er exportiert Modellparameter in eine strukturierte Excel-Datei, ermöglicht das Ändern oder Ergänzen von Werten außerhalb von Revit und importiert die Datei erneut, um die entsprechenden Parameter ins Modell zurückzuschreiben."
+  ],
+  "Workflow Excel bidirectionnel :": [
+    "Bidirectional Excel workflow:",
+    "Flujo bidireccional con Excel:",
+    "Flusso Excel bidirezionale:",
+    "Fluxo Excel bidirecional:",
+    "Bidirektionaler Excel-Workflow:"
+  ],
+  "exportez les données Revit vers Excel, corrigez ou enrichissez les valeurs avec les outils Excel, puis réinjectez ces modifications dans Revit sans ressaisie élément par élément.": [
+    "Export Revit data to Excel, correct or enrich values using Excel tools, then write changes back to Revit without re-entering each element individually.",
+    "Exporta datos Revit a Excel, corrige o enriquece valores con sus herramientas y reintegra los cambios en Revit sin introducirlos elemento por elemento.",
+    "Esporta dati Revit in Excel, correggi o arricchisci i valori con gli strumenti Excel e reinserisci le modifiche in Revit senza ridigitare ogni elemento.",
+    "Exporte dados Revit para Excel, corrija ou enriqueça valores com as ferramentas Excel e reintegre alterações no Revit sem introduzir cada elemento individualmente.",
+    "Revit-Daten nach Excel exportieren, Werte mit Excel-Werkzeugen korrigieren oder ergänzen und Änderungen ohne erneute Eingabe pro Element in Revit zurückschreiben."
+  ],
+  "Sélectionnez les données et paramètres à exporter.": [
+    "Select the data and parameters to export.",
+    "Selecciona los datos y parámetros que deseas exportar.",
+    "Seleziona dati e parametri da esportare.",
+    "Selecione os dados e parâmetros a exportar.",
+    "Zu exportierende Daten und Parameter auswählen."
+  ],
+  "Modifiez, complétez ou contrôlez les valeurs dans Excel.": [
+    "Edit, complete or check values in Excel.",
+    "Modifica, completa o comprueba valores en Excel.",
+    "Modifica, completa o controlla i valori in Excel.",
+    "Altere, complete ou verifique valores no Excel.",
+    "Werte in Excel ändern, ergänzen oder prüfen."
+  ],
+  "Réimportez le fichier pour mettre à jour les paramètres dans Revit.": [
+    "Reimport the file to update parameters in Revit.",
+    "Reimporta el archivo para actualizar los parámetros en Revit.",
+    "Reimporta il file per aggiornare i parametri in Revit.",
+    "Reimporte o ficheiro para atualizar os parâmetros no Revit.",
+    "Datei erneut importieren, um Parameter in Revit zu aktualisieren."
+  ],
+  "Data Manager — import / export Excel et mise à jour des paramètres Revit.": [
+    "Data Manager — Excel import/export and Revit parameter updates.",
+    "Data Manager — importación/exportación Excel y actualización de parámetros Revit.",
+    "Data Manager — importazione/esportazione Excel e aggiornamento parametri Revit.",
+    "Data Manager — importação/exportação Excel e atualização de parâmetros Revit.",
+    "Data Manager — Excel-Import/-Export und Aktualisierung von Revit-Parametern."
+  ],
+  "Level Manager regroupe les informations utiles à l’audit des niveaux du projet et des éléments qui leur sont associés.": [
+    "Level Manager gathers information for auditing project levels and their associated elements.",
+    "Level Manager reúne información para auditar niveles del proyecto y sus elementos asociados.",
+    "Level Manager raccoglie informazioni per l'audit dei livelli di progetto e degli elementi associati.",
+    "O Level Manager reúne informação para auditar os níveis do projeto e os elementos associados.",
+    "Level Manager bündelt Informationen zur Prüfung von Projektebenen und zugehörigen Elementen."
+  ],
+  "Room / Space Manager analyse les pièces et espaces du modèle hôte ou des liens Revit, identifie les éléments associés et permet d’exploiter ou propager les informations spatiales vers le modèle.": [
+    "Room / Space Manager analyzes rooms and spaces in the host model or Revit links, identifies associated elements and enables spatial information to be used or propagated into the model.",
+    "Room / Space Manager analiza habitaciones y espacios del modelo anfitrión o vínculos Revit, identifica elementos asociados y permite utilizar o propagar información espacial al modelo.",
+    "Room / Space Manager analizza locali e spazi del modello host o dei collegamenti Revit, identifica gli elementi associati e permette di utilizzare o propagare informazioni spaziali nel modello.",
+    "O Room / Space Manager analisa compartimentos e espaços do modelo anfitrião ou das ligações Revit, identifica elementos associados e permite utilizar ou propagar informação espacial para o modelo.",
+    "Room / Space Manager analysiert Räume und MEP-Räume im Hostmodell oder in Revit-Verknüpfungen, identifiziert zugehörige Elemente und ermöglicht die Nutzung oder Übertragung räumlicher Informationen ins Modell."
+  ],
+  "les données spatiales peuvent être générées en CSV, Excel, HTML ou PDF.": [
+    "Spatial data can be generated in CSV, Excel, HTML or PDF.",
+    "Los datos espaciales pueden generarse en CSV, Excel, HTML o PDF.",
+    "I dati spaziali possono essere generati in CSV, Excel, HTML o PDF.",
+    "Os dados espaciais podem ser gerados em CSV, Excel, HTML ou PDF.",
+    "Raumdaten können als CSV, Excel, HTML oder PDF ausgegeben werden."
+  ],
+  "View Manager centralise les vues du projet, leur filtrage et les opérations en masse.": [
+    "View Manager centralizes project views, filtering and bulk operations.",
+    "View Manager centraliza vistas del proyecto, filtros y operaciones masivas.",
+    "View Manager centralizza viste di progetto, filtri e operazioni in massa.",
+    "O View Manager centraliza vistas do projeto, filtros e operações em massa.",
+    "View Manager bündelt Projektansichten, Filterung und Stapeloperationen."
+  ],
+  "Sheets Manager fournit une vue compacte des feuilles Revit avec recherche, sélection multiple et opérations en masse.": [
+    "Sheets Manager provides a compact overview of Revit sheets with search, multiple selection and bulk operations.",
+    "Sheets Manager ofrece una vista compacta de planos Revit con búsqueda, selección múltiple y operaciones masivas.",
+    "Sheets Manager offre una vista compatta delle tavole Revit con ricerca, selezione multipla e operazioni in massa.",
+    "O Sheets Manager apresenta uma vista compacta das folhas Revit com pesquisa, seleção múltipla e operações em massa.",
+    "Sheets Manager bietet eine kompakte Übersicht über Revit-Pläne mit Suche, Mehrfachauswahl und Stapeloperationen."
+  ],
+  "Sous-projets": [
+    "Worksets",
+    "Subproyectos",
+    "Workset",
+    "Subprojetos",
+    "Bearbeitungsbereiche"
+  ],
+  "Workset Manager regroupe les opérations de gestion des sous-projets pour les modèles collaboratifs.": [
+    "Workset Manager groups workset management operations for collaborative models.",
+    "Workset Manager agrupa operaciones de gestión de subproyectos para modelos colaborativos.",
+    "Workset Manager raggruppa le operazioni di gestione dei workset per modelli collaborativi.",
+    "O Workset Manager reúne operações de gestão de subprojetos para modelos colaborativos.",
+    "Workset Manager bündelt die Verwaltung von Bearbeitungsbereichen in kollaborativen Modellen."
+  ],
+  "l’état des sous-projets peut être produit en CSV, Excel, HTML ou PDF.": [
+    "Workset status can be reported in CSV, Excel, HTML or PDF.",
+    "El estado de subproyectos puede exportarse a CSV, Excel, HTML o PDF.",
+    "Lo stato dei workset può essere riportato in CSV, Excel, HTML o PDF.",
+    "O estado dos subprojetos pode ser produzido em CSV, Excel, HTML ou PDF.",
+    "Der Status der Bearbeitungsbereiche kann als CSV, Excel, HTML oder PDF ausgegeben werden."
+  ],
+  "Reference Planes Manager liste les plans de référence et les éléments rattachés afin de diagnostiquer les dépendances et contraintes.": [
+    "Reference Planes Manager lists reference planes and associated elements to diagnose dependencies and constraints.",
+    "Reference Planes Manager enumera planos de referencia y elementos asociados para diagnosticar dependencias y restricciones.",
+    "Reference Planes Manager elenca piani di riferimento ed elementi associati per diagnosticare dipendenze e vincoli.",
+    "O Reference Planes Manager lista planos de referência e elementos associados para diagnosticar dependências e restrições.",
+    "Reference Planes Manager listet Referenzebenen und zugehörige Elemente zur Diagnose von Abhängigkeiten und Zwangsbedingungen auf."
+  ],
+  "Submit Cleaner prépare la maquette avant livraison en identifiant les feuilles incomplètes, vues non placées, légendes ou nomenclatures orphelines, gabarits de vue et filtres inutilisés.": [
+    "Submit Cleaner prepares the model for delivery by identifying incomplete sheets, unplaced views, orphaned legends or schedules, and unused view templates and filters.",
+    "Submit Cleaner prepara el modelo para la entrega identificando planos incompletos, vistas sin colocar, leyendas o tablas huérfanas y plantillas de vista y filtros sin usar.",
+    "Submit Cleaner prepara il modello alla consegna identificando tavole incomplete, viste non posizionate, legende o abachi orfani, modelli di vista e filtri inutilizzati.",
+    "O Submit Cleaner prepara o modelo para entrega identificando folhas incompletas, vistas não colocadas, legendas ou tabelas órfãs, modelos de vista e filtros não utilizados.",
+    "Submit Cleaner bereitet das Modell zur Abgabe vor, indem unvollständige Pläne, nicht platzierte Ansichten, verwaiste Legenden oder Listen sowie ungenutzte Ansichtsvorlagen und Filter erkannt werden."
+  ],
+  "Rapport de livraison :": [
+    "Delivery report:",
+    "Informe de entrega:",
+    "Report di consegna:",
+    "Relatório de entrega:",
+    "Abgabebericht:"
+  ],
+  "le diagnostic peut être exporté en CSV, Excel, HTML ou PDF pour conserver la trace du contrôle effectué avant remise.": [
+    "The diagnostic can be exported to CSV, Excel, HTML or PDF to document the check performed before delivery.",
+    "El diagnóstico puede exportarse a CSV, Excel, HTML o PDF para documentar el control previo a la entrega.",
+    "La diagnostica può essere esportata in CSV, Excel, HTML o PDF per documentare il controllo prima della consegna.",
+    "O diagnóstico pode ser exportado para CSV, Excel, HTML ou PDF para documentar a verificação antes da entrega.",
+    "Die Diagnose kann als CSV, Excel, HTML oder PDF exportiert werden, um die Prüfung vor der Abgabe zu dokumentieren."
+  ],
+  "Family Cleaner contrôle et nettoie les familles Revit chargées ou stockées dans un dossier RFA. Le dry-run et les journaux permettent de vérifier l’impact avant traitement.": [
+    "Family Cleaner checks and cleans Revit families loaded in the project or stored in an RFA folder. Dry runs and logs allow impact to be verified before processing.",
+    "Family Cleaner comprueba y limpia familias Revit cargadas o almacenadas en una carpeta RFA. La simulación y los registros permiten comprobar el impacto antes del proceso.",
+    "Family Cleaner controlla e pulisce famiglie Revit caricate o archiviate in una cartella RFA. La simulazione e i log consentono di verificare l'impatto prima del trattamento.",
+    "O Family Cleaner verifica e limpa famílias Revit carregadas ou guardadas numa pasta RFA. A simulação e os registos permitem verificar o impacto antes do processamento.",
+    "Family Cleaner prüft und bereinigt geladene Revit-Familien oder Familien in einem RFA-Ordner. Testlauf und Protokolle ermöglichen die Prüfung der Auswirkungen vor der Verarbeitung."
+  ],
+  "Family Renamer applique des règles de renommage aux familles du projet avec prévisualisation avant validation.": [
+    "Family Renamer applies renaming rules to project families with a preview before confirmation.",
+    "Family Renamer aplica reglas de renombrado a familias del proyecto con vista previa antes de confirmar.",
+    "Family Renamer applica regole di rinomina alle famiglie di progetto con anteprima prima della conferma.",
+    "O Family Renamer aplica regras de renomeação às famílias do projeto com pré-visualização antes da confirmação.",
+    "Family Renamer wendet Umbenennungsregeln auf Projektfamilien an, mit Vorschau vor der Bestätigung."
+  ],
+  "Batch Renamer applique des opérations de renommage en série aux éléments ciblés dans Revit, pour accélérer la mise en conformité des noms au sein d’un projet.": [
+    "Batch Renamer performs bulk renaming on targeted Revit elements to bring project names into compliance faster.",
+    "Batch Renamer renombra en serie elementos Revit seleccionados para acelerar la conformidad de nombres del proyecto.",
+    "Batch Renamer rinomina in serie gli elementi Revit selezionati per accelerare la conformità dei nomi di progetto.",
+    "O Batch Renamer renomeia em série elementos Revit selecionados para acelerar a conformidade dos nomes no projeto.",
+    "Batch Renamer benennt gezielte Revit-Elemente stapelweise um, um Projektnamen schneller an Vorgaben anzupassen."
+  ],
+  "Bulk Family Save traite et sauvegarde en série les familles du projet afin de réduire les opérations répétitives lorsqu’un ensemble de familles doit être extrait ou archivé.": [
+    "Bulk Family Save processes and saves project families in bulk to reduce repetitive work when extracting or archiving a set of families.",
+    "Bulk Family Save procesa y guarda familias del proyecto en serie para reducir tareas repetitivas al extraer o archivar conjuntos de familias.",
+    "Bulk Family Save elabora e salva in serie le famiglie di progetto per ridurre attività ripetitive durante estrazione o archiviazione di gruppi di famiglie.",
+    "O Bulk Family Save processa e guarda famílias do projeto em série para reduzir tarefas repetitivas na extração ou arquivo de conjuntos de famílias.",
+    "Bulk Family Save verarbeitet und speichert Projektfamilien stapelweise, um wiederkehrende Arbeit beim Extrahieren oder Archivieren von Familiengruppen zu reduzieren."
+  ],
+  "Advanced Selection étend la sélection native de Revit avec des filtres ciblés et des sélections réutilisables.": [
+    "Advanced Selection extends native Revit selection with targeted filters and reusable selections.",
+    "Advanced Selection amplía la selección nativa de Revit con filtros específicos y selecciones reutilizables.",
+    "Advanced Selection estende la selezione nativa Revit con filtri mirati e selezioni riutilizzabili.",
+    "O Advanced Selection amplia a seleção nativa Revit com filtros específicos e seleções reutilizáveis.",
+    "Advanced Selection erweitert die native Revit-Auswahl um gezielte Filter und wiederverwendbare Auswahlen."
+  ],
+  "Transfer Single copie un élément du document actif vers un autre document Revit ouvert et gère le choix du projet cible.": [
+    "Transfer Single copies an element from the active document to another open Revit document and manages target project selection.",
+    "Transfer Single copia un elemento del documento activo a otro documento Revit abierto y permite elegir el proyecto de destino.",
+    "Transfer Single copia un elemento dal documento attivo a un altro documento Revit aperto e gestisce la scelta del progetto di destinazione.",
+    "O Transfer Single copia um elemento do documento ativo para outro documento Revit aberto e gere a escolha do projeto de destino.",
+    "Transfer Single kopiert ein Element aus dem aktiven Dokument in ein anderes geöffnetes Revit-Dokument und ermöglicht die Auswahl des Zielprojekts."
+  ],
+  "Microimplantation automatise l’implantation d’un ensemble de familles dans une pièce cible à partir des familles/types sélectionnés, d’une hauteur et d’offsets XY.": [
+    "Microimplantation automates placement of a set of families in a target room using selected families/types, a height and XY offsets.",
+    "Microimplantation automatiza la colocación de familias en una habitación de destino según familias/tipos seleccionados, una altura y desplazamientos XY.",
+    "Microimplantation automatizza il posizionamento di famiglie in un locale di destinazione usando famiglie/tipi selezionati, un'altezza e offset XY.",
+    "O Microimplantation automatiza a implantação de famílias num compartimento de destino a partir das famílias/tipos selecionados, altura e desvios XY.",
+    "Microimplantation automatisiert die Platzierung von Familien in einem Zielraum anhand ausgewählter Familien/Typen, einer Höhe und XY-Versätzen."
+  ],
+  "Room Hatch Pro génère des régions remplies à partir des pièces sélectionnées du modèle hôte ou des liens Revit, avec offset et prévisualisation.": [
+    "Room Hatch Pro generates filled regions from selected rooms in the host model or Revit links, with offset and preview.",
+    "Room Hatch Pro genera regiones rellenas a partir de habitaciones seleccionadas del modelo anfitrión o vínculos Revit, con desplazamiento y vista previa.",
+    "Room Hatch Pro genera regioni di riempimento da locali selezionati del modello host o dei collegamenti Revit, con offset e anteprima.",
+    "O Room Hatch Pro gera regiões preenchidas a partir de compartimentos selecionados do modelo anfitrião ou ligações Revit, com desvio e pré-visualização.",
+    "Room Hatch Pro erzeugt gefüllte Bereiche aus ausgewählten Räumen im Hostmodell oder in Revit-Verknüpfungen, mit Versatz und Vorschau."
+  ],
+  "Règles": [
+    "Rules",
+    "Reglas",
+    "Regole",
+    "Regras",
+    "Regeln"
+  ],
+  "Codification Manager structure et applique les règles de codification BIM depuis une interface dédiée.": [
+    "Codification Manager structures and applies BIM coding rules through a dedicated interface.",
+    "Codification Manager estructura y aplica reglas de codificación BIM desde una interfaz específica.",
+    "Codification Manager struttura e applica regole di codifica BIM tramite un'interfaccia dedicata.",
+    "O Codification Manager estrutura e aplica regras de codificação BIM através de uma interface dedicada.",
+    "Codification Manager strukturiert BIM-Codierungsregeln und wendet sie über eine eigene Oberfläche an."
+  ],
+  "les résultats de codification peuvent être restitués dans des rapports HTML et PDF.": [
+    "Coding results can be delivered in HTML and PDF reports.",
+    "Los resultados de codificación pueden presentarse en informes HTML y PDF.",
+    "I risultati di codifica possono essere restituiti in report HTML e PDF.",
+    "Os resultados de codificação podem ser apresentados em relatórios HTML e PDF.",
+    "Codierungsergebnisse können in HTML- und PDF-Berichten ausgegeben werden."
+  ],
+  "PUBLICATION": [
+    "PUBLISHING",
+    "PUBLICACIÓN",
+    "PUBBLICAZIONE",
+    "PUBLICAÇÃO",
+    "PUBLIZIEREN"
+  ],
+  "Accès privé : OWNER et bêta privée Revit selon les droits attribués. Non inclus dans les offres commerciales standard actuelles.": [
+    "Private access: OWNER and private Revit beta according to assigned entitlements. Not included in current standard commercial plans.",
+    "Acceso privado: OWNER y beta privada Revit según derechos asignados. No incluido en los planes comerciales estándar actuales.",
+    "Accesso privato: OWNER e beta privata Revit secondo i diritti assegnati. Non incluso nei piani commerciali standard attuali.",
+    "Acesso privado: OWNER e beta privada Revit conforme os direitos atribuídos. Não incluído nos planos comerciais padrão atuais.",
+    "Privater Zugang: OWNER und private Revit-Beta gemäß zugewiesenen Berechtigungen. Nicht in aktuellen kommerziellen Standardtarifen enthalten."
+  ],
+  "Publisher prépare et publie des livrables PDF, DWG ou DXF à partir des feuilles et vues sélectionnées. Il prend en charge les formats, les règles de nommage et l’export natif Revit ; la publication est préparée de façon transactionnelle avec un manifeste SHA-256 pour tracer les fichiers produits.": [
+    "Publisher prepares and publishes PDF, DWG or DXF deliverables from selected sheets and views. It supports formats, naming rules and native Revit export; publication is prepared transactionally with a SHA-256 manifest to track generated files.",
+    "Publisher prepara y publica entregables PDF, DWG o DXF a partir de planos y vistas seleccionados. Admite formatos, reglas de nomenclatura y exportación nativa Revit; la publicación se prepara de forma transaccional con un manifiesto SHA-256 para rastrear los archivos generados.",
+    "Publisher prepara e pubblica elaborati PDF, DWG o DXF da tavole e viste selezionate. Supporta formati, regole di denominazione ed esportazione nativa Revit; la pubblicazione è preparata in modo transazionale con un manifest SHA-256 per tracciare i file prodotti.",
+    "O Publisher prepara e publica entregáveis PDF, DWG ou DXF a partir de folhas e vistas selecionadas. Suporta formatos, regras de nomeação e exportação nativa Revit; a publicação é preparada de forma transacional com um manifesto SHA-256 para rastrear os ficheiros produzidos.",
+    "Publisher bereitet PDF-, DWG- oder DXF-Lieferobjekte aus ausgewählten Plänen und Ansichten vor und veröffentlicht sie. Er unterstützt Formate, Benennungsregeln und nativen Revit-Export; die Veröffentlichung wird transaktional mit einem SHA-256-Manifest zur Nachverfolgung erzeugter Dateien vorbereitet."
+  ],
+  "La disponibilité de chaque format dépend de la version de Revit et de la préversion distribuée.": [
+    "Format availability depends on the Revit version and the distributed pre-release.",
+    "La disponibilidad de cada formato depende de la versión de Revit y de la versión preliminar distribuida.",
+    "La disponibilità dei formati dipende dalla versione Revit e dalla pre-release distribuita.",
+    "A disponibilidade dos formatos depende da versão Revit e da pré-versão distribuída.",
+    "Die Verfügbarkeit der Formate hängt von der Revit-Version und der verteilten Vorabversion ab."
+  ],
+  "Le contrôle ne s’arrête pas à l’interface Revit.": [
+    "Quality control goes beyond the Revit interface.",
+    "El control no termina en la interfaz Revit.",
+    "Il controllo non si ferma all'interfaccia Revit.",
+    "O controlo não termina na interface Revit.",
+    "Die Prüfung endet nicht an der Revit-Oberfläche."
+  ],
+  "PMB dispose d’une architecture de reporting commune permettant aux modules compatibles de produire des livrables autonomes. Selon le module et l’édition, les résultats peuvent être générés en HTML, PDF, Excel ou CSV. Les rapports peuvent ainsi être archivés, transmis à une équipe projet ou repris dans un workflow de contrôle externe.": [
+    "PMB has a common reporting architecture allowing compatible modules to produce standalone deliverables. Depending on the module and edition, results can be generated in HTML, PDF, Excel or CSV. Reports can be archived, shared with a project team or used in an external checking workflow.",
+    "PMB dispone de una arquitectura común de informes que permite generar entregables independientes desde módulos compatibles. Según el módulo y la edición, los resultados pueden generarse en HTML, PDF, Excel o CSV. Los informes pueden archivarse, compartirse con el equipo o utilizarse en controles externos.",
+    "PMB dispone di un'architettura comune di reporting che consente ai moduli compatibili di produrre elaborati autonomi. Secondo il modulo e l'edizione, i risultati possono essere generati in HTML, PDF, Excel o CSV. I report possono essere archiviati, condivisi con il team o utilizzati in controlli esterni.",
+    "O PMB dispõe de uma arquitetura comum de reporting que permite aos módulos compatíveis produzir entregáveis autónomos. Conforme o módulo e edição, os resultados podem ser gerados em HTML, PDF, Excel ou CSV. Os relatórios podem ser arquivados, partilhados com a equipa ou utilizados em controlos externos.",
+    "PMB verfügt über eine gemeinsame Berichtsarchitektur, mit der kompatible Module eigenständige Lieferobjekte erzeugen. Je nach Modul und Edition sind HTML, PDF, Excel oder CSV möglich. Berichte können archiviert, dem Projektteam übermittelt oder in externen Prüfworkflows verwendet werden."
+  ],
+  "Rapports à l’image du client :": [
+    "Client-branded reports:",
+    "Informes con identidad del cliente:",
+    "Report con identità del cliente:",
+    "Relatórios com identidade do cliente:",
+    "Berichte im Kundendesign:"
+  ],
+  "l’apparence des rapports peut être personnalisée pour reprendre l’identité graphique du client ou du projet, notamment le logo, les informations d’en-tête et la présentation générale du document.": [
+    "Report appearance can be customized to reflect client or project branding, including logo, header information and overall document layout.",
+    "La apariencia de los informes puede personalizarse con la identidad del cliente o proyecto, incluidos logotipo, encabezado y presentación general.",
+    "L'aspetto dei report può essere personalizzato secondo l'identità grafica del cliente o progetto, inclusi logo, intestazione e impaginazione generale.",
+    "O aspeto dos relatórios pode ser personalizado conforme a identidade gráfica do cliente ou projeto, incluindo logótipo, cabeçalho e apresentação geral.",
+    "Das Berichtsdesign kann an die visuelle Identität des Kunden oder Projekts angepasst werden, einschließlich Logo, Kopfzeileninformationen und allgemeinem Dokumentlayout."
+  ],
+  "L’export HTML est disponible dans le moteur de reporting ; les exports PDF, Excel et CSV font partie des capacités de reporting Pro. La personnalisation de l’apparence permet d’adapter les rapports à l’identité du client ou du projet.": [
+    "HTML export is available in the reporting engine; PDF, Excel and CSV exports are part of Pro reporting capabilities. Appearance customization allows reports to match client or project branding.",
+    "La exportación HTML está disponible en el motor de informes; PDF, Excel y CSV forman parte de las funciones Pro. La personalización permite adaptar informes a la identidad del cliente o proyecto.",
+    "L'esportazione HTML è disponibile nel motore di reporting; PDF, Excel e CSV fanno parte delle funzioni Pro. La personalizzazione consente di adattare i report all'identità del cliente o progetto.",
+    "A exportação HTML está disponível no motor de reporting; PDF, Excel e CSV fazem parte das funcionalidades Pro. A personalização permite adaptar relatórios à identidade do cliente ou projeto.",
+    "HTML-Export ist im Berichtssystem verfügbar; PDF-, Excel- und CSV-Exporte gehören zu den Pro-Berichtsfunktionen. Das Design kann an die Identität des Kunden oder Projekts angepasst werden."
+  ]
+});
+
+Object.assign(window.PMBDocTranslations,{
+  "L’écosystème Pimp My BIM s’appuie désormais sur un service de compte et de licence commun aux produits connectés. Ce socle centralise l’authentification, les plans, les droits fonctionnels et les activations de postes sans stocker le mot de passe dans les interfaces clientes.": [
+    "The Pimp My BIM ecosystem now relies on a shared account and licensing service for connected products. It centralizes authentication, plans, feature entitlements and workstation activations without storing passwords in client interfaces.",
+    "El ecosistema Pimp My BIM utiliza un servicio común de cuentas y licencias para los productos conectados. Centraliza autenticación, planes, derechos funcionales y activaciones de equipos sin almacenar contraseñas en las interfaces cliente.",
+    "L'ecosistema Pimp My BIM utilizza un servizio comune di account e licenze per i prodotti connessi. Centralizza autenticazione, piani, diritti funzionali e attivazioni delle postazioni senza memorizzare password nelle interfacce client.",
+    "O ecossistema Pimp My BIM utiliza um serviço comum de contas e licenças para os produtos ligados. Centraliza autenticação, planos, direitos funcionais e ativações de postos sem guardar palavras-passe nas interfaces cliente.",
+    "Das Pimp My BIM-Ökosystem nutzt einen gemeinsamen Konto- und Lizenzdienst für verbundene Produkte. Er zentralisiert Authentifizierung, Tarife, Funktionsberechtigungen und Arbeitsplatzaktivierungen, ohne Passwörter in Clientoberflächen zu speichern."
+  ],
+  "Compte": [
+    "Account",
+    "Cuenta",
+    "Account",
+    "Conta",
+    "Konto"
+  ],
+  "Création et connexion via l’API PMB avec adresse email, mot de passe et profil utilisateur.": [
+    "Registration and sign-in via the PMB API using an email address, password and user profile.",
+    "Registro e inicio de sesión mediante la API PMB con correo electrónico, contraseña y perfil de usuario.",
+    "Registrazione e accesso tramite API PMB con indirizzo email, password e profilo utente.",
+    "Registo e início de sessão através da API PMB com email, palavra-passe e perfil de utilizador.",
+    "Registrierung und Anmeldung über die PMB-API mit E-Mail-Adresse, Passwort und Benutzerprofil."
+  ],
+  "Licence": [
+    "License",
+    "Licencia",
+    "Licenza",
+    "Licença",
+    "Lizenz"
+  ],
+  "Les droits sont calculés côté serveur à partir du plan et des fonctionnalités autorisées.": [
+    "Entitlements are calculated on the server based on the plan and authorized features.",
+    "Los derechos se calculan en el servidor según el plan y las funciones autorizadas.",
+    "I diritti sono calcolati lato server in base al piano e alle funzionalità autorizzate.",
+    "Os direitos são calculados no servidor com base no plano e nas funcionalidades autorizadas.",
+    "Berechtigungen werden serverseitig anhand des Tarifs und der freigegebenen Funktionen berechnet."
+  ],
+  "Session": [
+    "Session",
+    "Sesión",
+    "Sessione",
+    "Sessão",
+    "Sitzung"
+  ],
+  "Les applications Windows peuvent conserver les jetons de session protégés localement, sans enregistrer le mot de passe.": [
+    "Windows applications can retain locally protected session tokens without storing the password.",
+    "Las aplicaciones Windows pueden conservar tokens de sesión protegidos localmente sin almacenar la contraseña.",
+    "Le applicazioni Windows possono conservare token di sessione protetti localmente senza memorizzare la password.",
+    "As aplicações Windows podem conservar tokens de sessão protegidos localmente sem guardar a palavra-passe.",
+    "Windows-Anwendungen können lokal geschützte Sitzungstokens aufbewahren, ohne das Passwort zu speichern."
+  ],
+  "Périmètre :": [
+    "Scope:",
+    "Alcance:",
+    "Ambito:",
+    "Âmbito:",
+    "Geltungsbereich:"
+  ],
+  "PMB IFC Platform utilise déjà ce socle de comptes et d’entitlements. PMB License V2 est également fonctionnel dans Revit 2023 avec un compte PMB. La distribution initiale publique reste suspendue.": [
+    "PMB IFC Platform already uses this account and entitlement infrastructure. PMB License V2 also works in Revit 2023 with a PMB account. Public initial distribution remains suspended.",
+    "PMB IFC Platform ya utiliza esta infraestructura de cuentas y derechos. PMB License V2 también funciona en Revit 2023 con una cuenta PMB. La distribución inicial pública sigue suspendida.",
+    "PMB IFC Platform utilizza già questa infrastruttura di account e diritti. PMB License V2 funziona anche in Revit 2023 con un account PMB. La distribuzione iniziale pubblica resta sospesa.",
+    "O PMB IFC Platform já utiliza esta infraestrutura de contas e direitos. O PMB License V2 também funciona no Revit 2023 com uma conta PMB. A distribuição inicial pública continua suspensa.",
+    "PMB IFC Platform nutzt diese Konto- und Berechtigungsinfrastruktur bereits. PMB License V2 funktioniert auch in Revit 2023 mit einem PMB-Konto. Die öffentliche Erstverteilung bleibt ausgesetzt."
+  ],
+  "Architecture de sécurité": [
+    "Security architecture",
+    "Arquitectura de seguridad",
+    "Architettura di sicurezza",
+    "Arquitetura de segurança",
+    "Sicherheitsarchitektur"
+  ],
+  "Le service de compte utilise une authentification par jetons, des refresh tokens pour le renouvellement de session et des jetons de licence signés pour les droits exploitables côté client. Les secrets de signature et d’administration restent côté serveur.": [
+    "The account service uses token-based authentication, refresh tokens for session renewal and signed license tokens for client-side entitlements. Signing and administration secrets remain on the server.",
+    "El servicio de cuentas utiliza autenticación por tokens, tokens de renovación de sesión y tokens de licencia firmados para los derechos del cliente. Los secretos de firma y administración permanecen en el servidor.",
+    "Il servizio account usa autenticazione tramite token, refresh token per rinnovare la sessione e token di licenza firmati per i diritti lato client. I segreti di firma e amministrazione restano sul server.",
+    "O serviço de contas utiliza autenticação por tokens, refresh tokens para renovar sessões e tokens de licença assinados para os direitos do cliente. Os segredos de assinatura e administração permanecem no servidor.",
+    "Der Kontodienst verwendet tokenbasierte Authentifizierung, Refresh-Tokens zur Sitzungserneuerung und signierte Lizenztokens für clientseitige Berechtigungen. Signatur- und Verwaltungsgeheimnisse bleiben auf dem Server."
+  ],
+  "Gestion des appareils": [
+    "Device management",
+    "Gestión de dispositivos",
+    "Gestione dispositivi",
+    "Gestão de dispositivos",
+    "Geräteverwaltung"
+  ],
+  "Les offres payantes peuvent limiter le nombre de postes actifs. L’identification technique d’une machine et son nom d’affichage sont transmis uniquement lorsqu’une activation doit être créée ou réutilisée. Les appareils liés au compte peuvent ensuite être présentés dans l’espace utilisateur.": [
+    "Paid plans may limit the number of active workstations. A machine's technical identifier and display name are transmitted only when an activation must be created or reused. Devices linked to the account can then be displayed in the user portal.",
+    "Los planes de pago pueden limitar los equipos activos. El identificador técnico y el nombre visible de una máquina solo se transmiten al crear o reutilizar una activación. Los dispositivos vinculados pueden mostrarse en el portal de usuario.",
+    "I piani a pagamento possono limitare le postazioni attive. L'identificativo tecnico e il nome visualizzato della macchina vengono trasmessi solo quando occorre creare o riutilizzare un'attivazione. I dispositivi associati possono poi essere mostrati nel portale utente.",
+    "Os planos pagos podem limitar os postos ativos. O identificador técnico e o nome apresentado da máquina só são transmitidos ao criar ou reutilizar uma ativação. Os dispositivos associados podem depois ser apresentados no portal de utilizador.",
+    "Kostenpflichtige Tarife können aktive Arbeitsplätze begrenzen. Technische Maschinenkennung und Anzeigename werden nur beim Erstellen oder Wiederverwenden einer Aktivierung übertragen. Verknüpfte Geräte können anschließend im Benutzerportal angezeigt werden."
+  ],
+  "BIM Health consolide les indicateurs essentiels d’une maquette Revit dans un tableau de bord unique : avertissements, poids du fichier, vues, feuilles, niveaux, liens, familles, paramètres et contrôles MEP.": [
+    "BIM Health consolidates essential Revit model indicators into one dashboard: warnings, file size, views, sheets, levels, links, families, parameters and MEP checks.",
+    "BIM Health reúne los indicadores esenciales del modelo Revit en un panel: advertencias, tamaño de archivo, vistas, planos, niveles, vínculos, familias, parámetros y controles MEP.",
+    "BIM Health riunisce gli indicatori essenziali del modello Revit in un dashboard: avvisi, dimensione del file, viste, tavole, livelli, collegamenti, famiglie, parametri e controlli MEP.",
+    "O BIM Health reúne os indicadores essenciais do modelo Revit num painel: avisos, tamanho do ficheiro, vistas, folhas, níveis, ligações, famílias, parâmetros e verificações MEP.",
+    "BIM Health bündelt wesentliche Revit-Modellkennzahlen in einem Dashboard: Warnungen, Dateigröße, Ansichten, Pläne, Ebenen, Verknüpfungen, Familien, Parameter und MEP-Prüfungen."
+  ],
+  "l’audit peut être sorti de Revit sous forme de rapport Excel, HTML ou PDF pour une revue qualité, une réunion BIM ou un archivage de contrôle.": [
+    "The audit can be exported from Revit as an Excel, HTML or PDF report for quality reviews, BIM meetings or audit archives.",
+    "La auditoría puede exportarse desde Revit como informe Excel, HTML o PDF para revisiones de calidad, reuniones BIM o archivo de controles.",
+    "L'audit può essere esportato da Revit come report Excel, HTML o PDF per revisioni qualità, riunioni BIM o archiviazione dei controlli.",
+    "A auditoria pode ser exportada do Revit como relatório Excel, HTML ou PDF para revisões de qualidade, reuniões BIM ou arquivo de verificações.",
+    "Die Prüfung kann aus Revit als Excel-, HTML- oder PDF-Bericht für Qualitätsreviews, BIM-Besprechungen oder Prüfarchive exportiert werden."
+  ],
+  "BIM Health — tableau de bord d’audit de la maquette.": [
+    "BIM Health — model audit dashboard.",
+    "BIM Health — panel de auditoría del modelo.",
+    "BIM Health — dashboard di audit del modello.",
+    "BIM Health — painel de auditoria do modelo.",
+    "BIM Health — Dashboard zur Modellprüfung."
+  ],
+  "PMB Issues gère les sujets de coordination BCF directement depuis Revit. Chaque issue conserve son contexte visuel, son viewpoint, sa capture et les informations nécessaires au suivi.": [
+    "PMB Issues manages BCF coordination topics directly in Revit. Each issue retains its visual context, viewpoint, snapshot and tracking information.",
+    "PMB Issues gestiona temas de coordinación BCF directamente en Revit. Cada incidencia conserva contexto visual, punto de vista, captura e información de seguimiento.",
+    "PMB Issues gestisce i temi di coordinamento BCF direttamente in Revit. Ogni segnalazione conserva contesto visivo, viewpoint, schermata e informazioni di monitoraggio.",
+    "O PMB Issues gere temas de coordenação BCF diretamente no Revit. Cada ocorrência conserva contexto visual, viewpoint, captura e informação de acompanhamento.",
+    "PMB Issues verwaltet BCF-Koordinationsthemen direkt in Revit. Jedes Issue behält visuellen Kontext, Viewpoint, Screenshot und Nachverfolgungsinformationen."
+  ],
+  "les issues peuvent être importées et exportées au format BCF. PMB dispose également de rapports CSV, Excel, HTML et PDF pour produire une synthèse exploitable hors de Revit.": [
+    "Issues can be imported and exported in BCF format. PMB also provides CSV, Excel, HTML and PDF reports for summaries usable outside Revit.",
+    "Las incidencias pueden importarse y exportarse en BCF. PMB también proporciona informes CSV, Excel, HTML y PDF para resúmenes utilizables fuera de Revit.",
+    "Le segnalazioni possono essere importate ed esportate in BCF. PMB offre anche report CSV, Excel, HTML e PDF per sintesi utilizzabili fuori da Revit.",
+    "As ocorrências podem ser importadas e exportadas em BCF. O PMB também disponibiliza relatórios CSV, Excel, HTML e PDF para sínteses utilizáveis fora do Revit.",
+    "Issues können im BCF-Format importiert und exportiert werden. PMB bietet außerdem CSV-, Excel-, HTML- und PDF-Berichte für außerhalb von Revit nutzbare Zusammenfassungen."
+  ],
+  "Créez ou importez les sujets BCF.": [
+    "Create or import BCF topics.",
+    "Crea o importa temas BCF.",
+    "Crea o importa temi BCF.",
+    "Crie ou importe temas BCF.",
+    "BCF-Themen erstellen oder importieren."
+  ],
+  "Qualifiez et contrôlez les issues.": [
+    "Classify and check issues.",
+    "Clasifica y comprueba las incidencias.",
+    "Qualifica e controlla le segnalazioni.",
+    "Classifique e verifique as ocorrências.",
+    "Issues klassifizieren und prüfen."
+  ],
+  "Exportez le BCF ou un rapport de suivi.": [
+    "Export BCF or a tracking report.",
+    "Exporta BCF o un informe de seguimiento.",
+    "Esporta BCF o un report di monitoraggio.",
+    "Exporte BCF ou um relatório de acompanhamento.",
+    "BCF oder Nachverfolgungsbericht exportieren."
+  ],
+  "PMB Issues / BCF — gestion des sujets de coordination.": [
+    "PMB Issues / BCF — coordination topic management.",
+    "PMB Issues / BCF — gestión de temas de coordinación.",
+    "PMB Issues / BCF — gestione dei temi di coordinamento.",
+    "PMB Issues / BCF — gestão de temas de coordenação.",
+    "PMB Issues / BCF — Verwaltung von Koordinationsthemen."
+  ],
+  "Parameter Fill Rate mesure la complétude des paramètres par catégorie, famille et type afin d’identifier immédiatement les champs renseignés, partiellement renseignés ou vides.": [
+    "Parameter Fill Rate measures parameter completeness by category, family and type to immediately identify populated, partially populated or empty fields.",
+    "Parameter Fill Rate mide la completitud de parámetros por categoría, familia y tipo para identificar inmediatamente campos completos, parcialmente completos o vacíos.",
+    "Parameter Fill Rate misura la completezza dei parametri per categoria, famiglia e tipo per individuare subito campi compilati, parzialmente compilati o vuoti.",
+    "O Parameter Fill Rate mede a completude dos parâmetros por categoria, família e tipo para identificar imediatamente campos preenchidos, parcialmente preenchidos ou vazios.",
+    "Parameter Fill Rate misst die Parametervollständigkeit nach Kategorie, Familie und Typ, um ausgefüllte, teilweise ausgefüllte oder leere Felder sofort zu erkennen."
+  ],
+  "les résultats de complétude peuvent être produits en Excel, HTML ou PDF pour documenter le respect des exigences informationnelles.": [
+    "Completeness results can be generated in Excel, HTML or PDF to document compliance with information requirements.",
+    "Los resultados de completitud pueden generarse en Excel, HTML o PDF para documentar el cumplimiento de requisitos de información.",
+    "I risultati di completezza possono essere generati in Excel, HTML o PDF per documentare il rispetto dei requisiti informativi.",
+    "Os resultados de completude podem ser gerados em Excel, HTML ou PDF para documentar o cumprimento dos requisitos de informação.",
+    "Vollständigkeitsergebnisse können als Excel, HTML oder PDF ausgegeben werden, um die Erfüllung von Informationsanforderungen zu dokumentieren."
+  ],
+  "Parameter Fill Rate — contrôle de complétude des paramètres.": [
+    "Parameter Fill Rate — parameter completeness check.",
+    "Parameter Fill Rate — control de completitud de parámetros.",
+    "Parameter Fill Rate — controllo della completezza dei parametri.",
+    "Parameter Fill Rate — verificação da completude dos parâmetros.",
+    "Parameter Fill Rate — Prüfung der Parametervollständigkeit."
+  ],
+  "RAPPORT · PDF": [
+    "REPORT · PDF",
+    "INFORME · PDF",
+    "REPORT · PDF",
+    "RELATÓRIO · PDF",
+    "BERICHT · PDF"
+  ],
+  "RAPPORT · HTML / PDF": [
+    "REPORT · HTML / PDF",
+    "INFORME · HTML / PDF",
+    "REPORT · HTML / PDF",
+    "RELATÓRIO · HTML / PDF",
+    "BERICHT · HTML / PDF"
+  ],
+  "Rapport · HTML · PDF": [
+    "Report · HTML · PDF",
+    "Informe · HTML · PDF",
+    "Report · HTML · PDF",
+    "Relatório · HTML · PDF",
+    "Bericht · HTML · PDF"
+  ]
+});
+
+Object.assign(window.PMBDocTranslations,{
+  "COMPTE UTILISATEUR": [
+    "USER ACCOUNT",
+    "CUENTA DE USUARIO",
+    "ACCOUNT UTENTE",
+    "CONTA DE UTILIZADOR",
+    "BENUTZERKONTO"
+  ],
+  "L’application intègre le client du service centralisé de comptes et de licences PMB. La création de comptes gratuits est ouverte via le portail PMB. Les offres payantes et les achats en ligne ne sont pas encore disponibles.": [
+    "The application integrates the client for PMB's centralized account and licensing service. Free account registration is open via the PMB portal. Paid plans and online purchases are not yet available.",
+    "La aplicación integra el cliente del servicio centralizado de cuentas y licencias PMB. El registro de cuentas gratuitas está abierto mediante el portal PMB. Los planes de pago y las compras en línea aún no están disponibles.",
+    "L'applicazione integra il client del servizio centralizzato di account e licenze PMB. La registrazione di account gratuiti è aperta tramite il portale PMB. I piani a pagamento e gli acquisti online non sono ancora disponibili.",
+    "A aplicação integra o cliente do serviço centralizado de contas e licenças PMB. O registo de contas gratuitas está aberto através do portal PMB. Os planos pagos e as compras online ainda não estão disponíveis.",
+    "Die Anwendung integriert den Client des zentralen PMB-Konto- und Lizenzdienstes. Kostenlose Konten können über das PMB-Portal erstellt werden. Kostenpflichtige Tarife und Online-Käufe sind noch nicht verfügbar."
+  ],
+  "L’inscription utilise une adresse email, un mot de passe et un nom affiché. Un nouveau compte sans licence payante reçoit automatiquement les droits Free.": [
+    "Registration uses an email address, password and display name. A new account without a paid license automatically receives Free entitlements.",
+    "El registro utiliza correo electrónico, contraseña y nombre visible. Una cuenta nueva sin licencia de pago recibe automáticamente derechos Free.",
+    "La registrazione usa indirizzo email, password e nome visualizzato. Un nuovo account senza licenza a pagamento riceve automaticamente i diritti Free.",
+    "O registo utiliza email, palavra-passe e nome apresentado. Uma nova conta sem licença paga recebe automaticamente os direitos Free.",
+    "Für die Registrierung werden E-Mail-Adresse, Passwort und Anzeigename verwendet. Ein neues Konto ohne kostenpflichtige Lizenz erhält automatisch Free-Berechtigungen."
+  ],
+  "L’API délivre un access token à durée courte et un refresh token permettant de renouveler la session sans redemander le mot de passe à chaque appel.": [
+    "The API issues a short-lived access token and a refresh token to renew the session without requesting the password on every call.",
+    "La API emite un token de acceso de corta duración y un token de renovación para renovar la sesión sin solicitar la contraseña en cada llamada.",
+    "L'API emette un access token di breve durata e un refresh token per rinnovare la sessione senza richiedere la password a ogni chiamata.",
+    "A API emite um access token de curta duração e um refresh token para renovar a sessão sem pedir a palavra-passe em cada chamada.",
+    "Die API stellt ein kurzlebiges Zugriffstoken und ein Refresh-Token zur Sitzungserneuerung aus, ohne bei jedem Aufruf das Passwort anzufordern."
+  ],
+  "La déconnexion révoque le refresh token utilisé par la session et retire la session locale de l’application.": [
+    "Signing out revokes the refresh token used by the session and removes the local application session.",
+    "Cerrar sesión revoca el token de renovación utilizado y elimina la sesión local de la aplicación.",
+    "La disconnessione revoca il refresh token della sessione e rimuove la sessione locale dell'applicazione.",
+    "Terminar sessão revoga o refresh token utilizado e remove a sessão local da aplicação.",
+    "Beim Abmelden wird das Refresh-Token der Sitzung widerrufen und die lokale Anwendungssitzung entfernt."
+  ],
+  "Endpoints de compte": [
+    "Account endpoints",
+    "Endpoints de cuenta",
+    "Endpoint account",
+    "Endpoints de conta",
+    "Konto-Endpunkte"
+  ],
+  "Le backend expose notamment l’inscription, la connexion, le renouvellement de token, la déconnexion, le profil courant et les entitlements sous": [
+    "The backend exposes registration, sign-in, token refresh, sign-out, current profile and entitlements under",
+    "El backend ofrece registro, inicio de sesión, renovación de tokens, cierre de sesión, perfil actual y derechos en",
+    "Il backend espone registrazione, accesso, rinnovo token, disconnessione, profilo corrente e diritti sotto",
+    "O backend disponibiliza registo, início de sessão, renovação de tokens, fim de sessão, perfil atual e direitos em",
+    "Das Backend stellt Registrierung, Anmeldung, Token-Erneuerung, Abmeldung, aktuelles Profil und Berechtigungen bereit unter"
+  ],
+  "Portail compte disponible": [
+    "Account portal available",
+    "Portal de cuenta disponible",
+    "Portale account disponibile",
+    "Portal de conta disponível",
+    "Kontoportal verfügbar"
+  ],
+  "Le portail permet de consulter les licences attribuées, les droits et les compteurs d’activations. Le détail des machines reste à raccorder.": [
+    "The portal displays assigned licenses, entitlements and activation counts. Machine details still need to be connected.",
+    "El portal muestra licencias asignadas, derechos y contadores de activación. Los detalles de equipos aún deben conectarse.",
+    "Il portale mostra licenze assegnate, diritti e contatori di attivazione. I dettagli delle macchine devono ancora essere collegati.",
+    "O portal apresenta licenças atribuídas, direitos e contadores de ativações. Os detalhes das máquinas ainda precisam de integração.",
+    "Das Portal zeigt zugewiesene Lizenzen, Berechtigungen und Aktivierungszähler. Maschinendetails müssen noch angebunden werden."
+  ],
+  "Identité stable": [
+    "Stable identity",
+    "Identidad estable",
+    "Identità stabile",
+    "Identidade estável",
+    "Stabile Identität"
+  ],
+  "L’adresse email sert à l’authentification, tandis que les relations techniques entre utilisateur, licence et activations sont rattachées à l’identifiant utilisateur du compte.": [
+    "The email address is used for authentication, while technical relationships between user, license and activations are tied to the account user ID.",
+    "El correo se utiliza para autenticación, mientras que las relaciones técnicas entre usuario, licencia y activaciones se vinculan al identificador de usuario de la cuenta.",
+    "L'indirizzo email serve per l'autenticazione, mentre le relazioni tecniche tra utente, licenza e attivazioni sono associate all'identificativo utente dell'account.",
+    "O email é utilizado na autenticação, enquanto as relações técnicas entre utilizador, licença e ativações estão associadas ao identificador do utilizador da conta.",
+    "Die E-Mail-Adresse dient zur Authentifizierung; technische Beziehungen zwischen Benutzer, Lizenz und Aktivierungen sind an die Benutzer-ID des Kontos gebunden."
+  ],
+  "Mot de passe :": [
+    "Password:",
+    "Contraseña:",
+    "Password:",
+    "Palavra-passe:",
+    "Passwort:"
+  ],
+  "il n’est pas stocké dans le frontend ni dans le portail web. Les opérations de connexion et de réinitialisation transmettent le mot de passe uniquement à l’API sécurisée.": [
+    "It is not stored in the frontend or web portal. Sign-in and reset operations transmit the password only to the secured API.",
+    "No se almacena en el frontend ni en el portal web. El inicio de sesión y el restablecimiento transmiten la contraseña únicamente a la API segura.",
+    "Non viene memorizzata nel frontend o nel portale web. Accesso e reimpostazione trasmettono la password solo all'API protetta.",
+    "Não é guardada no frontend nem no portal web. O início de sessão e a reposição transmitem a palavra-passe apenas à API segura.",
+    "Es wird weder im Frontend noch im Webportal gespeichert. Anmeldung und Zurücksetzen übertragen das Passwort ausschließlich an die gesicherte API."
+  ],
+  "LICENCES & ENTITLEMENTS": [
+    "LICENSES & ENTITLEMENTS",
+    "LICENCIAS Y DERECHOS",
+    "LICENZE E DIRITTI",
+    "LICENÇAS E DIREITOS",
+    "LIZENZEN & BERECHTIGUNGEN"
+  ],
+  "Plans, droits et limites": [
+    "Plans, entitlements and limits",
+    "Planes, derechos y límites",
+    "Piani, diritti e limiti",
+    "Planos, direitos e limites",
+    "Tarife, Berechtigungen und Grenzen"
+  ],
+  "Les fonctionnalités de PMB IFC Platform sont pilotées par des entitlements calculés côté serveur. L’application ne se contente donc pas d’un simple numéro de licence : elle récupère le plan actif, son état, son expiration, la liste des fonctionnalités autorisées et les limites associées.": [
+    "PMB IFC Platform features are governed by server-calculated entitlements. The application does not rely on a simple license number: it retrieves the active plan, status, expiry, authorized features and associated limits.",
+    "Las funciones de PMB IFC Platform se rigen por derechos calculados en el servidor. La aplicación no depende de un simple número de licencia: recupera el plan activo, estado, caducidad, funciones autorizadas y límites asociados.",
+    "Le funzionalità di PMB IFC Platform sono governate da diritti calcolati lato server. L'applicazione non si basa su un semplice numero di licenza: recupera piano attivo, stato, scadenza, funzioni autorizzate e limiti associati.",
+    "As funcionalidades do PMB IFC Platform são controladas por direitos calculados no servidor. A aplicação não depende de um simples número de licença: obtém plano ativo, estado, expiração, funcionalidades autorizadas e limites associados.",
+    "Die Funktionen von PMB IFC Platform werden durch serverseitig berechnete Berechtigungen gesteuert. Die Anwendung nutzt nicht nur eine Lizenznummer, sondern ruft aktiven Tarif, Status, Ablauf, freigegebene Funktionen und zugehörige Grenzen ab."
+  ],
+  "Offre": [
+    "Plan",
+    "Plan",
+    "Piano",
+    "Plano",
+    "Tarif"
+  ],
+  "Code technique": [
+    "Technical code",
+    "Código técnico",
+    "Codice tecnico",
+    "Código técnico",
+    "Technischer Code"
+  ],
+  "Accès principal": [
+    "Main access",
+    "Acceso principal",
+    "Accesso principale",
+    "Acesso principal",
+    "Hauptzugang"
+  ],
+  "Limite projets": [
+    "Project limit",
+    "Límite de proyectos",
+    "Limite progetti",
+    "Limite de projetos",
+    "Projektlimit"
+  ],
+  "Pas d’activation payante": [
+    "No paid activation",
+    "Sin activación de pago",
+    "Nessuna attivazione a pagamento",
+    "Sem ativação paga",
+    "Keine kostenpflichtige Aktivierung"
+  ],
+  "IFC Control — 19,90 €/mois ou 199 €/an": [
+    "IFC Control — €19.90/month or €199/year",
+    "IFC Control — 19,90 €/mes o 199 €/año",
+    "IFC Control — 19,90 €/mese o 199 €/anno",
+    "IFC Control — 19,90 €/mês ou 199 €/ano",
+    "IFC Control — 19,90 €/Monat oder 199 €/Jahr"
+  ],
+  "2 maximum": [
+    "2 maximum",
+    "2 como máximo",
+    "Massimo 2",
+    "Máximo 2",
+    "Maximal 2"
+  ],
+  "IFC Pro — 29,90 €/mois ou 299 €/an": [
+    "IFC Pro — €29.90/month or €299/year",
+    "IFC Pro — 29,90 €/mes o 299 €/año",
+    "IFC Pro — 29,90 €/mese o 299 €/anno",
+    "IFC Pro — 29,90 €/mês ou 299 €/ano",
+    "IFC Pro — 29,90 €/Monat oder 299 €/Jahr"
+  ],
+  "Pro + coordination avancée, comparaison, quantités, planning, reporting, personnalisations, outils IFC/Revit": [
+    "Pro + advanced coordination, comparison, quantities, planning, reporting, customization, IFC/Revit tools",
+    "Pro + coordinación avanzada, comparación, cantidades, planificación, informes, personalización, herramientas IFC/Revit",
+    "Pro + coordinamento avanzato, confronto, quantità, pianificazione, report, personalizzazione, strumenti IFC/Revit",
+    "Pro + coordenação avançada, comparação, quantidades, planeamento, relatórios, personalização, ferramentas IFC/Revit",
+    "Pro + erweiterte Koordination, Vergleich, Mengen, Planung, Berichte, Anpassungen, IFC/Revit-Werkzeuge"
+  ],
+  "Illimité": [
+    "Unlimited",
+    "Ilimitado",
+    "Illimitato",
+    "Ilimitado",
+    "Unbegrenzt"
+  ],
+  "3 maximum": [
+    "3 maximum",
+    "3 como máximo",
+    "Massimo 3",
+    "Máximo 3",
+    "Maximal 3"
+  ],
+  "Droits fonctionnels équivalents à Pro": [
+    "Feature entitlements equivalent to Pro",
+    "Derechos funcionales equivalentes a Pro",
+    "Diritti funzionali equivalenti a Pro",
+    "Direitos funcionais equivalentes a Pro",
+    "Funktionsberechtigungen entsprechend Pro"
+  ],
+  "1 maximum": [
+    "1 maximum",
+    "1 como máximo",
+    "Massimo 1",
+    "Máximo 1",
+    "Maximal 1"
+  ],
+  "Fallback Free automatique": [
+    "Automatic Free fallback",
+    "Retorno automático a Free",
+    "Fallback automatico a Free",
+    "Retorno automático a Free",
+    "Automatischer Rückfall auf Free"
+  ],
+  "Un utilisateur authentifié sans licence payante active reçoit les entitlements Free. Une licence expirée ou révoquée n’accorde pas les fonctionnalités payantes.": [
+    "An authenticated user without an active paid license receives Free entitlements. An expired or revoked license does not grant paid features.",
+    "Un usuario autenticado sin licencia de pago activa recibe derechos Free. Una licencia caducada o revocada no concede funciones de pago.",
+    "Un utente autenticato senza licenza a pagamento attiva riceve i diritti Free. Una licenza scaduta o revocata non concede funzionalità a pagamento.",
+    "Um utilizador autenticado sem licença paga ativa recebe direitos Free. Uma licença expirada ou revogada não concede funcionalidades pagas.",
+    "Ein authentifizierter Benutzer ohne aktive kostenpflichtige Lizenz erhält Free-Berechtigungen. Abgelaufene oder widerrufene Lizenzen gewähren keine kostenpflichtigen Funktionen."
+  ],
+  "Le frontend normalise l’état d’entitlement et contrôle l’accès aux modules à partir des codes de fonctionnalités retournés par le serveur.": [
+    "The frontend normalizes entitlement status and controls module access using feature codes returned by the server.",
+    "El frontend normaliza el estado de derechos y controla el acceso a módulos mediante códigos de funciones devueltos por el servidor.",
+    "Il frontend normalizza lo stato dei diritti e controlla l'accesso ai moduli tramite i codici delle funzionalità restituiti dal server.",
+    "O frontend normaliza o estado dos direitos e controla o acesso aos módulos através dos códigos de funcionalidades devolvidos pelo servidor.",
+    "Das Frontend normalisiert den Berechtigungsstatus und steuert den Modulzugriff anhand der vom Server gelieferten Funktionscodes."
+  ],
+  "Activations par machine": [
+    "Activations per machine",
+    "Activaciones por equipo",
+    "Attivazioni per macchina",
+    "Ativações por máquina",
+    "Aktivierungen pro Gerät"
+  ],
+  "L’API d’entitlements accepte un identifiant technique de machine et un nom d’affichage. Lorsqu’ils sont fournis, le serveur peut créer ou réutiliser l’activation correspondante et appliquer la limite du plan sans dupliquer une même machine.": [
+    "The entitlement API accepts a technical machine identifier and display name. When provided, the server can create or reuse the corresponding activation and enforce plan limits without duplicating a machine.",
+    "La API de derechos acepta un identificador técnico de equipo y un nombre visible. Si se proporcionan, el servidor puede crear o reutilizar la activación correspondiente y aplicar el límite del plan sin duplicar el equipo.",
+    "L'API dei diritti accetta un identificativo tecnico della macchina e un nome visualizzato. Se forniti, il server può creare o riutilizzare l'attivazione corrispondente e applicare il limite del piano senza duplicare la macchina.",
+    "A API de direitos aceita um identificador técnico de máquina e um nome apresentado. Quando fornecidos, o servidor pode criar ou reutilizar a ativação correspondente e aplicar o limite do plano sem duplicar a máquina.",
+    "Die Berechtigungs-API akzeptiert eine technische Maschinenkennung und einen Anzeigenamen. Werden diese angegeben, kann der Server die entsprechende Aktivierung erstellen oder wiederverwenden und das Tariflimit ohne Duplizierung des Geräts durchsetzen."
+  ],
+  "Liste des appareils": [
+    "Device list",
+    "Lista de dispositivos",
+    "Elenco dispositivi",
+    "Lista de dispositivos",
+    "Geräteliste"
+  ],
+  "Le portail affiche les compteurs d’activations ; le détail des machines reste à raccorder.": [
+    "The portal displays activation counts; machine details still need to be connected.",
+    "El portal muestra contadores de activación; los detalles de equipos aún deben conectarse.",
+    "Il portale mostra i contatori di attivazione; i dettagli delle macchine devono ancora essere collegati.",
+    "O portal apresenta contadores de ativações; os detalhes das máquinas ainda precisam de integração.",
+    "Das Portal zeigt Aktivierungszähler; Maschinendetails müssen noch angebunden werden."
+  ],
+  "La liste détaillée des machines n’est pas encore proposée par l’API publique de compte actuelle.": [
+    "The detailed machine list is not yet provided by the current public account API.",
+    "La API pública de cuentas actual aún no ofrece la lista detallada de equipos.",
+    "L'attuale API account pubblica non offre ancora l'elenco dettagliato delle macchine.",
+    "A API pública de contas atual ainda não disponibiliza a lista detalhada de máquinas.",
+    "Die aktuelle öffentliche Konto-API stellt noch keine detaillierte Geräteliste bereit."
+  ],
+  "SESSION & SÉCURITÉ": [
+    "SESSION & SECURITY",
+    "SESIÓN Y SEGURIDAD",
+    "SESSIONE E SICUREZZA",
+    "SESSÃO E SEGURANÇA",
+    "SITZUNG & SICHERHEIT"
+  ],
+  "Session locale et fonctionnement hors ligne": [
+    "Local session and offline operation",
+    "Sesión local y funcionamiento sin conexión",
+    "Sessione locale e funzionamento offline",
+    "Sessão local e funcionamento offline",
+    "Lokale Sitzung und Offline-Betrieb"
+  ],
+  "L’application Windows conserve les éléments de session nécessaires au fonctionnement du compte sans stocker le mot de passe. Les données sensibles de session sont protégées localement avec Windows DPAPI dans le contexte de l’utilisateur Windows courant.": [
+    "The Windows application retains session data needed for account operation without storing the password. Sensitive session data is protected locally with Windows DPAPI in the current Windows user context.",
+    "La aplicación Windows conserva los datos de sesión necesarios sin almacenar la contraseña. Los datos sensibles de sesión se protegen localmente con Windows DPAPI en el contexto del usuario Windows actual.",
+    "L'applicazione Windows conserva i dati di sessione necessari senza memorizzare la password. I dati sensibili della sessione sono protetti localmente con Windows DPAPI nel contesto dell'utente Windows corrente.",
+    "A aplicação Windows conserva os dados de sessão necessários sem guardar a palavra-passe. Os dados sensíveis da sessão são protegidos localmente com Windows DPAPI no contexto do utilizador Windows atual.",
+    "Die Windows-Anwendung speichert erforderliche Sitzungsdaten, ohne das Passwort zu speichern. Sensible Sitzungsdaten werden lokal mit Windows DPAPI im Kontext des aktuellen Windows-Benutzers geschützt."
+  ],
+  "Access token et refresh token sont sérialisés puis chiffrés via": [
+    "Access and refresh tokens are serialized and then encrypted using",
+    "Los tokens de acceso y renovación se serializan y después se cifran mediante",
+    "Access token e refresh token vengono serializzati e poi cifrati tramite",
+    "Os tokens de acesso e renovação são serializados e depois cifrados através de",
+    "Zugriffs- und Refresh-Tokens werden serialisiert und anschließend verschlüsselt mit"
+  ],
+  ". Le fichier de session ne peut pas être relu comme du texte brut.": [
+    ". The session file cannot be read as plain text.",
+    ". El archivo de sesión no puede leerse como texto plano.",
+    ". Il file di sessione non può essere letto come testo semplice.",
+    ". O ficheiro de sessão não pode ser lido como texto simples.",
+    ". Die Sitzungsdatei kann nicht als Klartext gelesen werden."
+  ],
+  "Renouvellement de session": [
+    "Session renewal",
+    "Renovación de sesión",
+    "Rinnovo sessione",
+    "Renovação de sessão",
+    "Sitzungserneuerung"
+  ],
+  "Lorsque l’access token arrive à expiration, le service de compte peut utiliser le refresh token pour obtenir une nouvelle session sans redemander immédiatement les identifiants.": [
+    "When the access token expires, the account service can use the refresh token to obtain a new session without immediately requesting credentials again.",
+    "Cuando caduca el token de acceso, el servicio de cuentas puede utilizar el token de renovación para obtener una nueva sesión sin volver a pedir inmediatamente las credenciales.",
+    "Quando l'access token scade, il servizio account può usare il refresh token per ottenere una nuova sessione senza richiedere subito le credenziali.",
+    "Quando o access token expira, o serviço de contas pode usar o refresh token para obter uma nova sessão sem pedir imediatamente as credenciais.",
+    "Wenn das Zugriffstoken abläuft, kann der Kontodienst das Refresh-Token verwenden, um eine neue Sitzung zu erhalten, ohne sofort erneut Zugangsdaten anzufordern."
+  ],
+  "Jeton de licence signé": [
+    "Signed license token",
+    "Token de licencia firmado",
+    "Token di licenza firmato",
+    "Token de licença assinado",
+    "Signiertes Lizenztoken"
+  ],
+  "Les entitlements payants peuvent inclure un jeton de licence signé. L’application valide et importe ce jeton dans son gestionnaire local pour conserver un état de licence exploitable hors ligne selon la durée de validité prévue.": [
+    "Paid entitlements may include a signed license token. The application validates and imports this token into its local manager to retain an offline-usable license state for the specified validity period.",
+    "Los derechos de pago pueden incluir un token de licencia firmado. La aplicación valida e importa el token en su gestor local para conservar un estado de licencia utilizable sin conexión durante el período de validez previsto.",
+    "I diritti a pagamento possono includere un token di licenza firmato. L'applicazione valida e importa il token nel gestore locale per conservare uno stato di licenza utilizzabile offline per il periodo di validità previsto.",
+    "Os direitos pagos podem incluir um token de licença assinado. A aplicação valida e importa o token no gestor local para conservar um estado de licença utilizável offline durante o período de validade previsto.",
+    "Kostenpflichtige Berechtigungen können ein signiertes Lizenztoken enthalten. Die Anwendung validiert und importiert dieses Token in ihre lokale Verwaltung, um für die vorgesehene Gültigkeitsdauer einen offline nutzbaren Lizenzstatus zu behalten."
+  ],
+  "Interface Windows intégrée": [
+    "Integrated Windows interface",
+    "Interfaz Windows integrada",
+    "Interfaccia Windows integrata",
+    "Interface Windows integrada",
+    "Integrierte Windows-Oberfläche"
+  ],
+  "Le portail officiel utilise le proxy HTTPS du site et une authentification Bearer. L’interface de l’application Windows s’exécute localement.": [
+    "The official portal uses the website's HTTPS proxy and Bearer authentication. The Windows application interface runs locally.",
+    "El portal oficial utiliza el proxy HTTPS del sitio y autenticación Bearer. La interfaz de la aplicación Windows se ejecuta localmente.",
+    "Il portale ufficiale usa il proxy HTTPS del sito e autenticazione Bearer. L'interfaccia dell'applicazione Windows viene eseguita localmente.",
+    "O portal oficial utiliza o proxy HTTPS do site e autenticação Bearer. A interface da aplicação Windows é executada localmente.",
+    "Das offizielle Portal nutzt den HTTPS-Proxy der Website und Bearer-Authentifizierung. Die Oberfläche der Windows-Anwendung läuft lokal."
+  ],
+  "Principe de sécurité :": [
+    "Security principle:",
+    "Principio de seguridad:",
+    "Principio di sicurezza:",
+    "Princípio de segurança:",
+    "Sicherheitsprinzip:"
+  ],
+  "les clés privées de signature, mots de passe de base de données et clés administrateur restent côté serveur et ne sont jamais distribués dans le frontend ou le portail utilisateur.": [
+    "Private signing keys, database passwords and administrator keys remain server-side and are never distributed in the frontend or user portal.",
+    "Las claves privadas de firma, contraseñas de base de datos y claves de administrador permanecen en el servidor y nunca se distribuyen en el frontend ni en el portal de usuario.",
+    "Le chiavi private di firma, le password del database e le chiavi amministratore restano sul server e non vengono mai distribuite nel frontend o nel portale utente.",
+    "As chaves privadas de assinatura, palavras-passe da base de dados e chaves de administrador permanecem no servidor e nunca são distribuídas no frontend ou portal de utilizador.",
+    "Private Signaturschlüssel, Datenbankpasswörter und Administratorschlüssel bleiben serverseitig und werden niemals im Frontend oder Benutzerportal verteilt."
+  ]
+});
+
+Object.assign(window.PMBDocTranslations, {
+  "Pilotage": [
+    "Management",
+    "Gestión",
+    "Gestione",
+    "Gestão",
+    "Steuerung"
+  ],
+  "KPI": [
+    "KPI",
+    "KPI",
+    "KPI",
+    "KPI",
+    "KPI"
+  ],
+  "Projets": [
+    "Projects",
+    "Proyectos",
+    "Progetti",
+    "Projetos",
+    "Projekte"
+  ],
+  "Activité": [
+    "Activity",
+    "Actividad",
+    "Attività",
+    "Atividade",
+    "Aktivität"
+  ],
+  "Le tableau de bord donne une lecture rapide du portefeuille IFC et des contrôles réalisés. Il sert de point d’entrée vers les projets, les versions de maquettes, les analyses et leurs restitutions.": [
+    "The dashboard provides a quick overview of the IFC portfolio and completed checks. It is the entry point to projects, model versions, analyses and their results.",
+    "El panel ofrece una visión rápida de la cartera IFC y los controles realizados. Es el punto de acceso a proyectos, versiones de modelos, análisis y resultados.",
+    "La dashboard offre una panoramica rapida del portafoglio IFC e dei controlli eseguiti. È il punto di accesso a progetti, versioni dei modelli, analisi e risultati.",
+    "O painel apresenta uma visão rápida da carteira IFC e dos controlos realizados. É o ponto de acesso aos projetos, versões dos modelos, análises e resultados.",
+    "Das Dashboard bietet einen schnellen Überblick über das IFC-Portfolio und die durchgeführten Prüfungen. Es dient als Einstieg zu Projekten, Modellversionen, Analysen und deren Ergebnissen."
+  ],
+  "Portefeuille de projets": [
+    "Project portfolio",
+    "Cartera de proyectos",
+    "Portafoglio progetti",
+    "Carteira de projetos",
+    "Projektportfolio"
+  ],
+  "Accès centralisé aux espaces projet et à leurs informations principales.": [
+    "Centralized access to project workspaces and their key information.",
+    "Acceso centralizado a los espacios de proyecto y su información principal.",
+    "Accesso centralizzato agli spazi di progetto e alle informazioni principali.",
+    "Acesso centralizado aos espaços de projeto e às suas informações principais.",
+    "Zentraler Zugriff auf Projektbereiche und deren wichtigste Informationen."
+  ],
+  "Lecture qualité": [
+    "Quality overview",
+    "Visión de calidad",
+    "Panoramica della qualità",
+    "Visão da qualidade",
+    "Qualitätsübersicht"
+  ],
+  "Visualisation des analyses disponibles, des anomalies et de l’état des livraisons contrôlées.": [
+    "View available analyses, anomalies and the status of checked deliveries.",
+    "Visualización de los análisis disponibles, las anomalías y el estado de las entregas controladas.",
+    "Visualizzazione delle analisi disponibili, delle anomalie e dello stato delle consegne controllate.",
+    "Visualização das análises disponíveis, das anomalias e do estado das entregas verificadas.",
+    "Anzeige verfügbarer Analysen, Auffälligkeiten und des Status geprüfter Lieferungen."
+  ],
+  "Versions & activité": [
+    "Versions & activity",
+    "Versiones y actividad",
+    "Versioni e attività",
+    "Versões e atividade",
+    "Versionen & Aktivität"
+  ],
+  "Accès aux fichiers IFC successifs, à leurs dates d’import et aux contrôles associés.": [
+    "Access successive IFC files, their import dates and associated checks.",
+    "Acceso a los archivos IFC sucesivos, sus fechas de importación y los controles asociados.",
+    "Accesso ai file IFC successivi, alle date di importazione e ai controlli associati.",
+    "Acesso aos ficheiros IFC sucessivos, às datas de importação e aos controlos associados.",
+    "Zugriff auf aufeinanderfolgende IFC-Dateien, ihre Importdaten und zugehörigen Prüfungen."
+  ],
+  "Le tableau de bord s’appuie sur les synthèses produites par les analyses : KPI qualité, conformité, couverture, anomalies et rapports associés peuvent être repris dans les restitutions projet.": [
+    "The dashboard draws on analysis summaries: quality KPIs, compliance, coverage, anomalies and associated reports can be included in project deliverables.",
+    "El panel se basa en los resúmenes de los análisis: los KPI de calidad, la conformidad, la cobertura, las anomalías y los informes asociados pueden incorporarse a los entregables del proyecto.",
+    "La dashboard si basa sulle sintesi delle analisi: KPI di qualità, conformità, copertura, anomalie e report associati possono essere inclusi negli elaborati di progetto.",
+    "O painel baseia-se nas sínteses das análises: KPI de qualidade, conformidade, cobertura, anomalias e relatórios associados podem integrar os entregáveis do projeto.",
+    "Das Dashboard basiert auf Analysezusammenfassungen: Qualitäts-KPI, Konformität, Abdeckung, Auffälligkeiten und zugehörige Berichte können in Projektergebnisse übernommen werden."
+  ]
+});
+
+Object.assign(window.PMBDocTranslations, {
+  "Multi-fichiers": [
+    "Multi-file",
+    "Multiarchivo",
+    "Multifile",
+    "Multificheiro",
+    "Mehrere Dateien"
+  ],
+  "Versions": [
+    "Versions",
+    "Versiones",
+    "Versioni",
+    "Versões",
+    "Versionen"
+  ],
+  "Le projet regroupe les informations métier, les différentes livraisons IFC et les analyses produites sur chacune d’elles. Une nouvelle version ne remplace pas la précédente : elle enrichit l’historique du projet.": [
+    "The project groups business information, IFC deliveries and the analyses performed on each. A new version does not replace the previous one: it extends the project history.",
+    "El proyecto reúne información del proyecto, entregas IFC y análisis de cada una. Una nueva versión no sustituye a la anterior: amplía el historial del proyecto.",
+    "Il progetto raccoglie informazioni operative, consegne IFC e analisi di ciascuna. Una nuova versione non sostituisce la precedente: arricchisce lo storico del progetto.",
+    "O projeto reúne informações operacionais, entregas IFC e análises de cada uma. Uma nova versão não substitui a anterior: enriquece o histórico do projeto.",
+    "Das Projekt bündelt Fachinformationen, IFC-Lieferungen und die jeweiligen Analysen. Eine neue Version ersetzt die vorherige nicht, sondern erweitert die Projekthistorie."
+  ],
+  "Gestion multi-versions": [
+    "Multi-version management",
+    "Gestión de versiones múltiples",
+    "Gestione multiversione",
+    "Gestão de múltiplas versões",
+    "Verwaltung mehrerer Versionen"
+  ],
+  "Plusieurs IFC peuvent être conservés dans un même projet pour suivre les livraisons successives.": [
+    "Multiple IFC files can be retained in one project to track successive deliveries.",
+    "Se pueden conservar varios archivos IFC en un proyecto para seguir las entregas sucesivas.",
+    "È possibile conservare più file IFC nello stesso progetto per seguire le consegne successive.",
+    "Podem ser conservados vários ficheiros IFC num projeto para acompanhar as entregas sucessivas.",
+    "Mehrere IFC-Dateien können in einem Projekt gespeichert werden, um aufeinanderfolgende Lieferungen nachzuverfolgen."
+  ],
+  "Métadonnées du fichier": [
+    "File metadata",
+    "Metadatos del archivo",
+    "Metadati del file",
+    "Metadados do ficheiro",
+    "Dateimetadaten"
+  ],
+  "Nom d’origine, schéma IFC, population d’entités et d’IfcProduct, date d’ajout et contexte d’analyse.": [
+    "Original name, IFC schema, entity and IfcProduct counts, date added and analysis context.",
+    "Nombre original, esquema IFC, número de entidades e IfcProduct, fecha de incorporación y contexto de análisis.",
+    "Nome originale, schema IFC, numero di entità e IfcProduct, data di aggiunta e contesto di analisi.",
+    "Nome original, esquema IFC, número de entidades e IfcProduct, data de adição e contexto de análise.",
+    "Originalname, IFC-Schema, Anzahl der Entitäten und IfcProduct-Objekte, Hinzufügedatum und Analysekontext."
+  ],
+  "Analyses rattachées": [
+    "Associated analyses",
+    "Análisis asociados",
+    "Analisi associate",
+    "Análises associadas",
+    "Zugeordnete Analysen"
+  ],
+  "Chaque contrôle reste lié au fichier exact qui a servi de source, avec son horodatage et son rapport.": [
+    "Each check remains linked to the exact source file, with its timestamp and report.",
+    "Cada control permanece vinculado al archivo fuente exacto, con su marca temporal e informe.",
+    "Ogni controllo resta collegato al file sorgente esatto, con data e ora e relativo report.",
+    "Cada controlo permanece associado ao ficheiro de origem exato, com data e hora e respetivo relatório.",
+    "Jede Prüfung bleibt mit der exakten Quelldatei, ihrem Zeitstempel und Bericht verknüpft."
+  ],
+  "Le projet permet de retrouver et télécharger les rapports associés à chaque analyse et de constituer un dossier de contrôle par version de maquette.": [
+    "The project lets users retrieve and download reports associated with each analysis and compile a quality-control dossier for each model version.",
+    "El proyecto permite recuperar y descargar los informes de cada análisis y elaborar un expediente de control por versión del modelo.",
+    "Il progetto consente di recuperare e scaricare i report di ogni analisi e creare un fascicolo di controllo per ogni versione del modello.",
+    "O projeto permite recuperar e descarregar os relatórios de cada análise e constituir um dossier de controlo por versão do modelo.",
+    "Im Projekt lassen sich die Berichte jeder Analyse abrufen und herunterladen sowie Prüfunterlagen für jede Modellversion zusammenstellen."
+  ]
+});

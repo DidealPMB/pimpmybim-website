@@ -1,4 +1,4 @@
-(()=>{if(!window.__pmbConsentRequested){window.__pmbConsentRequested=true;const s=document.createElement('script');s.src='/consent.js?v=20261203-audit2';document.head.appendChild(s)}})();
+(()=>{const s=document.createElement('script');s.src='/site-bootstrap.js?v=20261211';document.head.appendChild(s)})();
 const blogRoot=document.documentElement;
 function setBlogTheme(theme){blogRoot.dataset.theme=theme;localStorage.setItem('pmb-site-theme',theme);const b=document.querySelector('#themeToggle');if(b){b.textContent=theme==='dark'?'☀':'☾';b.setAttribute('aria-label',theme==='dark'?'Passer en thème clair':'Passer en thème sombre')}}
 const savedBlogTheme=localStorage.getItem('pmb-site-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');setBlogTheme(savedBlogTheme);

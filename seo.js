@@ -32,7 +32,7 @@
       '@context':'https://schema.org','@graph':[
         {'@type':'WebSite',name:'Pimp My BIM',url:ORIGIN+'/',description},
         {'@type':'SoftwareApplication',name:'PMB IFC Platform',applicationCategory:'BusinessApplication',operatingSystem:'Windows',url:ORIGIN+'/#ifc',description:'Application Windows de visualisation et de contrôle IFC.'},
-        {'@type':'SoftwareApplication',name:'PMB Revit Plugin',applicationCategory:'BusinessApplication',operatingSystem:'Windows',url:ORIGIN+'/#revit',description:'Plugin Autodesk Revit en préversion interne.'}
+        {'@type':'SoftwareApplication',name:'PMB Revit Plugin',applicationCategory:'BusinessApplication',operatingSystem:'Windows',url:ORIGIN+'/#revit',description:'Plugin Autodesk Revit en bêta privée, avec mises à jour intégrées.'}
       ]
     }:{'@context':'https://schema.org','@type':'WebPage',name:title,url:canonical,description,isPartOf:{'@type':'WebSite',name:'Pimp My BIM',url:ORIGIN+'/'}};
     const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(data);document.head.appendChild(s);
