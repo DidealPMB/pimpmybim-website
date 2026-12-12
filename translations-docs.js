@@ -2228,3 +2228,83 @@ Object.assign(window.PMBDocTranslations, {
     "Vergleichsergebnisse können in Berichte zur Versionsverfolgung einfließen: Zusammenfassung der Änderungen, betroffene Objekte und Entwicklung der Modellqualität."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "DONNÉES": [
+    "DATA",
+    "DATOS",
+    "DATI",
+    "DADOS",
+    "DATEN"
+  ],
+  "Référentiels": [
+    "Reference lists",
+    "Listas de referencia",
+    "Elenchi di riferimento",
+    "Listas de referência",
+    "Referenzlisten"
+  ],
+  "EXCEL / CSV": [
+    "EXCEL / CSV",
+    "EXCEL / CSV",
+    "EXCEL / CSV",
+    "EXCEL / CSV",
+    "EXCEL / CSV"
+  ],
+  "Les nomenclatures transforment le contenu IFC en données tabulaires exploitables pour l’analyse, le contrôle et les échanges avec les équipes projet.": [
+    "Schedules turn IFC content into tabular data for analysis, checks and exchanges with project teams.",
+    "Las tablas de planificación convierten el contenido IFC en datos tabulares utilizables para el análisis, el control y los intercambios con los equipos del proyecto.",
+    "Gli abachi trasformano il contenuto IFC in dati tabellari utilizzabili per l'analisi, il controllo e gli scambi con i team di progetto.",
+    "As tabelas transformam o conteúdo IFC em dados tabulares utilizáveis para análise, controlo e intercâmbio com as equipas de projeto.",
+    "Bauteillisten wandeln IFC-Inhalte in tabellarische Daten für Analysen, Prüfungen und den Austausch mit Projektteams um."
+  ],
+  "Extraction par classes": [
+    "Extraction by class",
+    "Extracción por clases",
+    "Estrazione per classe",
+    "Extração por classe",
+    "Extraktion nach Klassen"
+  ],
+  "Organisation des objets et de leurs données en fonction des classes IFC et du périmètre choisi.": [
+    "Organize objects and their data according to IFC classes and the selected scope.",
+    "Organización de los objetos y sus datos según las clases IFC y el alcance seleccionado.",
+    "Organizzazione degli oggetti e dei relativi dati in base alle classi IFC e all'ambito selezionato.",
+    "Organização dos objetos e dos seus dados em função das classes IFC e do âmbito selecionado.",
+    "Organisation der Objekte und ihrer Daten nach IFC-Klassen und ausgewähltem Umfang."
+  ],
+  "Attributs & propriétés": [
+    "Attributes & properties",
+    "Atributos y propiedades",
+    "Attributi e proprietà",
+    "Atributos e propriedades",
+    "Attribute & Eigenschaften"
+  ],
+  "Lecture structurée des attributs, Psets et propriétés utiles à la revue de données.": [
+    "Structured access to attributes, Psets and properties relevant to data review.",
+    "Lectura estructurada de los atributos, Psets y propiedades pertinentes para la revisión de datos.",
+    "Lettura strutturata di attributi, Psets e proprietà utili alla revisione dei dati.",
+    "Leitura estruturada dos atributos, Psets e propriedades úteis à revisão dos dados.",
+    "Strukturiertes Auslesen der für die Datenprüfung relevanten Attribute, Psets und Eigenschaften."
+  ],
+  "Référentiels externes": [
+    "External reference lists",
+    "Listas de referencia externas",
+    "Elenchi di riferimento esterni",
+    "Listas de referência externas",
+    "Externe Referenzlisten"
+  ],
+  "Import Excel / CSV des listes de valeurs utilisées dans les règles de contrôle.": [
+    "Import Excel / CSV value lists used in check rules.",
+    "Importación de listas de valores Excel / CSV utilizadas en las reglas de control.",
+    "Importazione di elenchi di valori Excel / CSV utilizzati nelle regole di controllo.",
+    "Importação de listas de valores Excel / CSV utilizadas nas regras de controlo.",
+    "Import von Excel-/CSV-Wertelisten für Prüfregeln."
+  ],
+  "Les nomenclatures et référentiels peuvent être exploités sous forme tabulaire pour travailler dans Excel/CSV, transmettre une extraction ou préparer un référentiel de contrôle.": [
+    "Schedules and reference lists can be used in tabular form to work in Excel/CSV, share an extraction or prepare a reference list for checks.",
+    "Las tablas de planificación y las listas de referencia pueden utilizarse en formato tabular para trabajar en Excel/CSV, compartir una extracción o preparar una lista de referencia para los controles.",
+    "Gli abachi e gli elenchi di riferimento possono essere utilizzati in formato tabellare per lavorare in Excel/CSV, condividere un'estrazione o preparare un elenco di riferimento per i controlli.",
+    "As tabelas e listas de referência podem ser utilizadas em formato tabular para trabalhar em Excel/CSV, partilhar uma extração ou preparar uma lista de referência para os controlos.",
+    "Bauteil- und Referenzlisten können in Tabellenform genutzt werden, um in Excel/CSV zu arbeiten, einen Datenexport weiterzugeben oder eine Referenzliste für Prüfungen vorzubereiten."
+  ]
+});
