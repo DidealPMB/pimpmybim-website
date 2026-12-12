@@ -5,3 +5,6 @@
 
 /* Both article template generations must allow long localized table cells to wrap. */
 .blogBody main .articleLayout>*{min-width:0;max-width:100%}.blogBody main .articleTable,.blogBody main .technicalTable{width:100%;max-width:100%;table-layout:fixed}.blogBody main .articleTable th,.blogBody main .articleTable td,.blogBody main .technicalTable th,.blogBody main .technicalTable td{overflow-wrap:anywhere;white-space:normal}@media(max-width:700px){.blogBody main .articleTable th,.blogBody main .articleTable td{padding:8px}}
+
+/* Older blog templates also contain unclassified tables in .tableWrap. */
+.blogBody main .articleContent .tableWrap{min-width:0;max-width:100%;overflow-x:auto}.blogBody main .articleContent table{width:100%;max-width:100%;table-layout:fixed}.blogBody main .articleContent th,.blogBody main .articleContent td{overflow-wrap:anywhere;white-space:normal}@media(max-width:700px){.blogBody main .articleContent th,.blogBody main .articleContent td{padding:8px;font-size:12px}}
