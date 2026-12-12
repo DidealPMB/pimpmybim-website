@@ -1991,3 +1991,160 @@ Object.assign(window.PMBDocTranslations, {
     "Die Prüfung erzeugt einen umfassenden Excel-Bericht: Abdeckung, Zusammenfassung, Ergebnisse je Regel, detaillierte objektweise Prüfungen, Auffälligkeiten, Sollwerte, angewandte Regeln und Verteilung der IFC-Klassen. Auch bei großen Modellen werden alle Auffälligkeiten vollständig exportiert."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "OPTIMISATION IFC": [
+    "IFC OPTIMIZATION",
+    "OPTIMIZACIÓN IFC",
+    "OTTIMIZZAZIONE IFC",
+    "OTIMIZAÇÃO IFC",
+    "IFC-OPTIMIERUNG"
+  ],
+  "Optimisation & diagnostic géométrique": [
+    "Optimization & geometry diagnostics",
+    "Optimización y diagnóstico geométrico",
+    "Ottimizzazione e diagnostica geometrica",
+    "Otimização e diagnóstico geométrico",
+    "Optimierung & Geometriediagnose"
+  ],
+  "IFC2x3 / IFC4": [
+    "IFC2x3 / IFC4",
+    "IFC2x3 / IFC4",
+    "IFC2x3 / IFC4",
+    "IFC2x3 / IFC4",
+    "IFC2x3 / IFC4"
+  ],
+  "Analyse par objet": [
+    "Object-level analysis",
+    "Análisis por objeto",
+    "Analisi per oggetto",
+    "Análise por objeto",
+    "Objektbezogene Analyse"
+  ],
+  "Simplification": [
+    "Simplification",
+    "Simplificación",
+    "Semplificazione",
+    "Simplificação",
+    "Vereinfachung"
+  ],
+  "EXPORT IFC": [
+    "IFC EXPORT",
+    "EXPORTACIÓN IFC",
+    "ESPORTAZIONE IFC",
+    "EXPORTAÇÃO IFC",
+    "IFC-EXPORT"
+  ],
+  "Le module Optimisation IFC permet d'analyser la complexité géométrique d'une maquette et de produire une copie allégée. L'analyse est lancée uniquement sur demande : ouvrir le module ne déclenche aucun traitement automatique.": [
+    "The IFC Optimization module analyzes a model’s geometric complexity and produces a lightweight copy. Analysis runs only on request: opening the module does not trigger automatic processing.",
+    "El módulo Optimización IFC permite analizar la complejidad geométrica de un modelo y generar una copia aligerada. El análisis se inicia únicamente a petición: abrir el módulo no activa ningún procesamiento automático.",
+    "Il modulo Ottimizzazione IFC consente di analizzare la complessità geometrica di un modello e produrre una copia alleggerita. L'analisi viene avviata solo su richiesta: aprire il modulo non attiva alcuna elaborazione automatica.",
+    "O módulo Otimização IFC permite analisar a complexidade geométrica de um modelo e produzir uma cópia mais leve. A análise é iniciada apenas a pedido: abrir o módulo não desencadeia qualquer processamento automático.",
+    "Das IFC-Optimierungsmodul analysiert die geometrische Komplexität eines Modells und erstellt eine reduzierte Kopie. Die Analyse startet nur auf Anforderung: Das Öffnen des Moduls löst keine automatische Verarbeitung aus."
+  ],
+  "Choisir le fichier à analyser": [
+    "Choose the file to analyze",
+    "Elegir el archivo que se va a analizar",
+    "Scegliere il file da analizzare",
+    "Escolher o ficheiro a analisar",
+    "Datei zur Analyse auswählen"
+  ],
+  "Sélectionner l'IFC du projet courant ou un fichier IFC externe. Le fichier externe peut être traité sans l'importer dans le projet. Vérifier le fichier choisi, puis cliquer sur « Analyser ». Changer de fichier réinitialise les résultats et sélections précédents.": [
+    "Select the IFC from the current project or an external IFC file. External files can be processed without importing them into the project. Check the selected file, then click “Analyze”. Changing the file resets previous results and selections.",
+    "Seleccione el IFC del proyecto actual o un archivo IFC externo. El archivo externo puede procesarse sin importarlo al proyecto. Compruebe el archivo seleccionado y haga clic en «Analizar». Cambiar de archivo restablece los resultados y selecciones anteriores.",
+    "Selezionare l'IFC del progetto corrente o un file IFC esterno. Il file esterno può essere elaborato senza importarlo nel progetto. Verificare il file scelto, quindi fare clic su «Analizza». Cambiare file azzera i risultati e le selezioni precedenti.",
+    "Selecione o IFC do projeto atual ou um ficheiro IFC externo. O ficheiro externo pode ser processado sem o importar para o projeto. Verifique o ficheiro escolhido e clique em «Analisar». Alterar o ficheiro repõe os resultados e seleções anteriores.",
+    "Wählen Sie die IFC-Datei des aktuellen Projekts oder eine externe IFC-Datei. Externe Dateien können ohne Projektimport verarbeitet werden. Prüfen Sie die gewählte Datei und klicken Sie auf „Analysieren“. Ein Dateiwechsel setzt bisherige Ergebnisse und Auswahlen zurück."
+  ],
+  "Identifier les objets complexes": [
+    "Identify complex objects",
+    "Identificar objetos complejos",
+    "Identificare gli oggetti complessi",
+    "Identificar objetos complexos",
+    "Komplexe Objekte identifizieren"
+  ],
+  "Le diagnostic détaille les objets par classe IFC et identifiant, avec notamment le nombre de triangles et de sommets, les dimensions de boîte englobante et les informations de représentation disponibles. Les tableaux permettent de rechercher, filtrer, trier et cibler les objets les plus coûteux (Top 10, 50, 100 ou 500, ou sélection par seuil).": [
+    "The diagnostics detail objects by IFC class and identifier, including triangle and vertex counts, bounding box dimensions and available representation information. Tables allow searching, filtering, sorting and targeting the most costly objects (Top 10, 50, 100 or 500, or threshold-based selection).",
+    "El diagnóstico detalla los objetos por clase IFC e identificador, incluidos los recuentos de triángulos y vértices, las dimensiones de la caja envolvente y la información de representación disponible. Las tablas permiten buscar, filtrar, ordenar y seleccionar los objetos más costosos (Top 10, 50, 100 o 500, o selección por umbral).",
+    "La diagnostica dettaglia gli oggetti per classe IFC e identificativo, inclusi numero di triangoli e vertici, dimensioni del bounding box e informazioni disponibili sulla rappresentazione. Le tabelle consentono di cercare, filtrare, ordinare e individuare gli oggetti più onerosi (Top 10, 50, 100 o 500, oppure selezione per soglia).",
+    "O diagnóstico detalha os objetos por classe IFC e identificador, incluindo número de triângulos e vértices, dimensões da caixa envolvente e informação de representação disponível. As tabelas permitem pesquisar, filtrar, ordenar e selecionar os objetos mais pesados (Top 10, 50, 100 ou 500, ou seleção por limiar).",
+    "Die Diagnose erfasst Objekte nach IFC-Klasse und Kennung, einschließlich Dreiecks- und Eckpunktanzahl, Abmessungen der Bounding Box und verfügbarer Repräsentationsinformationen. Tabellen ermöglichen Suche, Filterung, Sortierung und Auswahl der aufwendigsten Objekte (Top 10, 50, 100 oder 500 oder Auswahl nach Schwellenwert)."
+  ],
+  "Optimiser un périmètre ciblé": [
+    "Optimize a targeted scope",
+    "Optimizar un alcance específico",
+    "Ottimizzare un ambito mirato",
+    "Otimizar um âmbito específico",
+    "Gezielten Umfang optimieren"
+  ],
+  "Selon les options choisies, supprimer des objets sélectionnés, remplacer leur représentation géométrique par une boîte englobante simplifiée ou exclure certains objets du traitement. La simplification par boîte englobante modifie la forme visible : elle convient à des usages de coordination ou de visualisation qui n'exigent pas la géométrie détaillée d'origine.": [
+    "Depending on the selected options, delete selected objects, replace their geometric representation with a simplified bounding box or exclude certain objects from processing. Bounding box simplification changes the visible shape: it is suitable for coordination or visualization uses that do not require the original detailed geometry.",
+    "Según las opciones elegidas, elimine objetos seleccionados, sustituya su representación geométrica por una caja envolvente simplificada o excluya determinados objetos del procesamiento. La simplificación mediante caja envolvente modifica la forma visible: es adecuada para usos de coordinación o visualización que no requieren la geometría detallada original.",
+    "In base alle opzioni scelte, eliminare gli oggetti selezionati, sostituirne la rappresentazione geometrica con un bounding box semplificato o escludere alcuni oggetti dall'elaborazione. La semplificazione tramite bounding box modifica la forma visibile: è adatta a usi di coordinamento o visualizzazione che non richiedono la geometria dettagliata originale.",
+    "Consoante as opções escolhidas, elimine objetos selecionados, substitua a sua representação geométrica por uma caixa envolvente simplificada ou exclua determinados objetos do processamento. A simplificação por caixa envolvente altera a forma visível: é adequada a usos de coordenação ou visualização que não exigem a geometria detalhada original.",
+    "Je nach gewählten Optionen können ausgewählte Objekte gelöscht, ihre geometrische Repräsentation durch eine vereinfachte Bounding Box ersetzt oder bestimmte Objekte von der Verarbeitung ausgeschlossen werden. Die Vereinfachung mittels Bounding Box verändert die sichtbare Form und eignet sich für Koordinations- oder Visualisierungszwecke, die keine ursprüngliche Detailgeometrie erfordern."
+  ],
+  "Visualiser et exporter": [
+    "Visualize and export",
+    "Visualizar y exportar",
+    "Visualizzare ed esportare",
+    "Visualizar e exportar",
+    "Visualisieren und exportieren"
+  ],
+  "Pour un IFC déjà chargé dans le viewer, les objets diagnostiqués peuvent être localisés ou isolés en 3D. Ces actions ne sont pas disponibles pour un fichier externe absent du viewer. Après traitement, enregistrer la copie IFC optimisée avec « Enregistrer l'IFC optimisé sous… » ; le fichier source reste inchangé.": [
+    "For an IFC already loaded in the viewer, diagnosed objects can be located or isolated in 3D. These actions are unavailable for external files not loaded in the viewer. After processing, save the optimized IFC copy using “Save optimized IFC as…”; the source file remains unchanged.",
+    "Para un IFC ya cargado en el visor, los objetos diagnosticados pueden localizarse o aislarse en 3D. Estas acciones no están disponibles para archivos externos ausentes del visor. Tras el procesamiento, guarde la copia IFC optimizada mediante «Guardar IFC optimizado como…»; el archivo fuente permanece intacto.",
+    "Per un IFC già caricato nel visualizzatore, gli oggetti analizzati possono essere localizzati o isolati in 3D. Queste azioni non sono disponibili per file esterni non caricati nel visualizzatore. Dopo l'elaborazione, salvare la copia IFC ottimizzata con «Salva IFC ottimizzato come…»; il file sorgente rimane invariato.",
+    "Para um IFC já carregado no visualizador, os objetos diagnosticados podem ser localizados ou isolados em 3D. Estas ações não estão disponíveis para ficheiros externos ausentes do visualizador. Após o processamento, guarde a cópia IFC otimizada com «Guardar IFC otimizado como…»; o ficheiro de origem permanece inalterado.",
+    "Bei einer bereits im Viewer geladenen IFC-Datei können diagnostizierte Objekte in 3D lokalisiert oder isoliert werden. Für externe Dateien, die nicht im Viewer geladen sind, stehen diese Aktionen nicht zur Verfügung. Speichern Sie nach der Verarbeitung die optimierte IFC-Kopie über „Optimierte IFC speichern unter…“; die Quelldatei bleibt unverändert."
+  ],
+  "Lire les objets non simplifiés": [
+    "Review unsimplified objects",
+    "Revisar objetos no simplificados",
+    "Esaminare gli oggetti non semplificati",
+    "Consultar objetos não simplificados",
+    "Nicht vereinfachte Objekte prüfen"
+  ],
+  "Certains objets IFC ne possèdent pas de géométrie exploitable, notamment de nombreux": [
+    "Some IFC objects have no usable geometry, including many",
+    "Algunos objetos IFC carecen de geometría utilizable, entre ellos muchos",
+    "Alcuni oggetti IFC non dispongono di geometria utilizzabile, tra cui molti",
+    "Alguns objetos IFC não possuem geometria utilizável, incluindo muitos",
+    "Einige IFC-Objekte besitzen keine nutzbare Geometrie, darunter viele"
+  ],
+  "IfcDistributionPort": [
+    "IfcDistributionPort",
+    "IfcDistributionPort",
+    "IfcDistributionPort",
+    "IfcDistributionPort",
+    "IfcDistributionPort"
+  ],
+  "utilisés pour les connexions MEP. Ils peuvent être ignorés normalement, sans que cela constitue une erreur de simplification. Ne pas les supprimer automatiquement : ils peuvent porter des relations techniques utiles.": [
+    "used for MEP connections. They can normally be skipped without constituting a simplification error. Do not delete them automatically: they may carry useful technical relationships.",
+    "utilizados para conexiones MEP. Normalmente pueden omitirse sin que ello constituya un error de simplificación. No los elimine automáticamente: pueden contener relaciones técnicas útiles.",
+    "utilizzati per le connessioni MEP. Possono normalmente essere ignorati senza che ciò costituisca un errore di semplificazione. Non eliminarli automaticamente: possono contenere relazioni tecniche utili.",
+    "utilizados nas ligações MEP. Podem normalmente ser ignorados sem que isso constitua um erro de simplificação. Não os elimine automaticamente: podem conter relações técnicas úteis.",
+    "für MEP-Verbindungen. Sie können normalerweise übersprungen werden, ohne dass ein Vereinfachungsfehler vorliegt. Löschen Sie sie nicht automatisch: Sie können nützliche technische Beziehungen enthalten."
+  ],
+  "Résultat mesuré sur une maquette de test": [
+    "Measured result on a test model",
+    "Resultado medido en un modelo de prueba",
+    "Risultato misurato su un modello di prova",
+    "Resultado medido num modelo de teste",
+    "Messergebnis an einem Testmodell"
+  ],
+  "Fichier original : 238,16 Mo ; copie optimisée : 193,01 Mo, soit 45,15 Mo économisés (−18,96 %). Au total, 6 119 objets ont été simplifiés et aucun objet supprimé. Le traitement a signalé 8 078 objets non simplifiés, dont des éléments sans géométrie exploitable. Ces chiffres illustrent un cas particulier et ne constituent pas une promesse de réduction systématique.": [
+    "Original file: 238.16 MB; optimized copy: 193.01 MB, saving 45.15 MB (−18.96%). In total, 6,119 objects were simplified and none deleted. Processing reported 8,078 unsimplified objects, including elements without usable geometry. These figures illustrate a specific case and do not guarantee systematic reductions.",
+    "Archivo original: 238,16 MB; copia optimizada: 193,01 MB, con un ahorro de 45,15 MB (−18,96 %). En total se simplificaron 6.119 objetos y no se eliminó ninguno. El procesamiento notificó 8.078 objetos no simplificados, incluidos elementos sin geometría utilizable. Estas cifras ilustran un caso concreto y no garantizan una reducción sistemática.",
+    "File originale: 238,16 MB; copia ottimizzata: 193,01 MB, con un risparmio di 45,15 MB (−18,96%). In totale sono stati semplificati 6.119 oggetti e nessuno è stato eliminato. L'elaborazione ha segnalato 8.078 oggetti non semplificati, inclusi elementi privi di geometria utilizzabile. Questi dati illustrano un caso specifico e non garantiscono una riduzione sistematica.",
+    "Ficheiro original: 238,16 MB; cópia otimizada: 193,01 MB, poupando 45,15 MB (−18,96 %). No total, foram simplificados 6 119 objetos e nenhum foi eliminado. O processamento assinalou 8 078 objetos não simplificados, incluindo elementos sem geometria utilizável. Estes valores ilustram um caso específico e não garantem uma redução sistemática.",
+    "Originaldatei: 238,16 MB; optimierte Kopie: 193,01 MB, entsprechend einer Einsparung von 45,15 MB (−18,96 %). Insgesamt wurden 6.119 Objekte vereinfacht und keine gelöscht. Die Verarbeitung meldete 8.078 nicht vereinfachte Objekte, darunter Elemente ohne nutzbare Geometrie. Diese Zahlen veranschaulichen einen Einzelfall und garantieren keine systematische Reduzierung."
+  ],
+  "Après export, l'application effectue des vérifications annoncées sur le schéma IFC, les GUID, les positions et les volumes. Une vérification complémentaire dans un autre viewer ou logiciel métier reste recommandée avant tout usage contractuel. La simplification par boîte englobante n'est pas une décimation de maillage préservant la forme d'origine.": [
+    "After export, the application performs the stated checks on the IFC schema, GUIDs, positions and volumes. Additional verification in another viewer or specialist application is recommended before any contractual use. Bounding box simplification is not mesh decimation that preserves the original shape.",
+    "Tras la exportación, la aplicación realiza las comprobaciones indicadas del esquema IFC, GUID, posiciones y volúmenes. Se recomienda una verificación adicional en otro visor o software especializado antes de cualquier uso contractual. La simplificación mediante caja envolvente no es una decimación de malla que conserve la forma original.",
+    "Dopo l'esportazione, l'applicazione esegue le verifiche dichiarate su schema IFC, GUID, posizioni e volumi. Prima di qualsiasi uso contrattuale è consigliata una verifica aggiuntiva in un altro visualizzatore o software specialistico. La semplificazione tramite bounding box non è una decimazione della mesh che preserva la forma originale.",
+    "Após a exportação, a aplicação efetua as verificações indicadas do esquema IFC, GUID, posições e volumes. Recomenda-se uma verificação complementar noutro visualizador ou software especializado antes de qualquer utilização contratual. A simplificação por caixa envolvente não é uma decimação de malha que preserve a forma original.",
+    "Nach dem Export führt die Anwendung die angegebenen Prüfungen von IFC-Schema, GUIDs, Positionen und Volumina durch. Vor jeder vertraglichen Nutzung wird eine zusätzliche Prüfung in einem anderen Viewer oder einer Fachanwendung empfohlen. Die Vereinfachung mittels Bounding Box ist keine Netzdezimation, die die ursprüngliche Form erhält."
+  ]
+});
