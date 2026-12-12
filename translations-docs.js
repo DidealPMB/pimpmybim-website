@@ -1503,3 +1503,76 @@ Object.assign(window.PMBDocTranslations, {
     "Das Dashboard basiert auf Analysezusammenfassungen: Qualitäts-KPI, Konformität, Abdeckung, Auffälligkeiten und zugehörige Berichte können in Projektergebnisse übernommen werden."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Multi-fichiers": [
+    "Multi-file",
+    "Multiarchivo",
+    "Multifile",
+    "Multificheiro",
+    "Mehrere Dateien"
+  ],
+  "Versions": [
+    "Versions",
+    "Versiones",
+    "Versioni",
+    "Versões",
+    "Versionen"
+  ],
+  "Le projet regroupe les informations métier, les différentes livraisons IFC et les analyses produites sur chacune d’elles. Une nouvelle version ne remplace pas la précédente : elle enrichit l’historique du projet.": [
+    "The project groups business information, IFC deliveries and the analyses performed on each. A new version does not replace the previous one: it extends the project history.",
+    "El proyecto reúne información del proyecto, entregas IFC y análisis de cada una. Una nueva versión no sustituye a la anterior: amplía el historial del proyecto.",
+    "Il progetto raccoglie informazioni operative, consegne IFC e analisi di ciascuna. Una nuova versione non sostituisce la precedente: arricchisce lo storico del progetto.",
+    "O projeto reúne informações operacionais, entregas IFC e análises de cada uma. Uma nova versão não substitui a anterior: enriquece o histórico do projeto.",
+    "Das Projekt bündelt Fachinformationen, IFC-Lieferungen und die jeweiligen Analysen. Eine neue Version ersetzt die vorherige nicht, sondern erweitert die Projekthistorie."
+  ],
+  "Gestion multi-versions": [
+    "Multi-version management",
+    "Gestión de versiones múltiples",
+    "Gestione multiversione",
+    "Gestão de múltiplas versões",
+    "Verwaltung mehrerer Versionen"
+  ],
+  "Plusieurs IFC peuvent être conservés dans un même projet pour suivre les livraisons successives.": [
+    "Multiple IFC files can be retained in one project to track successive deliveries.",
+    "Se pueden conservar varios archivos IFC en un proyecto para seguir las entregas sucesivas.",
+    "È possibile conservare più file IFC nello stesso progetto per seguire le consegne successive.",
+    "Podem ser conservados vários ficheiros IFC num projeto para acompanhar as entregas sucessivas.",
+    "Mehrere IFC-Dateien können in einem Projekt gespeichert werden, um aufeinanderfolgende Lieferungen nachzuverfolgen."
+  ],
+  "Métadonnées du fichier": [
+    "File metadata",
+    "Metadatos del archivo",
+    "Metadati del file",
+    "Metadados do ficheiro",
+    "Dateimetadaten"
+  ],
+  "Nom d’origine, schéma IFC, population d’entités et d’IfcProduct, date d’ajout et contexte d’analyse.": [
+    "Original name, IFC schema, entity and IfcProduct counts, date added and analysis context.",
+    "Nombre original, esquema IFC, número de entidades e IfcProduct, fecha de incorporación y contexto de análisis.",
+    "Nome originale, schema IFC, numero di entità e IfcProduct, data di aggiunta e contesto di analisi.",
+    "Nome original, esquema IFC, número de entidades e IfcProduct, data de adição e contexto de análise.",
+    "Originalname, IFC-Schema, Anzahl der Entitäten und IfcProduct-Objekte, Hinzufügedatum und Analysekontext."
+  ],
+  "Analyses rattachées": [
+    "Associated analyses",
+    "Análisis asociados",
+    "Analisi associate",
+    "Análises associadas",
+    "Zugeordnete Analysen"
+  ],
+  "Chaque contrôle reste lié au fichier exact qui a servi de source, avec son horodatage et son rapport.": [
+    "Each check remains linked to the exact source file, with its timestamp and report.",
+    "Cada control permanece vinculado al archivo fuente exacto, con su marca temporal e informe.",
+    "Ogni controllo resta collegato al file sorgente esatto, con data e ora e relativo report.",
+    "Cada controlo permanece associado ao ficheiro de origem exato, com data e hora e respetivo relatório.",
+    "Jede Prüfung bleibt mit der exakten Quelldatei, ihrem Zeitstempel und Bericht verknüpft."
+  ],
+  "Le projet permet de retrouver et télécharger les rapports associés à chaque analyse et de constituer un dossier de contrôle par version de maquette.": [
+    "The project lets users retrieve and download reports associated with each analysis and compile a quality-control dossier for each model version.",
+    "El proyecto permite recuperar y descargar los informes de cada análisis y elaborar un expediente de control por versión del modelo.",
+    "Il progetto consente di recuperare e scaricare i report di ogni analisi e creare un fascicolo di controllo per ogni versione del modello.",
+    "O projeto permite recuperar e descarregar os relatórios de cada análise e constituir um dossier de controlo por versão do modelo.",
+    "Im Projekt lassen sich die Berichte jeder Analyse abrufen und herunterladen sowie Prüfunterlagen für jede Modellversion zusammenstellen."
+  ]
+});
