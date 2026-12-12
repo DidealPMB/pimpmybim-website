@@ -2148,3 +2148,83 @@ Object.assign(window.PMBDocTranslations, {
     "Nach dem Export führt die Anwendung die angegebenen Prüfungen von IFC-Schema, GUIDs, Positionen und Volumina durch. Vor jeder vertraglichen Nutzung wird eine zusätzliche Prüfung in einem anderen Viewer oder einer Fachanwendung empfohlen. Die Vereinfachung mittels Bounding Box ist keine Netzdezimation, die die ursprüngliche Form erhält."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Mises à jour & comparaison de modèles": [
+    "Updates & model comparison",
+    "Actualizaciones y comparación de modelos",
+    "Aggiornamenti e confronto dei modelli",
+    "Atualizações e comparação de modelos",
+    "Aktualisierungen & Modellvergleich"
+  ],
+  "Les versions successives d’un projet peuvent être comparées pour comprendre ce qui a réellement changé entre deux livraisons, au-delà du simple nom de fichier.": [
+    "Successive project versions can be compared to understand what actually changed between two deliveries, beyond the file name alone.",
+    "Las versiones sucesivas de un proyecto pueden compararse para comprender qué ha cambiado realmente entre dos entregas, más allá del nombre del archivo.",
+    "Le versioni successive di un progetto possono essere confrontate per capire cosa è realmente cambiato tra due consegne, al di là del semplice nome del file.",
+    "As versões sucessivas de um projeto podem ser comparadas para compreender o que realmente mudou entre duas entregas, para além do nome do ficheiro.",
+    "Aufeinanderfolgende Projektversionen können verglichen werden, um tatsächliche Änderungen zwischen zwei Lieferungen über den bloßen Dateinamen hinaus zu erkennen."
+  ],
+  "Objets ajoutés / supprimés / modifiés": [
+    "Added / deleted / modified objects",
+    "Objetos añadidos / eliminados / modificados",
+    "Oggetti aggiunti / eliminati / modificati",
+    "Objetos adicionados / eliminados / modificados",
+    "Hinzugefügte / gelöschte / geänderte Objekte"
+  ],
+  "Identification des évolutions entre deux versions pour cibler la revue sur les zones réellement modifiées.": [
+    "Identify changes between two versions to focus the review on areas that have actually changed.",
+    "Identificación de cambios entre dos versiones para centrar la revisión en las zonas realmente modificadas.",
+    "Identificazione delle variazioni tra due versioni per concentrare la revisione sulle aree effettivamente modificate.",
+    "Identificação das alterações entre duas versões para concentrar a revisão nas zonas efetivamente modificadas.",
+    "Ermittlung von Änderungen zwischen zwei Versionen, um die Prüfung auf tatsächlich geänderte Bereiche zu konzentrieren."
+  ],
+  "Évolution des paramètres": [
+    "Parameter changes",
+    "Cambios de parámetros",
+    "Variazioni dei parametri",
+    "Alterações dos parâmetros",
+    "Parameteränderungen"
+  ],
+  "Suivi des changements de valeurs et de données afin de repérer les corrections, régressions ou modifications de codification.": [
+    "Track changes in values and data to identify corrections, regressions or coding changes.",
+    "Seguimiento de cambios en valores y datos para detectar correcciones, regresiones o modificaciones de codificación.",
+    "Monitoraggio delle variazioni di valori e dati per individuare correzioni, regressioni o modifiche della codifica.",
+    "Acompanhamento das alterações de valores e dados para identificar correções, regressões ou alterações de codificação.",
+    "Nachverfolgung von Wert- und Datenänderungen zur Erkennung von Korrekturen, Regressionen oder Kodierungsänderungen."
+  ],
+  "Évolution géométrique": [
+    "Geometry changes",
+    "Cambios geométricos",
+    "Variazioni geometriche",
+    "Alterações geométricas",
+    "Geometrieänderungen"
+  ],
+  "Lecture des changements géométriques pour distinguer une mise à jour de forme ou de position d’une simple modification informationnelle.": [
+    "Review geometric changes to distinguish shape or position updates from information-only changes.",
+    "Revisión de los cambios geométricos para distinguir las actualizaciones de forma o posición de las modificaciones exclusivamente informativas.",
+    "Esame delle variazioni geometriche per distinguere gli aggiornamenti di forma o posizione dalle semplici modifiche informative.",
+    "Análise das alterações geométricas para distinguir atualizações de forma ou posição de simples alterações de informação.",
+    "Auswertung geometrischer Änderungen zur Unterscheidung von Form- oder Positionsänderungen und rein informationellen Änderungen."
+  ],
+  "Suivi QA entre versions": [
+    "QA tracking across versions",
+    "Seguimiento QA entre versiones",
+    "Monitoraggio QA tra versioni",
+    "Acompanhamento QA entre versões",
+    "Versionsübergreifende QA-Verfolgung"
+  ],
+  "Mise en perspective de la conformité, de la couverture et des anomalies entre deux livraisons successives.": [
+    "Compare compliance, coverage and anomalies across two successive deliveries.",
+    "Comparación de la conformidad, la cobertura y las anomalías entre dos entregas sucesivas.",
+    "Confronto di conformità, copertura e anomalie tra due consegne successive.",
+    "Comparação da conformidade, cobertura e anomalias entre duas entregas sucessivas.",
+    "Vergleich von Konformität, Abdeckung und Auffälligkeiten zwischen zwei aufeinanderfolgenden Lieferungen."
+  ],
+  "Les résultats de comparaison peuvent alimenter les restitutions de suivi de version : synthèse des changements, objets concernés et évolution de la qualité du modèle.": [
+    "Comparison results can feed version tracking reports: summary of changes, affected objects and changes in model quality.",
+    "Los resultados de la comparación pueden incorporarse a los informes de seguimiento de versiones: resumen de cambios, objetos afectados y evolución de la calidad del modelo.",
+    "I risultati del confronto possono alimentare i report di monitoraggio delle versioni: sintesi delle modifiche, oggetti interessati ed evoluzione della qualità del modello.",
+    "Os resultados da comparação podem alimentar os relatórios de acompanhamento de versões: síntese das alterações, objetos afetados e evolução da qualidade do modelo.",
+    "Vergleichsergebnisse können in Berichte zur Versionsverfolgung einfließen: Zusammenfassung der Änderungen, betroffene Objekte und Entwicklung der Modellqualität."
+  ]
+});
