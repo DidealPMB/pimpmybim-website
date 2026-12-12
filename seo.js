@@ -5,6 +5,7 @@
   const path=location.pathname||'/';
   const cleanPath=path.replace(/\/index\.html$/,'/').replace(/\.html$/,'').replace(/^\/blog$/,'/blog/');
   const canonical=ORIGIN+cleanPath;
+  const localeMap={fr:'fr_FR',en:'en_GB',es:'es_ES',it:'it_IT',pt:'pt_PT',de:'de_DE'};
   const title=(document.title||'Pimp My BIM').trim();
   const description=(document.querySelector('meta[name="description"]')?.content||'Pimp My BIM — plugin Revit et plateforme IFC pour automatiser la production BIM, contrôler les données et fiabiliser les livrables IFC.').trim();
   const isBlogArticle=cleanPath.startsWith('/blog/')&&cleanPath!='/blog/'&&!cleanPath.endsWith('/');
@@ -19,7 +20,7 @@
   meta('meta[property="og:description"]',{property:'og:description',content:description}).setAttribute('content',description);
   meta('meta[property="og:url"]',{property:'og:url',content:canonical}).setAttribute('content',canonical);
   meta('meta[property="og:image"]',{property:'og:image',content:ORIGIN+'/assets/Logo_avec%20transparence.png'});
-  meta('meta[property="og:locale"]',{property:'og:locale',content:'fr_FR'});
+  meta('meta[property="og:locale"]',{property:'og:locale',content:localeMap[document.documentElement.lang]||'fr_FR'});
   meta('meta[name="twitter:card"]',{name:'twitter:card',content:'summary_large_image'});
   meta('meta[name="twitter:title"]',{name:'twitter:title',content:title}).setAttribute('content',title);
   meta('meta[name="twitter:description"]',{name:'twitter:description',content:description}).setAttribute('content',description);
@@ -37,4 +38,26 @@
     }:{'@context':'https://schema.org','@type':'WebPage',name:title,url:canonical,description,isPartOf:{'@type':'WebSite',name:'Pimp My BIM',url:ORIGIN+'/'}};
     const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(data);document.head.appendChild(s);
   }
+  // Refresh metadata when the documentation translator finishes, regardless of load order.
+  function syncLocalizedMetadata(){
+    const currentTitle=document.title.trim();
+    const currentDescription=document.querySelector('meta[name="description"]')?.content||description;
+    for(const selector of ['meta[property="og:title"]','meta[name="twitter:title"]'])
+      document.querySelector(selector)?.setAttribute('content',currentTitle);
+    for(const selector of ['meta[property="og:description"]','meta[name="twitter:description"]'])
+      document.querySelector(selector)?.setAttribute('content',currentDescription);
+    document.querySelector('meta[property="og:locale"]')?.setAttribute('content',localeMap[document.documentElement.lang]||'fr_FR');
+    if(/^\/docs-app(?:\.html)?\/?$/.test(path)){
+      const script=document.head.querySelector('script[type="application/ld+json"]');
+      try{
+        const data=JSON.parse(script.textContent);
+        if(data['@type']==='WebPage'){
+          data.name=currentTitle;data.description=currentDescription;data.inLanguage=document.documentElement.lang;
+          script.textContent=JSON.stringify(data);
+        }
+      }catch{}
+    }
+  }
+  window.addEventListener('pmb:documentation-translated',syncLocalizedMetadata);
+  syncLocalizedMetadata();
 })();
