@@ -1576,3 +1576,111 @@ Object.assign(window.PMBDocTranslations, {
     "Im Projekt lassen sich die Berichte jeder Analyse abrufen und herunterladen sowie Prüfunterlagen für jede Modellversion zusammenstellen."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "VISUALISATION & DONNÉES": [
+    "VISUALIZATION & DATA",
+    "VISUALIZACIÓN Y DATOS",
+    "VISUALIZZAZIONE E DATI",
+    "VISUALIZAÇÃO E DADOS",
+    "VISUALISIERUNG & DATEN"
+  ],
+  "Viewer IFC": [
+    "IFC Viewer",
+    "Visor IFC",
+    "Visualizzatore IFC",
+    "Visualizador IFC",
+    "IFC-Viewer"
+  ],
+  "3D": [
+    "3D",
+    "3D",
+    "3D",
+    "3D",
+    "3D"
+  ],
+  "Classes IFC": [
+    "IFC classes",
+    "Clases IFC",
+    "Classi IFC",
+    "Classes IFC",
+    "IFC-Klassen"
+  ],
+  "Psets": [
+    "Psets",
+    "Psets",
+    "Psets",
+    "Psets",
+    "Psets"
+  ],
+  "Le Viewer relie la représentation 3D à la donnée IFC. La lecture du modèle permet d’identifier les objets mais aussi la structure informationnelle réellement livrée.": [
+    "The Viewer links the 3D representation to IFC data. Exploring the model reveals both the objects and the information structure actually delivered.",
+    "El visor vincula la representación 3D con los datos IFC. La exploración del modelo permite identificar tanto los objetos como la estructura de información realmente entregada.",
+    "Il visualizzatore collega la rappresentazione 3D ai dati IFC. L'esplorazione del modello permette di identificare sia gli oggetti sia la struttura informativa effettivamente consegnata.",
+    "O visualizador associa a representação 3D aos dados IFC. A exploração do modelo permite identificar tanto os objetos como a estrutura de informação efetivamente entregue.",
+    "Der Viewer verknüpft die 3D-Darstellung mit den IFC-Daten. Die Modellprüfung ermöglicht es, sowohl die Objekte als auch die tatsächlich gelieferte Informationsstruktur zu erkennen."
+  ],
+  "Navigation & sélection 3D": [
+    "3D navigation & selection",
+    "Navegación y selección 3D",
+    "Navigazione e selezione 3D",
+    "Navegação e seleção 3D",
+    "3D-Navigation & Auswahl"
+  ],
+  "Exploration du modèle, sélection d’objets et mise en contexte visuelle des données et anomalies.": [
+    "Explore the model, select objects and view data and anomalies in their visual context.",
+    "Exploración del modelo, selección de objetos y contextualización visual de datos y anomalías.",
+    "Esplorazione del modello, selezione degli oggetti e contestualizzazione visiva di dati e anomalie.",
+    "Exploração do modelo, seleção de objetos e contextualização visual dos dados e anomalias.",
+    "Erkundung des Modells, Auswahl von Objekten und visuelle Einordnung von Daten und Auffälligkeiten."
+  ],
+  "Classes & populations IFC": [
+    "IFC classes & object counts",
+    "Clases IFC y recuentos de objetos",
+    "Classi IFC e conteggi degli oggetti",
+    "Classes IFC e contagens de objetos",
+    "IFC-Klassen & Objektanzahlen"
+  ],
+  "Inventaire des classes présentes et comptage des objets par classe.": [
+    "Inventory of existing classes and object counts by class.",
+    "Inventario de las clases presentes y recuento de objetos por clase.",
+    "Inventario delle classi presenti e conteggio degli oggetti per classe.",
+    "Inventário das classes presentes e contagem de objetos por classe.",
+    "Bestandsaufnahme vorhandener Klassen und Zählung der Objekte je Klasse."
+  ],
+  "Attributs, Psets & propriétés": [
+    "Attributes, Psets & properties",
+    "Atributos, Psets y propiedades",
+    "Attributi, Psets e proprietà",
+    "Atributos, Psets e propriedades",
+    "Attribute, Psets & Eigenschaften"
+  ],
+  "Lecture des attributs IFC, Property Sets et propriétés portées par les objets sélectionnés.": [
+    "Read IFC attributes, Property Sets and properties associated with selected objects.",
+    "Lectura de atributos IFC, Property Sets y propiedades de los objetos seleccionados.",
+    "Lettura degli attributi IFC, dei Property Set e delle proprietà degli oggetti selezionati.",
+    "Leitura dos atributos IFC, Property Sets e propriedades dos objetos selecionados.",
+    "Auslesen von IFC-Attributen, Property Sets und Eigenschaften der ausgewählten Objekte."
+  ],
+  "Présence des données": [
+    "Data availability",
+    "Presencia de datos",
+    "Presenza dei dati",
+    "Presença de dados",
+    "Datenverfügbarkeit"
+  ],
+  "Analyse de la présence des Psets et propriétés par classe afin de comprendre la qualité informationnelle du fichier.": [
+    "Analyze the presence of Psets and properties by class to understand the information quality of the file.",
+    "Análisis de la presencia de Psets y propiedades por clase para comprender la calidad de la información del archivo.",
+    "Analisi della presenza di Psets e proprietà per classe per comprendere la qualità informativa del file.",
+    "Análise da presença de Psets e propriedades por classe para compreender a qualidade da informação do ficheiro.",
+    "Analyse vorhandener Psets und Eigenschaften je Klasse zur Beurteilung der Informationsqualität der Datei."
+  ],
+  "Les données structurées du modèle alimentent les nomenclatures et les rapports de contrôle : classes, propriétés, valeurs et identifiants peuvent être repris dans les exports tabulaires et les livrables QA.": [
+    "Structured model data feeds schedules and check reports: classes, properties, values and identifiers can be included in tabular exports and QA deliverables.",
+    "Los datos estructurados del modelo alimentan las tablas de planificación y los informes de control: las clases, propiedades, valores e identificadores pueden incluirse en exportaciones tabulares y entregables de QA.",
+    "I dati strutturati del modello alimentano gli abachi e i report di controllo: classi, proprietà, valori e identificativi possono essere inclusi nelle esportazioni tabellari e negli elaborati QA.",
+    "Os dados estruturados do modelo alimentam as tabelas de quantidades e os relatórios de controlo: classes, propriedades, valores e identificadores podem ser incluídos nas exportações tabulares e nos entregáveis de QA.",
+    "Strukturierte Modelldaten fließen in Bauteillisten und Prüfberichte ein: Klassen, Eigenschaften, Werte und Kennungen können in tabellarische Exporte und QA-Lieferunterlagen übernommen werden."
+  ]
+});
