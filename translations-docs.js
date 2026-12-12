@@ -2395,3 +2395,69 @@ Object.assign(window.PMBDocTranslations, {
     "Der Planungsfortschritt kann in Projektübersichten mit geprüften Versionen, Meilensteinen, Analysestatus und zugehörigen Ergebnissen dargestellt werden."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Historique & traçabilité": [
+    "History & traceability",
+    "Historial y trazabilidad",
+    "Cronologia e tracciabilità",
+    "Histórico e rastreabilidade",
+    "Historie & Rückverfolgbarkeit"
+  ],
+  "Chaque analyse est enregistrée comme une exécution distincte, liée au projet et au fichier IFC correspondant. La plateforme conserve l’horodatage, le statut, le nombre d’anomalies, leur répartition par sévérité et la référence du rapport généré.": [
+    "Each analysis is recorded as a separate run linked to the project and corresponding IFC file. The platform retains the timestamp, status, anomaly count, severity distribution and generated report reference.",
+    "Cada análisis se registra como una ejecución independiente vinculada al proyecto y al archivo IFC correspondiente. La plataforma conserva la fecha y hora, el estado, el número de anomalías, su distribución por gravedad y la referencia del informe generado.",
+    "Ogni analisi viene registrata come esecuzione distinta, associata al progetto e al file IFC corrispondente. La piattaforma conserva data e ora, stato, numero di anomalie, distribuzione per gravità e riferimento del report generato.",
+    "Cada análise é registada como uma execução distinta, associada ao projeto e ao ficheiro IFC correspondente. A plataforma conserva a data e hora, o estado, o número de anomalias, a distribuição por gravidade e a referência do relatório gerado.",
+    "Jede Analyse wird als separater Lauf gespeichert, der dem Projekt und der entsprechenden IFC-Datei zugeordnet ist. Die Plattform speichert Zeitstempel, Status, Anzahl der Auffälligkeiten, deren Verteilung nach Schweregrad und die Referenz des erzeugten Berichts."
+  ],
+  "Historique des analyses": [
+    "Analysis history",
+    "Historial de análisis",
+    "Cronologia delle analisi",
+    "Histórico das análises",
+    "Analysehistorie"
+  ],
+  "Retour sur les contrôles réalisés sans écraser les résultats précédents.": [
+    "Review completed checks without overwriting previous results.",
+    "Consulta de los controles realizados sin sobrescribir los resultados anteriores.",
+    "Consultazione dei controlli effettuati senza sovrascrivere i risultati precedenti.",
+    "Consulta dos controlos realizados sem substituir os resultados anteriores.",
+    "Rückblick auf durchgeführte Prüfungen ohne Überschreiben früherer Ergebnisse."
+  ],
+  "Historique des issues": [
+    "Issue history",
+    "Historial de incidencias",
+    "Cronologia delle issue",
+    "Histórico das ocorrências",
+    "Issue-Historie"
+  ],
+  "Les anomalies sont persistées individuellement avec leur GlobalId et leur diagnostic.": [
+    "Anomalies are stored individually with their GlobalId and diagnostic information.",
+    "Las anomalías se almacenan individualmente con su GlobalId y diagnóstico.",
+    "Le anomalie vengono memorizzate singolarmente con il relativo GlobalId e la diagnosi.",
+    "As anomalias são armazenadas individualmente com o respetivo GlobalId e diagnóstico.",
+    "Auffälligkeiten werden einzeln mit ihrer GlobalId und Diagnose gespeichert."
+  ],
+  "Historique des versions": [
+    "Version history",
+    "Historial de versiones",
+    "Cronologia delle versioni",
+    "Histórico das versões",
+    "Versionshistorie"
+  ],
+  "Les livraisons successives restent associées au même projet et permettent de suivre les mises à jour et l’évolution de la qualité.": [
+    "Successive deliveries remain linked to the same project and enable tracking of updates and quality changes.",
+    "Las entregas sucesivas permanecen vinculadas al mismo proyecto y permiten seguir las actualizaciones y la evolución de la calidad.",
+    "Le consegne successive restano associate allo stesso progetto e consentono di monitorare gli aggiornamenti e l'evoluzione della qualità.",
+    "As entregas sucessivas permanecem associadas ao mesmo projeto e permitem acompanhar as atualizações e a evolução da qualidade.",
+    "Aufeinanderfolgende Lieferungen bleiben demselben Projekt zugeordnet und ermöglichen die Nachverfolgung von Aktualisierungen und Qualitätsentwicklung."
+  ],
+  "L’historique permet de retrouver les rapports d’analyses passées et de constituer une traçabilité documentaire des contrôles effectués au cours du projet.": [
+    "The history provides access to past analysis reports and establishes a documentary record of checks performed throughout the project.",
+    "El historial permite recuperar los informes de análisis anteriores y establecer la trazabilidad documental de los controles realizados durante el proyecto.",
+    "La cronologia consente di recuperare i report delle analisi precedenti e garantire la tracciabilità documentale dei controlli effettuati durante il progetto.",
+    "O histórico permite recuperar os relatórios de análises anteriores e estabelecer a rastreabilidade documental dos controlos realizados ao longo do projeto.",
+    "Die Historie ermöglicht den Zugriff auf frühere Analyseberichte und die dokumentarische Rückverfolgbarkeit der im Projektverlauf durchgeführten Prüfungen."
+  ]
+});
