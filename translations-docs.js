@@ -3082,3 +3082,468 @@ Object.assign(window.PMBDocTranslations, {
     "Technische Architektur des Pimp My BIM-Plugins: Revit API, Dienste, lokale Speicherung, Transaktionen, Protokolle, Abhängigkeiten und Berichte."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "PMB ENTERPRISE": [
+    "PMB ENTERPRISE",
+    "PMB ENTERPRISE",
+    "PMB ENTERPRISE",
+    "PMB ENTERPRISE",
+    "PMB ENTERPRISE"
+  ],
+  "Sécurité & déploiement.": [
+    "Security & deployment.",
+    "Seguridad y despliegue.",
+    "Sicurezza e deployment.",
+    "Segurança e implementação.",
+    "Sicherheit und Bereitstellung."
+  ],
+  "Les informations utiles à une DSI ou un RSSI pour évaluer l’intégration du plugin Pimp My BIM dans un parc Autodesk Revit.": [
+    "Information for IT and information security managers assessing integration of the Pimp My BIM plugin into an Autodesk Revit estate.",
+    "Información para responsables de TI y seguridad que evalúan la integración del plugin Pimp My BIM en un parque Autodesk Revit.",
+    "Informazioni per i responsabili IT e sicurezza che valutano l’integrazione del plugin Pimp My BIM in un parco Autodesk Revit.",
+    "Informações para responsáveis de TI e segurança que avaliam a integração do plugin Pimp My BIM num parque Autodesk Revit.",
+    "Informationen für IT- und Informationssicherheitsverantwortliche zur Bewertung der Integration des Pimp My BIM-Plugins in eine Autodesk-Revit-Umgebung."
+  ],
+  "Principe documentaire": [
+    "Documentation principle",
+    "Principio documental",
+    "Principio documentale",
+    "Princípio documental",
+    "Dokumentationsgrundsatz"
+  ],
+  "Cette page distingue volontairement les comportements vérifiés dans le code des capacités qui nécessitent encore une validation de packaging ou d’infrastructure. Une fonction non validée n’est pas annoncée comme supportée.": [
+    "This page deliberately distinguishes behaviour verified in code from capabilities still requiring packaging or infrastructure validation. Unvalidated features are not advertised as supported.",
+    "Esta página distingue deliberadamente los comportamientos verificados en el código de las capacidades que aún requieren validación del paquete o infraestructura. Las funciones no validadas no se anuncian como compatibles.",
+    "Questa pagina distingue volutamente i comportamenti verificati nel codice dalle capacità ancora da validare a livello di pacchetto o infrastruttura. Le funzioni non validate non sono dichiarate supportate.",
+    "Esta página distingue deliberadamente os comportamentos verificados no código das capacidades que ainda exigem validação do pacote ou infraestrutura. As funções não validadas não são anunciadas como suportadas.",
+    "Diese Seite unterscheidet bewusst im Code verifiziertes Verhalten von Funktionen, deren Paketierung oder Infrastruktur noch validiert werden muss. Nicht validierte Funktionen werden nicht als unterstützt ausgewiesen."
+  ],
+  "Données & confidentialité du plugin": [
+    "Plugin data & privacy",
+    "Datos y privacidad del plugin",
+    "Dati e privacy del plugin",
+    "Dados e privacidade do plugin",
+    "Plugin-Daten und Datenschutz"
+  ],
+  "Flux / donnée": [
+    "Flow / data",
+    "Flujo / dato",
+    "Flusso / dato",
+    "Fluxo / dado",
+    "Datenfluss / Daten"
+  ],
+  "Comportement vérifié": [
+    "Verified behaviour",
+    "Comportamiento verificado",
+    "Comportamento verificato",
+    "Comportamento verificado",
+    "Verifiziertes Verhalten"
+  ],
+  "Portée": [
+    "Scope",
+    "Alcance",
+    "Ambito",
+    "Âmbito",
+    "Geltungsbereich"
+  ],
+  "Données Revit": [
+    "Revit data",
+    "Datos Revit",
+    "Dati Revit",
+    "Dados Revit",
+    "Revit-Daten"
+  ],
+  "Les modules lisent et, lorsque nécessaire, modifient le document via l’API Revit.": [
+    "Modules read and, where necessary, modify the document through the Revit API.",
+    "Los módulos leen y, cuando es necesario, modifican el documento mediante la API Revit.",
+    "I moduli leggono e, quando necessario, modificano il documento tramite l’API Revit.",
+    "Os módulos leem e, quando necessário, modificam o documento através da API Revit.",
+    "Die Module lesen und ändern bei Bedarf das Dokument über die Revit API."
+  ],
+  "Processus Revit / poste utilisateur.": [
+    "Revit process / user workstation.",
+    "Proceso Revit / equipo del usuario.",
+    "Processo Revit / postazione utente.",
+    "Processo Revit / posto do utilizador.",
+    "Revit-Prozess / Benutzerarbeitsplatz."
+  ],
+  "Préférences": [
+    "Preferences",
+    "Preferencias",
+    "Preferenze",
+    "Preferências",
+    "Einstellungen"
+  ],
+  "Fichier INI local.": [
+    "Local INI file.",
+    "Archivo INI local.",
+    "File INI locale.",
+    "Ficheiro INI local.",
+    "Lokale INI-Datei."
+  ],
+  "Journaux locaux contenant notamment date, niveau, session, utilisateur Windows, machine, version et contexte.": [
+    "Local logs including date, level, session, Windows user, machine, version and context.",
+    "Registros locales que incluyen fecha, nivel, sesión, usuario Windows, equipo, versión y contexto.",
+    "Log locali contenenti data, livello, sessione, utente Windows, computer, versione e contesto.",
+    "Registos locais incluindo data, nível, sessão, utilizador Windows, computador, versão e contexto.",
+    "Lokale Protokolle mit Datum, Stufe, Sitzung, Windows-Benutzer, Rechner, Version und Kontext."
+  ],
+  "Session licence mémorisée": [
+    "Remembered licence session",
+    "Sesión de licencia recordada",
+    "Sessione di licenza memorizzata",
+    "Sessão de licença memorizada",
+    "Gespeicherte Lizenzsitzung"
+  ],
+  "Stockage local protégé par Windows DPAPI, portée utilisateur courant.": [
+    "Local storage protected by Windows DPAPI, current-user scope.",
+    "Almacenamiento local protegido por Windows DPAPI, ámbito del usuario actual.",
+    "Archiviazione locale protetta da Windows DPAPI, ambito dell’utente corrente.",
+    "Armazenamento local protegido por Windows DPAPI, âmbito do utilizador atual.",
+    "Lokale Speicherung geschützt durch Windows DPAPI im Geltungsbereich des aktuellen Benutzers."
+  ],
+  "Exports projet": [
+    "Project exports",
+    "Exportaciones del proyecto",
+    "Esportazioni di progetto",
+    "Exportações do projeto",
+    "Projektexporte"
+  ],
+  "Créés à la demande de l’utilisateur.": [
+    "Created at the user's request.",
+    "Creados a petición del usuario.",
+    "Creati su richiesta dell’utente.",
+    "Criados a pedido do utilizador.",
+    "Auf Anforderung des Benutzers erstellt."
+  ],
+  "Chemin de destination choisi par l’utilisateur.": [
+    "Destination path selected by the user.",
+    "Ruta de destino elegida por el usuario.",
+    "Percorso di destinazione scelto dall’utente.",
+    "Caminho de destino escolhido pelo utilizador.",
+    "Vom Benutzer gewählter Zielpfad."
+  ],
+  "Télémétrie applicative": [
+    "Application telemetry",
+    "Telemetría de aplicación",
+    "Telemetria applicativa",
+    "Telemetria da aplicação",
+    "Anwendungstelemetrie"
+  ],
+  "Aucun mécanisme de télémétrie automatique n’a été identifié dans le périmètre de code audité.": [
+    "No automatic telemetry mechanism was identified within the audited code scope.",
+    "No se identificó ningún mecanismo de telemetría automática en el código auditado.",
+    "Non è stato identificato alcun meccanismo di telemetria automatica nel codice esaminato.",
+    "Não foi identificado qualquer mecanismo de telemetria automática no código auditado.",
+    "Im geprüften Codeumfang wurde kein automatischer Telemetriemechanismus identifiziert."
+  ],
+  "À revalider à chaque évolution du produit.": [
+    "To be revalidated with every product evolution.",
+    "Debe revalidarse con cada evolución del producto.",
+    "Da rivalidare a ogni evoluzione del prodotto.",
+    "A revalidar a cada evolução do produto.",
+    "Bei jeder Produktweiterentwicklung erneut zu validieren."
+  ],
+  "Authentification": [
+    "Authentication",
+    "Autenticación",
+    "Autenticazione",
+    "Autenticação",
+    "Authentifizierung"
+  ],
+  "Le dépôt Revit utilise PMB License V2 pour les comptes et droits par produit. Les mots de passe sont hachés côté serveur ; les sessions mémorisées sont protégées par DPAPI et limitées à l’utilisateur Windows courant.": [
+    "The Revit repository uses PMB License V2 for accounts and product-specific entitlements. Passwords are hashed server-side; remembered sessions are protected by DPAPI and restricted to the current Windows user.",
+    "El repositorio Revit utiliza PMB License V2 para cuentas y derechos por producto. Las contraseñas se someten a hash en el servidor; las sesiones recordadas están protegidas por DPAPI y limitadas al usuario Windows actual.",
+    "Il repository Revit usa PMB License V2 per account e diritti per prodotto. Le password sono sottoposte a hashing lato server; le sessioni memorizzate sono protette da DPAPI e limitate all’utente Windows corrente.",
+    "O repositório Revit utiliza PMB License V2 para contas e direitos por produto. As palavras-passe são sujeitas a hash no servidor; as sessões memorizadas são protegidas por DPAPI e limitadas ao utilizador Windows atual.",
+    "Das Revit-Repository nutzt PMB License V2 für Konten und produktbezogene Rechte. Passwörter werden serverseitig gehasht; gespeicherte Sitzungen sind durch DPAPI geschützt und auf den aktuellen Windows-Benutzer beschränkt."
+  ],
+  "Le service de licences est opérationnel. Les jetons signés permettent un fonctionnement hors ligne dans leur période de validité ; une connexion est nécessaire pour les opérations de compte et le renouvellement des droits. La qualification des builds Revit en entreprise reste nécessaire.": [
+    "The licensing service is operational. Signed tokens enable offline operation within their validity period; a connection is required for account operations and entitlement renewal. Enterprise qualification of Revit builds remains necessary.",
+    "El servicio de licencias está operativo. Los tokens firmados permiten funcionar sin conexión durante su validez; se requiere conexión para operaciones de cuenta y renovación de derechos. Sigue siendo necesaria la cualificación empresarial de las compilaciones Revit.",
+    "Il servizio licenze è operativo. I token firmati consentono il funzionamento offline durante la validità; serve una connessione per operazioni account e rinnovo dei diritti. Resta necessaria la qualificazione aziendale delle build Revit.",
+    "O serviço de licenças está operacional. Os tokens assinados permitem funcionamento offline durante a validade; é necessária ligação para operações de conta e renovação de direitos. Continua necessária a qualificação empresarial das builds Revit.",
+    "Der Lizenzdienst ist betriebsbereit. Signierte Token ermöglichen Offline-Betrieb während ihrer Gültigkeit; für Kontovorgänge und Rechteverlängerung ist eine Verbindung erforderlich. Die Unternehmensqualifizierung der Revit-Builds bleibt notwendig."
+  ],
+  "Réseau": [
+    "Network",
+    "Red",
+    "Rete",
+    "Rede",
+    "Netzwerk"
+  ],
+  "Fonctions BIM locales": [
+    "Local BIM functions",
+    "Funciones BIM locales",
+    "Funzioni BIM locali",
+    "Funções BIM locais",
+    "Lokale BIM-Funktionen"
+  ],
+  "Les moteurs Revit, contrôles, transformations et reporting analysés s’exécutent dans le processus Revit et travaillent avec le document et des fichiers locaux.": [
+    "The analysed Revit engines, checks, transformations and reporting run within the Revit process and work with the document and local files.",
+    "Los motores Revit, controles, transformaciones e informes analizados se ejecutan en el proceso Revit y trabajan con el documento y archivos locales.",
+    "I motori Revit, controlli, trasformazioni e report analizzati vengono eseguiti nel processo Revit e lavorano con il documento e file locali.",
+    "Os motores Revit, controlos, transformações e relatórios analisados executam-se no processo Revit e trabalham com o documento e ficheiros locais.",
+    "Die analysierten Revit-Engines, Prüfungen, Transformationen und Berichte laufen im Revit-Prozess und arbeiten mit dem Dokument und lokalen Dateien."
+  ],
+  "Licence / services externes": [
+    "Licensing / external services",
+    "Licencias / servicios externos",
+    "Licenze / servizi esterni",
+    "Licenças / serviços externos",
+    "Lizenzierung / externe Dienste"
+  ],
+  "Les flux de compte et de licence utilisent HTTPS vers license.pimpmybim.fr. Le portail utilise pimpmybim.fr et la distribution IFC et Revit utilise download.pimpmybim.fr (TLS 1.2 minimum). Les règles proxy et firewall doivent être testées dans l’environnement de chaque entreprise.": [
+    "Account and licensing flows use HTTPS to license.pimpmybim.fr. The portal uses pimpmybim.fr and IFC and Revit distribution uses download.pimpmybim.fr (TLS 1.2 minimum). Proxy and firewall rules must be tested in each enterprise environment.",
+    "Los flujos de cuenta y licencia usan HTTPS hacia license.pimpmybim.fr. El portal usa pimpmybim.fr y la distribución IFC y Revit usa download.pimpmybim.fr (TLS 1.2 mínimo). Las reglas de proxy y firewall deben probarse en cada entorno empresarial.",
+    "I flussi account e licenze usano HTTPS verso license.pimpmybim.fr. Il portale usa pimpmybim.fr e la distribuzione IFC e Revit usa download.pimpmybim.fr (TLS 1.2 minimo). Le regole proxy e firewall devono essere testate in ogni ambiente aziendale.",
+    "Os fluxos de conta e licença usam HTTPS para license.pimpmybim.fr. O portal usa pimpmybim.fr e a distribuição IFC e Revit usa download.pimpmybim.fr (TLS 1.2 mínimo). As regras de proxy e firewall devem ser testadas em cada ambiente empresarial.",
+    "Konto- und Lizenzdatenflüsse nutzen HTTPS zu license.pimpmybim.fr. Das Portal nutzt pimpmybim.fr und die IFC- und Revit-Distribution download.pimpmybim.fr (mindestens TLS 1.2). Proxy- und Firewallregeln müssen in jeder Unternehmensumgebung getestet werden."
+  ],
+  "Installation & parc Revit": [
+    "Installation & Revit estate",
+    "Instalación y parque Revit",
+    "Installazione e parco Revit",
+    "Instalação e parque Revit",
+    "Installation und Revit-Umgebung"
+  ],
+  "PMB cible Windows 64 bits et Revit 2023, 2024, 2025, 2026 et 2027. Revit 2023–2024 utilisent .NET Framework 4.8 ; les générations suivantes utilisent le runtime .NET correspondant à Autodesk Revit.": [
+    "PMB targets 64-bit Windows and Revit 2023, 2024, 2025, 2026 and 2027. Revit 2023–2024 use .NET Framework 4.8; subsequent generations use the .NET runtime corresponding to Autodesk Revit.",
+    "PMB está dirigido a Windows de 64 bits y Revit 2023, 2024, 2025, 2026 y 2027. Revit 2023–2024 usan .NET Framework 4.8; las generaciones posteriores usan el runtime .NET correspondiente a Autodesk Revit.",
+    "PMB è destinato a Windows a 64 bit e Revit 2023, 2024, 2025, 2026 e 2027. Revit 2023–2024 usano .NET Framework 4.8; le generazioni successive usano il runtime .NET corrispondente ad Autodesk Revit.",
+    "O PMB destina-se a Windows de 64 bits e Revit 2023, 2024, 2025, 2026 e 2027. Revit 2023–2024 usam .NET Framework 4.8; as gerações seguintes usam o runtime .NET correspondente ao Autodesk Revit.",
+    "PMB zielt auf 64-Bit-Windows und Revit 2023, 2024, 2025, 2026 und 2027. Revit 2023–2024 nutzen .NET Framework 4.8; nachfolgende Generationen nutzen die jeweilige .NET-Laufzeit von Autodesk Revit."
+  ],
+  "Scénario": [
+    "Scenario",
+    "Escenario",
+    "Scenario",
+    "Cenário",
+    "Szenario"
+  ],
+  "État documentaire": [
+    "Documentation status",
+    "Estado documental",
+    "Stato documentale",
+    "Estado documental",
+    "Dokumentationsstatus"
+  ],
+  "Installation interactive poste utilisateur": [
+    "Interactive workstation installation",
+    "Instalación interactiva en el equipo",
+    "Installazione interattiva sulla postazione",
+    "Instalação interativa no posto",
+    "Interaktive Arbeitsplatzinstallation"
+  ],
+  "Validée sur Revit 2023 en environnement de test": [
+    "Validated on Revit 2023 in a test environment",
+    "Validada en Revit 2023 en entorno de prueba",
+    "Validata su Revit 2023 in ambiente di test",
+    "Validada no Revit 2023 em ambiente de teste",
+    "Unter Revit 2023 in einer Testumgebung validiert"
+  ],
+  "Déploiement silencieux MSI/EXE": [
+    "Silent MSI/EXE deployment",
+    "Despliegue silencioso MSI/EXE",
+    "Deployment silenzioso MSI/EXE",
+    "Implementação silenciosa MSI/EXE",
+    "Unbeaufsichtigte MSI/EXE-Bereitstellung"
+  ],
+  "À publier avec le package de distribution final et ses switches officiels.": [
+    "To be published with the final distribution package and its official switches.",
+    "Se publicará con el paquete final de distribución y sus parámetros oficiales.",
+    "Da pubblicare con il pacchetto finale di distribuzione e i relativi switch ufficiali.",
+    "A publicar com o pacote final de distribuição e os respetivos parâmetros oficiais.",
+    "Mit dem endgültigen Distributionspaket und dessen offiziellen Schaltern zu veröffentlichen."
+  ],
+  "Microsoft Intune": [
+    "Microsoft Intune",
+    "Microsoft Intune",
+    "Microsoft Intune",
+    "Microsoft Intune",
+    "Microsoft Intune"
+  ],
+  "Le mode opératoire sera fourni après validation du package silencieux.": [
+    "Instructions will be provided after validation of the silent package.",
+    "Las instrucciones se facilitarán tras validar el paquete silencioso.",
+    "Le istruzioni saranno fornite dopo la validazione del pacchetto silenzioso.",
+    "As instruções serão fornecidas após validação do pacote silencioso.",
+    "Die Anleitung wird nach Validierung des unbeaufsichtigten Pakets bereitgestellt."
+  ],
+  "SCCM / MECM": [
+    "SCCM / MECM",
+    "SCCM / MECM",
+    "SCCM / MECM",
+    "SCCM / MECM",
+    "SCCM / MECM"
+  ],
+  "GPO": [
+    "GPO",
+    "GPO",
+    "GPO",
+    "GPO",
+    "GPO"
+  ],
+  "Dépendra du format final du package et du périmètre machine/utilisateur.": [
+    "Will depend on the final package format and machine/user scope.",
+    "Dependerá del formato final del paquete y del ámbito equipo/usuario.",
+    "Dipenderà dal formato finale del pacchetto e dall’ambito macchina/utente.",
+    "Dependerá do formato final do pacote e do âmbito computador/utilizador.",
+    "Abhängig vom endgültigen Paketformat und Rechner-/Benutzergeltungsbereich."
+  ],
+  "Citrix / Azure Virtual Desktop": [
+    "Citrix / Azure Virtual Desktop",
+    "Citrix / Azure Virtual Desktop",
+    "Citrix / Azure Virtual Desktop",
+    "Citrix / Azure Virtual Desktop",
+    "Citrix / Azure Virtual Desktop"
+  ],
+  "Validation environnementale requise avant déclaration de support.": [
+    "Environment validation required before declaring support.",
+    "Se requiere validar el entorno antes de declarar compatibilidad.",
+    "Validazione dell’ambiente necessaria prima di dichiarare il supporto.",
+    "Validação do ambiente necessária antes de declarar suporte.",
+    "Umgebungsvalidierung erforderlich, bevor Unterstützung erklärt wird."
+  ],
+  "Autodesk Construction Cloud": [
+    "Autodesk Construction Cloud",
+    "Autodesk Construction Cloud",
+    "Autodesk Construction Cloud",
+    "Autodesk Construction Cloud",
+    "Autodesk Construction Cloud"
+  ],
+  "Les modèles ouverts par Revit restent gérés par Revit/Autodesk ; PMB agit sur le Document Revit chargé. Les scénarios ACC seront qualifiés séparément.": [
+    "Models opened by Revit remain managed by Revit/Autodesk; PMB acts on the loaded Revit Document. ACC scenarios will be qualified separately.",
+    "Los modelos abiertos por Revit siguen gestionados por Revit/Autodesk; PMB actúa sobre el Document Revit cargado. Los escenarios ACC se cualificarán por separado.",
+    "I modelli aperti da Revit restano gestiti da Revit/Autodesk; PMB opera sul Document Revit caricato. Gli scenari ACC saranno qualificati separatamente.",
+    "Os modelos abertos pelo Revit continuam geridos pelo Revit/Autodesk; o PMB atua sobre o Document Revit carregado. Os cenários ACC serão qualificados separadamente.",
+    "Von Revit geöffnete Modelle bleiben unter Verwaltung von Revit/Autodesk; PMB arbeitet auf dem geladenen Revit Document. ACC-Szenarien werden separat qualifiziert."
+  ],
+  "Revit Server": [
+    "Revit Server",
+    "Revit Server",
+    "Revit Server",
+    "Revit Server",
+    "Revit Server"
+  ],
+  "Qualification dédiée requise.": [
+    "Dedicated qualification required.",
+    "Se requiere cualificación específica.",
+    "Qualificazione dedicata necessaria.",
+    "Qualificação específica necessária.",
+    "Gesonderte Qualifizierung erforderlich."
+  ],
+  "Journalisation & support": [
+    "Logging & support",
+    "Registro y soporte",
+    "Logging e supporto",
+    "Registos e suporte",
+    "Protokollierung und Support"
+  ],
+  "Les logs sont écrits localement par jour et permettent de diagnostiquer les erreurs sans dépendre d’une console externe. Le logger est défensif : une impossibilité d’écrire un journal ne doit pas faire échouer Revit. Pour une demande de support, un utilisateur peut transmettre volontairement le journal concerné.": [
+    "Logs are written locally by day and enable error diagnosis without an external console. The logger is defensive: inability to write a log must not cause Revit to fail. For a support request, a user may voluntarily send the relevant log.",
+    "Los registros se escriben localmente por día y permiten diagnosticar errores sin consola externa. El registrador es defensivo: no poder escribir un registro no debe provocar un fallo de Revit. Para solicitar soporte, el usuario puede enviar voluntariamente el registro correspondiente.",
+    "I log sono scritti localmente per giorno e consentono di diagnosticare errori senza console esterna. Il logger è difensivo: l’impossibilità di scrivere un log non deve causare errori in Revit. Per una richiesta di supporto, l’utente può inviare volontariamente il log interessato.",
+    "Os registos são escritos localmente por dia e permitem diagnosticar erros sem consola externa. O logger é defensivo: a impossibilidade de escrever um registo não deve causar falha do Revit. Para um pedido de suporte, o utilizador pode enviar voluntariamente o registo relevante.",
+    "Protokolle werden täglich lokal geschrieben und ermöglichen Fehlerdiagnosen ohne externe Konsole. Der Logger ist defensiv ausgelegt: Kann ein Protokoll nicht geschrieben werden, darf Revit nicht ausfallen. Bei einer Supportanfrage kann der Benutzer das betreffende Protokoll freiwillig übermitteln."
+  ],
+  "Les règles de conservation centralisée, de collecte automatique ou de transfert à un SIEM ne font pas partie du mécanisme audité.": [
+    "Central retention, automatic collection or transfer to a SIEM are not part of the audited mechanism.",
+    "La conservación centralizada, recopilación automática o transferencia a un SIEM no forman parte del mecanismo auditado.",
+    "Conservazione centralizzata, raccolta automatica o trasferimento a un SIEM non fanno parte del meccanismo esaminato.",
+    "A retenção centralizada, recolha automática ou transferência para um SIEM não fazem parte do mecanismo auditado.",
+    "Zentrale Aufbewahrung, automatische Erfassung oder Übertragung an ein SIEM sind nicht Bestandteil des geprüften Mechanismus."
+  ],
+  "Checklist DSI avant généralisation": [
+    "IT checklist before rollout",
+    "Lista de TI antes del despliegue general",
+    "Checklist IT prima della diffusione",
+    "Lista de TI antes da generalização",
+    "IT-Checkliste vor dem Rollout"
+  ],
+  "Homologation": [
+    "Approval",
+    "Homologación",
+    "Omologazione",
+    "Homologação",
+    "Freigabe"
+  ],
+  "Valider version Revit, runtime, package signé, droits d’installation, antivirus/EDR, chemins APPDATA et politique de logs.": [
+    "Validate Revit version, runtime, signed package, installation rights, antivirus/EDR, APPDATA paths and logging policy.",
+    "Validar versión Revit, runtime, paquete firmado, permisos de instalación, antivirus/EDR, rutas APPDATA y política de registros.",
+    "Validare versione Revit, runtime, pacchetto firmato, diritti di installazione, antivirus/EDR, percorsi APPDATA e politica dei log.",
+    "Validar versão Revit, runtime, pacote assinado, direitos de instalação, antivírus/EDR, caminhos APPDATA e política de registos.",
+    "Revit-Version, Laufzeit, signiertes Paket, Installationsrechte, Antivirus/EDR, APPDATA-Pfade und Protokollierungsrichtlinie validieren."
+  ],
+  "Valider les accès HTTPS aux domaines PMB, le proxy d’entreprise et les règles firewall.": [
+    "Validate HTTPS access to PMB domains, enterprise proxy and firewall rules.",
+    "Validar accesos HTTPS a dominios PMB, proxy empresarial y reglas de firewall.",
+    "Validare accessi HTTPS ai domini PMB, proxy aziendale e regole firewall.",
+    "Validar acessos HTTPS aos domínios PMB, proxy empresarial e regras de firewall.",
+    "HTTPS-Zugriff auf PMB-Domains, Unternehmensproxy und Firewallregeln validieren."
+  ],
+  "Déploiement": [
+    "Deployment",
+    "Despliegue",
+    "Deployment",
+    "Implementação",
+    "Bereitstellung"
+  ],
+  "Tester installation, mise à jour, désinstallation, coexistence des versions Revit et retour arrière sur un groupe pilote.": [
+    "Test installation, update, uninstallation, coexistence of Revit versions and rollback on a pilot group.",
+    "Probar instalación, actualización, desinstalación, coexistencia de versiones Revit y reversión en un grupo piloto.",
+    "Testare installazione, aggiornamento, disinstallazione, coesistenza delle versioni Revit e rollback su un gruppo pilota.",
+    "Testar instalação, atualização, desinstalação, coexistência de versões Revit e reversão num grupo piloto.",
+    "Installation, Update, Deinstallation, Koexistenz von Revit-Versionen und Rollback in einer Pilotgruppe testen."
+  ],
+  "Données": [
+    "Data",
+    "Datos",
+    "Dati",
+    "Dados",
+    "Daten"
+  ],
+  "Valider les exports autorisés, les emplacements de stockage et les règles internes applicables aux fichiers projet et aux logs.": [
+    "Validate permitted exports, storage locations and internal rules applicable to project files and logs.",
+    "Validar exportaciones autorizadas, ubicaciones de almacenamiento y reglas internas aplicables a archivos de proyecto y registros.",
+    "Validare esportazioni autorizzate, posizioni di archiviazione e regole interne applicabili a file di progetto e log.",
+    "Validar exportações autorizadas, locais de armazenamento e regras internas aplicáveis a ficheiros de projeto e registos.",
+    "Zulässige Exporte, Speicherorte und interne Regeln für Projektdateien und Protokolle validieren."
+  ],
+  "Documentation associée": [
+    "Related documentation",
+    "Documentación relacionada",
+    "Documentazione correlata",
+    "Documentação associada",
+    "Zugehörige Dokumentation"
+  ],
+  "Architecture technique →": [
+    "Technical architecture →",
+    "Arquitectura técnica →",
+    "Architettura tecnica →",
+    "Arquitetura técnica →",
+    "Technische Architektur →"
+  ],
+  "Guide du plugin": [
+    "Plugin guide",
+    "Guía del plugin",
+    "Guida del plugin",
+    "Guia do plugin",
+    "Plugin-Leitfaden"
+  ],
+  "Enterprise · Sécurité & déploiement — Pimp My BIM": [
+    "Enterprise · Security & deployment — Pimp My BIM",
+    "Enterprise · Seguridad y despliegue — Pimp My BIM",
+    "Enterprise · Sicurezza e deployment — Pimp My BIM",
+    "Enterprise · Segurança e implementação — Pimp My BIM",
+    "Enterprise · Sicherheit und Bereitstellung — Pimp My BIM"
+  ],
+  "Documentation Enterprise Pimp My BIM : sécurité, données, réseau, stockage, logs et préparation du déploiement DSI.": [
+    "Pimp My BIM Enterprise documentation: security, data, network, storage, logs and IT deployment preparation.",
+    "Documentación Enterprise Pimp My BIM: seguridad, datos, red, almacenamiento, registros y preparación del despliegue TI.",
+    "Documentazione Enterprise Pimp My BIM: sicurezza, dati, rete, archiviazione, log e preparazione del deployment IT.",
+    "Documentação Enterprise Pimp My BIM: segurança, dados, rede, armazenamento, registos e preparação da implementação TI.",
+    "Pimp My BIM Enterprise-Dokumentation: Sicherheit, Daten, Netzwerk, Speicherung, Protokolle und Vorbereitung der IT-Bereitstellung."
+  ]
+});
