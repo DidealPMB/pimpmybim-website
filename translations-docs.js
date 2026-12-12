@@ -2461,3 +2461,104 @@ Object.assign(window.PMBDocTranslations, {
     "Die Historie ermöglicht den Zugriff auf frühere Analyseberichte und die dokumentarische Rückverfolgbarkeit der im Projektverlauf durchgeführten Prüfungen."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Reporting & livrables": [
+    "Reporting & deliverables",
+    "Informes y entregables",
+    "Reporting ed elaborati",
+    "Relatórios e entregáveis",
+    "Berichte & Lieferunterlagen"
+  ],
+  "Le reporting n’est pas un simple export de tableau. Il restitue le périmètre de contrôle, le référentiel appliqué et la preuve détaillée des résultats obtenus.": [
+    "Reporting is more than a table export. It presents the check scope, the applied reference framework and detailed evidence of the results obtained.",
+    "Los informes no son una simple exportación de tablas. Presentan el alcance del control, el referencial aplicado y la evidencia detallada de los resultados obtenidos.",
+    "Il reporting non è una semplice esportazione di tabelle. Restituisce l'ambito del controllo, il riferimento applicato e l'evidenza dettagliata dei risultati ottenuti.",
+    "Os relatórios não são uma simples exportação de tabelas. Apresentam o âmbito do controlo, o referencial aplicado e a evidência detalhada dos resultados obtidos.",
+    "Das Reporting ist mehr als ein Tabellenexport. Es dokumentiert den Prüfumfang, die angewandten Vorgaben und die detaillierten Nachweise der Ergebnisse."
+  ],
+  "Cover & synthèse": [
+    "Cover & summary",
+    "Portada y resumen",
+    "Copertina e sintesi",
+    "Capa e síntese",
+    "Deckblatt & Zusammenfassung"
+  ],
+  "Projet, fichier, schéma IFC, profil, périmètre, objets contrôlés, couverture, score, PASS/FAIL et anomalies par sévérité.": [
+    "Project, file, IFC schema, profile, scope, checked objects, coverage, score, PASS/FAIL and anomalies by severity.",
+    "Proyecto, archivo, esquema IFC, perfil, alcance, objetos controlados, cobertura, puntuación, PASS/FAIL y anomalías por gravedad.",
+    "Progetto, file, schema IFC, profilo, ambito, oggetti controllati, copertura, punteggio, PASS/FAIL e anomalie per gravità.",
+    "Projeto, ficheiro, esquema IFC, perfil, âmbito, objetos controlados, cobertura, pontuação, PASS/FAIL e anomalias por gravidade.",
+    "Projekt, Datei, IFC-Schema, Profil, Umfang, geprüfte Objekte, Abdeckung, Bewertung, PASS/FAIL und Auffälligkeiten nach Schweregrad."
+  ],
+  "Résultats par règle": [
+    "Results by rule",
+    "Resultados por regla",
+    "Risultati per regola",
+    "Resultados por regra",
+    "Ergebnisse je Regel"
+  ],
+  "Contrôles conformes, non conformes, non applicables, erreurs, couverture et valeurs attendues.": [
+    "Compliant, non-compliant and non-applicable checks, errors, coverage and expected values.",
+    "Controles conformes, no conformes, no aplicables, errores, cobertura y valores esperados.",
+    "Controlli conformi, non conformi, non applicabili, errori, copertura e valori attesi.",
+    "Controlos conformes, não conformes, não aplicáveis, erros, cobertura e valores esperados.",
+    "Konforme, nicht konforme und nicht anwendbare Prüfungen, Fehler, Abdeckung und Sollwerte."
+  ],
+  "Détail objet par objet": [
+    "Object-by-object details",
+    "Detalle objeto por objeto",
+    "Dettaglio oggetto per oggetto",
+    "Detalhe objeto a objeto",
+    "Objektbezogene Details"
+  ],
+  "GlobalId, classe, source, valeur actuelle, valeur attendue, règle et message de diagnostic.": [
+    "GlobalId, class, source, current value, expected value, rule and diagnostic message.",
+    "GlobalId, clase, fuente, valor actual, valor esperado, regla y mensaje de diagnóstico.",
+    "GlobalId, classe, fonte, valore attuale, valore atteso, regola e messaggio diagnostico.",
+    "GlobalId, classe, fonte, valor atual, valor esperado, regra e mensagem de diagnóstico.",
+    "GlobalId, Klasse, Quelle, Istwert, Sollwert, Regel und Diagnosemeldung."
+  ],
+  "Anomalies": [
+    "Anomalies",
+    "Anomalías",
+    "Anomalie",
+    "Anomalias",
+    "Auffälligkeiten"
+  ],
+  "Liste complète des écarts destinée au traitement et à la revue BIM.": [
+    "Complete list of deviations for resolution and BIM review.",
+    "Lista completa de desviaciones para su resolución y revisión BIM.",
+    "Elenco completo degli scostamenti per la risoluzione e la revisione BIM.",
+    "Lista completa dos desvios para resolução e revisão BIM.",
+    "Vollständige Liste der Abweichungen zur Bearbeitung und BIM-Prüfung."
+  ],
+  "Référentiel & couverture": [
+    "Reference framework & coverage",
+    "Referencial y cobertura",
+    "Riferimenti e copertura",
+    "Referencial e cobertura",
+    "Prüfvorgaben & Abdeckung"
+  ],
+  "Valeurs attendues, règles réellement appliquées, couverture par classe et répartition des classes IFC.": [
+    "Expected values, rules actually applied, coverage by class and IFC class distribution.",
+    "Valores esperados, reglas realmente aplicadas, cobertura por clase y distribución de clases IFC.",
+    "Valori attesi, regole effettivamente applicate, copertura per classe e distribuzione delle classi IFC.",
+    "Valores esperados, regras efetivamente aplicadas, cobertura por classe e distribuição das classes IFC.",
+    "Sollwerte, tatsächlich angewandte Regeln, Abdeckung je Klasse und Verteilung der IFC-Klassen."
+  ],
+  "Rapport Excel :": [
+    "Excel report:",
+    "Informe Excel:",
+    "Report Excel:",
+    "Relatório Excel:",
+    "Excel-Bericht:"
+  ],
+  "le classeur généré comporte neuf onglets — Cover, Synthèse, Résultats règles, Contrôles détaillés, Anomalies, Référentiel valeurs, Règles appliquées, Couverture contrôle et Classes IFC. Le détail brut est plafonné à 50 000 lignes pour préserver Excel ; les anomalies sont toujours exportées en totalité.": [
+    "the generated workbook contains nine sheets — Cover, Synthèse, Résultats règles, Contrôles détaillés, Anomalies, Référentiel valeurs, Règles appliquées, Couverture contrôle and Classes IFC. Raw details are capped at 50,000 rows to preserve Excel performance; anomalies are always exported in full.",
+    "el libro generado contiene nueve hojas — Cover, Synthèse, Résultats règles, Contrôles détaillés, Anomalies, Référentiel valeurs, Règles appliquées, Couverture contrôle y Classes IFC. El detalle bruto se limita a 50.000 filas para preservar el rendimiento de Excel; las anomalías siempre se exportan íntegramente.",
+    "la cartella di lavoro generata contiene nove fogli — Cover, Synthèse, Résultats règles, Contrôles détaillés, Anomalies, Référentiel valeurs, Règles appliquées, Couverture contrôle e Classes IFC. Il dettaglio grezzo è limitato a 50.000 righe per preservare le prestazioni di Excel; le anomalie vengono sempre esportate integralmente.",
+    "o livro gerado contém nove folhas — Cover, Synthèse, Résultats règles, Contrôles détaillés, Anomalies, Référentiel valeurs, Règles appliquées, Couverture contrôle e Classes IFC. O detalhe bruto está limitado a 50 000 linhas para preservar o desempenho do Excel; as anomalias são sempre exportadas na íntegra.",
+    "die erzeugte Arbeitsmappe enthält neun Tabellenblätter — Cover, Synthèse, Résultats règles, Contrôles détaillés, Anomalies, Référentiel valeurs, Règles appliquées, Couverture contrôle und Classes IFC. Die Rohdetails sind zum Schutz der Excel-Leistung auf 50.000 Zeilen begrenzt; Auffälligkeiten werden stets vollständig exportiert."
+  ]
+});
