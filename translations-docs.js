@@ -4060,3 +4060,202 @@ Object.assign(window.PMBDocTranslations, {
     "Updates können Fehler beheben, eine Oberfläche ändern, eine inkompatibel gewordene Funktion hinzufügen oder entfernen oder auf Änderungen von Revit, seinen APIs oder einer Drittanbieterkomponente reagieren. Die Zugangsbedingungen für Hauptversionen werden im jeweiligen kommerziellen Angebot festgelegt."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "CGV, abonnements & paiements": [
+    "Terms of sale, subscriptions & payments",
+    "Condiciones de venta, suscripciones y pagos",
+    "Condizioni di vendita, abbonamenti e pagamenti",
+    "Condições de venda, subscrições e pagamentos",
+    "Verkaufsbedingungen, Abonnements und Zahlungen"
+  ],
+  "Offres": [
+    "Offers",
+    "Ofertas",
+    "Offerte",
+    "Ofertas",
+    "Angebote"
+  ],
+  "Gratuit": [
+    "Free",
+    "Gratis",
+    "Gratuito",
+    "Gratuito",
+    "Kostenlos"
+  ],
+  "Fonctionnalités accessibles sans abonnement payant.": [
+    "Features available without a paid subscription.",
+    "Funciones disponibles sin suscripción de pago.",
+    "Funzioni accessibili senza abbonamento a pagamento.",
+    "Funcionalidades disponíveis sem subscrição paga.",
+    "Funktionen ohne kostenpflichtiges Abonnement."
+  ],
+  "Tarif à la commande": [
+    "Price at order",
+    "Precio al realizar el pedido",
+    "Prezzo all’ordine",
+    "Preço na encomenda",
+    "Preis bei Bestellung"
+  ],
+  "Fonctionnalités identifiées comme Pro.": [
+    "Features identified as Pro.",
+    "Funciones identificadas como Pro.",
+    "Funzioni identificate come Pro.",
+    "Funcionalidades identificadas como Pro.",
+    "Als Pro gekennzeichnete Funktionen."
+  ],
+  "Fonctionnalités Premium et niveaux inclus.": [
+    "Premium features and included tiers.",
+    "Funciones Premium y niveles incluidos.",
+    "Funzioni Premium e livelli inclusi.",
+    "Funcionalidades Premium e níveis incluídos.",
+    "Premium-Funktionen und enthaltene Stufen."
+  ],
+  "Le prix, les taxes, la périodicité, les fonctionnalités et le périmètre de licence affichés au moment de la commande prévalent.": [
+    "The price, taxes, billing interval, features and licence scope displayed at the time of order prevail.",
+    "Prevalecen el precio, los impuestos, la periodicidad, las funciones y el alcance de licencia mostrados al realizar el pedido.",
+    "Prevalgono prezzo, imposte, periodicità, funzioni e ambito della licenza mostrati al momento dell’ordine.",
+    "Prevalecem o preço, os impostos, a periodicidade, as funcionalidades e o âmbito da licença apresentados no momento da encomenda.",
+    "Maßgeblich sind der bei Bestellung angezeigte Preis, die Steuern, das Abrechnungsintervall, die Funktionen und der Lizenzumfang."
+  ],
+  "Paiement": [
+    "Payment",
+    "Pago",
+    "Pagamento",
+    "Pagamento",
+    "Zahlung"
+  ],
+  "Le prestataire de paiement retenu est": [
+    "The selected payment provider is",
+    "El proveedor de pagos elegido es",
+    "Il prestatore di pagamento scelto è",
+    "O prestador de pagamentos escolhido é",
+    "Der ausgewählte Zahlungsdienstleister ist"
+  ],
+  ", établissement de paiement agréé par l’ACPR (n° 11758). Les achats en ligne ne sont pas encore ouverts. Les modalités de paiement, de facturation, de renouvellement et de résiliation seront précisées avant leur activation.": [
+    ", a payment institution authorised by the ACPR (No. 11758). Online purchases are not yet open. Payment, invoicing, renewal and cancellation terms will be specified before activation.",
+    ", entidad de pago autorizada por la ACPR (n.º 11758). Las compras en línea aún no están abiertas. Las modalidades de pago, facturación, renovación y cancelación se precisarán antes de su activación.",
+    ", istituto di pagamento autorizzato dall’ACPR (n. 11758). Gli acquisti online non sono ancora attivi. Le modalità di pagamento, fatturazione, rinnovo e disdetta saranno precisate prima dell’attivazione.",
+    ", instituição de pagamento autorizada pela ACPR (n.º 11758). As compras online ainda não estão abertas. As modalidades de pagamento, faturação, renovação e cancelamento serão especificadas antes da ativação.",
+    ", ein von der ACPR zugelassenes Zahlungsinstitut (Nr. 11758). Online-Käufe sind noch nicht freigeschaltet. Zahlungs-, Rechnungs-, Verlängerungs- und Kündigungsbedingungen werden vor der Aktivierung festgelegt."
+  ],
+  "Renouvellement et résiliation": [
+    "Renewal and cancellation",
+    "Renovación y cancelación",
+    "Rinnovo e disdetta",
+    "Renovação e cancelamento",
+    "Verlängerung und Kündigung"
+  ],
+  "Lorsqu’un abonnement est renouvelé automatiquement, sa périodicité et son prix sont présentés avant la commande. La résiliation arrête les renouvellements futurs selon les modalités indiquées lors de la souscription. À l’expiration de la période payée, les fonctions nécessitant une licence active peuvent être verrouillées.": [
+    "When a subscription renews automatically, its interval and price are presented before ordering. Cancellation stops future renewals according to the terms indicated at subscription. When the paid period expires, features requiring an active licence may be locked.",
+    "Cuando una suscripción se renueva automáticamente, su periodicidad y precio se presentan antes del pedido. La cancelación detiene las renovaciones futuras según las modalidades indicadas al contratar. Al expirar el periodo pagado, las funciones que requieren una licencia activa pueden bloquearse.",
+    "Quando un abbonamento si rinnova automaticamente, periodicità e prezzo sono presentati prima dell’ordine. La disdetta interrompe i rinnovi futuri secondo le modalità indicate alla sottoscrizione. Alla scadenza del periodo pagato, le funzioni che richiedono una licenza attiva possono essere bloccate.",
+    "Quando uma subscrição é renovada automaticamente, a periodicidade e o preço são apresentados antes da encomenda. O cancelamento interrompe as renovações futuras segundo as modalidades indicadas na subscrição. No fim do período pago, as funções que exigem licença ativa podem ser bloqueadas.",
+    "Bei automatischer Verlängerung eines Abonnements werden Intervall und Preis vor der Bestellung angezeigt. Eine Kündigung beendet künftige Verlängerungen gemäß den bei Vertragsabschluss angegebenen Bedingungen. Nach Ablauf des bezahlten Zeitraums können Funktionen, die eine aktive Lizenz erfordern, gesperrt werden."
+  ],
+  "Remboursement et rétractation": [
+    "Refunds and withdrawal",
+    "Reembolso y desistimiento",
+    "Rimborso e recesso",
+    "Reembolso e livre resolução",
+    "Erstattung und Widerruf"
+  ],
+  "Les éventuels remboursements sont régis par les conditions affichées lors de la commande et les dispositions légales impératives applicables. Si Pimp My BIM ouvre la vente aux consommateurs, le parcours devra intégrer les informations et mécanismes imposés pour les contrats à distance et, le cas échéant, les contenus ou services numériques. Aucune renonciation au droit de rétractation n’est présumée par la seule utilisation du site.": [
+    "Any refunds are governed by the terms displayed at order and applicable mandatory legal provisions. If Pimp My BIM opens sales to consumers, the purchase process must incorporate information and mechanisms required for distance contracts and, where applicable, digital content or services. No waiver of the right of withdrawal is presumed merely from use of the website.",
+    "Los posibles reembolsos se rigen por las condiciones mostradas al realizar el pedido y las disposiciones legales imperativas aplicables. Si Pimp My BIM abre ventas a consumidores, el proceso deberá incorporar la información y mecanismos exigidos para contratos a distancia y, cuando proceda, contenidos o servicios digitales. El mero uso del sitio no implica renuncia al derecho de desistimiento.",
+    "Gli eventuali rimborsi sono disciplinati dalle condizioni mostrate all’ordine e dalle disposizioni inderogabili applicabili. Se Pimp My BIM apre le vendite ai consumatori, il percorso dovrà integrare informazioni e meccanismi obbligatori per contratti a distanza e, ove applicabile, contenuti o servizi digitali. Il mero utilizzo del sito non presume rinuncia al diritto di recesso.",
+    "Os eventuais reembolsos regem-se pelas condições apresentadas na encomenda e pelas disposições legais imperativas aplicáveis. Se o Pimp My BIM abrir vendas a consumidores, o processo deverá integrar as informações e mecanismos exigidos para contratos à distância e, quando aplicável, conteúdos ou serviços digitais. A mera utilização do site não presume renúncia ao direito de livre resolução.",
+    "Etwaige Erstattungen richten sich nach den bei Bestellung angezeigten Bedingungen und den geltenden zwingenden gesetzlichen Vorschriften. Öffnet Pimp My BIM den Vertrieb für Verbraucher, muss der Bestellprozess die vorgeschriebenen Informationen und Mechanismen für Fernabsatzverträge und gegebenenfalls digitale Inhalte oder Dienste enthalten. Allein durch die Nutzung der Website wird kein Verzicht auf das Widerrufsrecht vermutet."
+  ],
+  "Professionnels": [
+    "Professionals",
+    "Profesionales",
+    "Professionisti",
+    "Profissionais",
+    "Gewerbliche Kunden"
+  ],
+  "Les offres sont principalement destinées aux professionnels de l’architecture, de l’ingénierie, de la construction et du BIM. Les conditions B2B définitives préciseront notamment les modalités de facturation, retard de paiement et règlement des litiges avant ouverture commerciale.": [
+    "Offers are primarily intended for architecture, engineering, construction and BIM professionals. Final B2B terms will specify invoicing, late payment and dispute resolution arrangements in particular before commercial launch.",
+    "Las ofertas se destinan principalmente a profesionales de arquitectura, ingeniería, construcción y BIM. Las condiciones B2B definitivas precisarán, en particular, facturación, retrasos de pago y resolución de litigios antes de la apertura comercial.",
+    "Le offerte sono destinate principalmente ai professionisti di architettura, ingegneria, costruzioni e BIM. Le condizioni B2B definitive preciseranno in particolare fatturazione, ritardi di pagamento e risoluzione delle controversie prima dell’apertura commerciale.",
+    "As ofertas destinam-se principalmente a profissionais de arquitetura, engenharia, construção e BIM. As condições B2B definitivas especificarão, nomeadamente, faturação, atrasos de pagamento e resolução de litígios antes da abertura comercial.",
+    "Die Angebote richten sich hauptsächlich an Fachleute aus Architektur, Ingenieurwesen, Bauwesen und BIM. Die endgültigen B2B-Bedingungen werden insbesondere Rechnungsstellung, Zahlungsverzug und Streitbeilegung vor Vertriebsbeginn regeln."
+  ],
+  "Données BIM, Revit & IFC": [
+    "BIM, Revit & IFC data",
+    "Datos BIM, Revit e IFC",
+    "Dati BIM, Revit e IFC",
+    "Dados BIM, Revit e IFC",
+    "BIM-, Revit- und IFC-Daten"
+  ],
+  "Propriété et autorisation": [
+    "Ownership and authorisation",
+    "Propiedad y autorización",
+    "Proprietà e autorizzazione",
+    "Propriedade e autorização",
+    "Eigentum und Berechtigung"
+  ],
+  "Pimp My BIM ne revendique aucun droit de propriété sur les maquettes, fichiers RVT/IFC, paramètres, documents ou données appartenant aux utilisateurs ou à leurs clients. L’utilisateur garantit qu’il dispose des droits nécessaires pour soumettre et traiter ces éléments.": [
+    "Pimp My BIM claims no ownership rights over models, RVT/IFC files, parameters, documents or data belonging to users or their clients. Users warrant that they have the rights necessary to submit and process these items.",
+    "Pimp My BIM no reivindica derechos de propiedad sobre modelos, archivos RVT/IFC, parámetros, documentos o datos pertenecientes a usuarios o sus clientes. El usuario garantiza disponer de los derechos necesarios para enviar y tratar estos elementos.",
+    "Pimp My BIM non rivendica diritti di proprietà su modelli, file RVT/IFC, parametri, documenti o dati appartenenti agli utenti o ai loro clienti. L’utente garantisce di disporre dei diritti necessari per inviare e trattare tali elementi.",
+    "O Pimp My BIM não reivindica direitos de propriedade sobre modelos, ficheiros RVT/IFC, parâmetros, documentos ou dados pertencentes aos utilizadores ou seus clientes. O utilizador garante possuir os direitos necessários para submeter e tratar estes elementos.",
+    "Pimp My BIM beansprucht keine Eigentumsrechte an Modellen, RVT/IFC-Dateien, Parametern, Dokumenten oder Daten von Benutzern oder deren Kunden. Der Benutzer gewährleistet, über die erforderlichen Rechte zur Übermittlung und Verarbeitung dieser Elemente zu verfügen."
+  ],
+  "Local ou connecté": [
+    "Local or connected",
+    "Local o conectado",
+    "Locale o connesso",
+    "Local ou ligado",
+    "Lokal oder vernetzt"
+  ],
+  "Lorsqu’une fonction opère exclusivement sur le poste, les données BIM restent traitées localement, sous réserve des fonctions explicitement documentées comme connectées. La documentation produit doit distinguer les traitements locaux des traitements distants.": [
+    "When a feature operates exclusively on the workstation, BIM data remain processed locally, subject to features explicitly documented as connected. Product documentation must distinguish local from remote processing.",
+    "Cuando una función opera exclusivamente en el equipo, los datos BIM se siguen tratando localmente, salvo las funciones documentadas explícitamente como conectadas. La documentación del producto debe distinguir el tratamiento local del remoto.",
+    "Quando una funzione opera esclusivamente sulla postazione, i dati BIM restano trattati localmente, fatte salve le funzioni esplicitamente documentate come connesse. La documentazione del prodotto deve distinguere elaborazioni locali e remote.",
+    "Quando uma função opera exclusivamente no posto, os dados BIM continuam a ser tratados localmente, ressalvadas as funções explicitamente documentadas como ligadas. A documentação do produto deve distinguir tratamentos locais e remotos.",
+    "Wenn eine Funktion ausschließlich auf dem Arbeitsplatzrechner arbeitet, werden BIM-Daten weiterhin lokal verarbeitet, vorbehaltlich ausdrücklich als vernetzt dokumentierter Funktionen. Die Produktdokumentation muss lokale und entfernte Verarbeitung unterscheiden."
+  ],
+  "IFC Platform et services cloud": [
+    "IFC Platform and cloud services",
+    "IFC Platform y servicios cloud",
+    "IFC Platform e servizi cloud",
+    "IFC Platform e serviços cloud",
+    "IFC Platform und Cloud-Dienste"
+  ],
+  "Lorsqu’une fonction nécessite l’envoi volontaire d’un IFC ou de données BIM vers une infrastructure distante, les conditions spécifiques devront préciser avant mise en production : hébergeur, localisation pertinente, finalité, catégories de données, durée de conservation, suppression, sauvegarde et mesures de sécurité réellement mises en œuvre.": [
+    "When a feature requires voluntary submission of an IFC or BIM data to remote infrastructure, specific terms must specify before production launch: hosting provider, relevant location, purpose, data categories, retention period, deletion, backup and security measures actually implemented.",
+    "Cuando una función requiere el envío voluntario de un IFC o datos BIM a infraestructura remota, las condiciones específicas deberán precisar antes de producción: proveedor de alojamiento, ubicación pertinente, finalidad, categorías de datos, plazo de conservación, eliminación, copias de seguridad y medidas de seguridad realmente implementadas.",
+    "Quando una funzione richiede l’invio volontario di un IFC o dati BIM a un’infrastruttura remota, le condizioni specifiche dovranno precisare prima della messa in produzione: hosting, ubicazione pertinente, finalità, categorie di dati, conservazione, cancellazione, backup e misure di sicurezza effettivamente attuate.",
+    "Quando uma função exige o envio voluntário de um IFC ou dados BIM para infraestrutura remota, as condições específicas deverão indicar antes da entrada em produção: alojamento, localização pertinente, finalidade, categorias de dados, prazo de conservação, eliminação, cópias de segurança e medidas de segurança efetivamente implementadas.",
+    "Erfordert eine Funktion die freiwillige Übermittlung einer IFC-Datei oder von BIM-Daten an entfernte Infrastruktur, müssen die besonderen Bedingungen vor Produktivbetrieb Folgendes festlegen: Hostinganbieter, relevanter Standort, Zweck, Datenkategorien, Speicherdauer, Löschung, Datensicherung und tatsächlich umgesetzte Sicherheitsmaßnahmen."
+  ],
+  "Pas de promesse technique fictive": [
+    "No fictitious technical promises",
+    "Sin promesas técnicas ficticias",
+    "Nessuna promessa tecnica fittizia",
+    "Sem promessas técnicas fictícias",
+    "Keine fiktiven technischen Zusagen"
+  ],
+  "Pimp My BIM n’annonce pas d’hébergement en France ou dans l’UE, de chiffrement déterminé, de sauvegarde garantie ou de suppression sous un délai précis tant que ces caractéristiques n’ont pas été effectivement déployées et vérifiées.": [
+    "Pimp My BIM does not claim hosting in France or the EU, specific encryption, guaranteed backup or deletion within a defined period until these characteristics have actually been deployed and verified.",
+    "Pimp My BIM no anuncia alojamiento en Francia o la UE, cifrado específico, copias de seguridad garantizadas ni eliminación en un plazo concreto hasta que estas características se hayan implementado y verificado efectivamente.",
+    "Pimp My BIM non dichiara hosting in Francia o nell’UE, cifratura specifica, backup garantito o cancellazione entro un termine preciso finché tali caratteristiche non siano effettivamente implementate e verificate.",
+    "O Pimp My BIM não anuncia alojamento em França ou na UE, encriptação específica, cópias de segurança garantidas ou eliminação num prazo definido enquanto estas características não forem efetivamente implementadas e verificadas.",
+    "Pimp My BIM macht keine Zusagen zu Hosting in Frankreich oder der EU, bestimmter Verschlüsselung, garantierter Datensicherung oder Löschung innerhalb einer bestimmten Frist, solange diese Merkmale nicht tatsächlich umgesetzt und verifiziert wurden."
+  ],
+  "Confidentialité des projets": [
+    "Project confidentiality",
+    "Confidencialidad de proyectos",
+    "Riservatezza dei progetti",
+    "Confidencialidade dos projetos",
+    "Projektvertraulichkeit"
+  ],
+  "Les données BIM confiées à un service connecté ne doivent être utilisées que pour fournir, sécuriser et administrer le service concerné, sauf autre base juridique clairement indiquée. Toute utilisation ultérieure pour entraîner ou enrichir un système distinct nécessiterait une analyse et une information spécifiques avant sa mise en œuvre.": [
+    "BIM data entrusted to a connected service must be used only to provide, secure and administer that service, unless another legal basis is clearly indicated. Any subsequent use to train or enrich a separate system would require specific assessment and information before implementation.",
+    "Los datos BIM confiados a un servicio conectado solo deben utilizarse para prestar, proteger y administrar dicho servicio, salvo otra base jurídica claramente indicada. Cualquier uso posterior para entrenar o enriquecer un sistema distinto requeriría evaluación e información específicas antes de su implementación.",
+    "I dati BIM affidati a un servizio connesso devono essere utilizzati solo per fornire, proteggere e amministrare tale servizio, salvo altra base giuridica chiaramente indicata. Ogni utilizzo successivo per addestrare o arricchire un sistema distinto richiederebbe analisi e informazione specifiche prima dell’attuazione.",
+    "Os dados BIM confiados a um serviço ligado só devem ser utilizados para fornecer, proteger e administrar esse serviço, salvo outra base jurídica claramente indicada. Qualquer utilização posterior para treinar ou enriquecer um sistema distinto exigiria análise e informação específicas antes da implementação.",
+    "Einem vernetzten Dienst anvertraute BIM-Daten dürfen nur zur Bereitstellung, Absicherung und Verwaltung dieses Dienstes verwendet werden, sofern keine andere Rechtsgrundlage klar angegeben ist. Jede spätere Nutzung zum Training oder zur Anreicherung eines separaten Systems würde vor ihrer Umsetzung eine spezifische Prüfung und Information erfordern."
+  ]
+});
