@@ -21,7 +21,7 @@
     const a=document.createElement('a');
     a.href=href;
     a.className=`megaItem ${extraClass}`.trim();
-    a.innerHTML=`<i>${icon}</i><div><strong>${title}</strong><span>${subtitle}</span></div>`;
+    a.innerHTML=`<i aria-hidden="true">${icon}</i><div><strong>${title}</strong><span>${subtitle}</span></div>`;
     return a;
   }
 
@@ -38,12 +38,12 @@
 
         let ifc=menu.querySelector('.pmbIfcDocsNav');
         if(!ifc){
-          ifc=makeMegaItem('docs-app.html','IFC','Documentation Application IFC','Viewer · BCF · Contrôles · Reporting','pmbIfcDocsNav');
+          ifc=makeMegaItem('docs-app.html','<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>','Documentation Application IFC','Viewer · BCF · Contrôles · Reporting','pmbIfcDocsNav');
           revit.insertAdjacentElement('afterend',ifc);
         }
 
         if(!menu.querySelector('.pmbEnterpriseNav')){
-          const it=makeMegaItem('architecture.html','IT','Architecture & DSI','Architecture · Sécurité · Déploiement','pmbEnterpriseNav');
+          const it=makeMegaItem('architecture.html','<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></svg>','Architecture & DSI','Architecture · Sécurité · Déploiement','pmbEnterpriseNav');
           ifc.insertAdjacentElement('afterend',it);
         }
       }
