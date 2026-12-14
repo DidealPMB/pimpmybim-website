@@ -64,11 +64,11 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                   !!description &&
                   (lang === 'fr' || (main !== baselineMain && description !== baselineDescription));
               }, { lang, locale: ogLocales[lang], baselineMain: baseline.main, baselineDescription: baseline.description });
-              if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro');
+              if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro', { timeout: 5000 });
               if (item.path === 'updates.html') await page.waitForFunction(() => {
                 const value = document.querySelector('#ifcHistoryList')?.textContent.trim() || '';
                 return value && value !== 'Chargement des versions…' && value !== 'Loading releases…';
-              });
+              }, null, { timeout: 5000 });
 
               const state = await page.evaluate(() => ({
                 lang: document.documentElement.lang,
