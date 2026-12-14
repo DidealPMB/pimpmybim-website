@@ -649,7 +649,7 @@ function accountSecurityError(err){
   const code=get(err.data,"code","Code");
   if(err.status===429){
     const seconds=Number(err.retryAfter);
-    return accountTr("Trop de tentatives de connexion.")+(Number.isFinite(seconds)&&seconds>0?accountTr("Réessayez dans ")+Math.ceil(seconds)+accountTr(" seconde(s)."):" "+accountTr("Réessayez dans quelques instants."));
+    return accountTr("Trop de tentatives de connexion.")+(Number.isFinite(seconds)&&seconds>0?" "+accountTr("Réessayez dans ")+Math.ceil(seconds)+accountTr(" seconde(s)."):" "+accountTr("Réessayez dans quelques instants."));
   }
   if(code==="PASSWORD_TOO_COMMON"||code==="PASSWORD_COMPROMISED")return accountTr("Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.");
   if(code==="REGISTRATION_TEMPORARILY_DISABLED")return accountTr("Les inscriptions sont temporairement suspendues.");
