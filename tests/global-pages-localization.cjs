@@ -65,6 +65,10 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                   (lang === 'fr' || (main !== baselineMain && description !== baselineDescription));
               }, { lang, locale: ogLocales[lang], baselineMain: baseline.main, baselineDescription: baseline.description });
               if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro');
+              if (item.path === 'updates.html') await page.waitForFunction(() => {
+                const value = document.querySelector('#ifcHistoryList')?.textContent.trim() || '';
+                return value && value !== 'Chargement des versions…' && value !== 'Loading releases…';
+              });
 
               const state = await page.evaluate(() => ({
                 lang: document.documentElement.lang,
@@ -79,6 +83,29 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 standaloneIntro: document.querySelector('.pmbStandalone .lead')?.textContent.trim() || '',
                 pricingDescriptions: [...document.querySelectorAll('.pmbSuiteCard .desc')].map(el => el.textContent.trim()),
                 pricingPeriodLabel: document.querySelector('.pmbPricingTabs')?.getAttribute('aria-label') || '',
+                updatesLocalization: (() => {
+                  const lang = document.documentElement.lang;
+                  const tr = (key, fr) => {
+                    if (lang === 'fr') return fr;
+                    if (lang === 'en') return key;
+                    const index = ['es', 'it', 'pt', 'de'].indexOf(lang);
+                    return window.PMBTranslations?.[key]?.[index] || key;
+                  };
+                  return {
+                    heroTitle: document.querySelector('.resourceHero h1')?.textContent.trim() || '',
+                    expectedHeroTitle: tr('Release status.', 'État des versions.'),
+                    revitStatus: document.querySelector('#revitStatus')?.textContent.trim() || '',
+                    expectedRevitStatus: tr('Private beta', 'Bêta privée'),
+                    revitSummary: document.querySelector('#revitSummary')?.textContent.trim() || '',
+                    expectedRevitSummary: tr('Seven beta profiles published. Update tested in Revit 2023; other profiles require runtime validation. No public initial installer yet.', 'Sept profils compilés et publiés sur le canal bêta. Mise à jour testée dans Revit 2023 ; autres profils à qualifier en conditions réelles. Installateur initial non disponible publiquement.'),
+                    ifcSummary: document.querySelector('#ifcSummary')?.textContent.trim() || '',
+                    expectedIfcSummary: tr('Windows application for viewing and checking IFC files. Models are processed locally. A free PMB account is required to download.', 'Application Windows de consultation et de contrôle IFC. Traitement local des maquettes. Téléchargement avec un compte PMB gratuit.'),
+                    historyHeading: document.querySelector('#ifcReleaseHistory h2')?.textContent.trim() || '',
+                    expectedHistoryHeading: tr('Available releases', 'Versions disponibles'),
+                    historyState: document.querySelector('#ifcHistoryList')?.textContent.trim() || '',
+                    expectedHistoryState: tr('Release history temporarily unavailable. See the downloads page.', 'Historique temporairement indisponible. Consultez la page de téléchargement.')
+                  };
+                })(),
                 pricingExpected: (() => {
                   const lang = document.documentElement.lang;
                   const tr = (key, fr) => {
@@ -114,6 +141,14 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               const menuLabels = { fr: 'Ouvrir le menu', en: 'Open menu', es: 'Abrir menú', it: 'Apri menu', pt: 'Abrir menu', de: 'Menü öffnen' };
               assert.equal(state.menuLabel, menuLabels[lang], 'Mobile menu accessible name');
               assert.equal(state.menuExpanded, 'false', 'Mobile menu initial expanded state');
+              if (item.path === 'updates.html') {
+                assert.equal(state.updatesLocalization.heroTitle, state.updatesLocalization.expectedHeroTitle, 'Release page hero title localization');
+                assert.equal(state.updatesLocalization.revitStatus, state.updatesLocalization.expectedRevitStatus, 'Revit release status localization');
+                assert.equal(state.updatesLocalization.revitSummary, state.updatesLocalization.expectedRevitSummary, 'Revit release summary localization');
+                assert.equal(state.updatesLocalization.ifcSummary, state.updatesLocalization.expectedIfcSummary, 'IFC release summary localization');
+                assert.equal(state.updatesLocalization.historyHeading, state.updatesLocalization.expectedHistoryHeading, 'Release history heading localization');
+                assert.equal(state.updatesLocalization.historyState, state.updatesLocalization.expectedHistoryState, 'Release history error-state localization');
+              }
               if (item.path === 'index.html') {
                 const placeholders = { fr: 'vous@entreprise.com', en: 'name@company.com', es: 'nombre@empresa.com', it: 'nome@azienda.it', pt: 'nome@empresa.pt', de: 'name@unternehmen.de' };
                 assert.equal(state.releasePlaceholder, placeholders[lang], 'Homepage release email placeholder');
