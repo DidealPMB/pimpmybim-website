@@ -63,6 +63,10 @@
     document.getElementById("revitDocs").textContent = en ? tr("Revit documentation") : "Documentation Revit";
     document.getElementById("ifcSummary").textContent = en ? tr("Windows application for viewing and checking IFC files. Models are processed locally. A free PMB account is required to download.") : "Application Windows de consultation et de contrôle IFC. Traitement local des maquettes. Téléchargement avec un compte PMB gratuit.";
     document.getElementById("ifcHistoryJump").textContent = en ? tr("Available releases ↓") : "Versions disponibles ↓";
+    document.title = en ? tr("Software releases & availability — Pimp My BIM") : "Versions & disponibilité — Pimp My BIM";
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.content = en ? tr("Windows beta releases for PMB IFC Platform, release history and Revit plugin compatibility.") : "Versions bêta Windows de PMB IFC Platform, historique des releases et compatibilité du plugin Revit.";
+    window.dispatchEvent(new Event("pmb:documentation-translated"));
     if (!releases || !releases.length) {
       list.textContent = failed ? (en ? tr("Release history temporarily unavailable. See the downloads page.") : "Historique temporairement indisponible. Consultez la page de téléchargement.") : (en ? tr("Loading releases…") : "Chargement des versions…");
       return;
@@ -87,11 +91,11 @@
       top.className = "releaseRowTop";
       const badge = document.createElement("span");
       badge.className = "releaseTag";
-      badge.textContent = release.latest ? (en ? tr("Latest beta") : "Dernière bêta") : "Beta";
+      badge.textContent = release.latest ? (en ? tr("Latest beta") : "Dernière bêta") : (en ? tr("Beta") : "Bêta");
       const title = document.createElement("h3");
       title.textContent = release.version;
       const notes = document.createElement("p");
-      notes.textContent = release.releaseNotes || (en ? tr("Windows installer · .exe") : "Installateur Windows · .exe");
+      notes.textContent = release.releaseNotes ? (en ? tr(release.releaseNotes) : release.releaseNotes) : (en ? tr("Windows installer · .exe") : "Installateur Windows · .exe");
       const link = document.createElement("a");
       link.className = release.latest ? "btn primary" : "btn";
       link.href = "/downloads.html?version=" + encodeURIComponent(release.version);
