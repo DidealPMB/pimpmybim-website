@@ -1230,3 +1230,63 @@ Object.assign(window.PMBTranslations, {
     "Pimp My BIM — Revit-Plugin und IFC-Plattform zur Automatisierung der Erstellung, Prüfung von Daten und Verbesserung der Zuverlässigkeit von BIM-Lieferobjekten."
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Model QA · Revit": [
+    "Control de calidad del modelo · Revit",
+    "Verifica del modello · Revit",
+    "Controlo do modelo · Revit",
+    "Modellprüfung · Revit"
+  ],
+  "Classes · Properties": [
+    "Clases · Propiedades",
+    "Classi · Proprietà",
+    "Classes · Propriedades",
+    "Klassen · Eigenschaften"
+  ],
+  "Parameters · Data": [
+    "Parámetros · Datos",
+    "Parametri · Dati",
+    "Parâmetros · Dados",
+    "Parameter · Daten"
+  ],
+  "Rules · QA · Issues": [
+    "Reglas · Calidad · Incidencias",
+    "Regole · Qualità · Issue",
+    "Regras · Qualidade · Ocorrências",
+    "Regeln · Qualität · Issues"
+  ],
+  "Project / Building_A.ifc": [
+    "Proyecto / Building_A.ifc",
+    "Progetto / Building_A.ifc",
+    "Projeto / Building_A.ifc",
+    "Projekt / Building_A.ifc"
+  ],
+  "Analysis running · 84%": [
+    "Análisis en curso · 84%",
+    "Analisi in corso · 84%",
+    "Análise em curso · 84%",
+    "Analyse läuft · 84%"
+  ],
+  "Critical": ["Crítico", "Critico", "Crítico", "Kritisch"],
+  "Warning": ["Advertencia", "Avviso", "Aviso", "Warnung"],
+  "Info": ["Info", "Info", "Info", "Info"],
+  "Class": ["Clase", "Classe", "Classe", "Klasse"],
+  "Name": ["Nombre", "Nome", "Nome", "Name"],
+  "Rule profile": ["Perfil de reglas", "Profilo regole", "Perfil de regras", "Regelprofil"],
+  "Status": ["Estado", "Stato", "Estado", "Status"],
+  "PMB release notifications": [
+    "Notificaciones de lanzamientos de PMB",
+    "Notifiche sulle release PMB",
+    "Notificações de lançamentos PMB",
+    "PMB-Release-Benachrichtigungen"
+  ],
+  "Hello,": ["Hola,", "Ciao,", "Olá,", "Hallo,"],
+  "I would like to be notified about upcoming Pimp My BIM releases.": [
+    "Quisiera recibir avisos sobre los próximos lanzamientos de Pimp My BIM.",
+    "Vorrei ricevere notifiche sulle prossime release di Pimp My BIM.",
+    "Gostaria de receber notificações sobre os próximos lançamentos da Pimp My BIM.",
+    "Ich möchte über kommende Pimp-My-BIM-Releases informiert werden."
+  ],
+  "Email: ": ["Correo electrónico: ", "E-mail: ", "E-mail: ", "E-Mail: "]
+});
