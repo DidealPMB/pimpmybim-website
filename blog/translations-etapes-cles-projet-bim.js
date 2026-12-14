@@ -401,10 +401,10 @@ window.PMBDocTranslations = {
   ],
   ") et d’": [
     ") and ",
-    " ) y ",
-    " ) e ",
-    " ) e ",
-    " ) und "
+    ") y de ",
+    ") e di ",
+    ") e de ",
+    ") und "
   ],
   "EIR": [
     "The series",
@@ -455,6 +455,48 @@ window.PMBDocTranslations = {
     "O nível de informação não deve transformar-se numa coleção de campos a preencher «por precaução». Os dados sem uma utilização identificada geram custos de introdução, controlos adicionais e, muitas vezes, má qualidade.",
     "Der Informationsbedarf darf nicht zu einer Sammlung von Feldern werden, die „für alle Fälle“ ausgefüllt werden müssen. Daten ohne klaren Verwendungszweck verursachen Erfassungskosten, zusätzlichen Prüfaufwand und häufig eine schlechte Qualität."
   ],
+  "3. Définir les responsabilités de production et de management de l’information": [
+    "3. Define production and information management responsibilities",
+    "3. Definir las responsabilidades de producción y gestión de la información",
+    "3. Definire le responsabilità della produzione e della gestione delle informazioni",
+    "3. Definir as responsabilidades de produção e gestão da informação",
+    "3. Verantwortlichkeiten für Erstellung und Informationsmanagement festlegen"
+  ],
+  "Le BIM crée facilement des zones grises : qui corrige une classification incohérente ? qui valide les coordonnées ? qui décide si un clash est acceptable ? qui contrôle le fichier avant publication ? qui autorise le passage d’un livrable vers un état publié ?": [
+    "BIM can easily create grey areas: who corrects an inconsistent classification? Who validates the coordinates? Who decides whether a clash is acceptable? Who checks the file before publication? Who authorises a deliverable to move to a published status?",
+    "BIM puede generar fácilmente zonas grises: ¿quién corrige una clasificación incoherente? ¿Quién valida las coordenadas? ¿Quién decide si una colisión es aceptable? ¿Quién controla el archivo antes de publicarlo? ¿Quién autoriza que un entregable pase al estado de publicado?",
+    "Il BIM può facilmente creare zone grigie: chi corregge una classificazione incoerente? Chi convalida le coordinate? Chi decide se un’interferenza è accettabile? Chi controlla il file prima della pubblicazione? Chi autorizza il passaggio di una consegna allo stato di pubblicato?",
+    "O BIM pode facilmente criar zonas cinzentas: quem corrige uma classificação incoerente? Quem valida as coordenadas? Quem decide se uma colisão é aceitável? Quem verifica o ficheiro antes da publicação? Quem autoriza a passagem de um entregável para o estado de publicado?",
+    "BIM kann leicht Grauzonen schaffen: Wer korrigiert eine inkonsistente Klassifikation? Wer validiert die Koordinaten? Wer entscheidet, ob eine Kollision akzeptabel ist? Wer prüft die Datei vor der Veröffentlichung? Wer genehmigt, dass ein Lieferobjekt den Status „Veröffentlicht“ erhält?"
+  ],
+  "Ces responsabilités doivent être établies avant que les problèmes apparaissent. L’ISO 19650 raisonne en fonctions et responsabilités de management de l’information plutôt qu’en imposant un intitulé de poste unique. C’est important : un projet n’a pas besoin d’inventer un nouveau « BIM quelque chose » pour chaque action. Il doit surtout savoir qui est responsable de quoi.": [
+    "These responsibilities must be established before problems arise. ISO 19650 is based on information management functions and responsibilities rather than imposing a single job title. This matters: a project does not need to invent a new “BIM something” role for every task. Above all, it needs to know who is responsible for what.",
+    "Estas responsabilidades deben definirse antes de que surjan los problemas. La ISO 19650 se basa en funciones y responsabilidades de gestión de la información, en lugar de imponer un único cargo. Esto es importante: un proyecto no necesita inventar un nuevo puesto de «BIM algo» para cada tarea. Sobre todo, debe saber quién es responsable de cada cosa.",
+    "Queste responsabilità devono essere definite prima che emergano i problemi. La ISO 19650 si basa su funzioni e responsabilità di gestione delle informazioni, anziché imporre un unico titolo professionale. È importante: un progetto non deve inventare un nuovo ruolo «BIM qualcosa» per ogni attività. Deve soprattutto sapere chi è responsabile di che cosa.",
+    "Estas responsabilidades devem ser definidas antes de surgirem os problemas. A ISO 19650 assenta em funções e responsabilidades de gestão da informação, em vez de impor um único título profissional. Isto é importante: um projeto não precisa de inventar um novo cargo de «BIM qualquer coisa» para cada tarefa. Acima de tudo, precisa de saber quem é responsável por cada função.",
+    "Diese Verantwortlichkeiten müssen festgelegt werden, bevor Probleme auftreten. ISO 19650 orientiert sich an Funktionen und Verantwortlichkeiten des Informationsmanagements, statt eine einheitliche Stellenbezeichnung vorzuschreiben. Das ist wichtig: Ein Projekt muss nicht für jede Aufgabe eine neue „BIM-irgendwas“-Rolle erfinden. Entscheidend ist, dass klar ist, wer wofür verantwortlich ist."
+  ],
+  "Sur un projet de taille moyenne, une matrice de responsabilités bien tenue est souvent plus utile qu’un organigramme BIM très graphique. Pour chaque activité sensible, il faut identifier le producteur, le responsable du contrôle, l’autorité de validation et le destinataire de l’information.": [
+    "On a medium-sized project, a well-maintained responsibility matrix is often more useful than a highly visual BIM organisation chart. For each sensitive activity, identify the producer, the person responsible for checking, the validation authority and the recipient of the information.",
+    "En un proyecto de tamaño medio, una matriz de responsabilidades bien mantenida suele ser más útil que un organigrama BIM muy vistoso. Para cada actividad sensible, hay que identificar al productor, al responsable del control, a la autoridad de validación y al destinatario de la información.",
+    "In un progetto di medie dimensioni, una matrice delle responsabilità ben gestita è spesso più utile di un organigramma BIM molto elaborato. Per ogni attività sensibile occorre identificare il produttore, il responsabile del controllo, l’autorità di validazione e il destinatario delle informazioni.",
+    "Num projeto de média dimensão, uma matriz de responsabilidades bem mantida é muitas vezes mais útil do que um organograma BIM muito gráfico. Para cada atividade sensível, é necessário identificar o produtor, o responsável pelo controlo, a autoridade de validação e o destinatário da informação.",
+    "Bei einem mittelgroßen Projekt ist eine sorgfältig gepflegte Verantwortungsmatrix oft nützlicher als ein aufwendig gestaltetes BIM-Organigramm. Für jede kritische Tätigkeit sind der Ersteller, die prüfverantwortliche Person, die Validierungsinstanz und der Informationsempfänger zu benennen."
+  ],
+  "Je recommande également de séparer autant que possible": [
+    "I also recommend separating, as far as possible,",
+    "También recomiendo separar, en la medida de lo posible,",
+    "Raccomando inoltre di separare, per quanto possibile,",
+    "Recomendo também separar, tanto quanto possível,",
+    "Außerdem empfehle ich, soweit möglich,"
+  ],
+  "production": [
+    "production",
+    "la producción",
+    "la produzione",
+    "a produção",
+    "die Erstellung"
+  ],
   "et": [
     "defines BIM precisely as an information management process. ISO 19650-2:2018 addresses the delivery phase of assets and describes a process applicable to projects of different types and sizes. It does not provide a universal recipe to copy: it provides a framework that must be adapted to the actual complexity of the project.",
     "define precisamente BIM como un proceso de gestión de la información. La ISO 19650-2:2018 aborda la fase de ejecución de los activos y describe un proceso aplicable a proyectos de distintos tipos y tamaños. No ofrece una receta universal que haya que copiar, sino un marco que debe adaptarse a la complejidad real del proyecto.",
@@ -469,6 +511,34 @@ window.PMBDocTranslations = {
     "Princípio fundamental",
     "Grundprinzip"
   ],
+  ". La personne qui modélise peut réaliser des contrôles de premier niveau, mais certains jalons doivent être vérifiés par une fonction différente, en particulier lorsqu’un livrable est destiné à contractualiser une décision ou à être utilisé par une autre équipe.": [
+    ". The person modelling can carry out first-level checks, but certain milestones must be checked by a different function, particularly when a deliverable is intended to formalise a decision contractually or to be used by another team.",
+    ". La persona que modela puede realizar controles de primer nivel, pero determinados hitos deben ser verificados por una función distinta, especialmente cuando un entregable sirve para formalizar contractualmente una decisión o va a ser utilizado por otro equipo.",
+    ". Chi modella può eseguire controlli di primo livello, ma alcune milestone devono essere verificate da una funzione diversa, soprattutto quando una consegna è destinata a formalizzare contrattualmente una decisione o a essere utilizzata da un altro team.",
+    ". A pessoa que modela pode realizar controlos de primeiro nível, mas determinados marcos devem ser verificados por uma função diferente, sobretudo quando um entregável se destina a formalizar contratualmente uma decisão ou a ser utilizado por outra equipa.",
+    ". Die modellierende Person kann Prüfungen erster Stufe durchführen. Bestimmte Meilensteine müssen jedoch von einer anderen Funktion geprüft werden, insbesondere wenn ein Lieferobjekt eine Entscheidung vertraglich festhalten oder von einem anderen Team genutzt werden soll."
+  ],
+  "4. Mettre en place la convention BIM et le CDE": [
+    "4. Set up the BIM protocol and the CDE",
+    "4. Implantar la convención BIM y el CDE",
+    "4. Impostare la convenzione BIM e il CDE",
+    "4. Implementar a convenção BIM e o CDE",
+    "4. BIM-Abwicklungsplan und CDE einrichten"
+  ],
+  "La convention BIM est utile lorsqu’elle transforme les exigences en règles de travail. Elle doit notamment traiter les sujets qui provoquent réellement des incompatibilités : découpage des modèles, coordonnées et géoréférencement, conventions de nommage, unités, classifications, niveaux d’information, formats d’échange, règles IFC, fréquence de publication, contrôles et procédures de coordination.": [
+    "A BIM protocol is useful when it turns requirements into working rules. It should address, in particular, the issues that actually cause incompatibilities: model breakdown, coordinates and georeferencing, naming conventions, units, classifications, levels of information, exchange formats, IFC rules, publication frequency, checks and coordination procedures.",
+    "Una convención BIM resulta útil cuando transforma los requisitos en reglas de trabajo. Debe abordar, en particular, los aspectos que realmente provocan incompatibilidades: división de modelos, coordenadas y georreferenciación, convenciones de nomenclatura, unidades, clasificaciones, niveles de información, formatos de intercambio, reglas IFC, frecuencia de publicación, controles y procedimientos de coordinación.",
+    "Una convenzione BIM è utile quando trasforma i requisiti in regole operative. Deve trattare in particolare gli aspetti che causano realmente incompatibilità: suddivisione dei modelli, coordinate e georeferenziazione, convenzioni di denominazione, unità, classificazioni, livelli informativi, formati di scambio, regole IFC, frequenza di pubblicazione, controlli e procedure di coordinamento.",
+    "Uma convenção BIM é útil quando transforma os requisitos em regras de trabalho. Deve tratar, nomeadamente, dos aspetos que provocam efetivamente incompatibilidades: divisão dos modelos, coordenadas e georreferenciação, convenções de nomenclatura, unidades, classificações, níveis de informação, formatos de troca, regras IFC, frequência de publicação, controlos e procedimentos de coordenação.",
+    "Ein BIM-Abwicklungsplan ist dann nützlich, wenn er Anforderungen in Arbeitsregeln überführt. Er sollte insbesondere die Themen behandeln, die tatsächlich zu Unverträglichkeiten führen: Modellaufteilung, Koordinaten und Georeferenzierung, Benennungskonventionen, Einheiten, Klassifikationen, Informationsniveaus, Austauschformate, IFC-Regeln, Veröffentlichungsfrequenz, Prüfungen und Koordinationsverfahren."
+  ],
+  "Le document doit rester proportionné. Une convention de 150 pages n’est pas plus mature qu’une convention de 30 pages si personne n’arrive à retrouver la règle applicable. Les tableaux, exemples, schémas de flux et annexes de données sont souvent plus efficaces que les longs paragraphes génériques.": [
+    "The document must remain proportionate. A 150-page protocol is no more mature than a 30-page one if nobody can find the applicable rule. Tables, examples, workflow diagrams and data annexes are often more effective than long generic paragraphs.",
+    "El documento debe ser proporcionado. Una convención de 150 páginas no es más madura que otra de 30 si nadie consigue encontrar la regla aplicable. Las tablas, los ejemplos, los diagramas de flujo y los anexos de datos suelen ser más eficaces que los largos párrafos genéricos.",
+    "Il documento deve restare proporzionato. Una convenzione di 150 pagine non è più matura di una di 30 se nessuno riesce a trovare la regola applicabile. Tabelle, esempi, schemi di flusso e allegati sui dati sono spesso più efficaci di lunghi paragrafi generici.",
+    "O documento deve manter-se proporcional. Uma convenção de 150 páginas não é mais madura do que uma de 30 se ninguém conseguir encontrar a regra aplicável. Tabelas, exemplos, diagramas de fluxo e anexos de dados são muitas vezes mais eficazes do que longos parágrafos genéricos.",
+    "Das Dokument muss verhältnismäßig bleiben. Ein 150-seitiger Abwicklungsplan ist nicht ausgereifter als ein 30-seitiger, wenn niemand die maßgebliche Regel findet. Tabellen, Beispiele, Ablaufdiagramme und Datenanlagen sind oft wirksamer als lange allgemeine Absätze."
+  ],
   "Le": [
     "A robust BIM project does not aim to produce the maximum amount of information. It aims to produce the right information, at the right time, in a form that the recipient can verify and use.",
     "Un proyecto BIM sólido no pretende producir la máxima cantidad de información. Pretende producir la información adecuada, en el momento oportuno y en un formato que el destinatario pueda verificar y utilizar.",
@@ -482,6 +552,76 @@ window.PMBDocTranslations = {
     "Le 8 fasi da strutturare",
     "As 8 etapas a estruturar",
     "Die 8 zu strukturierenden Phasen"
+  ],
+  ", ou environnement commun de données, doit être conçu comme un workflow et non comme un simple espace de stockage. La logique ISO 19650 distingue des états d’information permettant notamment de séparer le travail en cours, l’information partagée, l’information publiée et l’archive. Le principe est essentiel : un fichier présent sur une plateforme ne doit pas automatiquement être considéré comme validé pour utilisation.": [
+    ", or common data environment, should be designed as a workflow rather than a simple storage space. The ISO 19650 approach distinguishes information states that separate work in progress, shared information, published information and archive. The principle is essential: a file stored on a platform must not automatically be considered approved for use.",
+    ", o entorno común de datos, debe concebirse como un flujo de trabajo y no como un simple espacio de almacenamiento. El enfoque de la ISO 19650 distingue estados de la información que permiten separar el trabajo en curso, la información compartida, la información publicada y el archivo. El principio es esencial: un archivo presente en una plataforma no debe considerarse automáticamente validado para su uso.",
+    ", ovvero l’ambiente comune di dati, deve essere concepito come un workflow e non come un semplice spazio di archiviazione. L’approccio della ISO 19650 distingue stati informativi che separano il lavoro in corso, le informazioni condivise, quelle pubblicate e l’archivio. Il principio è essenziale: un file presente su una piattaforma non deve essere automaticamente considerato approvato per l’uso.",
+    ", ou ambiente comum de dados, deve ser concebido como um workflow e não como um simples espaço de armazenamento. A abordagem da ISO 19650 distingue estados da informação que permitem separar o trabalho em curso, a informação partilhada, a informação publicada e o arquivo. O princípio é essencial: um ficheiro presente numa plataforma não deve ser automaticamente considerado validado para utilização.",
+    ", die gemeinsame Datenumgebung, muss als Workflow und nicht als einfacher Speicherplatz konzipiert werden. Der Ansatz der ISO 19650 unterscheidet Informationsstatus, mit denen sich die laufende Bearbeitung, geteilte Informationen, veröffentlichte Informationen und das Archiv voneinander trennen lassen. Das ist entscheidend: Eine auf einer Plattform gespeicherte Datei darf nicht automatisch als zur Nutzung freigegeben gelten."
+  ],
+  "En pratique, il faut définir les droits, les statuts, les versions, les conventions de nommage, le processus de revue et les règles de publication. Sans cela, le CDE devient rapidement un disque partagé avec une interface web.": [
+    "In practice, permissions, statuses, versions, naming conventions, the review process and publication rules must be defined. Otherwise, the CDE quickly becomes a shared drive with a web interface.",
+    "En la práctica, hay que definir los permisos, los estados, las versiones, las convenciones de nomenclatura, el proceso de revisión y las reglas de publicación. De lo contrario, el CDE se convierte rápidamente en una unidad compartida con una interfaz web.",
+    "In pratica occorre definire autorizzazioni, stati, versioni, convenzioni di denominazione, processo di revisione e regole di pubblicazione. Altrimenti, il CDE diventa rapidamente un disco condiviso con un’interfaccia web.",
+    "Na prática, é necessário definir permissões, estados, versões, convenções de nomenclatura, processo de revisão e regras de publicação. Caso contrário, o CDE transforma-se rapidamente numa unidade partilhada com uma interface web.",
+    "In der Praxis müssen Berechtigungen, Status, Versionen, Benennungskonventionen, Prüfverfahren und Veröffentlichungsregeln definiert werden. Andernfalls wird die CDE schnell zu einem Netzlaufwerk mit Weboberfläche."
+  ],
+  "5. Mobiliser les outils et tester les workflows avant la production massive": [
+    "5. Mobilise the tools and test workflows before scaling up production",
+    "5. Movilizar las herramientas y probar los flujos de trabajo antes de ampliar la producción",
+    "5. Mobilitare gli strumenti e testare i workflow prima di avviare la produzione su larga scala",
+    "5. Mobilizar as ferramentas e testar os workflows antes de aumentar a produção",
+    "5. Werkzeuge mobilisieren und Workflows vor dem Produktionshochlauf testen"
+  ],
+  "La mobilisation est souvent sous-estimée. Pourtant, quelques tests réalisés au démarrage évitent des semaines de correction plus tard. Avant d’industrialiser la production, les équipes doivent valider les gabarits, paramètres, coordonnées, arborescences, méthodes de liaison, exports, nomenclatures et procédures de contrôle.": [
+    "Mobilisation is often underestimated. Yet a few tests at the start can prevent weeks of rework later. Before scaling up production, teams must validate templates, parameters, coordinates, folder structures, linking methods, exports, schedules and checking procedures.",
+    "La movilización suele subestimarse. Sin embargo, unas pocas pruebas al inicio pueden evitar semanas de correcciones posteriores. Antes de ampliar la producción, los equipos deben validar las plantillas, los parámetros, las coordenadas, las estructuras de carpetas, los métodos de vinculación, las exportaciones, las tablas de planificación y los procedimientos de control.",
+    "La mobilitazione è spesso sottovalutata. Eppure, alcuni test eseguiti all’avvio possono evitare settimane di correzioni successive. Prima di avviare la produzione su larga scala, i team devono convalidare template, parametri, coordinate, strutture delle cartelle, metodi di collegamento, esportazioni, abachi e procedure di controllo.",
+    "A mobilização é muitas vezes subestimada. No entanto, alguns testes realizados no arranque podem evitar semanas de correções mais tarde. Antes de aumentar a produção, as equipas devem validar modelos, parâmetros, coordenadas, estruturas de pastas, métodos de ligação, exportações, tabelas e procedimentos de controlo.",
+    "Die Mobilisierung wird häufig unterschätzt. Dabei können einige Tests zu Beginn spätere wochenlange Nacharbeiten verhindern. Bevor die Produktion hochgefahren wird, müssen die Teams Vorlagen, Parameter, Koordinaten, Ordnerstrukturen, Verknüpfungsmethoden, Exporte, Listen und Prüfverfahren validieren."
+  ],
+  "Sur un projet Revit, je considère comme indispensable de tester très tôt le géoréférencement et les liaisons entre disciplines. Une erreur de coordonnées détectée après plusieurs mois ne se corrige jamais aussi facilement qu’au démarrage. Même chose pour les unités, niveaux, zones, phases et conventions de nommage.": [
+    "On a Revit project, I consider it essential to test georeferencing and links between disciplines very early. A coordinate error detected after several months is never as easy to correct as one found at the start. The same applies to units, levels, zones, phases and naming conventions.",
+    "En un proyecto Revit, considero indispensable probar muy pronto la georreferenciación y los vínculos entre disciplinas. Un error de coordenadas detectado después de varios meses nunca se corrige tan fácilmente como uno detectado al inicio. Lo mismo ocurre con las unidades, los niveles, las zonas, las fases y las convenciones de nomenclatura.",
+    "In un progetto Revit, ritengo indispensabile testare molto presto la georeferenziazione e i collegamenti tra discipline. Un errore di coordinate rilevato dopo diversi mesi non si corregge mai con la stessa facilità di un errore individuato all’avvio. Lo stesso vale per unità, livelli, zone, fasi e convenzioni di denominazione.",
+    "Num projeto Revit, considero indispensável testar muito cedo a georreferenciação e as ligações entre especialidades. Um erro de coordenadas detetado após vários meses nunca é tão fácil de corrigir como um identificado no arranque. O mesmo se aplica às unidades, níveis, zonas, fases e convenções de nomenclatura.",
+    "Bei einem Revit-Projekt halte ich es für unerlässlich, Georeferenzierung und Verknüpfungen zwischen Fachdisziplinen sehr früh zu testen. Ein erst nach mehreren Monaten erkannter Koordinatenfehler lässt sich nie so einfach beheben wie ein Fehler zu Projektbeginn. Dasselbe gilt für Einheiten, Ebenen, Zonen, Phasen und Benennungskonventionen."
+  ],
+  "Pour un workflow openBIM, il faut également faire un": [
+    "For an openBIM workflow, an",
+    "Para un flujo de trabajo openBIM, también es necesario realizar un",
+    "Per un workflow openBIM, è inoltre necessario effettuare un",
+    "Para um workflow openBIM, é também necessário realizar um",
+    "Bei einem openBIM-Workflow muss außerdem sehr früh ein"
+  ],
+  "premier échange IFC très tôt": [
+    "early first IFC exchange",
+    "primer intercambio IFC desde el principio",
+    "primo scambio IFC molto presto",
+    "primeiro intercâmbio IFC numa fase inicial",
+    "erster IFC-Austausch stattfinden"
+  ],
+  ". Attendre le premier jalon contractuel pour vérifier l’export est une mauvaise stratégie. Le test doit contrôler au minimum les classes IFC, la géométrie, les identifiants, les Property Sets attendus, la position du modèle et la lecture dans l’outil destinataire.": [
+    ". Waiting until the first contractual milestone to check the export is a poor strategy. The test should check at least IFC classes, geometry, identifiers, expected Property Sets, model positioning and readability in the receiving tool.",
+    ". Esperar al primer hito contractual para comprobar la exportación es una mala estrategia. La prueba debe verificar, como mínimo, las clases IFC, la geometría, los identificadores, los Property Sets previstos, la posición del modelo y su lectura en la herramienta destinataria.",
+    ". Attendere la prima milestone contrattuale per verificare l’esportazione è una strategia sbagliata. Il test deve controllare almeno le classi IFC, la geometria, gli identificativi, i Property Set previsti, il posizionamento del modello e la leggibilità nello strumento destinatario.",
+    ". Esperar pelo primeiro marco contratual para verificar a exportação é uma má estratégia. O teste deve verificar, pelo menos, as classes IFC, a geometria, os identificadores, os Property Sets previstos, o posicionamento do modelo e a sua leitura na ferramenta destinatária.",
+    ". Bis zum ersten vertraglichen Meilenstein mit der Prüfung des Exports zu warten, ist eine schlechte Strategie. Der Test sollte mindestens IFC-Klassen, Geometrie, Kennungen, erwartete Property Sets, Modellpositionierung und Lesbarkeit im Zielwerkzeug prüfen."
+  ],
+  "Cette phase est aussi le bon moment pour vérifier les capacités réelles des équipes et des logiciels. Une règle parfaite sur le papier mais impossible à produire ou contrôler avec les outils disponibles devra être adaptée avant généralisation.": [
+    "This phase is also the right time to check the actual capabilities of the teams and software. A rule that is perfect on paper but impossible to produce or check with the available tools must be adapted before it is applied more widely.",
+    "Esta fase también es el momento adecuado para comprobar las capacidades reales de los equipos y del software. Una regla perfecta sobre el papel, pero imposible de producir o controlar con las herramientas disponibles, deberá adaptarse antes de generalizarse.",
+    "Questa fase è anche il momento giusto per verificare le effettive capacità dei team e dei software. Una regola perfetta sulla carta, ma impossibile da produrre o controllare con gli strumenti disponibili, dovrà essere adattata prima di estenderne l’applicazione.",
+    "Esta fase é também o momento certo para verificar as capacidades reais das equipas e do software. Uma regra perfeita no papel, mas impossível de produzir ou controlar com as ferramentas disponíveis, terá de ser adaptada antes de ser generalizada.",
+    "In dieser Phase sollten auch die tatsächlichen Fähigkeiten der Teams und der Software geprüft werden. Eine Regel, die auf dem Papier perfekt ist, sich mit den verfügbaren Werkzeugen aber weder umsetzen noch prüfen lässt, muss vor ihrer allgemeinen Einführung angepasst werden."
+  ],
+  "6. Planifier la production et les échanges d’information": [
+    "6. Plan production and information exchanges",
+    "6. Planificar la producción y los intercambios de información",
+    "6. Pianificare la produzione e gli scambi informativi",
+    "6. Planear a produção e as trocas de informação",
+    "6. Erstellung und Informationsaustausch planen"
   ],
   "TIDP": [
     "In practice, I group the launch and management of a BIM project into eight stages. They are not entirely sequential: some are revisited during the project, but the order still matters. For example, a detailed level of information should not be defined before understanding the use it is intended to support.",
