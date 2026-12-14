@@ -1679,3 +1679,13 @@ Object.assign(window.PMBAccountTranslations,{
     "Der Rücksetzlink fehlt oder ist ungültig. Fordern Sie einen neuen an."
   ]
 });
+
+Object.assign(window.PMBAccountTranslations, {
+  "Email": [
+    "Correo electrónico",
+    "E-mail",
+    "E-mail",
+    "E-Mail",
+    "E-Mail"
+  ]
+});
