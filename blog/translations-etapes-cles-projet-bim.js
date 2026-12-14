@@ -791,12 +791,117 @@ window.PMBDocTranslations = {
     "Para a documentação digital da obra executada (DOE) ou um modelo destinado à exploração, o controlo deve centrar-se na informação de que o operador realmente necessita: identificadores, localização, características de manutenção, referências documentais, estado dos equipamentos e correspondência com o que foi construído. Um modelo de conceção não se transforma automaticamente num bom modelo de exploração.",
     "Bei digitaler Bestandsdokumentation (DOE) oder einem für den Betrieb bestimmten Modell muss sich die Prüfung auf die Informationen konzentrieren, die der Betreiber tatsächlich benötigt: Kennungen, Standort, instandhaltungsrelevante Merkmale, Dokumentenverweise, Anlagenstatus und Übereinstimmung mit dem tatsächlich Gebauten. Ein Planungsmodell wird nicht automatisch zu einem guten Betriebsmodell."
   ],
+  "Le projet BIM est une boucle, pas une procédure figée": [
+    "A BIM project is a feedback loop, not a fixed procedure",
+    "El proyecto BIM es un ciclo de mejora, no un procedimiento inmutable",
+    "Il progetto BIM è un ciclo di miglioramento, non una procedura fissa",
+    "O projeto BIM é um ciclo de melhoria, não um procedimento rígido",
+    "Ein BIM-Projekt ist ein Regelkreis, kein starres Verfahren"
+  ],
+  "Après un jalon, les écarts observés doivent servir à ajuster le processus. Une règle incomprise par trois équipes n’est peut-être pas assez claire. Un paramètre constamment vide peut être demandé trop tôt. Un contrôle générant 80 % de faux positifs doit être recalibré. Une exportation IFC instable mérite un réglage ou un protocole de test spécifique.": [
+    "After a milestone, observed discrepancies should be used to adjust the process. A rule misunderstood by three teams may not be clear enough. A parameter that is consistently left blank may be requested too early. A check generating 80% false positives needs recalibration. An unstable IFC export calls for an adjustment or a specific test protocol.",
+    "Después de un hito, las desviaciones observadas deben servir para ajustar el proceso. Si tres equipos no entienden una regla, quizá no esté suficientemente clara. Si un parámetro queda constantemente vacío, puede que se esté solicitando demasiado pronto. Un control que genera un 80 % de falsos positivos debe recalibrarse. Una exportación IFC inestable requiere un ajuste o un protocolo de pruebas específico.",
+    "Dopo una milestone, gli scostamenti osservati devono servire ad adeguare il processo. Una regola fraintesa da tre team potrebbe non essere abbastanza chiara. Un parametro che rimane costantemente vuoto potrebbe essere richiesto troppo presto. Un controllo che genera l’80% di falsi positivi deve essere ricalibrato. Un’esportazione IFC instabile richiede una regolazione o un protocollo di test specifico.",
+    "Após um marco, os desvios observados devem servir para ajustar o processo. Uma regra que três equipas não compreendem talvez não seja suficientemente clara. Um parâmetro que fica sistematicamente vazio pode estar a ser pedido demasiado cedo. Um controlo que gera 80% de falsos positivos precisa de ser recalibrado. Uma exportação IFC instável exige um ajuste ou um protocolo de teste específico.",
+    "Nach einem Meilenstein sollten beobachtete Abweichungen zur Anpassung des Prozesses genutzt werden. Eine Regel, die drei Teams missverstehen, ist möglicherweise nicht klar genug. Ein Parameter, der ständig leer bleibt, wird womöglich zu früh angefordert. Eine Prüfung mit 80 % falsch positiven Ergebnissen muss neu kalibriert werden. Ein instabiler IFC-Export erfordert eine Anpassung oder ein spezielles Testprotokoll."
+  ],
+  "Le management BIM consiste aussi à réduire progressivement ces frictions. Une convention doit pouvoir évoluer, les plans de livraison doivent être actualisés et les contrôles doivent suivre les changements du projet. Il faut toutefois conserver la traçabilité des décisions : modifier une règle sans documenter la date et les impacts crée rapidement des incohérences entre versions.": [
+    "BIM management also means progressively reducing these sources of friction. A protocol must be able to evolve, delivery plans must be updated and checks must keep pace with project changes. However, decisions must remain traceable: changing a rule without documenting the date and impacts quickly creates inconsistencies between versions.",
+    "La gestión BIM también consiste en reducir progresivamente estas fricciones. La convención debe poder evolucionar, los planes de entrega deben actualizarse y los controles deben adaptarse a los cambios del proyecto. No obstante, hay que conservar la trazabilidad de las decisiones: modificar una regla sin documentar la fecha y sus repercusiones genera rápidamente incoherencias entre versiones.",
+    "La gestione BIM consiste anche nel ridurre progressivamente queste criticità. La convenzione deve poter evolvere, i piani di consegna devono essere aggiornati e i controlli devono seguire i cambiamenti del progetto. Occorre tuttavia mantenere la tracciabilità delle decisioni: modificare una regola senza documentare la data e gli impatti crea rapidamente incoerenze tra le versioni.",
+    "A gestão BIM consiste também em reduzir progressivamente estas fricções. A convenção deve poder evoluir, os planos de entrega devem ser atualizados e os controlos devem acompanhar as alterações do projeto. É, contudo, necessário manter a rastreabilidade das decisões: alterar uma regra sem documentar a data e os impactos cria rapidamente incoerências entre versões.",
+    "BIM-Management bedeutet auch, diese Reibungsverluste schrittweise zu verringern. Ein Abwicklungsplan muss weiterentwickelt, Lieferpläne müssen aktualisiert und Prüfungen an Projektänderungen angepasst werden können. Die Nachvollziehbarkeit der Entscheidungen muss jedoch erhalten bleiben: Wird eine Regel geändert, ohne Datum und Auswirkungen zu dokumentieren, entstehen schnell Inkonsistenzen zwischen Versionen."
+  ],
   "Les erreurs que je rencontre le plus souvent": [
     "The mistakes I encounter most often",
     "Los errores que encuentro más a menudo",
     "Gli errori che incontro più spesso",
     "Os erros que encontro mais frequentemente",
     "Die häufigsten Fehler, die mir begegnen"
+  ],
+  "La première est de définir le BIM trop tard, lorsque la production est déjà engagée. La deuxième est de rédiger des exigences beaucoup plus détaillées que les usages réels. La troisième est de vouloir contrôler à la fin ce qui aurait pu être contrôlé automatiquement chaque semaine.": [
+    "The first mistake is defining BIM too late, when production is already under way. The second is writing requirements that are far more detailed than the actual uses require. The third is waiting until the end to check something that could have been checked automatically every week.",
+    "El primer error es definir el BIM demasiado tarde, cuando la producción ya está en marcha. El segundo es redactar requisitos mucho más detallados de lo que exigen los usos reales. El tercero es esperar al final para controlar algo que podría haberse verificado automáticamente cada semana.",
+    "Il primo errore è definire il BIM troppo tardi, quando la produzione è già avviata. Il secondo è redigere requisiti molto più dettagliati di quanto richiedano gli usi effettivi. Il terzo è aspettare la fine per controllare ciò che avrebbe potuto essere verificato automaticamente ogni settimana.",
+    "O primeiro erro é definir o BIM demasiado tarde, quando a produção já está em curso. O segundo é redigir requisitos muito mais detalhados do que as utilizações reais exigem. O terceiro é esperar pelo fim para controlar algo que poderia ter sido verificado automaticamente todas as semanas.",
+    "Der erste Fehler besteht darin, BIM zu spät zu definieren, wenn die Erstellung bereits läuft. Der zweite sind Anforderungen, die wesentlich detaillierter sind, als es die tatsächlichen Anwendungsfälle erfordern. Der dritte besteht darin, bis zum Ende mit einer Prüfung zu warten, die jede Woche automatisch hätte durchgeführt werden können."
+  ],
+  "Je vois aussi régulièrement des projets où le CDE sert uniquement au dépôt de fichiers, où la coordination ne produit aucune issue traçable, où les exports IFC ne sont testés qu’au moment du rendu et où le DOE est préparé dans les dernières semaines. Dans tous ces cas, le problème principal n’est pas l’outil : c’est l’ordre dans lequel le processus a été construit.": [
+    "I also regularly see projects where the CDE is used only to deposit files, coordination produces no traceable issues, IFC exports are tested only at the time of submission and the as-built documentation is prepared in the final weeks. In all these cases, the main problem is not the tool: it is the order in which the process was built.",
+    "También veo con frecuencia proyectos en los que el CDE solo sirve para depositar archivos, la coordinación no genera incidencias trazables, las exportaciones IFC no se prueban hasta el momento de la entrega y la documentación de obra ejecutada se prepara durante las últimas semanas. En todos estos casos, el problema principal no es la herramienta, sino el orden en que se ha construido el proceso.",
+    "Vedo inoltre spesso progetti in cui il CDE viene utilizzato solo per depositare file, il coordinamento non produce issue tracciabili, le esportazioni IFC vengono testate solo al momento della consegna e la documentazione as-built viene preparata nelle ultime settimane. In tutti questi casi, il problema principale non è lo strumento, ma l’ordine in cui è stato costruito il processo.",
+    "Vejo também regularmente projetos em que o CDE serve apenas para depositar ficheiros, a coordenação não produz ocorrências rastreáveis, as exportações IFC só são testadas no momento da entrega e a documentação da obra executada é preparada nas últimas semanas. Em todos estes casos, o principal problema não é a ferramenta: é a ordem pela qual o processo foi construído.",
+    "Ich sehe auch regelmäßig Projekte, in denen die CDE nur zum Ablegen von Dateien dient, die Koordination keine nachvollziehbaren Issues hervorbringt, IFC-Exporte erst zum Abgabetermin getestet und Bestandsunterlagen in den letzten Wochen erstellt werden. In all diesen Fällen liegt das Hauptproblem nicht im Werkzeug, sondern in der Reihenfolge, in der der Prozess aufgebaut wurde."
+  ],
+  "Une autre erreur fréquente consiste à vouloir imposer la même maturité BIM à tous les lots sans tenir compte de leur périmètre et de leurs capacités. L’ISO 19650 prévoit une application proportionnée à la taille et à la complexité de l’actif ou du projet. Cette proportionnalité est essentielle : trop de procédure tue autant la qualité qu’un manque total de règles.": [
+    "Another common mistake is trying to impose the same level of BIM maturity on every package without considering its scope and capabilities. ISO 19650 provides for an application proportionate to the size and complexity of the asset or project. This proportionality is essential: too much procedure undermines quality just as much as a complete lack of rules.",
+    "Otro error frecuente consiste en querer imponer el mismo nivel de madurez BIM a todos los lotes sin tener en cuenta su alcance y sus capacidades. La ISO 19650 prevé una aplicación proporcional al tamaño y la complejidad del activo o del proyecto. Esta proporcionalidad es esencial: un exceso de procedimientos perjudica la calidad tanto como la ausencia total de reglas.",
+    "Un altro errore frequente consiste nel voler imporre lo stesso livello di maturità BIM a tutti i lotti senza considerare il loro ambito e le loro capacità. La ISO 19650 prevede un’applicazione proporzionata alle dimensioni e alla complessità del cespite o del progetto. Questa proporzionalità è essenziale: troppe procedure danneggiano la qualità quanto la totale assenza di regole.",
+    "Outro erro frequente consiste em querer impor o mesmo nível de maturidade BIM a todos os lotes sem ter em conta o respetivo âmbito e as suas capacidades. A ISO 19650 prevê uma aplicação proporcional à dimensão e à complexidade do ativo ou do projeto. Esta proporcionalidade é essencial: procedimentos em excesso prejudicam a qualidade tanto como a ausência total de regras.",
+    "Ein weiterer häufiger Fehler besteht darin, allen Gewerken denselben BIM-Reifegrad aufzuzwingen, ohne deren Umfang und Fähigkeiten zu berücksichtigen. ISO 19650 sieht eine verhältnismäßige Anwendung entsprechend Größe und Komplexität des Bauwerks oder Projekts vor. Diese Verhältnismäßigkeit ist entscheidend: Zu viele Verfahren beeinträchtigen die Qualität ebenso wie ein völliger Mangel an Regeln."
+  ],
+  "Le socle minimal que je chercherais à sécuriser": [
+    "The minimum foundation I would secure first",
+    "La base mínima que trataría de asegurar",
+    "Le basi minime che metterei in sicurezza",
+    "A base mínima que procuraria assegurar",
+    "Die Mindestgrundlage, die ich zuerst absichern würde"
+  ],
+  "Si je devais reprendre un projet BIM en cours avec peu de temps, je ne commencerais pas par refaire tous les documents. Je sécuriserais d’abord six points : les usages prioritaires, les responsabilités, les coordonnées, les livrables attendus, le workflow CDE et les contrôles de qualité critiques.": [
+    "If I had to take over an ongoing BIM project with little time, I would not start by rewriting every document. I would first secure six points: priority uses, responsibilities, coordinates, expected deliverables, the CDE workflow and critical quality checks.",
+    "Si tuviera que retomar un proyecto BIM en curso con poco tiempo, no empezaría por rehacer todos los documentos. Primero aseguraría seis puntos: los usos prioritarios, las responsabilidades, las coordenadas, los entregables previstos, el flujo de trabajo del CDE y los controles de calidad críticos.",
+    "Se dovessi riprendere un progetto BIM in corso con poco tempo a disposizione, non inizierei rifacendo tutti i documenti. Metterei prima in sicurezza sei punti: usi prioritari, responsabilità, coordinate, consegne previste, workflow del CDE e controlli qualità critici.",
+    "Se tivesse de assumir um projeto BIM em curso com pouco tempo, não começaria por refazer todos os documentos. Asseguraria primeiro seis pontos: utilizações prioritárias, responsabilidades, coordenadas, entregáveis previstos, workflow do CDE e controlos de qualidade críticos.",
+    "Müsste ich ein laufendes BIM-Projekt mit wenig Zeit übernehmen, würde ich nicht damit beginnen, alle Dokumente neu zu erstellen. Zunächst würde ich sechs Punkte absichern: prioritäre Anwendungsfälle, Verantwortlichkeiten, Koordinaten, erwartete Lieferobjekte, CDE-Workflow und kritische Qualitätsprüfungen."
+  ],
+  "Ensuite seulement, j’industrialiserais les détails : matrices de données, règles IFC, automatisations, dashboards, scripts de contrôle et reporting. Cette hiérarchie est importante. Automatiser un processus mal défini permet uniquement de produire plus vite des résultats incohérents.": [
+    "Only then would I industrialise the details: data matrices, IFC rules, automation, dashboards, checking scripts and reporting. This hierarchy matters. Automating a poorly defined process only makes it possible to produce inconsistent results faster.",
+    "Solo entonces industrializaría los detalles: matrices de datos, reglas IFC, automatizaciones, cuadros de mando, scripts de control e informes. Esta jerarquía es importante. Automatizar un proceso mal definido solo permite producir resultados incoherentes más rápidamente.",
+    "Solo in seguito industrializzerei i dettagli: matrici dei dati, regole IFC, automazioni, dashboard, script di controllo e reporting. Questa gerarchia è importante. Automatizzare un processo mal definito permette soltanto di produrre più rapidamente risultati incoerenti.",
+    "Só depois industrializaria os detalhes: matrizes de dados, regras IFC, automatizações, dashboards, scripts de controlo e reporting. Esta hierarquia é importante. Automatizar um processo mal definido apenas permite produzir resultados incoerentes mais rapidamente.",
+    "Erst danach würde ich die Details industrialisieren: Datenmatrizen, IFC-Regeln, Automatisierungen, Dashboards, Prüfs Skripte und Reporting. Diese Reihenfolge ist wichtig. Einen schlecht definierten Prozess zu automatisieren bedeutet lediglich, inkonsistente Ergebnisse schneller zu erzeugen."
+  ],
+  "Le BIM commence par le management de l’information": [
+    "BIM starts with information management",
+    "El BIM empieza por la gestión de la información",
+    "Il BIM inizia con la gestione delle informazioni",
+    "O BIM começa pela gestão da informação",
+    "BIM beginnt mit Informationsmanagement"
+  ],
+  "La qualité d’un projet BIM dépend moins du nombre d’outils utilisés que de la continuité entre besoins, production, contrôle et livraison. Le BIM Manager doit rendre cette chaîne lisible et vérifiable pour que les maquettes deviennent réellement des supports de décision et non une couche supplémentaire de production.": [
+    "The quality of a BIM project depends less on the number of tools used than on continuity between needs, production, checking and delivery. The BIM Manager must make this chain clear and verifiable so that models genuinely become decision-support tools rather than another layer of production.",
+    "La calidad de un proyecto BIM depende menos del número de herramientas utilizadas que de la continuidad entre necesidades, producción, control y entrega. El BIM Manager debe hacer que esta cadena sea clara y verificable para que los modelos se conviertan realmente en herramientas de apoyo a la decisión y no en una capa adicional de producción.",
+    "La qualità di un progetto BIM dipende meno dal numero di strumenti utilizzati che dalla continuità tra esigenze, produzione, controllo e consegna. Il BIM Manager deve rendere questa catena chiara e verificabile affinché i modelli diventino realmente strumenti di supporto alle decisioni e non un ulteriore livello di produzione.",
+    "A qualidade de um projeto BIM depende menos do número de ferramentas utilizadas do que da continuidade entre necessidades, produção, controlo e entrega. O BIM Manager deve tornar esta cadeia clara e verificável para que os modelos se tornem verdadeiros instrumentos de apoio à decisão, e não mais uma camada de produção.",
+    "Die Qualität eines BIM-Projekts hängt weniger von der Anzahl der eingesetzten Werkzeuge ab als von der Kontinuität zwischen Bedarf, Erstellung, Prüfung und Übergabe. Der BIM-Manager muss diese Kette transparent und überprüfbar machen, damit Modelle tatsächlich zu Entscheidungsgrundlagen werden und nicht zu einer zusätzlichen Produktionsebene."
+  ],
+  "Pour revenir sur les bases, lire aussi": [
+    "To revisit the basics, also read",
+    "Um revenir a las bases, lee también",
+    "Per riprendere le basi, leggi anche",
+    "Para rever os fundamentos, leia também",
+    "Zum Einstieg in die Grundlagen lesen Sie auch"
+  ],
+  "Qu’est-ce que le BIM ? Définition, principes et fonctionnement": [
+    "What is BIM? Definition, principles and how it works",
+    "¿Qué es BIM? Definición, principios y funcionamiento",
+    "Che cos’è il BIM? Definizione, principi e funzionamento",
+    "O que é o BIM? Definição, princípios e funcionamento",
+    "Was ist BIM? Definition, Grundsätze und Funktionsweise"
+  ],
+  ". Le prochain article détaillera la série ISO 19650 et son application opérationnelle.": [
+    ". The next article will explore the ISO 19650 series and its operational application.",
+    ". El próximo artículo detallará la serie ISO 19650 y su aplicación operativa.",
+    ". Il prossimo articolo approfondirà la serie ISO 19650 e la sua applicazione operativa.",
+    ". O próximo artigo irá aprofundar a série ISO 19650 e a sua aplicação operacional.",
+    ". Der nächste Artikel behandelt die Normenreihe ISO 19650 und ihre praktische Anwendung."
+  ],
+  "← Article 01 · Qu’est-ce que le BIM ?": [
+    "← Article 01 · What is BIM?",
+    "← Artículo 01 · ¿Qué es BIM?",
+    "← Articolo 01 · Che cos’è il BIM?",
+    "← Artigo 01 · O que é o BIM?",
+    "← Artikel 01 · Was ist BIM?"
   ],
   "Tous les articles →": [
     "All articles →",
