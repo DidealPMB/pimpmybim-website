@@ -1434,3 +1434,66 @@ Object.assign(window.PMBTranslations, {
     "Terminplanung"
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Two products. Two simple models.": [
+    "Dos productos. Dos modelos sencillos.",
+    "Due prodotti. Due modelli semplici.",
+    "Dois produtos. Dois modelos simples.",
+    "Zwei Produkte. Zwei einfache Modelle."
+  ],
+  "Planned Free, Revit, IFC and BIM Suite offers. Displayed prices are indicative; online sales are not open yet.": [
+    "Las ofertas Free, Revit, IFC y BIM Suite están previstas. Los precios mostrados son orientativos; la venta en línea aún no está abierta.",
+    "Le offerte Free, Revit, IFC e BIM Suite sono previste. I prezzi visualizzati sono indicativi; le vendite online non sono ancora aperte.",
+    "As ofertas Free, Revit, IFC e BIM Suite estão previstas. Os preços apresentados são indicativos; as vendas online ainda não estão abertas.",
+    "Die Angebote Free, Revit, IFC und BIM Suite sind geplant. Die angezeigten Preise sind Richtwerte; der Online-Verkauf ist noch nicht geöffnet."
+  ],
+  "Standalone Revit and IFC subscriptions are planned. Online purchase will open with the public launch.": [
+    "Se prevén suscripciones independientes para Revit e IFC. La compra en línea se abrirá con el lanzamiento público.",
+    "Sono previsti abbonamenti separati per Revit e IFC. L'acquisto online sarà attivato con il lancio pubblico.",
+    "Estão previstas subscrições autónomas para Revit e IFC. A compra online será aberta com o lançamento público.",
+    "Separate Abonnements für Revit und IFC sind geplant. Der Online-Kauf wird mit dem öffentlichen Start freigeschaltet."
+  ],
+  "Try the essential tools.": [
+    "Prueba las herramientas esenciales.",
+    "Prova gli strumenti essenziali.",
+    "Experimente as ferramentas essenciais.",
+    "Testen Sie die wichtigsten Werkzeuge."
+  ],
+  "For day-to-day BIM production.": [
+    "Para la producción BIM diaria.",
+    "Per la produzione BIM quotidiana.",
+    "Para a produção BIM do dia a dia.",
+    "Für die tägliche BIM-Produktion."
+  ],
+  "Unlock the full Revit suite.": [
+    "Accede a toda la suite Revit.",
+    "Sblocca l'intera suite Revit.",
+    "Desbloqueie todo o conjunto Revit.",
+    "Schalten Sie die gesamte Revit-Suite frei."
+  ],
+  "Open and explore your models.": [
+    "Abre y explora tus modelos.",
+    "Apri ed esplora i tuoi modelli.",
+    "Abra e explore os seus modelos.",
+    "Öffnen und erkunden Sie Ihre Modelle."
+  ],
+  "For real data-quality control.": [
+    "Para un control real de la calidad de los datos.",
+    "Per un controllo effettivo della qualità dei dati.",
+    "Para um controlo efetivo da qualidade dos dados.",
+    "Für eine zuverlässige Datenqualitätsprüfung."
+  ],
+  "For recurring control workflows.": [
+    "Para flujos de trabajo de control recurrentes.",
+    "Per flussi di lavoro di controllo ricorrenti.",
+    "Para fluxos de trabalho de controlo recorrentes.",
+    "Für wiederkehrende Prüfabläufe."
+  ],
+  "Technical guides to install, configure and use both products.": [
+    "Guías técnicas para instalar, configurar y utilizar ambos productos.",
+    "Guide tecniche per installare, configurare e utilizzare entrambi i prodotti.",
+    "Guias técnicas para instalar, configurar e utilizar ambos os produtos.",
+    "Technische Anleitungen zur Installation, Konfiguration und Nutzung beider Produkte."
+  ]
+});
