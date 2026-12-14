@@ -1326,3 +1326,18 @@ Object.assign(window.PMBTranslations, {
     "Ihre E-Mail"
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "PRODUCT OPERATIONS": [
+    "OPERACIONES DEL PRODUCTO",
+    "GESTIONE DEL PRODOTTO",
+    "OPERAÇÕES DO PRODUTO",
+    "PRODUKTBETRIEB"
+  ],
+  "RELEASE NOTES": [
+    "NOTAS DE VERSIÓN",
+    "NOTE DI RILASCIO",
+    "NOTAS DE VERSÃO",
+    "VERSIONSHINWEISE"
+  ]
+});
