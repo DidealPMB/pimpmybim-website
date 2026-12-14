@@ -43,17 +43,18 @@ const pmbTr = s => window.PMBTranslations?.[s]?.[['es','it','pt','de'].indexOf(l
         if(h)h.textContent=en()?pmbTr("Revit plugin documentation"):"Documentation Plugin Revit";
         if(p)p.textContent=en()?pmbTr("Installation, Revit modules, workflows, exports and reporting."):"Installation, modules Revit, workflows, exports et reporting.";
         if(b)b.textContent=en()?pmbTr("Open Revit docs →"):"Ouvrir la doc Revit →";
-        if(!ops.querySelector('.pmbOpsIfcDocs')){
-          const ifc=generic.cloneNode(true);
+        let ifc=ops.querySelector('.pmbOpsIfcDocs');
+        if(!ifc){
+          ifc=generic.cloneNode(true);
           ifc.href='docs-app.html';
           ifc.classList.remove('pmbOpsRevitDocs');
           ifc.classList.add('pmbOpsIfcDocs');
-          const ih=ifc.querySelector('h3'),ip=ifc.querySelector('p'),ib=ifc.querySelector('b');
-          if(ih)ih.textContent=en()?pmbTr("IFC application documentation"):"Documentation Application IFC";
-          if(ip)ip.textContent=en()?pmbTr("Viewer, BCF, quality checks, data, history and reporting."):"Viewer, BCF, contrôles qualité, données, historique et reporting.";
-          if(ib)ib.textContent=en()?pmbTr("Open IFC docs →"):"Ouvrir la doc IFC →";
           generic.insertAdjacentElement('afterend',ifc);
         }
+        const ih=ifc.querySelector('h3'),ip=ifc.querySelector('p'),ib=ifc.querySelector('b');
+        if(ih)ih.textContent=en()?pmbTr("IFC application documentation"):"Documentation Application IFC";
+        if(ip)ip.textContent=en()?pmbTr("Viewer, BCF, quality checks, data, history and reporting."):"Viewer, BCF, contrôles qualité, données, historique et reporting.";
+        if(ib)ib.textContent=en()?pmbTr("Open IFC docs →"):"Ouvrir la doc IFC →";
       }
     }
   }
@@ -61,7 +62,7 @@ const pmbTr = s => window.PMBTranslations?.[s]?.[['es','it','pt','de'].indexOf(l
   function installDocSwitch(){
     if(!isDoc)return;
     const sw=document.querySelector('.docSwitch');
-    if(!sw||sw.dataset.pmbSplit==='1')return;
+    if(!sw)return;
     addStyles();
     sw.dataset.pmbSplit='1';
     sw.classList.add('pmbDocSwitch');
@@ -97,6 +98,7 @@ const pmbTr = s => window.PMBTranslations?.[s]?.[['es','it','pt','de'].indexOf(l
     fixProductDocumentationLinks();
   }
 
+  window.addEventListener('pmb:translations-ready',run);
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
 
 })();
