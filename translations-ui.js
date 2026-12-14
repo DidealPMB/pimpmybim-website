@@ -1386,3 +1386,24 @@ Object.assign(window.PMBTranslations, {
     "Autodesk-Revit-Plugin in privater Beta mit integrierten Updates."
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Open menu": [
+    "Abrir menú",
+    "Apri menu",
+    "Abrir menu",
+    "Menü öffnen"
+  ],
+  "Close menu": [
+    "Cerrar menú",
+    "Chiudi menu",
+    "Fechar menu",
+    "Menü schließen"
+  ],
+  "name@company.com": [
+    "nombre@empresa.com",
+    "nome@azienda.it",
+    "nome@empresa.pt",
+    "name@unternehmen.de"
+  ]
+});
