@@ -1167,3 +1167,66 @@ Object.assign(window.PMBTranslations, {
     "Demonstration der Pimp My BIM IFC Platform"
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Need one product only?": [
+    "¿Solo necesitas un producto?",
+    "Ti serve un solo prodotto?",
+    "Precisa apenas de um produto?",
+    "Benötigen Sie nur ein Produkt?"
+  ],
+  "Open docs →": [
+    "Abrir documentación →",
+    "Apri la documentazione →",
+    "Abrir documentação →",
+    "Dokumentation öffnen →"
+  ],
+  "Software releases & availability — Pimp My BIM": [
+    "Versiones y disponibilidad del software — Pimp My BIM",
+    "Versioni e disponibilità del software — Pimp My BIM",
+    "Versões e disponibilidade do software — Pimp My BIM",
+    "Softwareversionen und Verfügbarkeit — Pimp My BIM"
+  ],
+  "Windows beta releases for PMB IFC Platform, release history and Revit plugin compatibility.": [
+    "Versiones beta de Windows de PMB IFC Platform, historial de versiones y compatibilidad del plugin Revit.",
+    "Versioni beta Windows di PMB IFC Platform, cronologia delle release e compatibilità del plugin Revit.",
+    "Versões beta para Windows da PMB IFC Platform, histórico de versões e compatibilidade do plugin Revit.",
+    "Windows-Betaversionen der PMB IFC Platform, Release-Verlauf und Kompatibilität des Revit-Plugins."
+  ],
+  "Downloads — Pimp My BIM": [
+    "Descargas — Pimp My BIM",
+    "Download — Pimp My BIM",
+    "Transferências — Pimp My BIM",
+    "Downloads — Pimp My BIM"
+  ],
+  "Sign in to your PMB account to download Windows applications.": [
+    "Inicia sesión en tu cuenta PMB para descargar las aplicaciones de Windows.",
+    "Accedi al tuo account PMB per scaricare le applicazioni Windows.",
+    "Inicie sessão na sua conta PMB para descarregar as aplicações Windows.",
+    "Melden Sie sich bei Ihrem PMB-Konto an, um Windows-Anwendungen herunterzuladen."
+  ],
+  "FAQ — Pimp My BIM": [
+    "Preguntas frecuentes — Pimp My BIM",
+    "Domande frequenti — Pimp My BIM",
+    "Perguntas frequentes — Pimp My BIM",
+    "FAQ — Pimp My BIM"
+  ],
+  "Windows installation, PMB account, licenses, free IFC access and Revit compatibility: answers to common questions.": [
+    "Instalación de Windows, cuenta PMB, licencias, acceso gratuito a IFC y compatibilidad con Revit: respuestas a las preguntas frecuentes.",
+    "Installazione Windows, account PMB, licenze, accesso gratuito a IFC e compatibilità Revit: risposte alle domande frequenti.",
+    "Instalação Windows, conta PMB, licenças, acesso gratuito ao IFC e compatibilidade com Revit: respostas às perguntas frequentes.",
+    "Windows-Installation, PMB-Konto, Lizenzen, kostenloser IFC-Zugang und Revit-Kompatibilität: Antworten auf häufige Fragen."
+  ],
+  "Pimp My BIM — Revit Plugin & IFC Platform": [
+    "Pimp My BIM — Plugin Revit y plataforma IFC",
+    "Pimp My BIM — Plugin Revit e piattaforma IFC",
+    "Pimp My BIM — Plugin Revit e plataforma IFC",
+    "Pimp My BIM — Revit-Plugin & IFC-Plattform"
+  ],
+  "Pimp My BIM — Revit plugin and IFC platform to automate production, check data and make BIM deliverables more reliable.": [
+    "Pimp My BIM — plugin Revit y plataforma IFC para automatizar la producción, controlar los datos y mejorar la fiabilidad de los entregables BIM.",
+    "Pimp My BIM — plugin Revit e piattaforma IFC per automatizzare la produzione, controllare i dati e rendere più affidabili le consegne BIM.",
+    "Pimp My BIM — plugin Revit e plataforma IFC para automatizar a produção, controlar os dados e tornar os entregáveis BIM mais fiáveis.",
+    "Pimp My BIM — Revit-Plugin und IFC-Plattform zur Automatisierung der Erstellung, Prüfung von Daten und Verbesserung der Zuverlässigkeit von BIM-Lieferobjekten."
+  ]
+});
