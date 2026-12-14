@@ -22,8 +22,8 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
       await baselineContext.addInitScript(({ lang, path }) => { localStorage.setItem('pmb-site-lang', lang); if (path === 'downloads.html') sessionStorage.setItem('pmb-account-web-session-v1', JSON.stringify({ accessToken: 'test-token', refreshToken: 'test-refresh' })); }, { lang: 'fr', path: item.path });
       const baselinePage = await baselineContext.newPage();
       if (item.path === 'downloads.html') {
-        await baselinePage.route(/\\/api\\/account\\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
-        await baselinePage.route(/\\/api\\/updates\\/latest\\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
+        await baselinePage.route(/\/api\/account\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
+        await baselinePage.route(/\/api\/updates\/latest\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
       }
       try {
         await baselinePage.goto('http://127.0.0.1:8765/' + item.path, { waitUntil: 'load' });
@@ -46,8 +46,8 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
             const page = await context.newPage();
             const errors = [];
             if (item.path === 'downloads.html') {
-              await page.route(/\\/api\\/account\\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
-              await page.route(/\\/api\\/updates\\/latest\\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
+              await page.route(/\/api\/account\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
+              await page.route(/\/api\/updates\/latest\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
             }
             page.on('pageerror', error => errors.push(error.message));
             page.on('console', message => {
