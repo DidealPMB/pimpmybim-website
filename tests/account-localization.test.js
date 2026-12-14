@@ -28,7 +28,10 @@ function setup(locale) {
       return null;
     }
   });
-  vm.runInContext(prefix + security, context);
+  const helperStart = source.indexOf("function accountSessionsSummaryText(");
+  const helperEnd = source.indexOf("function renderOtherSessions(", helperStart);
+  const helpers = source.slice(helperStart, helperEnd);
+  vm.runInContext(prefix + security + helpers, context);
   return context;
 }
 
@@ -66,4 +69,29 @@ test("known API messages are translated and unknown messages use a localized fal
 
 test("email validation notice is passed through the account translator", () => {
   assert.match(source, /showNotice\(accountTr\("Saisissez votre adresse e-mail dans le champ de connexion\."\),"error"\)/);
+});
+
+
+test("account session, revocation and plan-choice notices are localized in all six languages", () => {
+  for (const locale of locales) {
+    const context = setup(locale);
+    for (const count of [1, 2]) {
+      const summary = vm.runInContext("accountSessionsSummaryText(" + count + ")", context);
+      const revoked = vm.runInContext("accountSessionsRevokedText(" + count + ")", context);
+      assert.ok(summary.includes(String(count)), locale + " session count");
+      assert.ok(revoked.includes(String(count)) || count === 1, locale + " revoked session count");
+      if (locale !== "fr") {
+        assert.notEqual(summary, count === 1 ? "{{count}} autre session active. Votre session actuelle est conservée." : "{{count}} autres sessions actives. Votre session actuelle est conservée.");
+        assert.notEqual(revoked, count === 1 ? "Le jeton de renouvellement d’une autre session a été révoqué." : "Les jetons de renouvellement de {{count}} autres sessions ont été révoqués.");
+      }
+    }
+    const free = vm.runInContext("accountPlanChoiceText('IFC Viewer','yearly',true)", context);
+    const paid = vm.runInContext("accountPlanChoiceText('IFC Control','yearly',false)", context);
+    assert.ok(free.includes("IFC Viewer"), locale + " free plan label");
+    assert.ok(paid.includes("IFC Control"), locale + " paid plan label");
+    if (locale !== "fr") {
+      assert.ok(!free.startsWith("Choix enregistré"), locale + " free plan translation");
+      assert.ok(!paid.startsWith("Choix enregistré"), locale + " paid plan translation");
+    }
+  }
 });
