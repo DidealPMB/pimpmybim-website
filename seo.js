@@ -39,35 +39,50 @@
     const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(data);document.head.appendChild(s);
   }
   // Refresh metadata when the documentation translator finishes, regardless of load order.
+  function schemaTranslation(english,french){
+    const locale=document.documentElement.lang||'fr';
+    if(locale==='fr')return french;
+    const index=['es','it','pt','de'].indexOf(locale);
+    return window.PMBTranslations?.[english]?.[index]||english;
+  }
   function syncLocalizedMetadata(){
     const currentTitle=document.title.trim();
     const currentDescription=document.querySelector('meta[name="description"]')?.content||description;
+    const locale=document.documentElement.lang||'fr';
     for(const selector of ['meta[property="og:title"]','meta[name="twitter:title"]'])
       document.querySelector(selector)?.setAttribute('content',currentTitle);
     for(const selector of ['meta[property="og:description"]','meta[name="twitter:description"]'])
       document.querySelector(selector)?.setAttribute('content',currentDescription);
-    document.querySelector('meta[property="og:locale"]')?.setAttribute('content',localeMap[document.documentElement.lang]||'fr_FR');
-    if(isBlogArticle&&document.querySelector('main article[lang]')){
-      const script=document.head.querySelector('script[type="application/ld+json"]');
-      try{
-        const data=JSON.parse(script.textContent);
-        if(['Article','BlogPosting','NewsArticle'].includes(data['@type'])){
-          data.headline=(document.querySelector('main h1')?.textContent||currentTitle).trim();
-          data.description=currentDescription;data.inLanguage=document.documentElement.lang;
-          script.textContent=JSON.stringify(data);
+    document.querySelector('meta[property="og:locale"]')?.setAttribute('content',localeMap[locale]||'fr_FR');
+    const schema=document.head.querySelector('script[type="application/ld+json"]');
+    if(!schema)return;
+    try{
+      const data=JSON.parse(schema.textContent);
+      if(Array.isArray(data['@graph'])){
+        for(const item of data['@graph']){
+          if(item['@type']==='WebSite'){
+            item.description=currentDescription;
+            item.inLanguage=locale;
+          }
+          if(item['@type']==='SoftwareApplication'){
+            if(item.name==='PMB IFC Platform')
+              item.description=schemaTranslation('Windows application for viewing and checking IFC files.','Application Windows de visualisation et de contrôle IFC.');
+            if(item.name==='PMB Revit Plugin')
+              item.description=schemaTranslation('Autodesk Revit plugin in private beta, with integrated updates.','Plugin Autodesk Revit en bêta privée, avec mises à jour intégrées.');
+            item.inLanguage=locale;
+          }
         }
-      }catch{}
-    }
-    if(/^\/docs-app(?:\.html)?\/?$/.test(path)){
-      const script=document.head.querySelector('script[type="application/ld+json"]');
-      try{
-        const data=JSON.parse(script.textContent);
-        if(data['@type']==='WebPage'){
-          data.name=currentTitle;data.description=currentDescription;data.inLanguage=document.documentElement.lang;
-          script.textContent=JSON.stringify(data);
-        }
-      }catch{}
-    }
+      }else if(['Article','BlogPosting','NewsArticle'].includes(data['@type'])&&isBlogArticle&&document.querySelector('main article[lang]')){
+        data.headline=(document.querySelector('main h1')?.textContent||currentTitle).trim();
+        data.description=currentDescription;
+        data.inLanguage=locale;
+      }else if(data['@type']==='WebPage'){
+        data.name=currentTitle;
+        data.description=currentDescription;
+        data.inLanguage=locale;
+      }
+      schema.textContent=JSON.stringify(data);
+    }catch{}
   }
   window.addEventListener('pmb:documentation-translated',syncLocalizedMetadata);
   syncLocalizedMetadata();
