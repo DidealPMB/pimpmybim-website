@@ -1341,3 +1341,24 @@ Object.assign(window.PMBTranslations, {
     "VERSIONSHINWEISE"
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "IFC Projects": [
+    "Proyectos IFC",
+    "Progetti IFC",
+    "Projetos IFC",
+    "IFC-Projekte"
+  ],
+  "IFC Viewer": [
+    "Visor IFC",
+    "Visualizzatore IFC",
+    "Visualizador IFC",
+    "IFC-Viewer"
+  ],
+  "Quality Control": [
+    "Control de calidad",
+    "Controllo qualità",
+    "Controlo de qualidade",
+    "Qualitätsprüfung"
+  ]
+});
