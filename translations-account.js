@@ -1754,3 +1754,48 @@ Object.assign(window.PMBAccountTranslations, {
     " Sekunden."
   ]
 });
+
+Object.assign(window.PMBAccountTranslations, {
+  "{{count}} autre session active. Votre session actuelle est conservée.": [
+    "{{count}} other active session. Your current session is kept.",
+    "{{count}} otra sesión activa. Tu sesión actual se mantiene.",
+    "{{count}} altra sessione attiva. La sessione corrente viene mantenuta.",
+    "{{count}} outra sessão ativa. A sua sessão atual é mantida.",
+    "{{count}} weitere aktive Sitzung. Ihre aktuelle Sitzung bleibt erhalten."
+  ],
+  "{{count}} autres sessions actives. Votre session actuelle est conservée.": [
+    "{{count}} other active sessions. Your current session is kept.",
+    "{{count}} otras sesiones activas. Tu sesión actual se mantiene.",
+    "{{count}} altre sessioni attive. La sessione corrente viene mantenuta.",
+    "{{count}} outras sessões ativas. A sua sessão atual é mantida.",
+    "{{count}} weitere aktive Sitzungen. Ihre aktuelle Sitzung bleibt erhalten."
+  ],
+  "Le jeton de renouvellement d’une autre session a été révoqué.": [
+    "The refresh token for one other session was revoked.",
+    "Se revocó el token de renovación de otra sesión.",
+    "È stato revocato il token di rinnovo di un'altra sessione.",
+    "O token de atualização de outra sessão foi revogado.",
+    "Das Aktualisierungstoken einer weiteren Sitzung wurde widerrufen."
+  ],
+  "Les jetons de renouvellement de {{count}} autres sessions ont été révoqués.": [
+    "Refresh tokens for {{count}} other sessions were revoked.",
+    "Se revocaron los tokens de renovación de {{count}} sesiones adicionales.",
+    "Sono stati revocati i token di rinnovo di altre {{count}} sessioni.",
+    "Os tokens de atualização de outras {{count}} sessões foram revogados.",
+    "Die Aktualisierungstoken von {{count}} weiteren Sitzungen wurden widerrufen."
+  ],
+  "Choix enregistré : {{plan}}. Le changement de plan sera activé lorsque le système d’abonnement sera disponible.": [
+    "Selection saved: {{plan}}. Plan changes will be enabled when the subscription system is available.",
+    "Selección guardada: {{plan}}. Los cambios de plan estarán disponibles cuando se active el sistema de suscripciones.",
+    "Scelta salvata: {{plan}}. Le modifiche al piano saranno disponibili quando sarà attivo il sistema di abbonamento.",
+    "Escolha guardada: {{plan}}. As alterações ao plano estarão disponíveis quando o sistema de subscrição estiver ativo.",
+    "Auswahl gespeichert: {{plan}}. Tarifänderungen sind verfügbar, sobald das Abonnementsystem bereitsteht."
+  ],
+  "Choix enregistré : {{plan}} ({{cycle}}). Le paiement n’est pas encore disponible : votre plan actuel reste inchangé.": [
+    "Selection saved: {{plan}} ({{cycle}}). Payment is not available yet; your current plan remains unchanged.",
+    "Selección guardada: {{plan}} ({{cycle}}). El pago aún no está disponible; tu plan actual no cambia.",
+    "Scelta salvata: {{plan}} ({{cycle}}). Il pagamento non è ancora disponibile; il piano attuale resta invariato.",
+    "Escolha guardada: {{plan}} ({{cycle}}). O pagamento ainda não está disponível; o seu plano atual mantém-se.",
+    "Auswahl gespeichert: {{plan}} ({{cycle}}). Zahlungen sind noch nicht verfügbar; Ihr aktueller Tarif bleibt unverändert."
+  ]
+});
