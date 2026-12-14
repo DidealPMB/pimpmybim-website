@@ -7,7 +7,7 @@ function setup(session,fetch,search=""){
  const storage=new Map(session?[["pmb-account-web-session-v1",JSON.stringify(session)]]:[]);
  const redirects=[],downloads=[],elements=new Map();
  function element(id){if(!elements.has(id))elements.set(id,{style:{},hidden:false,attrs:{},textContent:"",removeAttribute(k){delete this.attrs[k];if(k==="href")delete this.href},setAttribute(k,v){this.attrs[k]=v},querySelector(){return this.anchor??={}}});return elements.get(id)}
- const c=vm.createContext({URLSearchParams,fetch,Event,location:{search,replace:x=>redirects.push(x),assign:x=>downloads.push(x)},sessionStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},window:{addEventListener(){},dispatchEvent(){}},document:{getElementById:element}});
+ const c=vm.createContext({URLSearchParams,fetch,Event,localStorage:{getItem:k=>k==='pmb-site-lang'?'fr':null},location:{search,replace:x=>redirects.push(x),assign:x=>downloads.push(x)},sessionStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},window:{addEventListener(){},dispatchEvent(){}},document:{getElementById:element}});
  vm.runInContext(source,c);
  return {c,redirects,downloads,element,storage};
 }

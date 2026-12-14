@@ -14,7 +14,7 @@ function setup(search,request){
     return elements.get(id);
   };
   const stages=[],notices=[],urls=[];
-  const context={URLSearchParams,location:{search,pathname:"/account",hash:""},history:{replaceState(...args){urls.push(args[2])}},saveSession(){},showGuest(){},setAuthStage:s=>stages.push(s),$,clearNotice(){},setBusy(){},authView:{},showNotice:(...args)=>notices.push(args),request};
+  const context={accountTr:s=>s,URLSearchParams,location:{search,pathname:"/account",hash:""},history:{replaceState(...args){urls.push(args[2])}},saveSession(){},showGuest(){},setAuthStage:s=>stages.push(s),$,clearNotice(){},setBusy(){},authView:{},showNotice:(...args)=>notices.push(args),request};
   vm.createContext(context);
   vm.runInContext(handler,context);
   return {run:()=>context.handleVerificationLink(),$,stages,notices,urls,submit:()=>$("verifyEmailForm").events.submit({preventDefault(){}})};

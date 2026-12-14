@@ -1,0 +1,24 @@
+name: Blog localization browser checks
+on:
+  push:
+    branches: [chatgpt/site-consolidation-20261211]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PMB_REQUIRE_FULL_BLOG: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 > /tmp/pmb-http.log 2>&1 &
+          node tests/blog-localization.cjs

@@ -27,7 +27,7 @@ test("registration sends explicit consent and exact terms version",()=>{
 
  test("registration fails closed if terms API is unavailable or mismatched",async()=>{
   const fragment=source.slice(source.indexOf("const displayedTermsVersion="),source.indexOf("function accountSecurityError"));
-  const ctx=vm.createContext({request:async()=>{throw Object.assign(new Error("not found"),{status:404})},get:(obj,key)=>obj[key]});
+  const ctx=vm.createContext({accountTr:s=>s,request:async()=>{throw Object.assign(new Error("not found"),{status:404})},get:(obj,key)=>obj[key]});
   vm.runInContext(fragment,ctx);
   await assert.rejects(ctx.registrationTermsVersion(),/not found/);
   ctx.request=async()=>({currentVersion:"other"});
