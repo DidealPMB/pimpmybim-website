@@ -1371,3 +1371,18 @@ Object.assign(window.PMBTranslations, {
     "BCF und Vorgänge"
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Windows application for viewing and checking IFC files.": [
+    "Aplicación de Windows para visualizar y comprobar archivos IFC.",
+    "Applicazione Windows per visualizzare e verificare file IFC.",
+    "Aplicação Windows para visualizar e verificar ficheiros IFC.",
+    "Windows-Anwendung zum Anzeigen und Prüfen von IFC-Dateien."
+  ],
+  "Autodesk Revit plugin in private beta, with integrated updates.": [
+    "Plugin de Autodesk Revit en beta privada, con actualizaciones integradas.",
+    "Plugin per Autodesk Revit in beta privata, con aggiornamenti integrati.",
+    "Plugin do Autodesk Revit em beta privada, com atualizações integradas.",
+    "Autodesk-Revit-Plugin in privater Beta mit integrierten Updates."
+  ]
+});
