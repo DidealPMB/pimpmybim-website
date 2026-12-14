@@ -5238,3 +5238,391 @@ Object.assign(window.PMBDocTranslations, {
     "PMB Coordinates."
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "Icône BIM Health": [
+    "BIM Health icon",
+    "Icono de BIM Health",
+    "Icona di BIM Health",
+    "Ícone de BIM Health",
+    "Symbol für BIM Health"
+  ],
+  "Interface BIM Health": [
+    "BIM Health interface",
+    "Interfaz de BIM Health",
+    "Interfaccia di BIM Health",
+    "Interface de BIM Health",
+    "Oberfläche von BIM Health"
+  ],
+  "Icône PMB Issues BCF": [
+    "PMB Issues BCF icon",
+    "Icono de PMB Issues BCF",
+    "Icona di PMB Issues BCF",
+    "Ícone de PMB Issues BCF",
+    "Symbol für PMB Issues BCF"
+  ],
+  "Interface PMB Issues BCF": [
+    "PMB Issues BCF interface",
+    "Interfaz de PMB Issues BCF",
+    "Interfaccia di PMB Issues BCF",
+    "Interface de PMB Issues BCF",
+    "Oberfläche von PMB Issues BCF"
+  ],
+  "Icône Parameter Fill Rate": [
+    "Parameter Fill Rate icon",
+    "Icono de Parameter Fill Rate",
+    "Icona di Parameter Fill Rate",
+    "Ícone de Parameter Fill Rate",
+    "Symbol für Parameter Fill Rate"
+  ],
+  "Interface Parameter Fill Rate": [
+    "Parameter Fill Rate interface",
+    "Interfaz de Parameter Fill Rate",
+    "Interfaccia di Parameter Fill Rate",
+    "Interface de Parameter Fill Rate",
+    "Oberfläche von Parameter Fill Rate"
+  ],
+  "Icône Model Insights": [
+    "Model Insights icon",
+    "Icono de Model Insights",
+    "Icona di Model Insights",
+    "Ícone de Model Insights",
+    "Symbol für Model Insights"
+  ],
+  "Icône Parameter Mapping": [
+    "Parameter Mapping icon",
+    "Icono de Parameter Mapping",
+    "Icona di Parameter Mapping",
+    "Ícone de Parameter Mapping",
+    "Symbol für Parameter Mapping"
+  ],
+  "Interface Parameter Mapping": [
+    "Parameter Mapping interface",
+    "Interfaz de Parameter Mapping",
+    "Interfaccia di Parameter Mapping",
+    "Interface de Parameter Mapping",
+    "Oberfläche von Parameter Mapping"
+  ],
+  "Icône PMB Live": [
+    "PMB Live icon",
+    "Icono de PMB Live",
+    "Icona di PMB Live",
+    "Ícone de PMB Live",
+    "Symbol für PMB Live"
+  ],
+  "Interface PMB Live": [
+    "PMB Live interface",
+    "Interfaz de PMB Live",
+    "Interfaccia di PMB Live",
+    "Interface de PMB Live",
+    "Oberfläche von PMB Live"
+  ],
+  "Icône Activity Tracker": [
+    "Activity Tracker icon",
+    "Icono de Activity Tracker",
+    "Icona di Activity Tracker",
+    "Ícone de Activity Tracker",
+    "Symbol für Activity Tracker"
+  ],
+  "Interface Activity Tracker": [
+    "Activity Tracker interface",
+    "Interfaz de Activity Tracker",
+    "Interfaccia di Activity Tracker",
+    "Interface de Activity Tracker",
+    "Oberfläche von Activity Tracker"
+  ],
+  "Icône Links Manager": [
+    "Links Manager icon",
+    "Icono de Links Manager",
+    "Icona di Links Manager",
+    "Ícone de Links Manager",
+    "Symbol für Links Manager"
+  ],
+  "Interface Pimp My Links": [
+    "Pimp My Links interface",
+    "Interfaz de Pimp My Links",
+    "Interfaccia di Pimp My Links",
+    "Interface de Pimp My Links",
+    "Oberfläche von Pimp My Links"
+  ],
+  "Icône Shared Parameters": [
+    "Shared Parameters icon",
+    "Icono de Shared Parameters",
+    "Icona di Shared Parameters",
+    "Ícone de Shared Parameters",
+    "Symbol für Shared Parameters"
+  ],
+  "Interface Shared Parameters Manager": [
+    "Shared Parameters Manager interface",
+    "Interfaz de Shared Parameters Manager",
+    "Interfaccia di Shared Parameters Manager",
+    "Interface de Shared Parameters Manager",
+    "Oberfläche von Shared Parameters Manager"
+  ],
+  "Icône Parameter Manager": [
+    "Parameter Manager icon",
+    "Icono de Parameter Manager",
+    "Icona di Parameter Manager",
+    "Ícone de Parameter Manager",
+    "Symbol für Parameter Manager"
+  ],
+  "Interface Parameter Manager": [
+    "Parameter Manager interface",
+    "Interfaz de Parameter Manager",
+    "Interfaccia di Parameter Manager",
+    "Interface de Parameter Manager",
+    "Oberfläche von Parameter Manager"
+  ],
+  "Icône Pimp My IFC": [
+    "Pimp My IFC icon",
+    "Icono de Pimp My IFC",
+    "Icona di Pimp My IFC",
+    "Ícone de Pimp My IFC",
+    "Symbol für Pimp My IFC"
+  ],
+  "Interface Pimp My IFC": [
+    "Pimp My IFC interface",
+    "Interfaz de Pimp My IFC",
+    "Interfaccia di Pimp My IFC",
+    "Interface de Pimp My IFC",
+    "Oberfläche von Pimp My IFC"
+  ],
+  "Icône PMB Coordinates": [
+    "PMB Coordinates icon",
+    "Icono de PMB Coordinates",
+    "Icona di PMB Coordinates",
+    "Ícone de PMB Coordinates",
+    "Symbol für PMB Coordinates"
+  ],
+  "Interface PMB Coordinates": [
+    "PMB Coordinates interface",
+    "Interfaz de PMB Coordinates",
+    "Interfaccia di PMB Coordinates",
+    "Interface de PMB Coordinates",
+    "Oberfläche von PMB Coordinates"
+  ],
+  "Icône Data Manager": [
+    "Data Manager icon",
+    "Icono de Data Manager",
+    "Icona di Data Manager",
+    "Ícone de Data Manager",
+    "Symbol für Data Manager"
+  ],
+  "Interface Data Manager": [
+    "Data Manager interface",
+    "Interfaz de Data Manager",
+    "Interfaccia di Data Manager",
+    "Interface de Data Manager",
+    "Oberfläche von Data Manager"
+  ],
+  "Icône Levels Manager": [
+    "Levels Manager icon",
+    "Icono de Levels Manager",
+    "Icona di Levels Manager",
+    "Ícone de Levels Manager",
+    "Symbol für Levels Manager"
+  ],
+  "Interface Level Manager": [
+    "Level Manager interface",
+    "Interfaz de Level Manager",
+    "Interfaccia di Level Manager",
+    "Interface de Level Manager",
+    "Oberfläche von Level Manager"
+  ],
+  "Icône Room Manager": [
+    "Room Manager icon",
+    "Icono de Room Manager",
+    "Icona di Room Manager",
+    "Ícone de Room Manager",
+    "Symbol für Room Manager"
+  ],
+  "Interface Room Space Manager": [
+    "Room Space Manager interface",
+    "Interfaz de Room Space Manager",
+    "Interfaccia di Room Space Manager",
+    "Interface de Room Space Manager",
+    "Oberfläche von Room Space Manager"
+  ],
+  "Icône View Manager": [
+    "View Manager icon",
+    "Icono de View Manager",
+    "Icona di View Manager",
+    "Ícone de View Manager",
+    "Symbol für View Manager"
+  ],
+  "Interface View Manager": [
+    "View Manager interface",
+    "Interfaz de View Manager",
+    "Interfaccia di View Manager",
+    "Interface de View Manager",
+    "Oberfläche von View Manager"
+  ],
+  "Icône Sheets Manager": [
+    "Sheets Manager icon",
+    "Icono de Sheets Manager",
+    "Icona di Sheets Manager",
+    "Ícone de Sheets Manager",
+    "Symbol für Sheets Manager"
+  ],
+  "Interface Sheets Manager": [
+    "Sheets Manager interface",
+    "Interfaz de Sheets Manager",
+    "Interfaccia di Sheets Manager",
+    "Interface de Sheets Manager",
+    "Oberfläche von Sheets Manager"
+  ],
+  "Icône Workset Manager": [
+    "Workset Manager icon",
+    "Icono de Workset Manager",
+    "Icona di Workset Manager",
+    "Ícone de Workset Manager",
+    "Symbol für Workset Manager"
+  ],
+  "Interface Workset Manager": [
+    "Workset Manager interface",
+    "Interfaz de Workset Manager",
+    "Interfaccia di Workset Manager",
+    "Interface de Workset Manager",
+    "Oberfläche von Workset Manager"
+  ],
+  "Icône Reference Planes Manager": [
+    "Reference Planes Manager icon",
+    "Icono de Reference Planes Manager",
+    "Icona di Reference Planes Manager",
+    "Ícone de Reference Planes Manager",
+    "Symbol für Reference Planes Manager"
+  ],
+  "Interface Reference Planes Manager": [
+    "Reference Planes Manager interface",
+    "Interfaz de Reference Planes Manager",
+    "Interfaccia di Reference Planes Manager",
+    "Interface de Reference Planes Manager",
+    "Oberfläche von Reference Planes Manager"
+  ],
+  "Icône Submit Cleaner": [
+    "Submit Cleaner icon",
+    "Icono de Submit Cleaner",
+    "Icona di Submit Cleaner",
+    "Ícone de Submit Cleaner",
+    "Symbol für Submit Cleaner"
+  ],
+  "Interface Submit Cleaner": [
+    "Submit Cleaner interface",
+    "Interfaz de Submit Cleaner",
+    "Interfaccia di Submit Cleaner",
+    "Interface de Submit Cleaner",
+    "Oberfläche von Submit Cleaner"
+  ],
+  "Icône Family Cleaner": [
+    "Family Cleaner icon",
+    "Icono de Family Cleaner",
+    "Icona di Family Cleaner",
+    "Ícone de Family Cleaner",
+    "Symbol für Family Cleaner"
+  ],
+  "Interface Family Cleaner": [
+    "Family Cleaner interface",
+    "Interfaz de Family Cleaner",
+    "Interfaccia di Family Cleaner",
+    "Interface de Family Cleaner",
+    "Oberfläche von Family Cleaner"
+  ],
+  "Icône Family Renamer": [
+    "Family Renamer icon",
+    "Icono de Family Renamer",
+    "Icona di Family Renamer",
+    "Ícone de Family Renamer",
+    "Symbol für Family Renamer"
+  ],
+  "Interface Family Renamer": [
+    "Family Renamer interface",
+    "Interfaz de Family Renamer",
+    "Interfaccia di Family Renamer",
+    "Interface de Family Renamer",
+    "Oberfläche von Family Renamer"
+  ],
+  "Icône Bulk Family Save": [
+    "Bulk Family Save icon",
+    "Icono de Bulk Family Save",
+    "Icona di Bulk Family Save",
+    "Ícone de Bulk Family Save",
+    "Symbol für Bulk Family Save"
+  ],
+  "Interface Bulk Family Save": [
+    "Bulk Family Save interface",
+    "Interfaz de Bulk Family Save",
+    "Interfaccia di Bulk Family Save",
+    "Interface de Bulk Family Save",
+    "Oberfläche von Bulk Family Save"
+  ],
+  "Icône Advanced Selection": [
+    "Advanced Selection icon",
+    "Icono de Advanced Selection",
+    "Icona di Advanced Selection",
+    "Ícone de Advanced Selection",
+    "Symbol für Advanced Selection"
+  ],
+  "Interface Advanced Selection": [
+    "Advanced Selection interface",
+    "Interfaz de Advanced Selection",
+    "Interfaccia di Advanced Selection",
+    "Interface de Advanced Selection",
+    "Oberfläche von Advanced Selection"
+  ],
+  "Icône Transfer Single": [
+    "Transfer Single icon",
+    "Icono de Transfer Single",
+    "Icona di Transfer Single",
+    "Ícone de Transfer Single",
+    "Symbol für Transfer Single"
+  ],
+  "Interface Transfer Single": [
+    "Transfer Single interface",
+    "Interfaz de Transfer Single",
+    "Interfaccia di Transfer Single",
+    "Interface de Transfer Single",
+    "Oberfläche von Transfer Single"
+  ],
+  "Icône Microimplantation": [
+    "Microimplantation icon",
+    "Icono de Microimplantation",
+    "Icona di Microimplantation",
+    "Ícone de Microimplantation",
+    "Symbol für Microimplantation"
+  ],
+  "Interface Microimplantation": [
+    "Microimplantation interface",
+    "Interfaz de Microimplantation",
+    "Interfaccia di Microimplantation",
+    "Interface de Microimplantation",
+    "Oberfläche von Microimplantation"
+  ],
+  "Icône Room Hatch Pro": [
+    "Room Hatch Pro icon",
+    "Icono de Room Hatch Pro",
+    "Icona di Room Hatch Pro",
+    "Ícone de Room Hatch Pro",
+    "Symbol für Room Hatch Pro"
+  ],
+  "Interface Room Hatch Pro": [
+    "Room Hatch Pro interface",
+    "Interfaz de Room Hatch Pro",
+    "Interfaccia di Room Hatch Pro",
+    "Interface de Room Hatch Pro",
+    "Oberfläche von Room Hatch Pro"
+  ],
+  "Icône Codification Manager": [
+    "Codification Manager icon",
+    "Icono de Codification Manager",
+    "Icona di Codification Manager",
+    "Ícone de Codification Manager",
+    "Symbol für Codification Manager"
+  ],
+  "Interface Codification Manager": [
+    "Codification Manager interface",
+    "Interfaz de Codification Manager",
+    "Interfaccia di Codification Manager",
+    "Interface de Codification Manager",
+    "Oberfläche von Codification Manager"
+  ]
+});
