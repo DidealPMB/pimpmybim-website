@@ -152,6 +152,8 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                     period: tr('Billing period', 'Période de facturation')
                   };
                 })(),
+                revitFeatureCount: document.querySelectorAll('#revit .featureList .featureItem').length,
+                revitBadgeCount: [...document.querySelectorAll('#revit .featureList .featureItem')].filter(item => item.querySelector('b')).length,
                 revitIconAlts: [...document.querySelectorAll('#revit .featureList .featureItem img')].map(img => img.alt),
                 ifcIconAlts: [...document.querySelectorAll('#ifc .featureList .featureItem img')].map(img => img.alt),
                 schema: (() => { try { return JSON.parse(document.head.querySelector('script[type="application/ld+json"]')?.textContent || 'null'); } catch { return null; } })(),
@@ -162,6 +164,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               }));
               assert.equal(state.lang, lang);
               assert.equal(state.ogLocale, ogLocales[lang]);
+              assert.deepEqual(errors, [], item.path + ': browser JavaScript errors: ' + errors.join(' | '));
               assert.ok(state.title);
               assert.ok(state.description);
               assert.equal(state.ogTitle, state.title);
@@ -258,7 +261,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
     // Verify that the shared language selector persists a user-initiated change across reloads.
     const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
     try {
-      await context.addInitScript(() => localStorage.setItem('pmb-site-lang', 'fr'));
+      await context.addInitScript(() => { if (!localStorage.getItem('pmb-site-lang')) localStorage.setItem('pmb-site-lang', 'fr'); });
       const page = await context.newPage();
       await page.goto('http://127.0.0.1:8765/index.html', { waitUntil: 'load' });
       await page.waitForFunction(() => document.documentElement.lang === 'fr' && !!document.querySelector('#langToggle'));
