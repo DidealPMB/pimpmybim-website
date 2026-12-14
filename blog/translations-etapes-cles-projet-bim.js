@@ -924,12 +924,26 @@ window.PMBDocTranslations = {
     "ISO 19650-1:2018 — Conceitos e princípios",
     "ISO 19650-1:2018 – Konzepte und Grundsätze"
   ],
+  ". L’édition 2018 reste publiée et a été confirmée en 2024 ; une révision est en cours en 2026.": [
+    ". The 2018 edition remains published and was confirmed in 2024; a revision is under way in 2026.",
+    ". La edición de 2018 sigue publicada y fue confirmada en 2024; en 2026 hay una revisión en curso.",
+    ". L’edizione 2018 è tuttora pubblicata ed è stata confermata nel 2024; nel 2026 è in corso una revisione.",
+    ". A edição de 2018 continua publicada e foi confirmada em 2024; está em curso uma revisão em 2026.",
+    ". Die Ausgabe von 2018 ist weiterhin veröffentlicht und wurde 2024 bestätigt; 2026 läuft eine Überarbeitung."
+  ],
   "ISO 19650-2:2018 — Delivery phase of the assets": [
     "ISO 19650-2:2018 — Delivery phase of the assets",
     "ISO 19650-2:2018 — Delivery phase of the assets",
     "ISO 19650-2:2018 — Delivery phase of the assets",
     "ISO 19650-2:2018 — Delivery phase of the assets",
     "ISO 19650-2:2018 — Delivery phase of the assets"
+  ],
+  ". Processus de management de l’information pendant la phase de réalisation.": [
+    ". Information management process during the delivery phase.",
+    ". Proceso de gestión de la información durante la fase de ejecución.",
+    ". Processo di gestione delle informazioni durante la fase di realizzazione.",
+    ". Processo de gestão da informação durante a fase de execução.",
+    ". Informationsmanagementprozess während der Realisierungsphase."
   ],
   "ISO 19650-4:2022 — Échange d’informations": [
     "ISO 19650-4:2022 — Information exchange",
@@ -938,12 +952,96 @@ window.PMBDocTranslations = {
     "ISO 19650-4:2022 — Troca de informação",
     "ISO 19650-4:2022 – Informationsaustausch"
   ],
+  ". Processus et critères de décision lors des échanges d’information.": [
+    ". Process and decision criteria for information exchanges.",
+    ". Proceso y criterios de decisión para los intercambios de información.",
+    ". Processo e criteri decisionali per gli scambi informativi.",
+    ". Processo e critérios de decisão para as trocas de informação.",
+    ". Prozess und Entscheidungskriterien für den Informationsaustausch."
+  ],
+  "UK BIM Framework — Developing information requirements": [
+    "UK BIM Framework — Developing information requirements",
+    "UK BIM Framework — Desarrollo de los requisitos de información",
+    "UK BIM Framework — Sviluppo dei requisiti informativi",
+    "UK BIM Framework — Desenvolvimento dos requisitos de informação",
+    "UK BIM Framework – Entwicklung von Informationsanforderungen"
+  ],
+  ". Guide d’application sur PIR et EIR.": [
+    ". Guidance on applying PIR and EIR.",
+    ". Guía de aplicación sobre PIR y EIR.",
+    ". Guida applicativa su PIR ed EIR.",
+    ". Guia de aplicação sobre PIR e EIR.",
+    ". Anwendungshinweise zu PIR und EIR."
+  ],
+  "UK BIM Framework — Common Data Environment workflow": [
+    "UK BIM Framework — Common Data Environment workflow",
+    "UK BIM Framework — Flujo de trabajo del entorno común de datos",
+    "UK BIM Framework — Workflow dell’ambiente comune di dati",
+    "UK BIM Framework — Workflow do ambiente comum de dados",
+    "UK BIM Framework – Workflow der gemeinsamen Datenumgebung"
+  ],
+  ". Explication des états Work in Progress, Shared, Published et Archive.": [
+    ". Explanation of the Work in Progress, Shared, Published and Archive states.",
+    ". Explicación de los estados Work in Progress, Shared, Published y Archive.",
+    ". Spiegazione degli stati Work in Progress, Shared, Published e Archive.",
+    ". Explicação dos estados Work in Progress, Shared, Published e Archive.",
+    ". Erläuterung der Status Work in Progress, Shared, Published und Archive."
+  ],
+  "UK BIM Framework — Processes for the delivery phase": [
+    "UK BIM Framework — Processes for the delivery phase",
+    "UK BIM Framework — Procesos para la fase de ejecución",
+    "UK BIM Framework — Processi per la fase di realizzazione",
+    "UK BIM Framework — Processos para a fase de execução",
+    "UK BIM Framework – Prozesse für die Realisierungsphase"
+  ],
+  ". Guide d’application sur les TIDP, MIDP, responsabilités et processus de livraison.": [
+    ". Guidance on TIDP, MIDP, responsibilities and delivery processes.",
+    ". Guía de aplicación sobre TIDP, MIDP, responsabilidades y procesos de entrega.",
+    ". Guida applicativa su TIDP, MIDP, responsabilità e processi di consegna.",
+    ". Guia de aplicação sobre TIDP, MIDP, responsabilidades e processos de entrega.",
+    ". Anwendungshinweise zu TIDP, MIDP, Verantwortlichkeiten und Lieferprozessen."
+  ],
   "Dans cet article": [
     "In this article",
     "En este artículo",
     "In questo articolo",
     "Neste artigo",
     "In diesem Artikel"
+  ],
+  "Les 8 étapes": [
+    "The 8 stages",
+    "Las 8 etapas",
+    "Le 8 fasi",
+    "As 8 etapas",
+    "Die 8 Phasen"
+  ],
+  "4. Convention & CDE": [
+    "4. BIM protocol & CDE",
+    "4. Convención BIM y CDE",
+    "4. Convenzione BIM e CDE",
+    "4. Convenção BIM e CDE",
+    "4. BIM-Abwicklungsplan und CDE"
+  ],
+  "6. Production & échanges": [
+    "6. Production & exchanges",
+    "6. Producción e intercambios",
+    "6. Produzione e scambi",
+    "6. Produção e trocas",
+    "6. Erstellung und Austausch"
+  ],
+  "7. Coordination & qualité": [
+    "7. Coordination & quality",
+    "7. Coordinación y calidad",
+    "7. Coordinamento e qualità",
+    "7. Coordenação e qualidade",
+    "7. Koordination und Qualität"
+  ],
+  "8. Livraison": [
+    "8. Delivery",
+    "8. Entrega",
+    "8. Consegna",
+    "8. Entrega",
+    "8. Übergabe"
   ],
   "Erreurs fréquentes": [
     "Common mistakes",
@@ -958,5 +1056,40 @@ window.PMBDocTranslations = {
     "PIMP MY BIM",
     "PIMP MY BIM",
     "PIMP MY BIM"
+  ],
+  "Contrôler les données plutôt que les vérifier à la main.": [
+    "Check data instead of checking everything by hand.",
+    "Controla los datos en lugar de revisarlos manualmente.",
+    "Controlla i dati invece di verificarli manualmente.",
+    "Controle os dados em vez de os verificar manualmente.",
+    "Daten prüfen, statt alles von Hand zu kontrollieren."
+  ],
+  "PMB développe des outils Revit et IFC pour structurer les données, automatiser les contrôles et suivre les écarts.": [
+    "PMB develops Revit and IFC tools to structure data, automate checks and track discrepancies.",
+    "PMB desarrolla herramientas para Revit e IFC con el fin de estructurar los datos, automatizar los controles y realizar un seguimiento de las desviaciones.",
+    "PMB sviluppa strumenti per Revit e IFC per strutturare i dati, automatizzare i controlli e monitorare gli scostamenti.",
+    "A PMB desenvolve ferramentas para Revit e IFC para estruturar dados, automatizar controlos e acompanhar desvios.",
+    "PMB entwickelt Revit- und IFC-Werkzeuge, um Daten zu strukturieren, Prüfungen zu automatisieren und Abweichungen nachzuverfolgen."
+  ],
+  "Découvrir les outils →": [
+    "Discover the tools →",
+    "Descubrir las herramientas →",
+    "Scopri gli strumenti →",
+    "Descubra as ferramentas →",
+    "Werkzeuge entdecken →"
+  ],
+  "Les étapes clés d’un projet BIM réussi | Pimp My BIM": [
+    "The key stages of a successful BIM project | Pimp My BIM",
+    "Las etapas clave de un proyecto BIM exitoso | Pimp My BIM",
+    "Le fasi chiave di un progetto BIM di successo | Pimp My BIM",
+    "As etapas-chave de um projeto BIM bem-sucedido | Pimp My BIM",
+    "Die wichtigsten Phasen eines erfolgreichen BIM-Projekts | Pimp My BIM"
+  ],
+  "Comment structurer un projet BIM de façon opérationnelle : exigences d'information, convention BIM, CDE, production, coordination, contrôle qualité, échanges et livrables.": [
+    "How to structure a BIM project operationally: information requirements, BIM protocol, CDE, production, coordination, quality control, exchanges and deliverables.",
+    "Cómo estructurar operativamente un proyecto BIM: requisitos de información, convención BIM, CDE, producción, coordinación, control de calidad, intercambios y entregables.",
+    "Come strutturare operativamente un progetto BIM: requisiti informativi, convenzione BIM, CDE, produzione, coordinamento, controllo qualità, scambi e consegne.",
+    "Como estruturar operacionalmente um projeto BIM: requisitos de informação, convenção BIM, CDE, produção, coordenação, controlo da qualidade, trocas e entregáveis.",
+    "Wie ein BIM-Projekt operativ strukturiert wird: Informationsanforderungen, BIM-Abwicklungsplan, CDE, Erstellung, Koordination, Qualitätsprüfung, Austausch und Lieferobjekte."
   ]
 };
