@@ -1689,3 +1689,13 @@ Object.assign(window.PMBAccountTranslations, {
     "E-Mail"
   ]
 });
+
+Object.assign(window.PMBAccountTranslations, {
+  "Gérez votre compte Pimp My BIM, votre plan et vos accès depuis un espace unique.": [
+    "Manage your Pimp My BIM account, plan and access rights from a single space.",
+    "Gestiona tu cuenta de Pimp My BIM, tu plan y tus accesos desde un único espacio.",
+    "Gestisci il tuo account Pimp My BIM, il tuo piano e i tuoi accessi da un unico spazio.",
+    "Gira a sua conta Pimp My BIM, o seu plano e os seus acessos num único espaço.",
+    "Verwalten Sie Ihr Pimp-My-BIM-Konto, Ihren Tarif und Ihre Zugriffsrechte zentral an einem Ort."
+  ]
+});
