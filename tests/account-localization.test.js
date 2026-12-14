@@ -5,8 +5,8 @@ import { readFileSync } from "node:fs";
 
 const source = readFileSync(new URL("../account.js", import.meta.url), "utf8");
 const translationsSource = readFileSync(new URL("../translations-account.js", import.meta.url), "utf8");
-const dictionary = JSON.parse(translationsSource.match(/window\\.PMBAccountTranslations\\s*=\\s*(\\{[\\s\\S]*?\\n\\});/)[1]);
-for (const match of translationsSource.matchAll(/Object\\.assign\\(window\\.PMBAccountTranslations,\\s*(\\{[\\s\\S]*?\\n\\})\\s*\\);/g)) {
+const dictionary = JSON.parse(translationsSource.match(/window\.PMBAccountTranslations\s*=\s*(\{[\s\S]*?\n\});/)[1]);
+for (const match of translationsSource.matchAll(/Object\.assign\(window\.PMBAccountTranslations,\s*(\{[\s\S]*?\n\})\s*\);/g)) {
   Object.assign(dictionary, JSON.parse(match[1]));
 }
 const prefix = source.slice(source.indexOf("const accountLocales"), source.indexOf("const API="));
@@ -63,5 +63,5 @@ test("known API messages are translated and unknown messages use a localized fal
 });
 
 test("email validation notice is passed through the account translator", () => {
-  assert.match(source, /showNotice\\(accountTr\\("Saisissez votre adresse e-mail dans le champ de connexion\\."\\),"error"\\)/);
+  assert.match(source, /showNotice\(accountTr\("Saisissez votre adresse e-mail dans le champ de connexion\."\),"error"\)/);
 });
