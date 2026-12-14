@@ -1362,3 +1362,12 @@ Object.assign(window.PMBTranslations, {
     "Qualitätsprüfung"
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "BCF & Issues": [
+    "BCF e incidencias",
+    "BCF e issue",
+    "BCF e ocorrências",
+    "BCF und Vorgänge"
+  ]
+});
