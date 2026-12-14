@@ -1407,3 +1407,30 @@ Object.assign(window.PMBTranslations, {
     "name@unternehmen.de"
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Dashboard": [
+    "Panel de control",
+    "Dashboard",
+    "Painel de controlo",
+    "Dashboard"
+  ],
+  "Data": [
+    "Datos",
+    "Dati",
+    "Dados",
+    "Daten"
+  ],
+  "Schedules": [
+    "Tablas",
+    "Abachi",
+    "Tabelas",
+    "Bauteillisten"
+  ],
+  "Planning": [
+    "Planificación",
+    "Pianificazione",
+    "Planeamento",
+    "Terminplanung"
+  ]
+});
