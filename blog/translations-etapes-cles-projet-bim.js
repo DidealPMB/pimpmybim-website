@@ -126,6 +126,195 @@ window.PMBDocTranslations = {
     "Na prática, agrupo o arranque e a gestão de um projeto BIM em oito etapas. Não são totalmente sequenciais: algumas são revistas durante o projeto, mas a ordem continua a ser importante. Por exemplo, não se deve definir um nível de informação detalhado antes de compreender a utilização a que se destina.",
     "In der Praxis gliedere ich den Start und die Steuerung eines BIM-Projekts in acht Phasen. Sie verlaufen nicht vollständig sequenziell: Einige werden im Projektverlauf überarbeitet, doch die Reihenfolge bleibt wichtig. Beispielsweise sollte ein detaillierter Informationsbedarf nicht festgelegt werden, bevor der zugehörige Anwendungsfall verstanden ist."
   ],
+  "Étape": [
+    "Stage",
+    "Stage",
+    "Fase",
+    "Etapa",
+    "Phase"
+  ],
+  "Question principale": [
+    "Main question",
+    "Pregunta principal",
+    "Domanda principale",
+    "Questão principal",
+    "Leitfrage"
+  ],
+  "Résultat attendu": [
+    "Expected outcome",
+    "Resultado esperado",
+    "Risultato atteso",
+    "Resultado esperado",
+    "Erwartetes Ergebnis"
+  ],
+  "1. Objectifs et usages": [
+    "1. Objectives and uses",
+    "1. Objetivos y usos",
+    "1. Obiettivi e usi",
+    "1. Objetivos e utilizações",
+    "1. Ziele und Anwendungsfälle"
+  ],
+  "Pourquoi produit-on ces informations ?": [
+    "Why are we producing this information?",
+    "¿Por qué producimos esta información?",
+    "Perché produciamo queste informazioni?",
+    "Porque produzimos esta informação?",
+    "Warum erstellen wir diese Informationen?"
+  ],
+  "Usages et décisions ciblées": [
+    "Targeted uses and decisions",
+    "Usos y decisiones concretos",
+    "Usi e decisioni mirati",
+    "Utilizações e decisões específicas",
+    "Gezielte Anwendungsfälle und Entscheidungen"
+  ],
+  "2. Exigences d’information": [
+    "2. Information requirements",
+    "2. Requisitos de información",
+    "2. Requisiti informativi",
+    "2. Requisitos de informação",
+    "2. Informationsanforderungen"
+  ],
+  "Quelles données sont réellement nécessaires ?": [
+    "What data are actually needed?",
+    "¿Qué datos son realmente necesarios?",
+    "Quali dati sono realmente necessari?",
+    "De que dados precisamos realmente?",
+    "Welche Daten werden tatsächlich benötigt?"
+  ],
+  "Exigences mesurables": [
+    "Measurable requirements",
+    "Requisitos medibles",
+    "Requisiti misurabili",
+    "Requisitos mensuráveis",
+    "Messbare Anforderungen"
+  ],
+  "3. Gouvernance": [
+    "3. Governance",
+    "3. Gobernanza",
+    "3. Governance",
+    "3. Governação",
+    "3. Governance"
+  ],
+  "Qui produit, contrôle, valide et utilise ?": [
+    "Who produces, checks, validates and uses the information?",
+    "¿Quién produce, controla, valida y utiliza la información?",
+    "Chi produce, controlla, valida e utilizza le informazioni?",
+    "Quem produz, controla, valida e utiliza a informação?",
+    "Wer erstellt, prüft, validiert und nutzt die Informationen?"
+  ],
+  "Responsabilités explicites": [
+    "Explicit responsibilities",
+    "Responsabilidades explícitas",
+    "Responsabilità esplicite",
+    "Responsabilidades explícitas",
+    "Eindeutige Verantwortlichkeiten"
+  ],
+  "4. Convention et environnement": [
+    "4. BIM protocol and environment",
+    "4. Convención y entorno",
+    "4. Convenzione e ambiente",
+    "4. Convenção e ambiente",
+    "4. BIM-Abwicklungsplan und Umgebung"
+  ],
+  "Selon quelles règles travaille-t-on ?": [
+    "Which rules will govern the work?",
+    "¿Qué reglas regirán el trabajo?",
+    "Secondo quali regole si lavora?",
+    "Segundo que regras se trabalha?",
+    "Nach welchen Regeln wird gearbeitet?"
+  ],
+  "Convention BIM, CDE, règles communes": [
+    "BIM protocol, CDE and common rules",
+    "Convención BIM, CDE y reglas comunes",
+    "Convenzione BIM, CDE e regole comuni",
+    "Convenção BIM, CDE e regras comuns",
+    "BIM-Abwicklungsplan, CDE und gemeinsame Regeln"
+  ],
+  "5. Mobilisation": [
+    "5. Mobilisation",
+    "5. Movilización",
+    "5. Mobilitazione",
+    "5. Mobilização",
+    "5. Mobilisierung"
+  ],
+  "Les outils et équipes sont-ils prêts ?": [
+    "Are the tools and teams ready?",
+    "¿Están preparados los equipos y las herramientas?",
+    "Gli strumenti e i team sono pronti?",
+    "As ferramentas e as equipas estão preparadas?",
+    "Sind Werkzeuge und Teams bereit?"
+  ],
+  "Tests, gabarits, coordonnées, workflows validés": [
+    "Validated tests, templates, coordinates and workflows",
+    "Pruebas, plantillas, coordenadas y flujos de trabajo validados",
+    "Test, template, coordinate e workflow convalidati",
+    "Testes, modelos, coordenadas e workflows validados",
+    "Geprüfte Tests, Vorlagen, Koordinaten und Workflows"
+  ],
+  "6. Production et échanges": [
+    "6. Production and exchanges",
+    "6. Producción e intercambios",
+    "6. Produzione e scambi",
+    "6. Produção e trocas",
+    "6. Erstellung und Austausch"
+  ],
+  "Quoi livrer et quand ?": [
+    "What must be delivered, and when?",
+    "¿Qué hay que entregar y cuándo?",
+    "Che cosa consegnare e quando?",
+    "O que entregar e quando?",
+    "Was ist wann zu liefern?"
+  ],
+  "Planning de production et d’échange": [
+    "Production and information exchange schedule",
+    "Planificación de la producción y de los intercambios",
+    "Pianificazione della produzione e degli scambi",
+    "Planeamento da produção e das trocas de informação",
+    "Plan für Erstellung und Informationsaustausch"
+  ],
+  "7. Coordination et qualité": [
+    "7. Coordination and quality",
+    "7. Coordinación y calidad",
+    "7. Coordinamento e qualità",
+    "7. Coordenação e qualidade",
+    "7. Koordination und Qualität"
+  ],
+  "Comment détecter les écarts ?": [
+    "How can discrepancies be detected?",
+    "¿Cómo detectar las desviaciones?",
+    "Come individuare gli scostamenti?",
+    "Como detetar os desvios?",
+    "Wie lassen sich Abweichungen erkennen?"
+  ],
+  "Contrôles reproductibles et issues suivies": [
+    "Repeatable checks and tracked issues",
+    "Controles reproducibles e incidencias con seguimiento",
+    "Controlli ripetibili e issue monitorate",
+    "Controlos reproduzíveis e ocorrências acompanhadas",
+    "Reproduzierbare Prüfungen und nachverfolgte Issues"
+  ],
+  "8. Livraison et clôture": [
+    "8. Delivery and close-out",
+    "8. Entrega y cierre",
+    "8. Consegna e chiusura",
+    "8. Entrega e encerramento",
+    "8. Übergabe und Abschluss"
+  ],
+  "Le livrable est-il exploitable ?": [
+    "Is the deliverable fit for use?",
+    "¿Se puede utilizar el entregable?",
+    "La consegna è utilizzabile?",
+    "O entregável está apto para utilização?",
+    "Ist das Lieferobjekt verwendbar?"
+  ],
+  "Informations acceptées, archivées et transmises": [
+    "Accepted, archived and transferred information",
+    "Información aceptada, archivada y transmitida",
+    "Informazioni accettate, archiviate e trasferite",
+    "Informação aceite, arquivada e transmitida",
+    "Abgenommene, archivierte und übergebene Informationen"
+  ],
   "PIR": [
     "PIR",
     "PIR",
