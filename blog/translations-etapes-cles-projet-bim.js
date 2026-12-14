@@ -700,6 +700,97 @@ window.PMBDocTranslations = {
     "7. Organizar a coordenação BIM e o controlo da qualidade",
     "7. BIM-Koordination und Qualitätsprüfung organisieren"
   ],
+  "La coordination BIM ne se résume pas au clash detection. Le contrôle géométrique est important, mais un modèle peut être parfaitement coordonné en 3D et rester inutilisable parce que ses données sont incohérentes.": [
+    "BIM coordination is not limited to clash detection. Geometric checking is important, but a model can be perfectly coordinated in 3D and still be unusable because its data are inconsistent.",
+    "La coordinación BIM no se limita a la detección de colisiones. El control geométrico es importante, pero un modelo puede estar perfectamente coordinado en 3D y seguir siendo inutilizable porque sus datos son incoherentes.",
+    "Il coordinamento BIM non si limita alla clash detection. Il controllo geometrico è importante, ma un modello può essere perfettamente coordinato in 3D e restare inutilizzabile perché i suoi dati sono incoerenti.",
+    "A coordenação BIM não se resume à deteção de colisões. O controlo geométrico é importante, mas um modelo pode estar perfeitamente coordenado em 3D e continuar inutilizável porque os seus dados são incoerentes.",
+    "BIM-Koordination beschränkt sich nicht auf die Kollisionsprüfung. Die geometrische Prüfung ist wichtig, doch ein Modell kann in 3D perfekt koordiniert und dennoch unbrauchbar sein, weil seine Daten inkonsistent sind."
+  ],
+  "Je sépare généralement les contrôles en plusieurs familles : géométrie et interférences, structure du modèle, règles de nommage, coordonnées, classification, propriétés obligatoires, valeurs autorisées, cohérence entre paramètres, export IFC et conformité aux exigences du jalon.": [
+    "I generally separate checks into several groups: geometry and clashes, model structure, naming rules, coordinates, classification, mandatory properties, permitted values, consistency between parameters, IFC export and compliance with milestone requirements.",
+    "Normalmente divido los controles en varias categorías: geometría e interferencias, estructura del modelo, reglas de nomenclatura, coordenadas, clasificación, propiedades obligatorias, valores permitidos, coherencia entre parámetros, exportación IFC y conformidad con los requisitos del hito.",
+    "In genere suddivido i controlli in diverse categorie: geometria e interferenze, struttura del modello, regole di denominazione, coordinate, classificazione, proprietà obbligatorie, valori consentiti, coerenza tra parametri, esportazione IFC e conformità ai requisiti della milestone.",
+    "Geralmente separo os controlos em várias categorias: geometria e interferências, estrutura do modelo, regras de nomenclatura, coordenadas, classificação, propriedades obrigatórias, valores permitidos, coerência entre parâmetros, exportação IFC e conformidade com os requisitos do marco.",
+    "Ich unterteile Prüfungen in der Regel in mehrere Gruppen: Geometrie und Kollisionen, Modellstruktur, Benennungsregeln, Koordinaten, Klassifikation, Pflichtattribute, zulässige Werte, Konsistenz zwischen Parametern, IFC-Export und Einhaltung der Meilensteinanforderungen."
+  ],
+  "Ces contrôles doivent être reproductibles. Si le résultat dépend uniquement de la personne qui ouvre la maquette et regarde « si tout semble bon », la qualité est fragile. Il faut privilégier des règles documentées, des vues ou nomenclatures de contrôle, des scripts, des règles IFC ou des outils capables de rejouer les mêmes vérifications à chaque version.": [
+    "These checks must be repeatable. If the result depends solely on the person opening the model and looking to see “whether everything seems right”, quality is fragile. Prefer documented rules, checking views or schedules, scripts, IFC rules or tools that can run the same checks again on every version.",
+    "Estos controles deben ser reproducibles. Si el resultado depende únicamente de que alguien abra el modelo y compruebe «si todo parece correcto», la calidad es frágil. Conviene priorizar reglas documentadas, vistas o tablas de control, scripts, reglas IFC o herramientas capaces de repetir las mismas verificaciones en cada versión.",
+    "Questi controlli devono essere ripetibili. Se il risultato dipende esclusivamente dalla persona che apre il modello e guarda «se sembra tutto a posto», la qualità è fragile. È preferibile utilizzare regole documentate, viste o abachi di controllo, script, regole IFC o strumenti in grado di ripetere le stesse verifiche a ogni versione.",
+    "Estes controlos devem ser reproduzíveis. Se o resultado depender apenas de alguém abrir o modelo e verificar «se parece estar tudo bem», a qualidade é frágil. Devem privilegiar-se regras documentadas, vistas ou tabelas de controlo, scripts, regras IFC ou ferramentas capazes de repetir as mesmas verificações em cada versão.",
+    "Diese Prüfungen müssen reproduzierbar sein. Hängt das Ergebnis allein davon ab, dass jemand das Modell öffnet und nachsieht, „ob alles richtig aussieht“, ist die Qualität fragil. Vorzuziehen sind dokumentierte Regeln, Prüfansichten oder -listen, Skripte, IFC-Regeln oder Werkzeuge, die dieselben Prüfungen bei jeder Version erneut ausführen können."
+  ],
+  "La gestion des anomalies est tout aussi importante que leur détection. Un clash ou une propriété manquante doit pouvoir être attribué, commenté, priorisé, corrigé puis fermé. Les workflows BCF sont particulièrement adaptés à ce type de suivi lorsqu’ils sont bien intégrés aux outils de coordination.": [
+    "Issue management is just as important as issue detection. A clash or missing property must be assignable, commentable, prioritised, corrected and then closed. BCF workflows are particularly well suited to this type of tracking when properly integrated into coordination tools.",
+    "La gestión de incidencias es tan importante como su detección. Una colisión o una propiedad ausente debe poder asignarse, comentarse, priorizarse, corregirse y cerrarse. Los flujos de trabajo BCF son especialmente adecuados para este seguimiento cuando están bien integrados en las herramientas de coordinación.",
+    "La gestione delle issue è importante quanto il loro rilevamento. Un’interferenza o una proprietà mancante deve poter essere assegnata, commentata, prioritarizzata, corretta e infine chiusa. I workflow BCF sono particolarmente adatti a questo tipo di monitoraggio quando sono ben integrati negli strumenti di coordinamento.",
+    "A gestão de ocorrências é tão importante como a sua deteção. Uma colisão ou uma propriedade em falta deve poder ser atribuída, comentada, priorizada, corrigida e depois encerrada. Os workflows BCF são particularmente adequados a este tipo de acompanhamento quando estão bem integrados nas ferramentas de coordenação.",
+    "Das Issue-Management ist ebenso wichtig wie die Erkennung von Issues. Eine Kollision oder eine fehlende Eigenschaft muss zugewiesen, kommentiert, priorisiert, behoben und anschließend geschlossen werden können. BCF-Workflows eignen sich besonders für diese Nachverfolgung, wenn sie gut in die Koordinationswerkzeuge integriert sind."
+  ],
+  "Exemple terrain": [
+    "Practical example",
+    "Ejemplo práctico",
+    "Esempio pratico",
+    "Exemplo prático",
+    "Praxisbeispiel"
+  ],
+  "Un rapport de clash contenant 4 000 collisions n’est pas un livrable de coordination. Il faut distinguer les conflits pertinents, appliquer des règles de tolérance, regrouper les occurrences, affecter des responsables et suivre leur résolution. La valeur se situe dans le processus de décision, pas dans le compteur de clashs.": [
+    "A clash report containing 4,000 collisions is not a coordination deliverable. Relevant conflicts must be distinguished, tolerance rules applied, occurrences grouped, owners assigned and resolution tracked. Value lies in the decision-making process, not in the clash counter.",
+    "Un informe de colisiones con 4.000 interferencias no es un entregable de coordinación. Hay que distinguir los conflictos pertinentes, aplicar reglas de tolerancia, agrupar las incidencias, asignar responsables y seguir su resolución. El valor reside en el proceso de toma de decisiones, no en el contador de colisiones.",
+    "Un rapporto di clash contenente 4.000 interferenze non è una consegna di coordinamento. Occorre distinguere i conflitti pertinenti, applicare regole di tolleranza, raggruppare le occorrenze, assegnare i responsabili e monitorarne la risoluzione. Il valore risiede nel processo decisionale, non nel contatore delle interferenze.",
+    "Um relatório de colisões com 4.000 interferências não é um entregável de coordenação. É necessário distinguir os conflitos relevantes, aplicar regras de tolerância, agrupar as ocorrências, atribuir responsáveis e acompanhar a sua resolução. O valor está no processo de decisão, não no contador de colisões.",
+    "Ein Kollisionsbericht mit 4.000 Kollisionen ist kein Koordinationslieferobjekt. Relevante Konflikte müssen unterschieden, Toleranzregeln angewendet, Vorkommnisse gruppiert, Verantwortliche zugewiesen und die Lösung nachverfolgt werden. Der Wert liegt im Entscheidungsprozess, nicht im Kollisionszähler."
+  ],
+  "8. Contrôler le jalon avant de livrer": [
+    "8. Check the milestone before delivery",
+    "8. Controlar el hito antes de la entrega",
+    "8. Verificare la milestone prima della consegna",
+    "8. Verificar o marco antes da entrega",
+    "8. Den Meilenstein vor der Übergabe prüfen"
+  ],
+  "La livraison ne devrait jamais être une simple copie du dossier de travail vers un dossier « final ». Un échange d’information doit comporter une vérification adaptée à son usage. L’ISO 19650-4:2022 développe précisément le processus d’échange d’informations et les critères de décision destinés à assurer la qualité du modèle d’information résultant.": [
+    "Delivery should never be a simple copy of the working folder into a folder called “final”. An information exchange must include a check suited to its intended use. ISO 19650-4:2022 specifically develops the information exchange process and decision criteria intended to ensure the quality of the resulting information model.",
+    "La entrega nunca debería consistir en copiar simplemente la carpeta de trabajo a otra llamada «final». Un intercambio de información debe incluir una verificación adecuada a su uso previsto. La ISO 19650-4:2022 desarrolla específicamente el proceso de intercambio de información y los criterios de decisión destinados a garantizar la calidad del modelo de información resultante.",
+    "La consegna non dovrebbe mai consistere nella semplice copia della cartella di lavoro in una cartella denominata «finale». Uno scambio informativo deve prevedere una verifica adeguata all’uso previsto. La ISO 19650-4:2022 sviluppa specificamente il processo di scambio delle informazioni e i criteri decisionali destinati a garantire la qualità del modello informativo risultante.",
+    "A entrega nunca deve consistir numa simples cópia da pasta de trabalho para uma pasta denominada «final». Uma troca de informação deve incluir uma verificação adequada à utilização prevista. A ISO 19650-4:2022 desenvolve especificamente o processo de troca de informação e os critérios de decisão destinados a assegurar a qualidade do modelo de informação resultante.",
+    "Die Übergabe darf niemals nur darin bestehen, den Arbeitsordner in einen Ordner namens „final“ zu kopieren. Ein Informationsaustausch muss eine Prüfung enthalten, die dem vorgesehenen Verwendungszweck entspricht. ISO 19650-4:2022 beschreibt ausdrücklich den Informationsaustauschprozess und die Entscheidungskriterien zur Sicherstellung der Qualität des resultierenden Informationsmodells."
+  ],
+  "Avant chaque jalon, il faut donc exécuter un contrôle de conformité : présence des fichiers attendus, version, nommage, statut, coordonnées, géométrie, données, format, liens ou références nécessaires, rapport de contrôle et éventuelles dérogations acceptées.": [
+    "Before each milestone, a compliance check must therefore be carried out: presence of expected files, version, naming, status, coordinates, geometry, data, format, necessary links or references, checking report and any accepted deviations.",
+    "Antes de cada hito, debe realizarse un control de conformidad: presencia de los archivos previstos, versión, nomenclatura, estado, coordenadas, geometría, datos, formato, enlaces o referencias necesarios, informe de control y posibles excepciones aceptadas.",
+    "Prima di ogni milestone occorre quindi eseguire un controllo di conformità: presenza dei file previsti, versione, denominazione, stato, coordinate, geometria, dati, formato, collegamenti o riferimenti necessari, rapporto di controllo ed eventuali deroghe accettate.",
+    "Antes de cada marco, deve ser realizado um controlo de conformidade: presença dos ficheiros previstos, versão, nomenclatura, estado, coordenadas, geometria, dados, formato, ligações ou referências necessárias, relatório de controlo e eventuais derrogações aceites.",
+    "Vor jedem Meilenstein ist daher eine Konformitätsprüfung durchzuführen: Vorhandensein der erwarteten Dateien, Version, Benennung, Status, Koordinaten, Geometrie, Daten, Format, erforderliche Verknüpfungen oder Referenzen, Prüfbericht und gegebenenfalls genehmigte Abweichungen."
+  ],
+  "La notion de": [
+    "The concept of ",
+    "El concepto de ",
+    "Il concetto di ",
+    "O conceito de ",
+    "Das Konzept des "
+  ],
+  "critère d’acceptation": [
+    "acceptance criterion",
+    "criterio de aceptación",
+    "criterio di accettazione",
+    "critério de aceitação",
+    "Abnahmekriteriums"
+  ],
+  "est fondamentale. Un fichier n’est pas conforme simplement parce qu’il a été livré. Le projet doit savoir ce qui entraîne une acceptation, une acceptation avec réserve ou un rejet. Sans seuil clair, les contrôles deviennent des débats à chaque échéance.": [
+    ". is fundamental. A file is not compliant simply because it has been delivered. The project must know what leads to acceptance, acceptance with comments or rejection. Without a clear threshold, checks turn into debates at every deadline.",
+    ". es fundamental. Un archivo no es conforme por el mero hecho de haber sido entregado. El proyecto debe saber qué da lugar a una aceptación, una aceptación con reservas o un rechazo. Sin un umbral claro, los controles se convierten en debates en cada plazo.",
+    ". è fondamentale. Un file non è conforme solo perché è stato consegnato. Il progetto deve sapere che cosa comporta un’accettazione, un’accettazione con riserva o un rifiuto. Senza una soglia chiara, i controlli diventano oggetto di discussione a ogni scadenza.",
+    ". é fundamental. Um ficheiro não é conforme apenas por ter sido entregue. O projeto deve saber o que conduz a uma aceitação, a uma aceitação com reservas ou a uma rejeição. Sem um limiar claro, os controlos transformam-se em discussões em cada prazo.",
+    ". ist grundlegend. Eine Datei ist nicht allein deshalb konform, weil sie geliefert wurde. Das Projekt muss wissen, was zu einer Annahme, einer Annahme mit Vorbehalt oder einer Ablehnung führt. Ohne klare Schwellenwerte werden Prüfungen bei jedem Termin zu Diskussionen."
+  ],
+  "Pour un DOE numérique ou un modèle destiné à l’exploitation, le contrôle doit se concentrer sur l’information réellement utile à l’exploitant : identifiants, localisation, caractéristiques maintenables, références documentaires, statut des équipements et correspondance avec le réalisé. Le modèle de conception ne devient pas automatiquement un bon modèle d’exploitation.": [
+    "For digital as-built documentation (DOE) or a model intended for operation, checking must focus on the information the operator actually needs: identifiers, location, maintainable characteristics, document references, equipment status and correspondence with what was built. A design model does not automatically become a good operational model.",
+    "Para la documentación digital de obra ejecutada (DOE) o un modelo destinado a la explotación, el control debe centrarse en la información que realmente necesita el operador: identificadores, localización, características de mantenimiento, referencias documentales, estado de los equipos y correspondencia con lo construido. Un modelo de diseño no se convierte automáticamente en un buen modelo de explotación.",
+    "Per la documentazione digitale as-built (DOE) o un modello destinato all’esercizio, il controllo deve concentrarsi sulle informazioni realmente necessarie al gestore: identificativi, ubicazione, caratteristiche manutentive, riferimenti documentali, stato delle apparecchiature e corrispondenza con quanto realizzato. Un modello di progettazione non diventa automaticamente un buon modello per l’esercizio.",
+    "Para a documentação digital da obra executada (DOE) ou um modelo destinado à exploração, o controlo deve centrar-se na informação de que o operador realmente necessita: identificadores, localização, características de manutenção, referências documentais, estado dos equipamentos e correspondência com o que foi construído. Um modelo de conceção não se transforma automaticamente num bom modelo de exploração.",
+    "Bei digitaler Bestandsdokumentation (DOE) oder einem für den Betrieb bestimmten Modell muss sich die Prüfung auf die Informationen konzentrieren, die der Betreiber tatsächlich benötigt: Kennungen, Standort, instandhaltungsrelevante Merkmale, Dokumentenverweise, Anlagenstatus und Übereinstimmung mit dem tatsächlich Gebauten. Ein Planungsmodell wird nicht automatisch zu einem guten Betriebsmodell."
+  ],
   "Les erreurs que je rencontre le plus souvent": [
     "The mistakes I encounter most often",
     "Los errores que encuentro más a menudo",
