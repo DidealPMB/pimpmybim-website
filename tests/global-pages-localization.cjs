@@ -64,6 +64,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                   !!description &&
                   (lang === 'fr' || (main !== baselineMain && description !== baselineDescription));
               }, { lang, locale: ogLocales[lang], baselineMain: baseline.main, baselineDescription: baseline.description });
+              if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro');
 
               const state = await page.evaluate(() => ({
                 lang: document.documentElement.lang,
@@ -74,6 +75,29 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 menuLabel: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-label') || '',
                 menuExpanded: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-expanded') || '',
                 releasePlaceholder: document.querySelector('#releaseEmail')?.placeholder || '',
+                pricingIntro: document.querySelector('.pmbPricingIntro')?.textContent.trim() || '',
+                standaloneIntro: document.querySelector('.pmbStandalone .lead')?.textContent.trim() || '',
+                pricingDescriptions: [...document.querySelectorAll('.pmbSuiteCard .desc')].map(el => el.textContent.trim()),
+                pricingPeriodLabel: document.querySelector('.pmbPricingTabs')?.getAttribute('aria-label') || '',
+                pricingExpected: (() => {
+                  const lang = document.documentElement.lang;
+                  const tr = (key, fr) => {
+                    if (lang === 'fr') return fr;
+                    if (lang === 'en') return key;
+                    const index = ['es', 'it', 'pt', 'de'].indexOf(lang);
+                    return window.PMBTranslations?.[key]?.[index] || key;
+                  };
+                  return {
+                    intro: tr('The planned Free, Revit, IFC and BIM Suite offers are in pre-launch. Prices shown are indicative; online sales are not open yet.', 'Les offres Free, Revit, IFC et PMB BIM Suite sont en pré-lancement. Les tarifs affichés sont indicatifs; l’achat en ligne n’est pas encore ouvert.'),
+                    standalone: tr('Standalone Revit and IFC plans are planned. Online purchase will open with the public launch.', 'Les abonnements Revit et IFC séparés sont prévus. L’achat en ligne ouvrira avec le lancement public.'),
+                    descriptions: [
+                      tr('Planned free offer to explore the ecosystem.', 'Offre gratuite prévue pour découvrir l’écosystème.'),
+                      tr('The core suite for Revit production and IFC quality control.', 'Le cœur de l’écosystème pour produire dans Revit et contrôler vos IFC.'),
+                      tr('For BIM managers and recurring quality-control workflows.', 'Pour les BIM managers et les workflows de contrôle récurrents.')
+                    ],
+                    period: tr('Billing period', 'Période de facturation')
+                  };
+                })(),
                 revitIconAlts: [...document.querySelectorAll('#revit .featureList .featureItem img')].map(img => img.alt),
                 ifcIconAlts: [...document.querySelectorAll('#ifc .featureList .featureItem img')].map(img => img.alt),
                 schema: (() => { try { return JSON.parse(document.head.querySelector('script[type="application/ld+json"]')?.textContent || 'null'); } catch { return null; } })(),
@@ -93,6 +117,12 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               if (item.path === 'index.html') {
                 const placeholders = { fr: 'vous@entreprise.com', en: 'name@company.com', es: 'nombre@empresa.com', it: 'nome@azienda.it', pt: 'nome@empresa.pt', de: 'name@unternehmen.de' };
                 assert.equal(state.releasePlaceholder, placeholders[lang], 'Homepage release email placeholder');
+                assert.ok(state.pricingIntro, 'Homepage pricing introduction is missing');
+                assert.ok(state.standaloneIntro, 'Homepage standalone introduction is missing');
+                assert.equal(state.pricingIntro, state.pricingExpected.intro, 'Homepage pricing introduction localization');
+                assert.equal(state.standaloneIntro, state.pricingExpected.standalone, 'Homepage standalone introduction localization');
+                assert.deepEqual(state.pricingDescriptions, state.pricingExpected.descriptions, 'Homepage offer descriptions localization');
+                assert.equal(state.pricingPeriodLabel, state.pricingExpected.period, 'Homepage billing-period accessible label');
                 const iconLabels = {
                   fr: { revit: ['BIM Health', 'BCF & incidents', 'Données', 'PMB Live'], ifc: ['Visionneuse IFC', 'Contrôle qualité', 'Tableau de bord', 'BCF & incidents'] },
                   en: { revit: ['BIM Health', 'BCF & Issues', 'Data', 'PMB Live'], ifc: ['IFC Viewer', 'Quality Control', 'Dashboard', 'BCF & Issues'] },
