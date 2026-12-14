@@ -1699,3 +1699,41 @@ Object.assign(window.PMBAccountTranslations, {
     "Verwalten Sie Ihr Pimp-My-BIM-Konto, Ihren Tarif und Ihre Zugriffsrechte zentral an einem Ort."
   ]
 });
+
+Object.assign(window.PMBAccountTranslations, {
+  "Saisissez votre adresse e-mail dans le champ de connexion.": [
+    "Enter your email address in the sign-in field.",
+    "Introduce tu dirección de correo electrónico en el campo de inicio de sesión.",
+    "Inserisci il tuo indirizzo email nel campo di accesso.",
+    "Introduza o seu endereço de e-mail no campo de início de sessão.",
+    "Geben Sie Ihre E-Mail-Adresse in das Anmeldefeld ein."
+  ],
+  "Trop de tentatives de connexion.": [
+    "Too many sign-in attempts.",
+    "Demasiados intentos de inicio de sesión.",
+    "Troppi tentativi di accesso.",
+    "Demasiadas tentativas de início de sessão.",
+    "Zu viele Anmeldeversuche."
+  ],
+  "Réessayez dans ": [
+    "Try again in ",
+    "Vuelve a intentarlo en ",
+    "Riprova tra ",
+    "Tente novamente em ",
+    "Versuchen Sie es in "
+  ],
+  " seconde(s).": [
+    " second(s).",
+    " segundo(s).",
+    " secondi.",
+    " segundos.",
+    " Sekunden."
+  ],
+  "Une erreur inattendue est survenue. Réessayez ultérieurement.": [
+    "An unexpected error occurred. Please try again later.",
+    "Se ha producido un error inesperado. Inténtalo de nuevo más tarde.",
+    "Si è verificato un errore imprevisto. Riprova più tardi.",
+    "Ocorreu um erro inesperado. Tente novamente mais tarde.",
+    "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es später erneut."
+  ]
+});
