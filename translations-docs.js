@@ -4468,3 +4468,763 @@ Object.assign(window.PMBDocTranslations, {
     "Stancer"
   ]
 });
+
+// Additional module labels, operational UI text and SEO metadata for the Revit documentation page.
+Object.assign(window.PMBDocTranslations, {
+  "PMB REVIT PLUGIN": [
+    "PMB REVIT PLUGIN",
+    "PMB REVIT PLUGIN",
+    "PMB REVIT PLUGIN",
+    "PMB REVIT PLUGIN",
+    "PMB REVIT PLUGIN"
+  ],
+  "BIM Health": [
+    "BIM Health",
+    "BIM Health",
+    "BIM Health",
+    "BIM Health",
+    "BIM Health"
+  ],
+  "PMB Issues / BCF": [
+    "PMB Issues / BCF",
+    "PMB Issues / BCF",
+    "PMB Issues / BCF",
+    "PMB Issues / BCF",
+    "PMB Issues / BCF"
+  ],
+  "Parameter Fill Rate": [
+    "Parameter Fill Rate",
+    "Parameter Fill Rate",
+    "Parameter Fill Rate",
+    "Parameter Fill Rate",
+    "Parameter Fill Rate"
+  ],
+  "Model Insights": [
+    "Model Insights",
+    "Model Insights",
+    "Model Insights",
+    "Model Insights",
+    "Model Insights"
+  ],
+  "Parameter Mapping": [
+    "Parameter Mapping",
+    "Parameter Mapping",
+    "Parameter Mapping",
+    "Parameter Mapping",
+    "Parameter Mapping"
+  ],
+  "PMB Live": [
+    "PMB Live",
+    "PMB Live",
+    "PMB Live",
+    "PMB Live",
+    "PMB Live"
+  ],
+  "Activity Tracker": [
+    "Activity Tracker",
+    "Activity Tracker",
+    "Activity Tracker",
+    "Activity Tracker",
+    "Activity Tracker"
+  ],
+  "Pimp My Links": [
+    "Pimp My Links",
+    "Pimp My Links",
+    "Pimp My Links",
+    "Pimp My Links",
+    "Pimp My Links"
+  ],
+  "Shared Params Manager": [
+    "Shared Params Manager",
+    "Shared Params Manager",
+    "Shared Params Manager",
+    "Shared Params Manager",
+    "Shared Params Manager"
+  ],
+  "Parameter Manager": [
+    "Parameter Manager",
+    "Parameter Manager",
+    "Parameter Manager",
+    "Parameter Manager",
+    "Parameter Manager"
+  ],
+  "Pimp My IFC": [
+    "Pimp My IFC",
+    "Pimp My IFC",
+    "Pimp My IFC",
+    "Pimp My IFC",
+    "Pimp My IFC"
+  ],
+  "PMB Coordinates": [
+    "PMB Coordinates",
+    "PMB Coordinates",
+    "PMB Coordinates",
+    "PMB Coordinates",
+    "PMB Coordinates"
+  ],
+  "Data Manager": [
+    "Data Manager",
+    "Data Manager",
+    "Data Manager",
+    "Data Manager",
+    "Data Manager"
+  ],
+  "Level Manager": [
+    "Level Manager",
+    "Level Manager",
+    "Level Manager",
+    "Level Manager",
+    "Level Manager"
+  ],
+  "Room / Space Manager": [
+    "Room / Space Manager",
+    "Room / Space Manager",
+    "Room / Space Manager",
+    "Room / Space Manager",
+    "Room / Space Manager"
+  ],
+  "View Manager": [
+    "View Manager",
+    "View Manager",
+    "View Manager",
+    "View Manager",
+    "View Manager"
+  ],
+  "Sheets Manager": [
+    "Sheets Manager",
+    "Sheets Manager",
+    "Sheets Manager",
+    "Sheets Manager",
+    "Sheets Manager"
+  ],
+  "Workset Manager": [
+    "Workset Manager",
+    "Workset Manager",
+    "Workset Manager",
+    "Workset Manager",
+    "Workset Manager"
+  ],
+  "Reference Planes Manager": [
+    "Reference Planes Manager",
+    "Reference Planes Manager",
+    "Reference Planes Manager",
+    "Reference Planes Manager",
+    "Reference Planes Manager"
+  ],
+  "Submit Cleaner": [
+    "Submit Cleaner",
+    "Submit Cleaner",
+    "Submit Cleaner",
+    "Submit Cleaner",
+    "Submit Cleaner"
+  ],
+  "Family Cleaner": [
+    "Family Cleaner",
+    "Family Cleaner",
+    "Family Cleaner",
+    "Family Cleaner",
+    "Family Cleaner"
+  ],
+  "Family Renamer": [
+    "Family Renamer",
+    "Family Renamer",
+    "Family Renamer",
+    "Family Renamer",
+    "Family Renamer"
+  ],
+  "Batch Renamer": [
+    "Batch Renamer",
+    "Batch Renamer",
+    "Batch Renamer",
+    "Batch Renamer",
+    "Batch Renamer"
+  ],
+  "Bulk Family Save": [
+    "Bulk Family Save",
+    "Bulk Family Save",
+    "Bulk Family Save",
+    "Bulk Family Save",
+    "Bulk Family Save"
+  ],
+  "Advanced Selection": [
+    "Advanced Selection",
+    "Advanced Selection",
+    "Advanced Selection",
+    "Advanced Selection",
+    "Advanced Selection"
+  ],
+  "Transfer Single": [
+    "Transfer Single",
+    "Transfer Single",
+    "Transfer Single",
+    "Transfer Single",
+    "Transfer Single"
+  ],
+  "Microimplantation": [
+    "Microimplantation",
+    "Microimplantation",
+    "Microimplantation",
+    "Microimplantation",
+    "Microimplantation"
+  ],
+  "Room Hatch Pro": [
+    "Room Hatch Pro",
+    "Room Hatch Pro",
+    "Room Hatch Pro",
+    "Room Hatch Pro",
+    "Room Hatch Pro"
+  ],
+  "Codification Manager": [
+    "Codification Manager",
+    "Codification Manager",
+    "Codification Manager",
+    "Codification Manager",
+    "Codification Manager"
+  ],
+  "Publisher": [
+    "Publisher",
+    "Publisher",
+    "Publisher",
+    "Publisher",
+    "Publisher"
+  ],
+  "Pimp My BIM": [
+    "Pimp My BIM",
+    "Pimp My BIM",
+    "Pimp My BIM",
+    "Pimp My BIM",
+    "Pimp My BIM"
+  ],
+  "Revit 2023": [
+    "Revit 2023",
+    "Revit 2023",
+    "Revit 2023",
+    "Revit 2023",
+    "Revit 2023"
+  ],
+  "Revit 2024": [
+    "Revit 2024",
+    "Revit 2024",
+    "Revit 2024",
+    "Revit 2024",
+    "Revit 2024"
+  ],
+  "Revit 2025": [
+    "Revit 2025",
+    "Revit 2025",
+    "Revit 2025",
+    "Revit 2025",
+    "Revit 2025"
+  ],
+  "Revit 2026": [
+    "Revit 2026",
+    "Revit 2026",
+    "Revit 2026",
+    "Revit 2026",
+    "Revit 2026"
+  ],
+  "Revit 2027": [
+    "Revit 2027",
+    "Revit 2027",
+    "Revit 2027",
+    "Revit 2027",
+    "Revit 2027"
+  ],
+  "01": [
+    "01",
+    "01",
+    "01",
+    "01",
+    "01"
+  ],
+  "02": [
+    "02",
+    "02",
+    "02",
+    "02",
+    "02"
+  ],
+  "03": [
+    "03",
+    "03",
+    "03",
+    "03",
+    "03"
+  ],
+  "BCF 2.1": [
+    "BCF 2.1",
+    "BCF 2.1",
+    "BCF 2.1",
+    "BCF 2.1",
+    "BCF 2.1"
+  ],
+  "Parameter Mapping.": [
+    "Parameter Mapping.",
+    "Parameter Mapping.",
+    "Parameter Mapping.",
+    "Parameter Mapping.",
+    "Parameter Mapping."
+  ],
+  "PMB Live.": [
+    "PMB Live.",
+    "PMB Live.",
+    "PMB Live.",
+    "PMB Live.",
+    "PMB Live."
+  ],
+  "Activity Tracker.": [
+    "Activity Tracker.",
+    "Activity Tracker.",
+    "Activity Tracker.",
+    "Activity Tracker.",
+    "Activity Tracker."
+  ],
+  "Revit": [
+    "Revit",
+    "Revit",
+    "Revit",
+    "Revit",
+    "Revit"
+  ],
+  "IFC": [
+    "IFC",
+    "IFC",
+    "IFC",
+    "IFC",
+    "IFC"
+  ],
+  "DWG": [
+    "DWG",
+    "DWG",
+    "DWG",
+    "DWG",
+    "DWG"
+  ],
+  "Pimp My Links.": [
+    "Pimp My Links.",
+    "Pimp My Links.",
+    "Pimp My Links.",
+    "Pimp My Links.",
+    "Pimp My Links."
+  ],
+  "Shared Params Manager.": [
+    "Shared Params Manager.",
+    "Shared Params Manager.",
+    "Shared Params Manager.",
+    "Shared Params Manager.",
+    "Shared Params Manager."
+  ],
+  "Parameter Manager.": [
+    "Parameter Manager.",
+    "Parameter Manager.",
+    "Parameter Manager.",
+    "Parameter Manager.",
+    "Parameter Manager."
+  ],
+  "Predefined Type": [
+    "Predefined Type",
+    "Predefined Type",
+    "Predefined Type",
+    "Predefined Type",
+    "Predefined Type"
+  ],
+  "Pimp My IFC.": [
+    "Pimp My IFC.",
+    "Pimp My IFC.",
+    "Pimp My IFC.",
+    "Pimp My IFC.",
+    "Pimp My IFC."
+  ],
+  "Internal / Project / Shared": [
+    "Internal / Project / Shared",
+    "Internal / Project / Shared",
+    "Internal / Project / Shared",
+    "Internal / Project / Shared",
+    "Internal / Project / Shared"
+  ],
+  "WGS84": [
+    "WGS84",
+    "WGS84",
+    "WGS84",
+    "WGS84",
+    "WGS84"
+  ],
+  "Level Manager.": [
+    "Level Manager.",
+    "Level Manager.",
+    "Level Manager.",
+    "Level Manager.",
+    "Level Manager."
+  ],
+  "Room / Space Manager.": [
+    "Room / Space Manager.",
+    "Room / Space Manager.",
+    "Room / Space Manager.",
+    "Room / Space Manager.",
+    "Room / Space Manager."
+  ],
+  "View Manager.": [
+    "View Manager.",
+    "View Manager.",
+    "View Manager.",
+    "View Manager.",
+    "View Manager."
+  ],
+  "Sheets Manager.": [
+    "Sheets Manager.",
+    "Sheets Manager.",
+    "Sheets Manager.",
+    "Sheets Manager.",
+    "Sheets Manager."
+  ],
+  "Workset Manager.": [
+    "Workset Manager.",
+    "Workset Manager.",
+    "Workset Manager.",
+    "Workset Manager.",
+    "Workset Manager."
+  ],
+  "Reference Planes Manager.": [
+    "Reference Planes Manager.",
+    "Reference Planes Manager.",
+    "Reference Planes Manager.",
+    "Reference Planes Manager.",
+    "Reference Planes Manager."
+  ],
+  "Submit Cleaner.": [
+    "Submit Cleaner.",
+    "Submit Cleaner.",
+    "Submit Cleaner.",
+    "Submit Cleaner.",
+    "Submit Cleaner."
+  ],
+  "Dry-run": [
+    "Dry-run",
+    "Dry-run",
+    "Dry-run",
+    "Dry-run",
+    "Dry-run"
+  ],
+  "Family Cleaner.": [
+    "Family Cleaner.",
+    "Family Cleaner.",
+    "Family Cleaner.",
+    "Family Cleaner.",
+    "Family Cleaner."
+  ],
+  "Family Renamer.": [
+    "Family Renamer.",
+    "Family Renamer.",
+    "Family Renamer.",
+    "Family Renamer.",
+    "Family Renamer."
+  ],
+  "Bulk Family Save.": [
+    "Bulk Family Save.",
+    "Bulk Family Save.",
+    "Bulk Family Save.",
+    "Bulk Family Save.",
+    "Bulk Family Save."
+  ],
+  "Advanced Selection.": [
+    "Advanced Selection.",
+    "Advanced Selection.",
+    "Advanced Selection.",
+    "Advanced Selection.",
+    "Advanced Selection."
+  ],
+  "Transfer Single.": [
+    "Transfer Single.",
+    "Transfer Single.",
+    "Transfer Single.",
+    "Transfer Single.",
+    "Transfer Single."
+  ],
+  "Microimplantation.": [
+    "Microimplantation.",
+    "Microimplantation.",
+    "Microimplantation.",
+    "Microimplantation.",
+    "Microimplantation."
+  ],
+  "Room Hatch Pro.": [
+    "Room Hatch Pro.",
+    "Room Hatch Pro.",
+    "Room Hatch Pro.",
+    "Room Hatch Pro.",
+    "Room Hatch Pro."
+  ],
+  "Codification Manager.": [
+    "Codification Manager.",
+    "Codification Manager.",
+    "Codification Manager.",
+    "Codification Manager.",
+    "Codification Manager."
+  ],
+  "HTML": [
+    "HTML",
+    "HTML",
+    "HTML",
+    "HTML",
+    "HTML"
+  ],
+  "PDF": [
+    "PDF",
+    "PDF",
+    "PDF",
+    "PDF",
+    "PDF"
+  ],
+  "Excel .xlsx": [
+    "Excel .xlsx",
+    "Excel .xlsx",
+    "Excel .xlsx",
+    "Excel .xlsx",
+    "Excel .xlsx"
+  ],
+  "CSV": [
+    "CSV",
+    "CSV",
+    "CSV",
+    "CSV",
+    "CSV"
+  ],
+  "BCF": [
+    "BCF",
+    "BCF",
+    "BCF",
+    "BCF",
+    "BCF"
+  ],
+  "Excel · HTML · PDF": [
+    "Excel · HTML · PDF",
+    "Excel · HTML · PDF",
+    "Excel · HTML · PDF",
+    "Excel · HTML · PDF",
+    "Excel · HTML · PDF"
+  ],
+  "BCF · CSV · Excel · HTML · PDF": [
+    "BCF · CSV · Excel · HTML · PDF",
+    "BCF · CSV · Excel · HTML · PDF",
+    "BCF · CSV · Excel · HTML · PDF",
+    "BCF · CSV · Excel · HTML · PDF",
+    "BCF · CSV · Excel · HTML · PDF"
+  ],
+  "CSV · Excel · HTML · PDF": [
+    "CSV · Excel · HTML · PDF",
+    "CSV · Excel · HTML · PDF",
+    "CSV · Excel · HTML · PDF",
+    "CSV · Excel · HTML · PDF",
+    "CSV · Excel · HTML · PDF"
+  ],
+  "Application IFC →": [
+    "IFC Application →",
+    "Aplicación IFC →",
+    "Applicazione IFC →",
+    "Aplicação IFC →",
+    "IFC-Anwendung →"
+  ],
+  "MANAGE": [
+    "MANAGE",
+    "GESTIONAR",
+    "GESTISCI",
+    "GERIR",
+    "VERWALTEN"
+  ],
+  "CLEANER": [
+    "CLEANER",
+    "LIMPIEZA",
+    "PULIZIA",
+    "LIMPEZA",
+    "BEREINIGUNG"
+  ],
+  "Dashboard": [
+    "Dashboard",
+    "Panel",
+    "Dashboard",
+    "Painel",
+    "Dashboard"
+  ],
+  "Audit": [
+    "Audit",
+    "Auditoría",
+    "Audit",
+    "Auditoria",
+    "Audit"
+  ],
+  "EXPORT · XLSX / HTML / PDF": [
+    "EXPORT · XLSX / HTML / PDF",
+    "EXPORTAR · XLSX / HTML / PDF",
+    "ESPORTA · XLSX / HTML / PDF",
+    "EXPORTAR · XLSX / HTML / PDF",
+    "EXPORT · XLSX / HTML / PDF"
+  ],
+  "Viewpoint": [
+    "Viewpoint",
+    "Punto de vista",
+    "Vista",
+    "Ponto de vista",
+    "Ansicht"
+  ],
+  "Snapshot": [
+    "Snapshot",
+    "Captura",
+    "Istantanea",
+    "Captura",
+    "Momentaufnahme"
+  ],
+  "IMPORT / EXPORT BCF + REPORTS": [
+    "IMPORT / EXPORT BCF + REPORTS",
+    "IMPORTAR / EXPORTAR BCF + INFORMES",
+    "IMPORTA / ESPORTA BCF + REPORT",
+    "IMPORTAR / EXPORTAR BCF + RELATÓRIOS",
+    "BCF IMPORTIEREN / EXPORTIEREN + BERICHTE"
+  ],
+  "Instance / type": [
+    "Instance / type",
+    "Instancia / tipo",
+    "Istanza / tipo",
+    "Instância / tipo",
+    "Exemplar / Typ"
+  ],
+  "EXPORT · CSV": [
+    "EXPORT · CSV",
+    "EXPORTAR · CSV",
+    "ESPORTA · CSV",
+    "EXPORTAR · CSV",
+    "EXPORT · CSV"
+  ],
+  "Scan": [
+    "Scan",
+    "Análisis",
+    "Scansione",
+    "Análise",
+    "Scan"
+  ],
+  "Preview": [
+    "Preview",
+    "Vista previa",
+    "Anteprima",
+    "Pré-visualização",
+    "Vorschau"
+  ],
+  "Dockable pane": [
+    "Dockable pane",
+    "Panel acoplable",
+    "Pannello agganciabile",
+    "Painel acoplável",
+    "Andockbares Fenster"
+  ],
+  "EXPORT · CSV / XLSX / HTML / PDF": [
+    "EXPORT · CSV / XLSX / HTML / PDF",
+    "EXPORTAR · CSV / XLSX / HTML / PDF",
+    "ESPORTA · CSV / XLSX / HTML / PDF",
+    "EXPORTAR · CSV / XLSX / HTML / PDF",
+    "EXPORT · CSV / XLSX / HTML / PDF"
+  ],
+  "EXPORT": [
+    "EXPORT",
+    "EXPORTAR",
+    "ESPORTA",
+    "EXPORTAR",
+    "EXPORT"
+  ],
+  "Import Excel": [
+    "Import Excel",
+    "Importar Excel",
+    "Importa Excel",
+    "Importar Excel",
+    "Excel importieren"
+  ],
+  "Export Excel": [
+    "Export Excel",
+    "Exportar Excel",
+    "Esporta Excel",
+    "Exportar Excel",
+    "Excel exportieren"
+  ],
+  "Host / Links": [
+    "Host / Links",
+    "Modelo anfitrión / Vínculos",
+    "Host / Collegamenti",
+    "Modelo anfitrião / Ligações",
+    "Host / Verknüpfungen"
+  ],
+  "Propagation": [
+    "Propagation",
+    "Propagación",
+    "Propagazione",
+    "Propagação",
+    "Übertragung"
+  ],
+  "Livrables": [
+    "Deliverables",
+    "Entregables",
+    "Consegne",
+    "Entregáveis",
+    "Lieferobjekte"
+  ],
+  "CSV log": [
+    "CSV log",
+    "Registro CSV",
+    "Log CSV",
+    "Registo CSV",
+    "CSV-Protokoll"
+  ],
+  "PMB REPORTING": [
+    "PMB REPORTING",
+    "INFORMES PMB",
+    "REPORTING PMB",
+    "RELATÓRIOS PMB",
+    "PMB-REPORTING"
+  ],
+  "Rapport · HTML / PDF": [
+    "Report · HTML / PDF",
+    "Informe · HTML / PDF",
+    "Report · HTML / PDF",
+    "Relatório · HTML / PDF",
+    "Bericht · HTML / PDF"
+  ],
+  "Documentation Plugin Revit — Pimp My BIM": [
+    "Revit Plugin Documentation — Pimp My BIM",
+    "Documentación del plugin Revit — Pimp My BIM",
+    "Documentazione del plugin Revit — Pimp My BIM",
+    "Documentação do plugin Revit — Pimp My BIM",
+    "Dokumentation des Revit-Plugins — Pimp My BIM"
+  ],
+  "Documentation technique du plugin Pimp My BIM pour Autodesk Revit 2023 à 2027 : installation, modules, exports et rapports.": [
+    "Technical documentation for the Pimp My BIM plugin for Autodesk Revit 2023 to 2027: installation, modules, exports and reports.",
+    "Documentación técnica del plugin Pimp My BIM para Autodesk Revit 2023 a 2027: instalación, módulos, exportaciones e informes.",
+    "Documentazione tecnica del plugin Pimp My BIM per Autodesk Revit dal 2023 al 2027: installazione, moduli, esportazioni e report.",
+    "Documentação técnica do plugin Pimp My BIM para o Autodesk Revit 2023 a 2027: instalação, módulos, exportações e relatórios.",
+    "Technische Dokumentation des Pimp-My-BIM-Plugins für Autodesk Revit 2023 bis 2027: Installation, Module, Exporte und Berichte."
+  ],
+  "Créer un compte": [
+    "Create an account",
+    "Crear una cuenta",
+    "Crea un account",
+    "Criar uma conta",
+    "Konto erstellen"
+  ],
+  "Se connecter": [
+    "Sign in",
+    "Iniciar sesión",
+    "Accedi",
+    "Iniciar sessão",
+    "Anmelden"
+  ],
+  "Se déconnecter": [
+    "Sign out",
+    "Cerrar sesión",
+    "Esci",
+    "Terminar sessão",
+    "Abmelden"
+  ],
+  "Activations": [
+    "Activations",
+    "Activaciones",
+    "Attivazioni",
+    "Ativações",
+    "Aktivierungen"
+  ]
+});
