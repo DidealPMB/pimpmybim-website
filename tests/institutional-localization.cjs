@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
  const browser=await chromium.launch();
  const failures=[];
  try {
- for(const path of ['architecture.html','enterprise.html','legal.html'])
+ for(const path of ['docs.html','architecture.html','enterprise.html','legal.html'])
  for(const lang of ['fr','en','es','it','pt','de'])
  for(const width of [390,1440]){
  const context=await browser.newContext({viewport:{width,height:900}});
