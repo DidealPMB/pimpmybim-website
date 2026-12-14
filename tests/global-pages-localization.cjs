@@ -71,6 +71,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 description: document.querySelector('meta[name="description"]')?.content || '',
                 ogTitle: document.querySelector('meta[property="og:title"]')?.content || '',
                 ogLocale: document.querySelector('meta[property="og:locale"]')?.content || '',
+                schema: (() => { try { return JSON.parse(document.head.querySelector('script[type="application/ld+json"]')?.textContent || 'null'); } catch { return null; } })(),
                 overflow: document.documentElement.scrollWidth > innerWidth + 2,
                 anchors: [...document.querySelectorAll('main a[href^="#"]')].every(a =>
                   a.hash === '' || a.hash === '#' || !!document.getElementById(a.hash.slice(1))
@@ -81,6 +82,27 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               assert.ok(state.title);
               assert.ok(state.description);
               assert.equal(state.ogTitle, state.title);
+              assert.ok(state.schema, 'Missing JSON-LD structured data');
+              const schemaNodes = Array.isArray(state.schema['@graph']) ? state.schema['@graph'] : [state.schema];
+              if (item.path === 'index.html') {
+                const website = schemaNodes.find(node => node?.['@type'] === 'WebSite');
+                const applications = schemaNodes.filter(node => node?.['@type'] === 'SoftwareApplication');
+                assert.ok(website, 'Missing WebSite structured data');
+                assert.equal(website.description, state.description);
+                assert.equal(website.inLanguage, lang);
+                assert.equal(applications.length, 2, 'Expected both PMB software applications in structured data');
+                assert.ok(applications.every(node => node.inLanguage === lang && !!node.description), 'SoftwareApplication structured data is not localized');
+                if (lang !== 'fr') {
+                  assert.notEqual(applications.find(node => node.name === 'PMB IFC Platform')?.description, 'Application Windows de visualisation et de contrôle IFC.');
+                  assert.notEqual(applications.find(node => node.name === 'PMB Revit Plugin')?.description, 'Plugin Autodesk Revit en bêta privée, avec mises à jour intégrées.');
+                }
+              } else {
+                const webPage = schemaNodes.find(node => node?.['@type'] === 'WebPage');
+                assert.ok(webPage, 'Missing WebPage structured data');
+                assert.equal(webPage.name, state.title);
+                assert.equal(webPage.description, state.description);
+                assert.equal(webPage.inLanguage, lang);
+              }
               assert.equal(state.anchors, true, 'Broken in-page anchor');
               assert.equal(state.overflow, false, 'Horizontal viewport overflow');
               assert.deepEqual(errors, []);
