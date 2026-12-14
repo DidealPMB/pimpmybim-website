@@ -159,6 +159,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 ifcIconAlts: [...document.querySelectorAll('#ifc .featureList .featureItem img')].map(img => img.alt),
                 schema: (() => { try { return JSON.parse(document.head.querySelector('script[type="application/ld+json"]')?.textContent || 'null'); } catch { return null; } })(),
                 overflow: document.documentElement.scrollWidth > innerWidth + 2,
+                overflowElements: [...document.querySelectorAll('body *')].filter(el => { const r = el.getBoundingClientRect(); const css = getComputedStyle(el); return (r.right > innerWidth + 2 || r.left < -2) && r.width > 0 && css.position !== 'fixed'; }).slice(0, 12).map(el => ({ tag: el.tagName, id: el.id, className: typeof el.className === 'string' ? el.className : '', left: Math.round(el.getBoundingClientRect().left * 100) / 100, right: Math.round(el.getBoundingClientRect().right * 100) / 100, width: Math.round(el.getBoundingClientRect().width * 100) / 100 })),
                 anchors: [...document.querySelectorAll('main a[href^="#"]')].every(a =>
                   a.hash === '' || a.hash === '#' || !!document.getElementById(a.hash.slice(1))
                 )
@@ -243,6 +244,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 assert.equal(webPage.inLanguage, lang);
               }
               assert.equal(state.anchors, true, 'Broken in-page anchor');
+              if (state.overflow) console.error('Overflow elements', item.path, lang, width, state.overflowElements);
               assert.equal(state.overflow, false, 'Horizontal viewport overflow');
               assert.deepEqual(errors, []);
               console.log('PASS', item.path, lang, width);
