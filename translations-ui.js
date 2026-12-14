@@ -1317,3 +1317,12 @@ Object.assign(window.PMBTranslations, {
     "sie@unternehmen.de"
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Your email": [
+    "Tu correo electrónico",
+    "La tua e-mail",
+    "O seu e-mail",
+    "Ihre E-Mail"
+  ]
+});
