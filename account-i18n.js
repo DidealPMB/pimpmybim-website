@@ -18,4 +18,7 @@
    for(const attr of ['placeholder','aria-label'])if(el.hasAttribute(attr))el.setAttribute(attr,tr(el.getAttribute(attr)));
  });
  document.title=tr(document.title);
+ const description=document.querySelector('meta[name="description"]');
+ if(description?.content)description.content=tr(description.content);
+ window.dispatchEvent(new Event('pmb:documentation-translated'));
 })();
