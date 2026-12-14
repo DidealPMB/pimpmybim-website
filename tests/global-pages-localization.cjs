@@ -256,7 +256,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
     }
 
     // Verify that the shared language selector persists a user-initiated change across reloads.
-    const context = await browser.newContext({ viewport: { width: 390, height: 900 } });
+    const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
     try {
       await context.addInitScript(() => localStorage.setItem('pmb-site-lang', 'fr'));
       const page = await context.newPage();
