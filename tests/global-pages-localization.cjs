@@ -74,6 +74,8 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 menuLabel: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-label') || '',
                 menuExpanded: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-expanded') || '',
                 releasePlaceholder: document.querySelector('#releaseEmail')?.placeholder || '',
+                revitIconAlts: [...document.querySelectorAll('#revit .featureList .featureItem img')].map(img => img.alt),
+                ifcIconAlts: [...document.querySelectorAll('#ifc .featureList .featureItem img')].map(img => img.alt),
                 schema: (() => { try { return JSON.parse(document.head.querySelector('script[type="application/ld+json"]')?.textContent || 'null'); } catch { return null; } })(),
                 overflow: document.documentElement.scrollWidth > innerWidth + 2,
                 anchors: [...document.querySelectorAll('main a[href^="#"]')].every(a =>
@@ -91,6 +93,16 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               if (item.path === 'index.html') {
                 const placeholders = { fr: 'vous@entreprise.com', en: 'name@company.com', es: 'nombre@empresa.com', it: 'nome@azienda.it', pt: 'nome@empresa.pt', de: 'name@unternehmen.de' };
                 assert.equal(state.releasePlaceholder, placeholders[lang], 'Homepage release email placeholder');
+                const iconLabels = {
+                  fr: { revit: ['BIM Health', 'BCF & incidents', 'Données', 'PMB Live'], ifc: ['Visionneuse IFC', 'Contrôle qualité', 'Tableau de bord', 'BCF & incidents'] },
+                  en: { revit: ['BIM Health', 'BCF & Issues', 'Data', 'PMB Live'], ifc: ['IFC Viewer', 'Quality Control', 'Dashboard', 'BCF & Issues'] },
+                  es: { revit: ['BIM Health', 'BCF e incidencias', 'Datos', 'PMB Live'], ifc: ['Visor IFC', 'Control de calidad', 'Panel de control', 'BCF e incidencias'] },
+                  it: { revit: ['BIM Health', 'BCF e issue', 'Dati', 'PMB Live'], ifc: ['Visualizzatore IFC', 'Controllo qualità', 'Dashboard', 'BCF e issue'] },
+                  pt: { revit: ['BIM Health', 'BCF e ocorrências', 'Dados', 'PMB Live'], ifc: ['Visualizador IFC', 'Controlo de qualidade', 'Painel de controlo', 'BCF e ocorrências'] },
+                  de: { revit: ['BIM Health', 'BCF und Vorgänge', 'Daten', 'PMB Live'], ifc: ['IFC-Viewer', 'Qualitätsprüfung', 'Dashboard', 'BCF und Vorgänge'] }
+                };
+                assert.deepEqual(state.revitIconAlts, iconLabels[lang].revit, 'Revit feature icon accessibility labels');
+                assert.deepEqual(state.ifcIconAlts, iconLabels[lang].ifc, 'IFC feature icon accessibility labels');
               }
               if (width === 390) {
                 await page.click('.mobileMenuBtn');
