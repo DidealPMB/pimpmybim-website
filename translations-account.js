@@ -1737,3 +1737,20 @@ Object.assign(window.PMBAccountTranslations, {
     "Ein unerwarteter Fehler ist aufgetreten. Bitte versuchen Sie es später erneut."
   ]
 });
+
+Object.assign(window.PMBAccountTranslations, {
+  " seconde.": [
+    " second.",
+    " segundo.",
+    " secondo.",
+    " segundo.",
+    " Sekunde."
+  ],
+  " secondes.": [
+    " seconds.",
+    " segundos.",
+    " secondi.",
+    " segundos.",
+    " Sekunden."
+  ]
+});
