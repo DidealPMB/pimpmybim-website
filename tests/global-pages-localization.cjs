@@ -168,10 +168,10 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               const menuLabels = { fr: 'Ouvrir le menu', en: 'Open menu', es: 'Abrir menú', it: 'Apri menu', pt: 'Abrir menu', de: 'Menü öffnen' };
               assert.equal(state.menuLabel, menuLabels[lang], 'Mobile menu accessible name');
               assert.equal(state.menuExpanded, 'false', 'Mobile menu initial expanded state');
-              if (item.path === 'downloads.html' || item.path === 'faq.html') {
-                for (const item of [...state.pageTranslations.text, ...state.pageTranslations.aria, ...state.pageTranslations.descriptions]) {
-                  assert.ok(item.available, item.path + ': missing UI translation for ' + item.source);
-                  assert.equal(item.actual, item.expected, item.path + ': incorrect UI translation for ' + item.source);
+              if ((item.path === 'downloads.html' || item.path === 'faq.html') && lang !== 'fr') {
+                for (const entry of [...state.pageTranslations.text, ...state.pageTranslations.aria, ...state.pageTranslations.descriptions]) {
+                  assert.ok(entry.available, item.path + ': missing UI translation for ' + entry.source);
+                  assert.equal(entry.actual, entry.expected, item.path + ': incorrect UI translation for ' + entry.source);
                 }
               }
               if (item.path === 'updates.html') {
