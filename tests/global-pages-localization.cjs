@@ -19,8 +19,12 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
   try {
     for (const item of pages) {
       const baselineContext = await browser.newContext({ viewport: { width: 390, height: 900 } });
-      await baselineContext.addInitScript(() => localStorage.setItem('pmb-site-lang', 'fr'));
+      await baselineContext.addInitScript(({ lang, path }) => { localStorage.setItem('pmb-site-lang', lang); if (path === 'downloads.html') sessionStorage.setItem('pmb-account-web-session-v1', JSON.stringify({ accessToken: 'test-token', refreshToken: 'test-refresh' })); }, { lang: 'fr', path: item.path });
       const baselinePage = await baselineContext.newPage();
+      if (item.path === 'downloads.html') {
+        await baselinePage.route(/\\/api\\/account\\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
+        await baselinePage.route(/\\/api\\/updates\\/latest\\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
+      }
       try {
         await baselinePage.goto('http://127.0.0.1:8765/' + item.path, { waitUntil: 'load' });
         await baselinePage.waitForFunction(() =>
@@ -38,9 +42,13 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
         for (const lang of locales) {
           for (const width of [390, 1440]) {
             const context = await browser.newContext({ viewport: { width, height: 900 } });
-            await context.addInitScript(l => localStorage.setItem('pmb-site-lang', l), lang);
+            await context.addInitScript(({ lang, path }) => { localStorage.setItem('pmb-site-lang', lang); if (path === 'downloads.html') sessionStorage.setItem('pmb-account-web-session-v1', JSON.stringify({ accessToken: 'test-token', refreshToken: 'test-refresh' })); }, { lang, path: item.path });
             const page = await context.newPage();
             const errors = [];
+            if (item.path === 'downloads.html') {
+              await page.route(/\\/api\\/account\\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
+              await page.route(/\\/api\\/updates\\/latest\\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
+            }
             page.on('pageerror', error => errors.push(error.message));
             page.on('console', message => {
               if (message.text().includes('[PMB documentation] Missing translations')) errors.push(message.text());
@@ -101,7 +109,9 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
       await page.waitForFunction(() => document.documentElement.lang === 'de' && localStorage.getItem('pmb-site-lang') === 'de');
       await page.reload({ waitUntil: 'load' });
       await page.waitForFunction(() => document.documentElement.lang === 'de');
-      console.log('PASS global language persistence');
+      await page.goto('http://127.0.0.1:8765/demo.html', { waitUntil: 'load' });
+      await page.waitForFunction(() => document.documentElement.lang === 'de');
+      console.log('PASS global language persistence across reload and page navigation');
     } finally {
       await context.close();
     }
