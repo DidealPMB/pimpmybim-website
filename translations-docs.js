@@ -5228,3 +5228,13 @@ Object.assign(window.PMBDocTranslations, {
     "Aktivierungen"
   ]
 });
+
+Object.assign(window.PMBDocTranslations, {
+  "PMB Coordinates.": [
+    "PMB Coordinates.",
+    "PMB Coordinates.",
+    "PMB Coordinates.",
+    "PMB Coordinates.",
+    "PMB Coordinates."
+  ]
+});
