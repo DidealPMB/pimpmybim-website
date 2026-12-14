@@ -1,0 +1,115 @@
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+
+const pages = [
+  { path: 'index.html', label: 'homepage', frDescription: 'Pimp My BIM — plugin Revit et plateforme IFC pour automatiser la production, contrôler les données et fiabiliser les livrables BIM.' },
+  { path: 'docs.html', label: 'Revit documentation', frDescription: 'Documentation technique du plugin Pimp My BIM pour Autodesk Revit 2023 à 2027 : installation, modules, exports et rapports.' },
+  { path: 'downloads.html', label: 'downloads', frDescription: 'Connectez-vous à votre compte PMB pour télécharger les applications Windows.' },
+  { path: 'faq.html', label: 'FAQ', frDescription: 'Installation Windows, compte PMB, licences, accès gratuit IFC et compatibilité Revit : réponses aux questions fréquentes.' },
+  { path: 'updates.html', label: 'release status', frDescription: 'Versions bêta Windows de PMB IFC Platform, historique des releases et compatibilité du plugin Revit.' },
+  { path: 'demo.html', label: 'product demo', frDescription: 'Pimp My BIM — démonstration produit.' },
+  { path: 'account.html', label: 'account', frDescription: 'Gérez votre compte Pimp My BIM, votre plan et vos accès depuis un espace unique.' }
+];
+const locales = ['fr', 'en', 'es', 'it', 'pt', 'de'];
+const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_PT', de: 'de_DE' };
+
+(async () => {
+  const browser = await chromium.launch();
+  const failures = [];
+  try {
+    for (const item of pages) {
+      const baselineContext = await browser.newContext({ viewport: { width: 390, height: 900 } });
+      await baselineContext.addInitScript(() => localStorage.setItem('pmb-site-lang', 'fr'));
+      const baselinePage = await baselineContext.newPage();
+      try {
+        await baselinePage.goto('http://127.0.0.1:8765/' + item.path, { waitUntil: 'load' });
+        await baselinePage.waitForFunction(() =>
+          document.documentElement.lang === 'fr' &&
+          document.querySelector('meta[property="og:locale"]')?.content === 'fr_FR' &&
+          document.querySelector('meta[property="og:title"]')?.content === document.title
+        );
+        const baseline = await baselinePage.evaluate(() => ({
+          main: document.querySelector('main')?.innerText.trim() || '',
+          description: document.querySelector('meta[name="description"]')?.content || ''
+        }));
+        assert.ok(baseline.main, item.label + ': missing main content');
+        assert.equal(baseline.description, item.frDescription, item.label + ': French reference description changed unexpectedly');
+
+        for (const lang of locales) {
+          for (const width of [390, 1440]) {
+            const context = await browser.newContext({ viewport: { width, height: 900 } });
+            await context.addInitScript(l => localStorage.setItem('pmb-site-lang', l), lang);
+            const page = await context.newPage();
+            const errors = [];
+            page.on('pageerror', error => errors.push(error.message));
+            page.on('console', message => {
+              if (message.text().includes('[PMB documentation] Missing translations')) errors.push(message.text());
+            });
+            try {
+              await page.goto('http://127.0.0.1:8765/' + item.path, { waitUntil: 'load' });
+              await page.waitForFunction(({ lang, locale, baselineMain, baselineDescription }) => {
+                const main = document.querySelector('main')?.innerText.trim() || '';
+                const description = document.querySelector('meta[name="description"]')?.content || '';
+                return document.documentElement.lang === lang &&
+                  document.querySelector('meta[property="og:locale"]')?.content === locale &&
+                  document.querySelector('meta[property="og:title"]')?.content === document.title &&
+                  !!description &&
+                  (lang === 'fr' || (main !== baselineMain && description !== baselineDescription));
+              }, { lang, locale: ogLocales[lang], baselineMain: baseline.main, baselineDescription: baseline.description });
+
+              const state = await page.evaluate(() => ({
+                lang: document.documentElement.lang,
+                title: document.title,
+                description: document.querySelector('meta[name="description"]')?.content || '',
+                ogTitle: document.querySelector('meta[property="og:title"]')?.content || '',
+                ogLocale: document.querySelector('meta[property="og:locale"]')?.content || '',
+                overflow: document.documentElement.scrollWidth > innerWidth + 2,
+                anchors: [...document.querySelectorAll('main a[href^="#"]')].every(a =>
+                  a.hash === '' || a.hash === '#' || !!document.getElementById(a.hash.slice(1))
+                )
+              }));
+              assert.equal(state.lang, lang);
+              assert.equal(state.ogLocale, ogLocales[lang]);
+              assert.ok(state.title);
+              assert.ok(state.description);
+              assert.equal(state.ogTitle, state.title);
+              assert.equal(state.anchors, true, 'Broken in-page anchor');
+              assert.equal(state.overflow, false, 'Horizontal viewport overflow');
+              assert.deepEqual(errors, []);
+              console.log('PASS', item.path, lang, width);
+            } catch (error) {
+              failures.push(item.path + ' ' + lang + ' ' + width + ': ' + error.message);
+              console.error('FAIL', item.path, lang, width, error.message);
+            } finally {
+              await context.close();
+            }
+          }
+        }
+      } finally {
+        await baselineContext.close();
+      }
+    }
+
+    // Verify that the shared language selector persists a user-initiated change across reloads.
+    const context = await browser.newContext({ viewport: { width: 390, height: 900 } });
+    try {
+      await context.addInitScript(() => localStorage.setItem('pmb-site-lang', 'fr'));
+      const page = await context.newPage();
+      await page.goto('http://127.0.0.1:8765/index.html', { waitUntil: 'load' });
+      await page.waitForFunction(() => document.documentElement.lang === 'fr' && !!document.querySelector('#langToggle'));
+      await page.selectOption('#langToggle', 'de');
+      await page.waitForFunction(() => document.documentElement.lang === 'de' && localStorage.getItem('pmb-site-lang') === 'de');
+      await page.reload({ waitUntil: 'load' });
+      await page.waitForFunction(() => document.documentElement.lang === 'de');
+      console.log('PASS global language persistence');
+    } finally {
+      await context.close();
+    }
+  } finally {
+    await browser.close();
+  }
+  assert.deepEqual(failures, []);
+})().catch(error => {
+  console.error(error);
+  process.exitCode = 1;
+});
