@@ -4,7 +4,7 @@
   window.__pmbBootstrapLoaded = true;
   const load = (path) => new Promise((resolve) => {
     const script = document.createElement('script');
-    script.src = path + (path==='/seo.js'?'?v=20261214-schema1':'?v=20261214-i18n6');
+    script.src = path + (path==='/seo.js'?'?v=20261214-schema1':'?v=20261214-i18n8');
     script.onload = resolve;
     script.onerror = () => { console.warn('PMB: unable to load', path); resolve(); };
     document.head.appendChild(script);
