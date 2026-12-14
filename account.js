@@ -118,11 +118,30 @@ async function manageAccountSessions(revokeOthers=false){
     return run()
   }
 }
+function accountSessionsSummaryText(count){
+  const key=count===1
+    ? "{{count}} autre session active. Votre session actuelle est conservée."
+    : "{{count}} autres sessions actives. Votre session actuelle est conservée.";
+  return accountTr(key).replace("{{count}}",String(count));
+}
+function accountSessionsRevokedText(count){
+  const key=count===1
+    ? "Le jeton de renouvellement d’une autre session a été révoqué."
+    : "Les jetons de renouvellement de {{count}} autres sessions ont été révoqués.";
+  return accountTr(key).replace("{{count}}",String(count));
+}
+function accountPlanChoiceText(planLabel,cycle,isFree){
+  const key=isFree
+    ? "Choix enregistré : {{plan}}. Le changement de plan sera activé lorsque le système d’abonnement sera disponible."
+    : "Choix enregistré : {{plan}} ({{cycle}}). Le paiement n’est pas encore disponible : votre plan actuel reste inchangé.";
+  const cycleLabel=accountTr(cycle==="yearly"?"Annuel":"Mensuel").toLocaleLowerCase(accountLocale());
+  return accountTr(key).replace("{{plan}}",planLabel).replace("{{cycle}}",cycleLabel);
+}
 function renderOtherSessions(snapshot){
   const sessions=get(snapshot,"otherSessions","OtherSessions")||[];
   const list=$("otherSessionsList");list.innerHTML="";
   $("sessionsSummary").textContent=sessions.length
-    ?sessions.length+" autre"+(sessions.length>1?"s":"")+" session"+(sessions.length>1?"s":"")+" active"+(sessions.length>1?"s":"")+". Votre session actuelle est conservée."
+    ?accountSessionsSummaryText(sessions.length)
     :accountTr("Aucune autre session active. Votre session actuelle est conservée.");
   $("revokeOtherSessionsButton").disabled=sessions.length===0;
   sessions.forEach(item=>{
@@ -434,7 +453,13 @@ function renderFeatures(profile, entitlement){
 function renderDevices(devices){
   const root=$("deviceList");root.innerHTML="";
   const list=Array.isArray(devices)?devices:[];
-  if(!list.length){root.innerHTML='<div class="accountDeviceEmpty"><span class="accountDeviceEmptyIcon" aria-hidden="true">⌘</span><strong>Détail des appareils indisponible</strong><span>Le détail des appareils n’est pas encore accessible dans le portail. Consultez le compteur d’activations de votre licence.</span></div>';return}
+  if(!list.length){
+    const empty=document.createElement("div");empty.className="accountDeviceEmpty";
+    const icon=document.createElement("span");icon.className="accountDeviceEmptyIcon";icon.setAttribute("aria-hidden","true");icon.textContent="⌘";
+    const title=document.createElement("strong");title.textContent=accountTr("Détail des appareils indisponible");
+    const detail=document.createElement("span");detail.textContent=accountTr("Le détail des appareils n’est pas encore accessible dans le portail. Consultez le compteur d’activations de votre licence.");
+    empty.append(icon,title,detail);root.append(empty);return
+  }
   list.forEach(device=>{
     const active=Boolean(get(device,"isActive","IsActive"));
     const name=get(device,"machineName","MachineName")||accountTr("Appareil sans nom");
@@ -452,7 +477,7 @@ function renderDevices(devices){
     row.append(info,status);root.appendChild(row)
   })
 }
-function profileName(profile){return get(profile,"displayName","DisplayName","name","Name")||"Utilisateur PMB"}
+function profileName(profile){return get(profile,"displayName","DisplayName","name","Name")||accountTr("Utilisateur PMB")}
 function profileEmail(profile){return get(profile,"email","Email")||""}
 function renderDashboard(profile,ent,devices){
   const code=get(ent,"planCode","PlanCode")||"";
@@ -595,12 +620,10 @@ function renderBillingCycle(){
   document.querySelectorAll(".accountPlanPrice [data-monthly][data-yearly]").forEach(el=>{el.textContent=accountTr(el.dataset[billingCycle]||el.textContent)})
 }
 function choosePlan(plan){
-  const status=$("planChoiceStatus"),label=plan==="PRO"?"IFC Control":plan==="PREMIUM"?"IFC Pro":"IFC Viewer",cycle=billingCycle==="yearly"?"annuel":"mensuel";
+  const status=$("planChoiceStatus"),label=plan==="PRO"?"IFC Control":plan==="PREMIUM"?"IFC Pro":"IFC Viewer";
   localStorage.setItem("pmb-account-plan-intent-v1",JSON.stringify({plan,billingCycle,selectedAt:new Date().toISOString()}));
   status.hidden=false;status.className="planChoiceStatus success";
-  status.textContent=plan==="FREE"
-    ?"Choix enregistré : "+label+". Le changement réel sera connecté au système d'abonnement."
-    :"Choix enregistré : "+label+" ("+cycle+"). Le paiement n'est pas encore branché : votre plan actuel reste inchangé."
+  status.textContent=accountPlanChoiceText(label,billingCycle,plan==="FREE")
 }
 $("showLogin")?.addEventListener("click",()=>switchAuth("login"));
 $("showRegister")?.addEventListener("click",()=>switchAuth("register"));
@@ -842,7 +865,7 @@ $("revokeOtherSessionsButton")?.addEventListener("click",async()=>{
     renderOtherSessions(result);
     const count=get(result,"revokedCount","RevokedCount")||0;
     showNotice(count
-      ?"Les jetons de renouvellement de "+count+" autre"+(count>1?"s":"")+" session"+(count>1?"s":"")+" ont été révoqués."
+      ?accountSessionsRevokedText(count)
       :accountTr("Aucune autre session active à déconnecter."),"success")
   }catch(error){showNotice(accountSecurityError(error),"error")}
   finally{setBusy(dashboardView,false)}
