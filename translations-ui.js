@@ -1290,3 +1290,30 @@ Object.assign(window.PMBTranslations, {
   ],
   "Email: ": ["Correo electrónico: ", "E-mail: ", "E-mail: ", "E-Mail: "]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Pimp My BIM logo": [
+    "Logotipo de Pimp My BIM",
+    "Logo di Pimp My BIM",
+    "Logótipo Pimp My BIM",
+    "Pimp-My-BIM-Logo"
+  ],
+  "Demonstration of the Pimp My BIM plugin in Revit": [
+    "Demostración del plugin Pimp My BIM en Revit",
+    "Dimostrazione del plugin Pimp My BIM in Revit",
+    "Demonstração do plugin Pimp My BIM no Revit",
+    "Demonstration des Pimp-My-BIM-Plugins in Revit"
+  ],
+  "Pimp My BIM pricing": [
+    "Precios de Pimp My BIM",
+    "Prezzi Pimp My BIM",
+    "Preços Pimp My BIM",
+    "Pimp-My-BIM-Preise"
+  ],
+  "you@company.com": [
+    "tu@empresa.com",
+    "tu@azienda.it",
+    "voce@empresa.com",
+    "sie@unternehmen.de"
+  ]
+});
