@@ -62,7 +62,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 { timeout: 5000 }
               );
               if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro', { timeout: 5000 });
-              if (item.path === 'downloads.html') await page.waitForFunction(() => { const value = document.querySelector('#ifcReleaseVersion')?.textContent.trim() || ''; return value && value !== 'Loading release…' && value !== 'Cargando versión…' && value !== 'Caricamento versione…' && value !== 'A carregar a versão…' && value !== 'Version wird geladen…'; }, null, { timeout: 5000 });
+              if (item.path === 'downloads.html') await page.waitForFunction(() => document.querySelector('#ifcReleaseVersion')?.textContent.trim() === 'PMB IFC Platform 1.2.3', null, { timeout: 5000 });
               if (item.path === 'updates.html') await page.waitForFunction(() => {
                 const value = document.querySelector('#ifcHistoryList')?.textContent.trim() || '';
                 return value && value !== 'Chargement des versions…' && value !== 'Loading releases…';
@@ -97,7 +97,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                     text: [...document.querySelectorAll('[data-pmb-en]')].map(el => {
                       const source = el.dataset.pmbEn || '';
                       const result = expected(source);
-                      return { source, actual: el.textContent.trim(), expected: result.value, available: result.available };
+                      return { source, actual: el.textContent.trim(), expected: el.id === 'ifcReleaseVersion' ? 'PMB IFC Platform 1.2.3' : result.value, available: result.available };
                     }),
                     aria: [...document.querySelectorAll('[data-pmb-aria-en]')].map(el => {
                       const source = el.dataset.pmbAriaEn || '';
