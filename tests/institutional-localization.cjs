@@ -23,7 +23,7 @@ const assert = require('node:assert/strict');
  assert.equal(state.warning,false);
  assert.equal(state.anchors,true);
  assert.deepEqual(errors,[]);
- if(state.overflow)console.error('Overflow',await page.evaluate(()=>[...document.querySelectorAll('main *')].map(e=>({tag:e.tagName,cls:String(e.className),right:e.getBoundingClientRect().right,width:e.getBoundingClientRect().width})).filter(e=>e.right>innerWidth+2).slice(0,15)));
+ if(state.overflow)console.error('Overflow diagnostics',await page.evaluate(()=>{const first=[...document.querySelectorAll('main *')].find(e=>e.getBoundingClientRect().right>innerWidth+2);const chain=[];for(let e=first;e&&e!==document.documentElement;e=e.parentElement){const r=e.getBoundingClientRect(),c=getComputedStyle(e);chain.push({tag:e.tagName,cls:String(e.className),id:e.id,left:Math.round(r.left*100)/100,right:Math.round(r.right*100)/100,width:Math.round(r.width*100)/100,cssWidth:c.width,display:c.display,position:c.position,transform:c.transform,marginLeft:c.marginLeft,paddingLeft:c.paddingLeft,gridColumns:c.gridTemplateColumns,overflowX:c.overflowX});}return{innerWidth,scrollWidth:document.documentElement.scrollWidth,chain}}));
  assert.equal(state.overflow,false,'Horizontal viewport overflow');
  console.log('PASS',path,lang,width);
  }catch(e){failures.push(path+' '+lang+' '+width+': '+e.message);console.error('FAIL',path,lang,width,e.message)}
