@@ -71,6 +71,9 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 description: document.querySelector('meta[name="description"]')?.content || '',
                 ogTitle: document.querySelector('meta[property="og:title"]')?.content || '',
                 ogLocale: document.querySelector('meta[property="og:locale"]')?.content || '',
+                menuLabel: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-label') || '',
+                menuExpanded: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-expanded') || '',
+                releasePlaceholder: document.querySelector('#releaseEmail')?.placeholder || '',
                 schema: (() => { try { return JSON.parse(document.head.querySelector('script[type="application/ld+json"]')?.textContent || 'null'); } catch { return null; } })(),
                 overflow: document.documentElement.scrollWidth > innerWidth + 2,
                 anchors: [...document.querySelectorAll('main a[href^="#"]')].every(a =>
@@ -82,6 +85,21 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               assert.ok(state.title);
               assert.ok(state.description);
               assert.equal(state.ogTitle, state.title);
+              const menuLabels = { fr: 'Ouvrir le menu', en: 'Open menu', es: 'Abrir menú', it: 'Apri menu', pt: 'Abrir menu', de: 'Menü öffnen' };
+              assert.equal(state.menuLabel, menuLabels[lang], 'Mobile menu accessible name');
+              assert.equal(state.menuExpanded, 'false', 'Mobile menu initial expanded state');
+              if (item.path === 'index.html') {
+                const placeholders = { fr: 'vous@entreprise.com', en: 'name@company.com', es: 'nombre@empresa.com', it: 'nome@azienda.it', pt: 'nome@empresa.pt', de: 'name@unternehmen.de' };
+                assert.equal(state.releasePlaceholder, placeholders[lang], 'Homepage release email placeholder');
+              }
+              if (width === 390) {
+                await page.click('.mobileMenuBtn');
+                await page.waitForFunction(() => document.querySelector('.mobileMenuBtn')?.getAttribute('aria-expanded') === 'true');
+                const closeLabels = { fr: 'Fermer le menu', en: 'Close menu', es: 'Cerrar menú', it: 'Chiudi menu', pt: 'Fechar menu', de: 'Menü schließen' };
+                assert.equal(await page.locator('.mobileMenuBtn').getAttribute('aria-label'), closeLabels[lang]);
+                await page.click('.mobileMenuBtn');
+                await page.waitForFunction(() => document.querySelector('.mobileMenuBtn')?.getAttribute('aria-expanded') === 'false');
+              }
               assert.ok(state.schema, 'Missing JSON-LD structured data');
               const schemaNodes = Array.isArray(state.schema['@graph']) ? state.schema['@graph'] : [state.schema];
               if (item.path === 'index.html') {
