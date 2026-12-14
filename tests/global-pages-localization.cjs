@@ -62,6 +62,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 { timeout: 5000 }
               );
               if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro', { timeout: 5000 });
+              if (item.path === 'downloads.html') await page.waitForFunction(() => { const value = document.querySelector('#ifcReleaseVersion')?.textContent.trim() || ''; return value && value !== 'Loading release…' && value !== 'Cargando versión…' && value !== 'Caricamento versione…' && value !== 'A carregar a versão…' && value !== 'Version wird geladen…'; }, null, { timeout: 5000 });
               if (item.path === 'updates.html') await page.waitForFunction(() => {
                 const value = document.querySelector('#ifcHistoryList')?.textContent.trim() || '';
                 return value && value !== 'Chargement des versions…' && value !== 'Loading releases…';
@@ -193,7 +194,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 assert.equal(state.updatesLocalization.historyState, state.updatesLocalization.expectedHistoryState, 'Release history error-state localization');
               }
               if (item.path === 'index.html') {
-                const placeholders = { fr: 'vous@entreprise.com', en: 'name@company.com', es: 'nombre@empresa.com', it: 'nome@azienda.it', pt: 'nome@empresa.pt', de: 'name@unternehmen.de' };
+                const placeholders = { fr: 'vous@entreprise.com', en: 'you@company.com', es: 'tu@empresa.com', it: 'tu@azienda.it', pt: 'voce@empresa.com', de: 'sie@unternehmen.de' };
                 assert.equal(state.releasePlaceholder, placeholders[lang], 'Homepage release email placeholder');
                 assert.ok(state.pricingIntro, 'Homepage pricing introduction is missing');
                 assert.ok(state.standaloneIntro, 'Homepage standalone introduction is missing');
