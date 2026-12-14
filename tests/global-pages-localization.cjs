@@ -83,6 +83,33 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 standaloneIntro: document.querySelector('.pmbStandalone .lead')?.textContent.trim() || '',
                 pricingDescriptions: [...document.querySelectorAll('.pmbSuiteCard .desc')].map(el => el.textContent.trim()),
                 pricingPeriodLabel: document.querySelector('.pmbPricingTabs')?.getAttribute('aria-label') || '',
+                pageTranslations: (() => {
+                  const lang = document.documentElement.lang;
+                  const index = ['es', 'it', 'pt', 'de'].indexOf(lang);
+                  const expected = source => {
+                    if (lang === 'fr') return { value: source, available: true };
+                    if (lang === 'en') return { value: source, available: true };
+                    const value = window.PMBTranslations?.[source]?.[index];
+                    return { value: value || source, available: typeof value === 'string' && !!value.trim() };
+                  };
+                  return {
+                    text: [...document.querySelectorAll('[data-pmb-en]')].map(el => {
+                      const source = el.dataset.pmbEn || '';
+                      const result = expected(source);
+                      return { source, actual: el.textContent.trim(), expected: result.value, available: result.available };
+                    }),
+                    aria: [...document.querySelectorAll('[data-pmb-aria-en]')].map(el => {
+                      const source = el.dataset.pmbAriaEn || '';
+                      const result = expected(source);
+                      return { source, actual: el.getAttribute('aria-label') || '', expected: result.value, available: result.available };
+                    }),
+                    descriptions: [...document.querySelectorAll('meta[name="description"][data-pmb-content-en]')].map(el => {
+                      const source = el.dataset.pmbContentEn || '';
+                      const result = expected(source);
+                      return { source, actual: el.content, expected: result.value, available: result.available };
+                    })
+                  };
+                })(),
                 updatesLocalization: (() => {
                   const lang = document.documentElement.lang;
                   const tr = (key, fr) => {
@@ -141,6 +168,12 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               const menuLabels = { fr: 'Ouvrir le menu', en: 'Open menu', es: 'Abrir menú', it: 'Apri menu', pt: 'Abrir menu', de: 'Menü öffnen' };
               assert.equal(state.menuLabel, menuLabels[lang], 'Mobile menu accessible name');
               assert.equal(state.menuExpanded, 'false', 'Mobile menu initial expanded state');
+              if (item.path === 'downloads.html' || item.path === 'faq.html') {
+                for (const item of [...state.pageTranslations.text, ...state.pageTranslations.aria, ...state.pageTranslations.descriptions]) {
+                  assert.ok(item.available, item.path + ': missing UI translation for ' + item.source);
+                  assert.equal(item.actual, item.expected, item.path + ': incorrect UI translation for ' + item.source);
+                }
+              }
               if (item.path === 'updates.html') {
                 assert.equal(state.updatesLocalization.heroTitle, state.updatesLocalization.expectedHeroTitle, 'Release page hero title localization');
                 assert.equal(state.updatesLocalization.revitStatus, state.updatesLocalization.expectedRevitStatus, 'Revit release status localization');
