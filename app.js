@@ -26,6 +26,12 @@ function translateHome(lang){if(!$('#top'))return;const write=(sel,value)=>txt(s
  const propertyLabels=en?['Class','Name',null,'Rule profile','Status'].map(x=>x?tr(x):null):['Classe','Nom',null,'Profil de règle','Statut'];
  $('.sidepanel .prop').forEach((el,i)=>{if(propertyLabels[i]!==null&&propertyLabels[i]!==undefined){const node=[...el.childNodes].find(n=>n.nodeType===3);if(node)node.nodeValue=propertyLabels[i]}});
  document.title=lang==='fr'?'Pimp My BIM — Revit Plugin & IFC Platform':tr('Pimp My BIM — Revit Plugin & IFC Platform');
+ const logo=$('main img[alt="Logo Pimp My BIM"]');
+ if(logo)logo.alt=lang==='fr'?'Logo Pimp My BIM':tr('Pimp My BIM logo');
+ const revitDemo=$('#revit video');
+ if(revitDemo)revitDemo.setAttribute('aria-label',lang==='fr'?'Démonstration du plugin Pimp My BIM dans Revit':tr('Demonstration of the Pimp My BIM plugin in Revit'));
+ const pricingSection=$('#pricing');
+ if(pricingSection)pricingSection.setAttribute('aria-label',lang==='fr'?'Tarifs Pimp My BIM':tr('Pimp My BIM pricing'));
  const metaDescription=$('meta[name="description"]');
  if(metaDescription)metaDescription.content=lang==='fr'?'Pimp My BIM — plugin Revit et plateforme IFC pour automatiser la production, contrôler les données et fiabiliser les livrables BIM.':tr('Pimp My BIM — Revit plugin and IFC platform to automate production, check data and make BIM deliverables more reliable.');
  window.dispatchEvent(new Event('pmb:documentation-translated'));
