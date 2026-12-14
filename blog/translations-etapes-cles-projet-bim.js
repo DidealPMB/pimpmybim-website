@@ -623,6 +623,13 @@ window.PMBDocTranslations = {
     "6. Planear a produção e as trocas de informação",
     "6. Erstellung und Informationsaustausch planen"
   ],
+  "Une fois les règles validées, il faut planifier les livrables. La logique ISO 19650 utilise notamment les": [
+    "Once the rules have been validated, deliverables must be scheduled. The ISO 19650 approach uses, among other things, the",
+    "Una vez validadas las reglas, hay que planificar los entregables. El enfoque de la ISO 19650 utiliza, entre otros, los",
+    "Una volta convalidate le regole, occorre pianificare le consegne. L’approccio della ISO 19650 utilizza, tra gli altri, i",
+    "Uma vez validadas as regras, é necessário planear os entregáveis. A abordagem da ISO 19650 utiliza, entre outros, os",
+    "Nach Validierung der Regeln müssen die Lieferobjekte geplant werden. Der Ansatz der ISO 19650 verwendet unter anderem den"
+  ],
   "TIDP": [
     "In practice, I group the launch and management of a BIM project into eight stages. They are not entirely sequential: some are revisited during the project, but the order still matters. For example, a detailed level of information should not be defined before understanding the use it is intended to support.",
     "En la práctica, agrupo el inicio y la gestión de un proyecto BIM en ocho etapas. No son totalmente secuenciales: algunas se revisan durante el proyecto, pero el orden sigue siendo importante. Por ejemplo, no debería definirse un nivel de información detallado antes de comprender el uso al que debe responder.",
@@ -637,6 +644,13 @@ window.PMBDocTranslations = {
     "Task Information Delivery Plans",
     "Task Information Delivery Plans"
   ],
+  ") pour détailler les productions attendues des équipes de tâche et le": [
+    ") to detail the expected outputs of task teams and the",
+    ") para detallar las producciones previstas de los equipos de tarea y el",
+    ") per dettagliare le produzioni previste dai team di attività e il",
+    ") para detalhar as produções esperadas das equipas de tarefa e o",
+    "), um die erwarteten Lieferobjekte der Aufgabenteams zu beschreiben, sowie den"
+  ],
   "MIDP": [
     "MIDP",
     "MIDP",
@@ -650,6 +664,41 @@ window.PMBDocTranslations = {
     "Master Information Delivery Plan",
     "Master Information Delivery Plan",
     "Master Information Delivery Plan"
+  ],
+  ") pour consolider les plans de livraison au niveau de l’équipe de production.": [
+    ") to consolidate the delivery plans at production team level.",
+    ") para consolidar los planes de entrega a nivel del equipo de producción.",
+    ") per consolidare i piani di consegna a livello del team di produzione.",
+    ") para consolidar os planos de entrega ao nível da equipa de produção.",
+    ") um die Lieferpläne auf Ebene des Produktionsteams zusammenzuführen."
+  ],
+  "Il n’est pas nécessaire de transformer cela en usine documentaire. L’objectif est simple : savoir quels conteneurs d’information seront produits, par qui, à quel moment et pour quelle échéance. Selon le projet, cela peut être géré dans un tableau, un outil de planification ou une base de données.": [
+    "There is no need to turn this into a document factory. The objective is simple: know which information containers will be produced, by whom, when and by what deadline. Depending on the project, this can be managed in a spreadsheet, a planning tool or a database.",
+    "No es necesario convertir esto en una fábrica de documentos. El objetivo es sencillo: saber qué contenedores de información se producirán, quién los producirá, cuándo y para qué fecha límite. Según el proyecto, puede gestionarse mediante una hoja de cálculo, una herramienta de planificación o una base de datos.",
+    "Non è necessario trasformare tutto questo in una fabbrica di documenti. L’obiettivo è semplice: sapere quali contenitori informativi saranno prodotti, da chi, quando e con quale scadenza. A seconda del progetto, la gestione può avvenire tramite un foglio di calcolo, uno strumento di pianificazione o un database.",
+    "Não é necessário transformar isto numa fábrica de documentos. O objetivo é simples: saber que contentores de informação serão produzidos, por quem, quando e até que prazo. Consoante o projeto, isto pode ser gerido numa folha de cálculo, numa ferramenta de planeamento ou numa base de dados.",
+    "Daraus muss keine Dokumentenfabrik werden. Das Ziel ist einfach: wissen, welche Informationscontainer von wem, wann und bis zu welchem Termin erstellt werden. Je nach Projekt lässt sich dies in einer Tabelle, einem Planungstool oder einer Datenbank verwalten."
+  ],
+  "Le planning de production doit surtout être cohérent avec le planning réel du projet. Une maquette structure nécessaire à la coordination CVC doit être partagée avant la réunion de synthèse, pas trois jours après. Les dates de production BIM n’ont de sens que si elles soutiennent les décisions du projet.": [
+    "The production schedule must above all be consistent with the project's actual schedule. A structural model needed for HVAC coordination must be shared before the coordination meeting, not three days afterwards. BIM production dates only make sense if they support project decisions.",
+    "El calendario de producción debe ser coherente, ante todo, con el calendario real del proyecto. Un modelo estructural necesario para coordinar la climatización debe compartirse antes de la reunión de coordinación, no tres días después. Las fechas de producción BIM solo tienen sentido si respaldan las decisiones del proyecto.",
+    "Il programma di produzione deve essere soprattutto coerente con il programma effettivo del progetto. Un modello strutturale necessario per il coordinamento HVAC deve essere condiviso prima della riunione di coordinamento, non tre giorni dopo. Le date di produzione BIM hanno senso solo se supportano le decisioni del progetto.",
+    "O planeamento da produção deve ser, acima de tudo, coerente com o calendário real do projeto. Um modelo estrutural necessário para a coordenação AVAC deve ser partilhado antes da reunião de coordenação, não três dias depois. As datas de produção BIM só fazem sentido se apoiarem as decisões do projeto.",
+    "Der Produktionsplan muss vor allem mit dem tatsächlichen Projektterminplan übereinstimmen. Ein Tragwerksmodell, das für die TGA-Koordination benötigt wird, muss vor der Koordinationsbesprechung geteilt werden, nicht erst drei Tage danach. BIM-Produktionstermine sind nur sinnvoll, wenn sie die Projektentscheidungen unterstützen."
+  ],
+  "Il faut aussi distinguer les échanges intermédiaires de coordination et les livrables officiels. Les premiers peuvent être fréquents et pragmatiques ; les seconds nécessitent généralement des contrôles plus stricts, une validation formelle et une traçabilité renforcée.": [
+    "Intermediate coordination exchanges must also be distinguished from formal deliverables. The former can be frequent and pragmatic; the latter generally require stricter checks, formal validation and stronger traceability.",
+    "También hay que distinguir los intercambios intermedios de coordinación de los entregables oficiales. Los primeros pueden ser frecuentes y pragmáticos; los segundos suelen requerir controles más estrictos, una validación formal y una trazabilidad reforzada.",
+    "Occorre inoltre distinguere gli scambi intermedi di coordinamento dalle consegne ufficiali. I primi possono essere frequenti e pragmatici; le seconde richiedono generalmente controlli più rigorosi, una validazione formale e una tracciabilità rafforzata.",
+    "É também necessário distinguir as trocas intermédias de coordenação dos entregáveis oficiais. As primeiras podem ser frequentes e pragmáticas; os segundos exigem geralmente controlos mais rigorosos, validação formal e maior rastreabilidade.",
+    "Zwischenzeitliche Koordinationsaustausche müssen außerdem von offiziellen Lieferobjekten unterschieden werden. Erstere können häufig und pragmatisch erfolgen; Letztere erfordern in der Regel strengere Prüfungen, eine formelle Freigabe und eine bessere Nachvollziehbarkeit."
+  ],
+  "7. Organiser coordination BIM et contrôle qualité": [
+    "7. Organise BIM coordination and quality control",
+    "7. Organizar la coordinación BIM y el control de calidad",
+    "7. Organizzare il coordinamento BIM e il controllo qualità",
+    "7. Organizar a coordenação BIM e o controlo da qualidade",
+    "7. BIM-Koordination und Qualitätsprüfung organisieren"
   ],
   "Les erreurs que je rencontre le plus souvent": [
     "The mistakes I encounter most often",
