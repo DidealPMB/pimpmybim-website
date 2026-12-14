@@ -35,10 +35,12 @@ function setup(locale) {
 test("rate-limit messages are localized in all six languages", () => {
   for (const locale of locales) {
     const context = setup(locale);
-    const actual = vm.runInContext("accountSecurityError({status:429,retryAfter:2,data:{}})", context);
-    const expected = translation("Trop de tentatives de connexion.", locale) + " " +
-      translation("Réessayez dans ", locale) + "2" + translation(" seconde(s).", locale);
-    assert.equal(actual, expected, locale);
+    for (const seconds of [1, 2]) {
+      const actual = vm.runInContext("accountSecurityError({status:429,retryAfter:" + seconds + ",data:{}})", context);
+      const expected = translation("Trop de tentatives de connexion.", locale) + " " +
+        translation("Réessayez dans ", locale) + seconds + translation(seconds === 1 ? " seconde." : " secondes.", locale);
+      assert.equal(actual, expected, locale + " (" + seconds + " seconds)");
+    }
   }
 });
 
