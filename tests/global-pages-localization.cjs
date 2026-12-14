@@ -55,15 +55,12 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
             });
             try {
               await page.goto('http://127.0.0.1:8765/' + item.path, { waitUntil: 'load' });
-              await page.waitForFunction(({ lang, locale, baselineMain, baselineDescription }) => {
-                const main = document.querySelector('main')?.innerText.trim() || '';
-                const description = document.querySelector('meta[name="description"]')?.content || '';
-                return document.documentElement.lang === lang &&
-                  document.querySelector('meta[property="og:locale"]')?.content === locale &&
-                  document.querySelector('meta[property="og:title"]')?.content === document.title &&
-                  !!description &&
-                  (lang === 'fr' || (main !== baselineMain && description !== baselineDescription));
-              }, { lang, locale: ogLocales[lang], baselineMain: baseline.main, baselineDescription: baseline.description });
+              await page.waitForFunction(({ lang, locale }) =>
+                document.documentElement.lang === lang &&
+                document.querySelector('meta[property="og:locale"]')?.content === locale,
+                { lang, locale: ogLocales[lang] },
+                { timeout: 5000 }
+              );
               if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro', { timeout: 5000 });
               if (item.path === 'updates.html') await page.waitForFunction(() => {
                 const value = document.querySelector('#ifcHistoryList')?.textContent.trim() || '';
@@ -74,6 +71,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 lang: document.documentElement.lang,
                 title: document.title,
                 description: document.querySelector('meta[name="description"]')?.content || '',
+                mainText: document.querySelector('main')?.innerText.trim() || '',
                 ogTitle: document.querySelector('meta[property="og:title"]')?.content || '',
                 ogLocale: document.querySelector('meta[property="og:locale"]')?.content || '',
                 menuLabel: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-label') || '',
@@ -144,7 +142,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                     return window.PMBTranslations?.[key]?.[index] || key;
                   };
                   return {
-                    intro: tr('The planned Free, Revit, IFC and BIM Suite offers are in pre-launch. Prices shown are indicative; online sales are not open yet.', 'Les offres Free, Revit, IFC et PMB BIM Suite sont en pré-lancement. Les tarifs affichés sont indicatifs; l’achat en ligne n’est pas encore ouvert.'),
+                    intro: tr('The planned Free, Revit, IFC and BIM Suite offers are in pre-launch. Prices shown are indicative; online sales are not open yet.', 'Les offres Free, Revit, IFC et PMB BIM Suite sont en pré-lancement. Les tarifs affichés sont indicatifs et l’achat en ligne n’est pas encore ouvert.'),
                     standalone: tr('Standalone Revit and IFC plans are planned. Online purchase will open with the public launch.', 'Les abonnements Revit et IFC séparés sont prévus. L’achat en ligne ouvrira avec le lancement public.'),
                     descriptions: [
                       tr('Planned free offer to explore the ecosystem.', 'Offre gratuite prévue pour découvrir l’écosystème.'),
@@ -167,6 +165,10 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               assert.ok(state.title);
               assert.ok(state.description);
               assert.equal(state.ogTitle, state.title);
+              if (lang !== 'fr') {
+                assert.notEqual(state.mainText, baseline.main, item.path + ': main content did not change from French');
+                assert.notEqual(state.description, baseline.description, item.path + ': meta description did not change from French');
+              }
               const menuLabels = { fr: 'Ouvrir le menu', en: 'Open menu', es: 'Abrir menú', it: 'Apri menu', pt: 'Abrir menu', de: 'Menü öffnen' };
               assert.equal(state.menuLabel, menuLabels[lang], 'Mobile menu accessible name');
               assert.equal(state.menuExpanded, 'false', 'Mobile menu initial expanded state');
