@@ -78,6 +78,8 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 ogLocale: document.querySelector('meta[property="og:locale"]')?.content || '',
                 menuLabel: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-label') || '',
                 menuExpanded: document.querySelector('.mobileMenuBtn')?.getAttribute('aria-expanded') || '',
+                languageLabel: document.querySelector('#langToggle')?.getAttribute('aria-label') || '',
+                languageOptions: [...document.querySelectorAll('#langToggle option')].map(option => option.value),
                 releasePlaceholder: document.querySelector('#releaseEmail')?.placeholder || '',
                 pricingIntro: document.querySelector('.pmbPricingIntro')?.textContent.trim() || '',
                 standaloneIntro: document.querySelector('.pmbStandalone .lead')?.textContent.trim() || '',
@@ -168,6 +170,9 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               const menuLabels = { fr: 'Ouvrir le menu', en: 'Open menu', es: 'Abrir menú', it: 'Apri menu', pt: 'Abrir menu', de: 'Menü öffnen' };
               assert.equal(state.menuLabel, menuLabels[lang], 'Mobile menu accessible name');
               assert.equal(state.menuExpanded, 'false', 'Mobile menu initial expanded state');
+              const languageLabels = { fr: 'Changer la langue', en: 'Change language', es: 'Cambiar idioma', it: 'Cambia lingua', pt: 'Alterar idioma', de: 'Sprache wechseln' };
+              assert.equal(state.languageLabel, languageLabels[lang], 'Language selector accessible name');
+              assert.deepEqual(state.languageOptions, locales, 'All six language options are available');
               if ((item.path === 'downloads.html' || item.path === 'faq.html') && lang !== 'fr') {
                 for (const entry of [...state.pageTranslations.text, ...state.pageTranslations.aria, ...state.pageTranslations.descriptions]) {
                   assert.ok(entry.available, item.path + ': missing UI translation for ' + entry.source);
