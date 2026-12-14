@@ -91,7 +91,7 @@
       top.className = "releaseRowTop";
       const badge = document.createElement("span");
       badge.className = "releaseTag";
-      badge.textContent = release.latest ? (en ? tr("Latest beta") : "Dernière bêta") : (en ? tr("Beta") : "Bêta");
+      badge.textContent = release.latest ? (en ? tr("Latest beta") : "Dernière bêta") : (en ? "Beta" : "Bêta");
       const title = document.createElement("h3");
       title.textContent = release.version;
       const notes = document.createElement("p");
