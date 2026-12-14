@@ -26,9 +26,9 @@ const releaseEmail=$('#releaseEmail');if(releaseEmail)releaseEmail.placeholder=l
  write('.viewerTop span:first-child',en?'PMB IFC PLATFORM · '+tr('Project / Building_A.ifc'):'PMB IFC PLATFORM · Projet / Building_A.ifc');
  write('.viewerTop .badge',en?tr('Analysis running · 84%'):'Analyse en cours · 84%');
  const issueLabels=en?['Critical','Warning','Info'].map(tr):['Critique','Avertissement','Info'];
- $('.issues .issue').forEach((el,i)=>{const node=[...el.childNodes].find(n=>n.nodeType===3);if(node)node.nodeValue=' '+(issueLabels[i]||'')});
+ $$('.issues .issue').forEach((el,i)=>{const node=[...el.childNodes].find(n=>n.nodeType===3);if(node)node.nodeValue=' '+(issueLabels[i]||'')});
  const propertyLabels=en?['Class','Name',null,'Rule profile','Status'].map(x=>x?tr(x):null):['Classe','Nom',null,'Profil de règle','Statut'];
- $('.sidepanel .prop').forEach((el,i)=>{if(propertyLabels[i]!==null&&propertyLabels[i]!==undefined){const node=[...el.childNodes].find(n=>n.nodeType===3);if(node)node.nodeValue=propertyLabels[i]}});
+ $$('.sidepanel .prop').forEach((el,i)=>{if(propertyLabels[i]!==null&&propertyLabels[i]!==undefined){const node=[...el.childNodes].find(n=>n.nodeType===3);if(node)node.nodeValue=propertyLabels[i]}});
  document.title=lang==='fr'?'Pimp My BIM — Revit Plugin & IFC Platform':tr('Pimp My BIM — Revit Plugin & IFC Platform');
  const logo=$('main img[alt="Logo Pimp My BIM"]');
  if(logo)logo.alt=lang==='fr'?'Logo Pimp My BIM':tr('Pimp My BIM logo');
