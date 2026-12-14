@@ -1158,3 +1158,12 @@ Object.assign(window.PMBTranslations,{
     "Verfügbare Softwareversionen, veröffentlichte Beta-Builds und offizielle Downloadlinks. Vorabversionen sind keine stabilen Versionen."
   ]
 });
+
+Object.assign(window.PMBTranslations, {
+  "Pimp My BIM IFC Platform demonstration": [
+    "Demostración de Pimp My BIM IFC Platform",
+    "Dimostrazione di Pimp My BIM IFC Platform",
+    "Demonstração da Pimp My BIM IFC Platform",
+    "Demonstration der Pimp My BIM IFC Platform"
+  ]
+});
