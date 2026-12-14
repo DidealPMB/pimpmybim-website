@@ -2,6 +2,7 @@
 const accountLocales=['fr','en','es','it','pt','de'];
 const accountLocale=()=>{const l=localStorage.getItem('pmb-site-lang')||(navigator.language||'fr').slice(0,2).toLowerCase();return accountLocales.includes(l)?l:'en';};
 const accountTr=s=>typeof s==='string'?(window.PMBAccountTranslations?.[s]?.[accountLocales.indexOf(accountLocale())-1]||s):s;
+const accountApiMessage=(message,fallback)=>{const key=typeof message==='string'?message.trim():'';return key&&Object.prototype.hasOwnProperty.call(window.PMBAccountTranslations||{},key)?accountTr(key):accountTr(fallback)};
 const API="";
 const SESSION_KEY="pmb-account-web-session-v1";
 let turnstileWidgetId=null;
@@ -621,7 +622,7 @@ $("forgotPasswordForm")?.addEventListener("submit",async e=>{
       method:"POST",
       body:JSON.stringify({email:$("forgotEmail").value.trim(),turnstileToken:captchaToken})
     });
-    showNotice(result.message||accountTr("Si un compte correspond à cette adresse, un lien de réinitialisation a été envoyé."),"success");
+    showNotice(accountApiMessage(result.message,"Si un compte correspond à cette adresse, un lien de réinitialisation a été envoyé."),"success");
     resetTurnstile()
   }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
@@ -648,7 +649,7 @@ function accountSecurityError(err){
   const code=get(err.data,"code","Code");
   if(err.status===429){
     const seconds=Number(err.retryAfter);
-    return "Trop de tentatives de connexion. "+(Number.isFinite(seconds)&&seconds>0?"Réessayez dans "+Math.ceil(seconds)+" seconde(s).":accountTr("Réessayez dans quelques instants."));
+    return accountTr("Trop de tentatives de connexion.")+(Number.isFinite(seconds)&&seconds>0?accountTr("Réessayez dans ")+Math.ceil(seconds)+accountTr(" seconde(s)."):" "+accountTr("Réessayez dans quelques instants."));
   }
   if(code==="PASSWORD_TOO_COMMON"||code==="PASSWORD_COMPROMISED")return accountTr("Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.");
   if(code==="REGISTRATION_TEMPORARILY_DISABLED")return accountTr("Les inscriptions sont temporairement suspendues.");
@@ -657,7 +658,7 @@ function accountSecurityError(err){
   const errors=get(err.data,"errors","Errors")||{};
   if(code==="TERMS_NOT_ACCEPTED"||code==="TERMS_VERSION_INVALID"||Object.keys(errors).some(key=>/^(acceptedTerms|termsVersion)$/i.test(key)))return accountTr("Les conditions d’utilisation doivent être acceptées dans leur version actuelle. Rechargez la page.");
   if(Object.keys(errors).some(key=>/^(password|newPassword)$/i.test(key)))return accountTr("Le mot de passe ne respecte pas les critères indiqués.");
-  return err.message;
+  return accountTr("Une erreur inattendue est survenue. Réessayez ultérieurement.");
 }
 
 function setupPasswordGuidance(){
@@ -760,14 +761,14 @@ $("registerForm")?.addEventListener("submit",async e=>{
       })
     });
     $("registerForm").reset();saveSession(null);switchAuth("login");
-    showNotice(result.message||accountTr("Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail."),"success")
+    showNotice(accountApiMessage(result.message,"Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail."),"success")
   }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
 });
 $("resendVerificationButton")?.addEventListener("click",async()=>{
   clearNotice();
   const email=$("loginEmail").value.trim();
-  if(!email){showNotice("Saisissez votre adresse e-mail dans le champ de connexion.","error");$("loginEmail").focus();return}
+  if(!email){showNotice(accountTr("Saisissez votre adresse e-mail dans le champ de connexion."),"error");$("loginEmail").focus();return}
   if(turnstileAction!=="resend"){
     setTurnstileMode("resend");
     showNotice(accountTr("Complétez la vérification anti-robot, puis cliquez à nouveau sur « Renvoyer le lien »."),"");
@@ -781,7 +782,7 @@ $("resendVerificationButton")?.addEventListener("click",async()=>{
       method:"POST",
       body:JSON.stringify({email,turnstileToken:captchaToken})
     });
-    showNotice(result.message||accountTr("Si cette adresse peut être vérifiée, un lien vient d'être envoyé."),"success");
+    showNotice(accountApiMessage(result.message,"Si cette adresse peut être vérifiée, un lien vient d'être envoyé."),"success");
     resetTurnstile()
   }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
   finally{setBusy(authView,false)}
