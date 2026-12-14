@@ -77,3 +77,8 @@ test("downloads and FAQ data attributes resolve to global UI dictionary keys", (
     }
   }
 });
+
+test("homepage uses the plural DOM helper for collection iteration", () => {
+  const source = read("../app.js");
+  assert.doesNotMatch(source, /(^|[^$])\$\([^)]*\)\.(?:forEach|map|filter)/);
+});
