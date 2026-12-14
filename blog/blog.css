@@ -8,3 +8,10 @@
 
 /* Older blog templates also contain unclassified tables in .tableWrap. */
 .blogBody main .articleContent .tableWrap{min-width:0;max-width:100%;overflow-x:auto}.blogBody main .articleContent table{width:100%;max-width:100%;table-layout:fixed}.blogBody main .articleContent th,.blogBody main .articleContent td{overflow-wrap:anywhere;white-space:normal}@media(max-width:700px){.blogBody main .articleContent th,.blogBody main .articleContent td{padding:8px;font-size:12px}}
+
+/* Legacy article sidebar: give localized TOC links the same wrapping layout as .toc. */
+.blogBody main .tocCard{min-width:0;max-width:100%;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.blogBody main .tocCard strong{display:block;font-size:12px;letter-spacing:.09em;text-transform:uppercase;overflow-wrap:anywhere}
+.blogBody main .tocCard a{display:block;min-width:0;max-width:100%;color:var(--muted);font-size:13px;line-height:1.45;padding:8px 0;border-bottom:1px solid color-mix(in srgb,var(--line) 75%,transparent);white-space:normal;overflow-wrap:anywhere}
+.blogBody main .tocCard a:last-child{border-bottom:0}.blogBody main .tocCard a:hover{color:var(--text)}
+.blogBody main .articleContent,.blogBody main .articleAside,.blogBody main .articleNav a,.blogBody main .articleFooterNav a{min-width:0;overflow-wrap:anywhere}
