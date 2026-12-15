@@ -6,8 +6,8 @@ export async function onRequestGet() {
   const options = { headers: { "Cache-Control": "no-store" } };
   try {
     const upstream = await fetch(manifestUrl, {
-      redirect: "error",
-      cache: "no-store",
+      redirect: "manual",
+      cf: { cacheTtl: 0 },
     });
     if (upstream.status === 404) return new Response(null, { ...options, status: 404 });
     if (!upstream.ok) throw new Error("Release storage unavailable");
