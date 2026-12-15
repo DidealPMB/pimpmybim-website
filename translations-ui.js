@@ -251,6 +251,24 @@ window.PMBTranslations = {
     "Objetivo: Revit 2023–2027",
     "Ziel: Revit 2023–2027"
   ],
+  "Compatible builds: Revit 2023–2027": [
+    "Compilaciones compatibles: Revit 2023–2027",
+    "Build compatibili: Revit 2023–2027",
+    "Compilações compatíveis: Revit 2023–2027",
+    "Kompatible Builds: Revit 2023–2027"
+  ],
+  "Native validation: Revit 2023": [
+    "Validación nativa: Revit 2023",
+    "Validazione nativa: Revit 2023",
+    "Validação nativa: Revit 2023",
+    "Native Validierung: Revit 2023"
+  ],
+  "Download Revit Beta 01": [
+    "Descargar Revit Beta 01",
+    "Scarica Revit Beta 01",
+    "Transferir Revit Beta 01",
+    "Revit Beta 01 herunterladen"
+  ],
   "Download not yet available": [
     "Descarga aún no disponible",
     "Download non ancora disponibile",
@@ -316,6 +334,24 @@ window.PMBTranslations = {
     "Automatizza le attività di produzione, gestisci viste e tavole e verifica i dati BIM direttamente in Autodesk Revit.",
     "Automatize tarefas de produção, gira vistas e folhas e verifique dados BIM diretamente no Autodesk Revit.",
     "Produktionsaufgaben automatisieren, Ansichten und Pläne verwalten und BIM-Daten direkt in Autodesk Revit prüfen."
+  ],
+  "Universal Windows installer for Autodesk Revit 2023 to 2027, reserved for active PMB Revit BETA accounts.": [
+    "Instalador universal de Windows para Autodesk Revit 2023 a 2027, reservado a cuentas PMB Revit BETA activas.",
+    "Installer Windows universale per Autodesk Revit dal 2023 al 2027, riservato agli account PMB Revit BETA attivi.",
+    "Instalador universal do Windows para Autodesk Revit 2023 a 2027, reservado a contas PMB Revit BETA ativas.",
+    "Universelles Windows-Installationsprogramm für Autodesk Revit 2023 bis 2027, nur für aktive PMB-Revit-BETA-Konten."
+  ],
+  "Seven profiles are compiled. Revit 2023 was tested natively; Revit 2024–2027 remain compile-only on this workstation.": [
+    "Se han compilado siete perfiles. Revit 2023 se probó de forma nativa; Revit 2024–2027 solo se validaron por compilación en este equipo.",
+    "Sono stati compilati sette profili. Revit 2023 è stato testato nativamente; Revit 2024–2027 restano validati solo tramite compilazione su questa postazione.",
+    "Foram compilados sete perfis. O Revit 2023 foi testado nativamente; o Revit 2024–2027 permanece validado apenas por compilação neste computador.",
+    "Sieben Profile wurden kompiliert. Revit 2023 wurde nativ getestet; Revit 2024–2027 sind auf diesem Rechner nur durch Kompilierung validiert."
+  ],
+  "An active PMB Revit BETA licence is required.": [
+    "Se requiere una licencia PMB Revit BETA activa.",
+    "È necessaria una licenza PMB Revit BETA attiva.",
+    "É necessária uma licença PMB Revit BETA ativa.",
+    "Eine aktive PMB-Revit-BETA-Lizenz ist erforderlich."
   ],
   "Last tested beta: 1.1.0-beta.38 (Revit 2023).": [
     "Última beta probada: 1.1.0-beta.38 (Revit 2023).",

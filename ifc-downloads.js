@@ -4,6 +4,7 @@ const SESSION_KEY = "pmb-account-web-session-v1";
 const requestedVersion = new URLSearchParams(location.search).get("version");
 const versionPattern = /^\d+\.\d+\.\d+(?:-[\w.-]+)?$/;
 const LOGIN_URL = "/account.html?returnTo=downloads" + (requestedVersion && versionPattern.test(requestedVersion) ? "&version=" + encodeURIComponent(requestedVersion) : "");
+let currentAccountProfile = null;
 function readSession() {
   try { return JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null"); }
   catch { return null; }
@@ -33,8 +34,17 @@ async function checkSession() {
   if (response.status === 401 || response.status === 403 || response.status === 404) return false;
   if (!response.ok) throw new Error("Session service unavailable");
   const accountProfile = await response.json();
-  return String(accountProfile?.status ?? accountProfile?.Status ?? "").toLowerCase() === "active"
+  const active = String(accountProfile?.status ?? accountProfile?.Status ?? "").toLowerCase() === "active"
     && (accountProfile?.emailVerified ?? accountProfile?.EmailVerified) === true;
+  currentAccountProfile = active ? accountProfile : null;
+  return active;
+}
+function hasActiveRevitBetaAccess(profile = currentAccountProfile) {
+  const licenses = profile?.licenses ?? profile?.Licenses;
+  return Array.isArray(licenses) && licenses.some(license =>
+    String(license?.productCode ?? license?.ProductCode ?? "").toUpperCase() === "PMB-REVIT"
+      && String(license?.status ?? license?.Status ?? "").toLowerCase() === "active"
+      && (license?.isBetaAccess ?? license?.IsBetaAccess) === true);
 }
 async function requireSession() {
   if (await checkSession()) return true;
@@ -65,6 +75,50 @@ async function showIfcRelease() {
     };
   } catch { version.textContent = (downloadEnglish() ? pmbTr("Download temporarily unavailable. Please try again later.") : "Téléchargement temporairement indisponible. Réessayez plus tard."); }
 }
+async function showRevitRelease() {
+  const link = document.getElementById("revitReleaseLink");
+  const version = document.getElementById("revitReleaseVersion");
+  const status = document.getElementById("revitInstallerStatus");
+  const sha = document.getElementById("revitReleaseSha");
+  link.removeAttribute("href");
+  link.setAttribute("aria-disabled", "true");
+  try {
+    const response = await fetch("/api/updates/revit-latest", { cache: "no-store" });
+    if (!response.ok) throw new Error("Release unavailable");
+    const release = await response.json();
+    const expectedUrl = `https://download.pimpmybim.fr/revit/beta/${release.version}/PMB-Revit-Plugin-Beta-01-Setup.exe`;
+    if (release.commercialName !== "PMB Revit Plugin — Beta 01" || !versionPattern.test(release.version)
+        || release.compatibility !== "Revit 2023–2027" || release.downloadUrl !== expectedUrl
+        || !/^[a-f0-9]{64}$/i.test(release.sha256)) throw new Error("Invalid release");
+    version.textContent = `${release.commercialName} · ${release.version}`;
+    sha.textContent = release.sha256.toLowerCase();
+    if (!hasActiveRevitBetaAccess()) {
+      status.textContent = downloadEnglish()
+        ? pmbTr("An active PMB Revit BETA licence is required.")
+        : "Une licence PMB Revit BÊTA active est nécessaire.";
+      return;
+    }
+    link.href = "/downloads.html#revit";
+    link.removeAttribute("aria-disabled");
+    link.onclick = async event => {
+      event.preventDefault();
+      try {
+        if (await requireSession() && hasActiveRevitBetaAccess()) location.assign(release.downloadUrl);
+        else status.textContent = downloadEnglish()
+          ? pmbTr("An active PMB Revit BETA licence is required.")
+          : "Une licence PMB Revit BÊTA active est nécessaire.";
+      } catch {
+        status.textContent = downloadEnglish()
+          ? pmbTr("Unable to verify your session. Please try again.")
+          : "Impossible de vérifier votre session. Réessayez.";
+      }
+    };
+  } catch {
+    version.textContent = downloadEnglish()
+      ? pmbTr("Download temporarily unavailable. Please try again later.")
+      : "Téléchargement temporairement indisponible. Réessayez plus tard.";
+  }
+}
 async function bootDownloads() {
   const content = document.getElementById("downloadContent");
   const gate = document.getElementById("downloadGate");
@@ -78,6 +132,7 @@ async function bootDownloads() {
     content.hidden = false;
     content.style.display = "";
     await showIfcRelease();
+    await showRevitRelease();
   } catch {
     document.getElementById("downloadGateMessage").textContent = (downloadEnglish() ? pmbTr("Unable to verify your connection. Refresh the page to try again.") : "Impossible de vérifier votre connexion. Actualisez la page pour réessayer.");
   }

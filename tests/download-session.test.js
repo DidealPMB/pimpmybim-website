@@ -13,6 +13,8 @@ function setup(session,fetch,search=""){
 }
 const token={accessToken:"example",refreshToken:"refresh"};
 const active={status:"Active",emailVerified:true};
+const revitBeta={...active,licenses:[{productCode:"PMB-REVIT",status:"Active",isBetaAccess:true}]};
+const revitRelease={commercialName:"PMB Revit Plugin — Beta 01",version:"1.1.0-beta.38",compatibility:"Revit 2023–2027",downloadUrl:"https://download.pimpmybim.fr/revit/beta/1.1.0-beta.38/PMB-Revit-Plugin-Beta-01-Setup.exe",sha256:"43b603dd691a5f5baadfea242c9e27872b3d31b9023aa36c7c429dee7f47add2"};
 test("anonymous visitor redirected with requested version preserved",async()=>{
  const h=setup(null,()=>assert.fail("anonymous fetch"),"?version=1.0.0-beta.2");
  await h.c.bootDownloads();assert.deepEqual(h.redirects,["/account.html?returnTo=downloads&version=1.0.0-beta.2"]);assert.equal(h.element("downloadContent").hidden,true);
@@ -45,4 +47,23 @@ test("release click rechecks account before redirecting to approved installer",a
 test("invalid installer URL is never enabled",async()=>{
  const h=setup(token,async(path)=>path==="/api/account/me"?Response.json(active):Response.json({channel:"beta",version:"1.0.0-beta.3",downloadUrl:"https://example.test/a.exe"}));
  await h.c.bootDownloads();assert.equal(h.element("ifcReleaseLink").attrs["aria-disabled"],"true");assert.equal(h.element("ifcReleaseLink").href,undefined);
+});
+test("active PMB Revit beta account can download the validated universal installer",async()=>{
+ const h=setup(token,async(path)=>{
+  if(path==="/api/account/me")return Response.json(revitBeta);
+  if(path==="/api/updates/revit-latest")return Response.json(revitRelease);
+  return Response.json({channel:"beta",version:"1.0.0-beta.3",downloadUrl:"https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.0.0-beta.3.exe"});
+ });
+ await h.c.bootDownloads();
+ assert.equal(h.element("revitReleaseLink").attrs["aria-disabled"],undefined);
+ assert.equal(h.element("revitReleaseSha").textContent,revitRelease.sha256);
+ await h.element("revitReleaseLink").onclick({preventDefault(){}});
+ assert.deepEqual(h.downloads,[revitRelease.downloadUrl]);
+});
+test("verified Free account cannot download the Revit beta installer",async()=>{
+ const free={...active,licenses:[]};
+ const h=setup(token,async(path)=>path==="/api/account/me"?Response.json(free):path==="/api/updates/revit-latest"?Response.json(revitRelease):Response.json({channel:"beta",version:"1.0.0-beta.3",downloadUrl:"https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.0.0-beta.3.exe"}));
+ await h.c.bootDownloads();
+ assert.equal(h.element("revitReleaseLink").attrs["aria-disabled"],"true");
+ assert.equal(h.downloads.length,0);
 });
