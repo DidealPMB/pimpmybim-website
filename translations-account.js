@@ -1,4 +1,39 @@
 window.PMBAccountTranslations = {
+  "{{count}} activation active": [
+    "{{count}} active activation",
+    "{{count}} activación activa",
+    "{{count}} attivazione attiva",
+    "{{count}} ativação ativa",
+    "{{count}} aktive Aktivierung"
+  ],
+  "{{count}} activations actives": [
+    "{{count}} active activations",
+    "{{count}} activaciones activas",
+    "{{count}} attivazioni attive",
+    "{{count}} ativações ativas",
+    "{{count}} aktive Aktivierungen"
+  ],
+  "Pour changer de poste, contactez le support. Le traitement peut prendre jusqu’à 24 heures.": [
+    "To change devices, contact support. Processing may take up to 24 hours.",
+    "Para cambiar de equipo, contacta con soporte. La gestión puede tardar hasta 24 horas.",
+    "Per cambiare dispositivo, contatta l’assistenza. La richiesta può richiedere fino a 24 ore.",
+    "Para mudar de dispositivo, contacte o suporte. O processamento pode demorar até 24 horas.",
+    "Um das Gerät zu wechseln, wenden Sie sich an den Support. Die Bearbeitung kann bis zu 24 Stunden dauern."
+  ],
+  "Aucune activation n’est enregistrée pour votre compte.": [
+    "There are no activations registered for your account.",
+    "No hay activaciones registradas para tu cuenta.",
+    "Non sono registrate attivazioni per il tuo account.",
+    "Não existem ativações registadas para a sua conta.",
+    "Für Ihr Konto sind keine Aktivierungen registriert."
+  ],
+  "Le détail des appareils est temporairement indisponible. Consultez le compteur d’activations de votre licence.": [
+    "Device details are temporarily unavailable. Check your license activation count.",
+    "Los detalles de los dispositivos no están disponibles temporalmente. Consulta el contador de activaciones de tu licencia.",
+    "I dettagli dei dispositivi sono temporaneamente non disponibili. Consulta il conteggio delle attivazioni della tua licenza.",
+    "Os detalhes dos dispositivos estão temporariamente indisponíveis. Consulte o contador de ativações da sua licença.",
+    "Die Gerätedetails sind vorübergehend nicht verfügbar. Prüfen Sie die Anzahl der Aktivierungen Ihrer Lizenz."
+  ],
   "Mon compte — Pimp My BIM": [
     "My account — Pimp My BIM",
     "Mi cuenta — Pimp My BIM",
