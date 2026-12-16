@@ -4223,12 +4223,12 @@ Object.assign(window.PMBDocTranslations, {
     "IFC Platform e serviços cloud",
     "IFC Platform und Cloud-Dienste"
   ],
-  "Lorsqu’une fonction nécessite l’envoi volontaire d’un IFC ou de données BIM vers une infrastructure distante, les conditions spécifiques devront préciser avant mise en production : hébergeur, localisation pertinente, finalité, catégories de données, durée de conservation, suppression, sauvegarde et mesures de sécurité réellement mises en œuvre.": [
-    "When a feature requires voluntary submission of an IFC or BIM data to remote infrastructure, specific terms must specify before production launch: hosting provider, relevant location, purpose, data categories, retention period, deletion, backup and security measures actually implemented.",
-    "Cuando una función requiere el envío voluntario de un IFC o datos BIM a infraestructura remota, las condiciones específicas deberán precisar antes de producción: proveedor de alojamiento, ubicación pertinente, finalidad, categorías de datos, plazo de conservación, eliminación, copias de seguridad y medidas de seguridad realmente implementadas.",
-    "Quando una funzione richiede l’invio volontario di un IFC o dati BIM a un’infrastruttura remota, le condizioni specifiche dovranno precisare prima della messa in produzione: hosting, ubicazione pertinente, finalità, categorie di dati, conservazione, cancellazione, backup e misure di sicurezza effettivamente attuate.",
-    "Quando uma função exige o envio voluntário de um IFC ou dados BIM para infraestrutura remota, as condições específicas deverão indicar antes da entrada em produção: alojamento, localização pertinente, finalidade, categorias de dados, prazo de conservação, eliminação, cópias de segurança e medidas de segurança efetivamente implementadas.",
-    "Erfordert eine Funktion die freiwillige Übermittlung einer IFC-Datei oder von BIM-Daten an entfernte Infrastruktur, müssen die besonderen Bedingungen vor Produktivbetrieb Folgendes festlegen: Hostinganbieter, relevanter Standort, Zweck, Datenkategorien, Speicherdauer, Löschung, Datensicherung und tatsächlich umgesetzte Sicherheitsmaßnahmen."
+  "PMB IFC Platform est une application Windows de bureau conçue pour traiter les maquettes IFC, les projets, les analyses et les exports sur le poste de l’utilisateur. Les services de compte, de licence et de mise à jour sont distincts des traitements BIM locaux. Toute future fonctionnalité nécessitant un transfert de données BIM vers un service distant devra faire l’objet d’une information spécifique avant son activation.": [
+    "PMB IFC Platform is a Windows desktop application designed to process IFC models, projects, analyses and exports on the user's computer. Account, licensing and update services are separate from local BIM processing. Any future feature requiring transfer of BIM data to a remote service must be specifically disclosed before activation.",
+    "PMB IFC Platform es una aplicación de escritorio Windows diseñada para procesar modelos IFC, proyectos, análisis y exportaciones en el equipo del usuario. Los servicios de cuenta, licencia y actualización son independientes del procesamiento BIM local. Toda futura función que requiera transferir datos BIM a un servicio remoto deberá informarse específicamente antes de su activación.",
+    "PMB IFC Platform è un’applicazione desktop Windows progettata per elaborare modelli IFC, progetti, analisi ed esportazioni sul computer dell’utente. I servizi di account, licenza e aggiornamento sono distinti dall’elaborazione BIM locale. Ogni futura funzionalità che richieda il trasferimento di dati BIM a un servizio remoto dovrà essere oggetto di un’informativa specifica prima dell’attivazione.",
+    "O PMB IFC Platform é uma aplicação Windows concebida para processar modelos IFC, projetos, análises e exportações no computador do utilizador. Os serviços de conta, licença e atualização são distintos do processamento BIM local. Qualquer futura funcionalidade que exija a transferência de dados BIM para um serviço remoto deverá ser objeto de informação específica antes da ativação.",
+    "PMB IFC Platform ist eine Windows-Desktop-Anwendung, die IFC-Modelle, Projekte, Analysen und Exporte auf dem Computer des Nutzers verarbeitet. Konto-, Lizenz- und Aktualisierungsdienste sind von der lokalen BIM-Verarbeitung getrennt. Über jede künftige Funktion, die BIM-Daten an einen entfernten Dienst überträgt, muss vor ihrer Aktivierung gesondert informiert werden."
   ],
   "Pas de promesse technique fictive": [
     "No fictitious technical promises",
@@ -4324,12 +4324,12 @@ Object.assign(window.PMBDocTranslations, {
     "Antes da abertura comercial",
     "Vor Vertriebsbeginn"
   ],
-  "À confirmer avant l’ouverture des ventes : immatriculation RCS actualisée et validation du numéro de TVA, durées de conservation, liste finale des sous-traitants, coordonnées contractuelles des hébergeurs et conditions B2B/B2C. Les clauses contractuelles finales méritent une validation juridique professionnelle avant les premières ventes.": [
-    "To be confirmed before sales open: updated RCS registration and VAT number validation, retention periods, final list of processors, contractual contact details of hosting providers and B2B/B2C terms. Final contractual clauses warrant professional legal review before the first sales.",
-    "Por confirmar antes de abrir las ventas: inscripción RCS actualizada y validación del número de IVA, plazos de conservación, lista final de encargados, datos contractuales de proveedores de alojamiento y condiciones B2B/B2C. Las cláusulas contractuales finales merecen revisión jurídica profesional antes de las primeras ventas.",
-    "Da confermare prima dell’apertura delle vendite: iscrizione RCS aggiornata e validazione del numero IVA, periodi di conservazione, elenco finale dei responsabili del trattamento, recapiti contrattuali degli hosting provider e condizioni B2B/B2C. Le clausole contrattuali finali meritano una verifica legale professionale prima delle prime vendite.",
-    "A confirmar antes da abertura das vendas: registo RCS atualizado e validação do número de IVA, prazos de conservação, lista final de subcontratantes, contactos contratuais dos prestadores de alojamento e condições B2B/B2C. As cláusulas contratuais finais merecem validação jurídica profissional antes das primeiras vendas.",
-    "Vor Vertriebsbeginn zu bestätigen: aktualisierte RCS-Registrierung und Validierung der Umsatzsteuer-ID, Speicherfristen, endgültige Liste der Auftragsverarbeiter, vertragliche Kontaktdaten der Hostinganbieter und B2B/B2C-Bedingungen. Die endgültigen Vertragsklauseln sollten vor den ersten Verkäufen professionell rechtlich geprüft werden."
+  "Avant l’ouverture de la bêta, les durées de conservation et les modalités de traitement des données personnelles doivent être validées, ainsi que les coordonnées des hébergeurs et les garanties applicables aux sous-traitants. Avant l’ouverture des ventes, le numéro de TVA et les conditions commerciales B2B/B2C doivent être confirmés.": [
+    "Before the beta opens, personal data retention and processing arrangements must be validated, along with hosting providers' contact details and applicable processor safeguards. Before sales open, the VAT number and B2B/B2C commercial terms must be confirmed.",
+    "Antes de abrir la beta, deben validarse los plazos de conservación y las modalidades de tratamiento de datos personales, así como los datos de contacto de los proveedores de alojamiento y las garantías aplicables a los encargados. Antes de abrir las ventas, deben confirmarse el número de IVA y las condiciones comerciales B2B/B2C.",
+    "Prima dell’apertura della beta devono essere convalidate le modalità di trattamento e conservazione dei dati personali, i recapiti dei fornitori di hosting e le garanzie applicabili ai responsabili del trattamento. Prima dell’apertura delle vendite devono essere confermati il numero IVA e le condizioni commerciali B2B/B2C.",
+    "Antes da abertura da beta, devem ser validados os prazos de conservação e as modalidades de tratamento dos dados pessoais, bem como os contactos dos prestadores de alojamento e as garantias aplicáveis aos subcontratantes. Antes da abertura das vendas, devem ser confirmados o número de IVA e as condições comerciais B2B/B2C.",
+    "Vor Öffnung der Beta müssen die Speicherfristen und die Modalitäten der Verarbeitung personenbezogener Daten sowie die Kontaktdaten der Hostinganbieter und die einschlägigen Garantien der Auftragsverarbeiter geprüft werden. Vor Vertriebsbeginn sind die Umsatzsteuer-ID und die B2B/B2C-Geschäftsbedingungen zu bestätigen."
   ]
 });
 
@@ -4368,6 +4368,20 @@ Object.assign(window.PMBDocTranslations, {
     "65 rue de la Chasse, 93130 Noisy-le-Sec, France",
     "65 rue de la Chasse, 93130 Noisy-le-Sec, France",
     "65 rue de la Chasse, 93130 Noisy-le-Sec, France"
+  ],
+  "RCS :": [
+    "Trade and Companies Register (RCS):",
+    "Registro mercantil francés (RCS):",
+    "Registro delle imprese francese (RCS):",
+    "Registo comercial francês (RCS):",
+    "Französisches Handels- und Gesellschaftsregister (RCS):"
+  ],
+  "891 644 940 R.C.S. Bobigny": [
+    "891 644 940 R.C.S. Bobigny",
+    "891 644 940 R.C.S. Bobigny",
+    "891 644 940 R.C.S. Bobigny",
+    "891 644 940 R.C.S. Bobigny",
+    "891 644 940 R.C.S. Bobigny"
   ],
   "SIREN :": [
     "SIREN :",
