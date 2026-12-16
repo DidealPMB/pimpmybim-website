@@ -3790,12 +3790,12 @@ Object.assign(window.PMBDocTranslations, {
     "Conservação",
     "Speicherdauer"
   ],
-  "Les données personnelles ne sont pas conservées indéfiniment. Une durée ou un critère de conservation doit être défini pour chaque traitement. Les durées exactes de conservation par catégorie de données doivent encore être formalisées avant l’ouverture commerciale complète. Les données de session et de sécurité ne sont conservées que pour la durée nécessaire à leur finalité technique et contractuelle.": [
-    "Personal data are not retained indefinitely. A retention period or criterion must be defined for each processing activity. Exact retention periods by data category still need to be formalised before full commercial launch. Session and security data are retained only as long as necessary for their technical and contractual purpose.",
-    "Los datos personales no se conservan indefinidamente. Debe definirse un plazo o criterio de conservación para cada tratamiento. Los plazos exactos por categoría aún deben formalizarse antes de la apertura comercial completa. Los datos de sesión y seguridad solo se conservan durante el tiempo necesario para su finalidad técnica y contractual.",
-    "I dati personali non sono conservati indefinitamente. Per ogni trattamento deve essere definito un periodo o criterio di conservazione. I periodi esatti per categoria devono ancora essere formalizzati prima della piena apertura commerciale. I dati di sessione e sicurezza sono conservati solo per il tempo necessario alla finalità tecnica e contrattuale.",
-    "Os dados pessoais não são conservados indefinidamente. Deve ser definido um prazo ou critério de conservação para cada tratamento. Os prazos exatos por categoria ainda devem ser formalizados antes da abertura comercial completa. Os dados de sessão e segurança são conservados apenas durante o tempo necessário à finalidade técnica e contratual.",
-    "Personenbezogene Daten werden nicht unbegrenzt gespeichert. Für jede Verarbeitung muss eine Speicherdauer oder ein Kriterium festgelegt werden. Die genauen Fristen je Datenkategorie sind vor dem vollständigen Vertriebsstart noch zu formalisieren. Sitzungs- und Sicherheitsdaten werden nur so lange gespeichert, wie es für ihren technischen und vertraglichen Zweck erforderlich ist."
+  "La conservation des données de compte et de licence est liée à la gestion de l’accès au service, aux droits de licence et aux demandes de support. Les jetons de session et de licence ont une durée de validité propre ; leur expiration ne signifie pas nécessairement leur effacement immédiat des systèmes. Les délais de purge des comptes inactifs, journaux et sauvegardes restent à valider avant la diffusion externe de la bêta. Une demande d’effacement peut être adressée au contact indiqué ci-dessous.": [
+    "Retention of account and licence data is linked to service access management, licence entitlements and support requests. Session and licence tokens have their own validity periods; expiry does not necessarily mean immediate deletion from systems. Purge periods for inactive accounts, logs and backups remain to be validated before external beta distribution. Erasure requests may be sent to the contact listed below.",
+    "La conservación de los datos de cuenta y licencia está vinculada a la gestión del acceso, los derechos de licencia y las solicitudes de soporte. Los tokens de sesión y licencia tienen su propio periodo de validez; su caducidad no implica necesariamente su eliminación inmediata. Los plazos de eliminación de cuentas inactivas, registros y copias de seguridad quedan pendientes de validación antes de la distribución externa de la beta. Las solicitudes de supresión pueden enviarse al contacto indicado más abajo.",
+    "La conservazione dei dati di account e licenza è legata alla gestione dell’accesso, ai diritti di licenza e alle richieste di assistenza. I token di sessione e licenza hanno una durata propria; la scadenza non implica necessariamente la cancellazione immediata. I termini di cancellazione di account inattivi, log e backup devono essere convalidati prima della distribuzione esterna della beta. Le richieste di cancellazione possono essere inviate al contatto indicato di seguito.",
+    "A conservação dos dados de conta e licença está ligada à gestão do acesso, aos direitos de licença e aos pedidos de suporte. Os tokens de sessão e licença têm prazos de validade próprios; a expiração não implica necessariamente a eliminação imediata. Os prazos de eliminação de contas inativas, registos e cópias de segurança devem ser validados antes da distribuição externa da beta. Os pedidos de apagamento podem ser enviados ao contacto indicado abaixo.",
+    "Die Speicherung von Konto- und Lizenzdaten hängt mit der Zugangsverwaltung, Lizenzrechten und Supportanfragen zusammen. Sitzungs- und Lizenz-Token haben eigene Gültigkeitsfristen; ihr Ablauf bedeutet nicht zwingend eine sofortige Löschung. Löschfristen für inaktive Konten, Protokolle und Sicherungen müssen vor der externen Betaverteilung noch geprüft werden. Löschanträge können an den unten genannten Kontakt gerichtet werden."
   ],
   "Destinataires, sous-traitants et transferts": [
     "Recipients, processors and transfers",
@@ -4230,12 +4230,12 @@ Object.assign(window.PMBDocTranslations, {
     "O PMB IFC Platform é uma aplicação Windows concebida para processar modelos IFC, projetos, análises e exportações no computador do utilizador. Os serviços de conta, licença e atualização são distintos do processamento BIM local. Qualquer futura funcionalidade que exija a transferência de dados BIM para um serviço remoto deverá ser objeto de informação específica antes da ativação.",
     "PMB IFC Platform ist eine Windows-Desktop-Anwendung, die IFC-Modelle, Projekte, Analysen und Exporte auf dem Computer des Nutzers verarbeitet. Konto-, Lizenz- und Aktualisierungsdienste sind von der lokalen BIM-Verarbeitung getrennt. Über jede künftige Funktion, die BIM-Daten an einen entfernten Dienst überträgt, muss vor ihrer Aktivierung gesondert informiert werden."
   ],
-  "Pas de promesse technique fictive": [
-    "No fictitious technical promises",
-    "Sin promesas técnicas ficticias",
-    "Nessuna promessa tecnica fittizia",
-    "Sem promessas técnicas fictícias",
-    "Keine fiktiven technischen Zusagen"
+  "Hébergement et protection des données": [
+    "Hosting and data protection",
+    "Alojamiento y protección de datos",
+    "Hosting e protezione dei dati",
+    "Alojamento e proteção de dados",
+    "Hosting und Datenschutz"
   ],
   "Pimp My BIM n’annonce pas d’hébergement en France ou dans l’UE, de chiffrement déterminé, de sauvegarde garantie ou de suppression sous un délai précis tant que ces caractéristiques n’ont pas été effectivement déployées et vérifiées.": [
     "Pimp My BIM does not claim hosting in France or the EU, specific encryption, guaranteed backup or deletion within a defined period until these characteristics have actually been deployed and verified.",
@@ -4317,19 +4317,19 @@ Object.assign(window.PMBDocTranslations, {
     "Aplica-se a lei francesa, sem prejuízo das normas imperativas aplicáveis à contraparte. As cláusulas definitivas de jurisdição serão adaptadas ao estatuto profissional ou de consumidor do cliente.",
     "Es gilt französisches Recht vorbehaltlich der für den Vertragspartner geltenden zwingenden Vorschriften. Die endgültigen Gerichtsstandsklauseln werden an den Status des Kunden als Unternehmer oder Verbraucher angepasst."
   ],
-  "Avant l’ouverture commerciale": [
-    "Before commercial launch",
-    "Antes de la apertura comercial",
-    "Prima dell’apertura commerciale",
-    "Antes da abertura comercial",
-    "Vor Vertriebsbeginn"
+  "Disponibilité des offres": [
+    "Availability of offers",
+    "Disponibilidad de las ofertas",
+    "Disponibilità delle offerte",
+    "Disponibilidade das ofertas",
+    "Verfügbarkeit der Angebote"
   ],
-  "Avant l’ouverture de la bêta, les durées de conservation et les modalités de traitement des données personnelles doivent être validées, ainsi que les coordonnées des hébergeurs et les garanties applicables aux sous-traitants. Avant l’ouverture des ventes, le numéro de TVA et les conditions commerciales B2B/B2C doivent être confirmés.": [
-    "Before the beta opens, personal data retention and processing arrangements must be validated, along with hosting providers' contact details and applicable processor safeguards. Before sales open, the VAT number and B2B/B2C commercial terms must be confirmed.",
-    "Antes de abrir la beta, deben validarse los plazos de conservación y las modalidades de tratamiento de datos personales, así como los datos de contacto de los proveedores de alojamiento y las garantías aplicables a los encargados. Antes de abrir las ventas, deben confirmarse el número de IVA y las condiciones comerciales B2B/B2C.",
-    "Prima dell’apertura della beta devono essere convalidate le modalità di trattamento e conservazione dei dati personali, i recapiti dei fornitori di hosting e le garanzie applicabili ai responsabili del trattamento. Prima dell’apertura delle vendite devono essere confermati il numero IVA e le condizioni commerciali B2B/B2C.",
-    "Antes da abertura da beta, devem ser validados os prazos de conservação e as modalidades de tratamento dos dados pessoais, bem como os contactos dos prestadores de alojamento e as garantias aplicáveis aos subcontratantes. Antes da abertura das vendas, devem ser confirmados o número de IVA e as condições comerciais B2B/B2C.",
-    "Vor Öffnung der Beta müssen die Speicherfristen und die Modalitäten der Verarbeitung personenbezogener Daten sowie die Kontaktdaten der Hostinganbieter und die einschlägigen Garantien der Auftragsverarbeiter geprüft werden. Vor Vertriebsbeginn sind die Umsatzsteuer-ID und die B2B/B2C-Geschäftsbedingungen zu bestätigen."
+  "Les accès gratuits et les versions bêta sont distincts des abonnements payants. Les achats en ligne ne sont pas ouverts. Les conditions commerciales applicables seront communiquées avant toute souscription payante.": [
+    "Free access and beta versions are separate from paid subscriptions. Online purchases are not available. Applicable commercial terms will be provided before any paid subscription.",
+    "Los accesos gratuitos y las versiones beta son independientes de las suscripciones de pago. Las compras en línea no están disponibles. Las condiciones comerciales aplicables se comunicarán antes de cualquier suscripción de pago.",
+    "Gli accessi gratuiti e le versioni beta sono distinti dagli abbonamenti a pagamento. Gli acquisti online non sono disponibili. Le condizioni commerciali applicabili saranno comunicate prima di qualsiasi sottoscrizione a pagamento.",
+    "Os acessos gratuitos e as versões beta são distintos das subscrições pagas. As compras online não estão disponíveis. As condições comerciais aplicáveis serão comunicadas antes de qualquer subscrição paga.",
+    "Kostenlose Zugänge und Betaversionen sind von kostenpflichtigen Abonnements getrennt. Onlinekäufe sind nicht verfügbar. Die geltenden Geschäftsbedingungen werden vor Abschluss eines kostenpflichtigen Abonnements mitgeteilt."
   ]
 });
 
@@ -5638,5 +5638,22 @@ Object.assign(window.PMBDocTranslations, {
     "Interfaccia di Codification Manager",
     "Interface de Codification Manager",
     "Oberfläche von Codification Manager"
+  ]
+});
+
+Object.assign(window.PMBDocTranslations, {
+  "Versions bêta et accès de test": [
+    "Beta versions and test access",
+    "Versiones beta y acceso de prueba",
+    "Versioni beta e accesso di prova",
+    "Versões beta e acesso de teste",
+    "Betaversionen und Testzugang"
+  ],
+  "Les versions bêta sont destinées à l’évaluation et peuvent comporter des anomalies ou des fonctions incomplètes. Les droits de test sont limités aux conditions et à la durée communiquées lors de leur attribution. L’accès bêta gratuit ne constitue pas un abonnement payant et ne donne lieu à aucun renouvellement payant automatique. La souscription à une offre payante nécessite une démarche distincte. L’utilisateur doit conserver ses fichiers et sauvegardes indépendamment de la durée de sa licence.": [
+    "Beta versions are intended for evaluation and may contain errors or incomplete features. Test entitlements are limited to the terms and period communicated when granted. Free beta access is not a paid subscription and does not trigger automatic paid renewal. A paid subscription requires a separate action. Users must retain their files and backups independently of their licence period.",
+    "Las versiones beta se destinan a la evaluación y pueden contener errores o funciones incompletas. Los derechos de prueba se limitan a las condiciones y al plazo comunicados al concederlos. El acceso beta gratuito no constituye una suscripción de pago ni genera una renovación de pago automática. La contratación de una oferta de pago requiere una acción independiente. El usuario debe conservar sus archivos y copias de seguridad con independencia del plazo de su licencia.",
+    "Le versioni beta sono destinate alla valutazione e possono contenere errori o funzionalità incomplete. I diritti di prova sono limitati alle condizioni e alla durata comunicate al momento dell’assegnazione. L’accesso beta gratuito non costituisce un abbonamento a pagamento e non comporta rinnovi automatici a pagamento. La sottoscrizione di un’offerta a pagamento richiede un’azione distinta. L’utente deve conservare i propri file e backup indipendentemente dalla durata della licenza.",
+    "As versões beta destinam-se à avaliação e podem conter erros ou funcionalidades incompletas. Os direitos de teste limitam-se às condições e à duração comunicadas na atribuição. O acesso beta gratuito não constitui uma subscrição paga nem implica renovação paga automática. A adesão a uma oferta paga exige uma ação distinta. O utilizador deve conservar os seus ficheiros e cópias de segurança independentemente da duração da licença.",
+    "Betaversionen dienen der Evaluierung und können Fehler oder unvollständige Funktionen enthalten. Testrechte sind auf die bei der Vergabe mitgeteilten Bedingungen und die Dauer begrenzt. Kostenloser Betazugang ist kein kostenpflichtiges Abonnement und löst keine automatische kostenpflichtige Verlängerung aus. Ein kostenpflichtiges Abonnement erfordert einen gesonderten Schritt. Nutzer müssen ihre Dateien und Sicherungen unabhängig von der Lizenzdauer aufbewahren."
   ]
 });
