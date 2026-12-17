@@ -452,18 +452,23 @@ function renderFeatures(profile, entitlement){
 }
 function renderDevices(devices){
   const root=$("deviceList");root.innerHTML="";
-  const list=Array.isArray(devices)?devices:[];
+  const available=Array.isArray(devices);
+  const list=available?devices:[];
+  const activeCount=list.filter(device=>get(device,"isActive","IsActive")===true).length;
+  $("activationBadge").textContent=available?accountTr(activeCount===1?"{{count}} activation active":"{{count}} activations actives").replace("{{count}}",String(activeCount)):"—";
   if(!list.length){
     const empty=document.createElement("div");empty.className="accountDeviceEmpty";
     const icon=document.createElement("span");icon.className="accountDeviceEmptyIcon";icon.setAttribute("aria-hidden","true");icon.textContent="⌘";
-    const title=document.createElement("strong");title.textContent=accountTr("Détail des appareils indisponible");
-    const detail=document.createElement("span");detail.textContent=accountTr("Le détail des appareils n’est pas encore accessible dans le portail. Consultez le compteur d’activations de votre licence.");
+    const title=document.createElement("strong");title.textContent=accountTr(available?"Aucun appareil à afficher.":"Détail des appareils indisponible");
+    const detail=document.createElement("span");detail.textContent=accountTr(available?"Aucune activation n’est enregistrée pour votre compte.":"Le détail des appareils est temporairement indisponible. Consultez le compteur d’activations de votre licence.");
     empty.append(icon,title,detail);root.append(empty);return
   }
   list.forEach(device=>{
-    const active=Boolean(get(device,"isActive","IsActive"));
+    const active=get(device,"isActive","IsActive")===true;
     const name=get(device,"machineName","MachineName")||accountTr("Appareil sans nom");
     const plan=get(device,"planCode","PlanCode")||"—";
+    const productCode=get(device,"productCode","ProductCode")||"—";
+    const product=productNames.get(productCode)||productCode;
     const activated=get(device,"activatedAtUtc","ActivatedAtUtc");
     const deactivated=get(device,"deactivatedAtUtc","DeactivatedAtUtc");
     const row=document.createElement("div");row.className="accountDevice";
@@ -472,7 +477,8 @@ function renderDevices(devices){
     const meta=document.createElement("div");meta.className="accountDeviceMeta";
     const planMeta=document.createElement("span");planMeta.textContent=accountTr("Plan ")+plan;
     const dateMeta=document.createElement("span");dateMeta.textContent=active?accountTr("Activé le ")+formatDate(activated):accountTr("Désactivé le ")+formatDate(deactivated);
-    meta.append(planMeta,dateMeta);info.append(title,meta);
+    const productMeta=document.createElement("span");productMeta.textContent=product;
+    meta.append(productMeta,planMeta,dateMeta);info.append(title,meta);
     const status=document.createElement("span");status.className="accountDeviceStatus "+(active?"active":"inactive");status.textContent=accountTr(active?"Actif":"Inactif");
     row.append(info,status);root.appendChild(row)
   })
@@ -545,9 +551,20 @@ function renderLicenseSummaries(profile){
     root.append(section);
   }
 }
+// The devices endpoint is optional during the API rollout. Never block account access if it fails.
+async function loadAccountDevices(){
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),5000);
+  try{
+    const devices=await authorized("/api/account/devices",{cache:"no-store",signal:controller.signal});
+    return Array.isArray(devices)?devices:null;
+  }catch{return null}
+  finally{clearTimeout(timeout)}
+}
 async function loadDashboard(){
   clearNotice();
   const profile=await activeProfile();
+  const devices=await loadAccountDevices();
   const licenses=get(profile,"licenses","Licenses");
   if(Array.isArray(licenses)&&licenses.length){
     const platform=licenses.filter(item=>item.productCode==="PMB-PLATFORM");
@@ -563,14 +580,14 @@ async function loadDashboard(){
       licenseStatus:({Active:accountTr("Licence active"),Expired:accountTr("Licence expirée"),Revoked:accountTr("Licence révoquée")})[license.status]||license.status,
       expiresAtUtc:license.expiresAtUtc,
       activations:{active:license.activeActivations,max:license.maxActivations}
-    },[]);
+    },devices);
     return true;
   }
-  if(Array.isArray(licenses)&&!licenses.length){renderDashboard(profile,null,[]);$("planName").textContent=accountTr("Compte gratuit");$("licenseStatus").textContent=accountTr("Aucune licence nominative");return true;}
+  if(Array.isArray(licenses)&&!licenses.length){renderDashboard(profile,null,devices);$("planName").textContent=accountTr("Compte gratuit");$("licenseStatus").textContent=accountTr("Aucune licence nominative");return true;}
   let ent=null;
   try{ent=await authorized("/api/account/entitlements")}
   catch(error){if(!isMachineIdRequired(error))throw error}
-  renderDashboard(profile,ent,[]);
+  renderDashboard(profile,ent,devices);
   if(!ent)showNotice(accountTr("Les détails de cette licence ne sont pas disponibles sur le portail."),"info");
   return Boolean(ent)
 }
