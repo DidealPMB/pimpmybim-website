@@ -1,50 +1,15 @@
 <!doctype html>
-<html lang="fr" data-theme="light">
-<head>
-<meta name="robots" content="noindex,nofollow">
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Pimp My BIM — démonstration produit.">
-  <title>Pimp My BIM — Product Demo</title>
-  <link rel="stylesheet" href="style.css?v=20260901-1">
-  <link rel="stylesheet" href="theme-v2.css?v=20260901-1">
-  <link rel="stylesheet" href="pro-pages.css?v=20260901-1">
-  <style>
-    .demoPage{padding:145px 0 110px;min-height:100vh;background:radial-gradient(circle at 75% 18%,color-mix(in srgb,var(--lime) 12%,transparent),transparent 32%)}
-    .demoHead{max-width:850px;margin:0 auto 34px;text-align:center}
-    .demoHead h1{font-size:clamp(44px,6vw,82px);line-height:.98;letter-spacing:-.055em;margin:14px 0 18px}
-    .demoHead p{font-size:18px;line-height:1.7;color:var(--muted);max-width:700px;margin:0 auto}
-    .demoFrame{max-width:1180px;margin:0 auto;border:1px solid var(--line);border-radius:26px;overflow:hidden;background:var(--graphite);box-shadow:0 34px 100px rgba(20,30,16,.18)}
-    .demoBar{height:54px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #263126;background:#101510;color:#b9c4b5;font-size:12px;font-weight:800;letter-spacing:.04em}
-    .demoBar strong{color:var(--lime)}
-    .demoFrame video{display:block;width:100%;height:auto;background:#050705;aspect-ratio:16/9;object-fit:contain}
-    .demoActions{display:flex;justify-content:center;gap:12px;margin-top:30px;flex-wrap:wrap}
-    @media(max-width:700px){.demoPage{padding-top:115px}.demoFrame{border-radius:18px}.demoBar{font-size:10px}.demoHead p{font-size:15px}}
-  </style>
-</head>
-<body>
-  <header></header>
-  <main class="demoPage">
-    <div class="wrap">
-      <div class="demoHead reveal">
-        <div class="kicker">PMB · PRODUCT DEMO</div>
-        <h1>Pimp My BIM en action.</h1>
-        <p>Une démonstration du produit directement dans le navigateur. Lancez la vidéo pour découvrir le workflow PMB.</p>
-      </div>
-      <div class="demoFrame reveal">
-        <div class="demoBar"><span>PMB-PI_DEMO</span><strong>DEMO</strong></div>
-        <video controls playsinline preload="metadata">
-          <source src="assets/videos/PMB-PI_DEMO.mp4" type="video/mp4">
-          Votre navigateur ne prend pas en charge la lecture vidéo HTML5.
-        </video>
-      </div>
-      <div class="demoActions reveal">
-        <a class="btn primary" href="downloads.html">Télécharger PMB →</a>
-        <a class="btn" href="index.html">Retour au site</a>
-      </div>
-    </div>
-  </main>
-  <script src="app.js?v=20261214-i18n12"></script>
-<script src="/translations-demo.js?v=20261214"></script><script src="/docs-i18n.js?v=20261212-blog"></script>
-</body>
-</html>
+<html lang="fr" data-theme="light"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-copy="demoPageTitle">Démonstrations — Pimp My BIM</title>
+<meta name="description" data-copy-content="demoDescription" content="Pimp My BIM — démonstrations IFC et Revit.">
+<link rel="canonical" href="https://pimpmybim.fr/demo">
+<meta property="og:title" content="Démonstrations — Pimp My BIM"><meta property="og:description" content="Pimp My BIM — démonstrations IFC et Revit.">
+<link rel="stylesheet" href="/style.css?v=20260901-1"><link rel="stylesheet" href="/theme-v2.css?v=20261129-account2"><link rel="stylesheet" href="/pro-pages.css?v=20260901-1">
+<link rel="stylesheet" href="/marketing.css?v=20261222-refonte1">
+</head><body class="marketing-page"><a class="mk-skip" href="#top"><span data-copy="skip">Aller au contenu</span></a>
+<header><div class="wrap mk-fallback"><a href="/">Pimp My BIM</a><nav><a href="/ifc.html">IFC Platform</a><a href="/revit.html">Revit Plugin</a><a href="/#pricing"><span data-copy="pricing">Voir les tarifs</span></a><a href="/downloads.html"><span data-copy="download">Télécharger le viewer gratuit</span></a></nav></div></header>
+<main id="top" class="mk-main"><section class="mk-section mk-demo-page"><div class="wrap"><div class="mk-section-head"><h1 data-copy="demoTitle">Pimp My BIM en action.</h1><p data-copy="demoIntro">Découvrez les démonstrations IFC et Revit. Les vidéos existantes illustrent les workflows ; les prochaines captures présenteront l’interface mise à jour.</p></div><section id="ifc-demo"><h2>PMB IFC Platform</h2><figure class="mk-media " data-media="ifc"><div class="mk-media-bar"><span>PMB IFC Platform</span><span class="mk-media-status"><i></i><span data-copy="mediaNote">Présentation de la bêta</span></span></div><div class="mk-media-screen"><video controls playsinline preload="none" data-copy-aria="demoLabel" aria-label="Démonstration de la plateforme IFC"><source src="/assets/videos/PMB-IFC-DEMO.mp4" type="video/mp4"><span data-copy="videoFallback">Votre navigateur ne prend pas en charge cette vidéo.</span></video></div><figcaption><span data-copy="demoCaption">Démonstration existante — l’interface de la bêta peut avoir évolué.</span></figcaption></figure><a class="mk-btn mk-primary" href="/downloads.html#ifc"><span data-copy="download">Télécharger le viewer gratuit</span> <span aria-hidden="true">↗</span></a></section><section id="revit-demo"><h2>PMB Revit Plugin</h2><figure class="mk-media " data-media="revit"><div class="mk-media-bar"><span>PMB Revit Plugin</span><span class="mk-media-status"><i></i><span data-copy="mediaNote">Présentation de la bêta</span></span></div><div class="mk-media-screen"><video controls playsinline preload="none" data-copy-aria="revitDemo" aria-label="Démonstration du plugin Revit"><source src="/assets/videos/PMB-PI_DEMO.mp4" type="video/mp4"><span data-copy="videoFallback">Votre navigateur ne prend pas en charge cette vidéo.</span></video></div><figcaption><span data-copy="demoCaption">Démonstration existante — l’interface de la bêta peut avoir évolué.</span></figcaption></figure><a class="mk-btn mk-primary" href="/downloads.html#revit"><span data-copy="revitDownload">Accéder au téléchargement</span> <span aria-hidden="true">↗</span></a></section></div></section></main>
+<footer class="siteFooter"><div class="wrap"><a href="/legal.html">Pimp My BIM · Mentions légales</a></div></footer>
+<script src="/marketing-i18n.js?v=20261222-refonte1"></script><script src="/site-bootstrap.js?v=20261222-refonte1"></script>
+</body></html>

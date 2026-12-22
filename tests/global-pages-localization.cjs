@@ -2,12 +2,12 @@ const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 
 const pages = [
-  { path: 'index.html', label: 'homepage', frDescription: 'Pimp My BIM — plugin Revit et plateforme IFC pour automatiser la production, contrôler les données et fiabiliser les livrables BIM.' },
+  { path: 'index.html', label: 'homepage', frDescription: 'PMB IFC Platform : visualisez, fédérez, contrôlez et exploitez vos maquettes IFC directement sur Windows. Viewer gratuit et fonctionnalités professionnelles.' },
   { path: 'docs.html', label: 'Revit documentation', frDescription: 'Documentation technique du plugin Pimp My BIM pour Autodesk Revit 2023 à 2027 : installation, modules, exports et rapports.' },
   { path: 'downloads.html', label: 'downloads', frDescription: 'Connectez-vous à votre compte PMB pour télécharger les applications Windows.' },
   { path: 'faq.html', label: 'FAQ', frDescription: 'Installation Windows, compte PMB, licences, accès gratuit IFC et compatibilité Revit : réponses aux questions fréquentes.' },
   { path: 'updates.html', label: 'release status', frDescription: 'Versions bêta Windows de PMB IFC Platform, historique des releases et compatibilité du plugin Revit.' },
-  { path: 'demo.html', label: 'product demo', frDescription: 'Pimp My BIM — démonstration produit.' },
+  { path: 'demo.html', label: 'product demo', frDescription: 'Pimp My BIM — démonstrations IFC et Revit.' },
   { path: 'account.html', label: 'account', frDescription: 'Gérez votre compte Pimp My BIM, votre plan et vos accès depuis un espace unique.' }
 ];
 const locales = ['fr', 'en', 'es', 'it', 'pt', 'de'];
@@ -196,24 +196,19 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 assert.equal(state.updatesLocalization.historyState, state.updatesLocalization.expectedHistoryState, 'Release history error-state localization');
               }
               if (item.path === 'index.html') {
-                const placeholders = { fr: 'vous@entreprise.com', en: 'you@company.com', es: 'tu@empresa.com', it: 'tu@azienda.it', pt: 'voce@empresa.com', de: 'sie@unternehmen.de' };
-                assert.equal(state.releasePlaceholder, placeholders[lang], 'Homepage release email placeholder');
+                assert.equal(await page.locator('.mk-module-grid .mk-module').count(), 6, 'Six IFC feature categories');
+                assert.equal(await page.locator('.mk-hero video source').getAttribute('src'), '/assets/videos/PMB-IFC-DEMO.mp4');
+                assert.equal(await page.locator('video[autoplay]').count(), 0, 'No autoplay video');
                 assert.ok(state.pricingIntro, 'Homepage pricing introduction is missing');
                 assert.ok(state.standaloneIntro, 'Homepage standalone introduction is missing');
                 assert.equal(state.pricingIntro, state.pricingExpected.intro, 'Homepage pricing introduction localization');
                 assert.equal(state.standaloneIntro, state.pricingExpected.standalone, 'Homepage standalone introduction localization');
                 assert.deepEqual(state.pricingDescriptions, state.pricingExpected.descriptions, 'Homepage offer descriptions localization');
                 assert.equal(state.pricingPeriodLabel, state.pricingExpected.period, 'Homepage billing-period accessible label');
-                const iconLabels = {
-                  fr: { revit: ['BIM Health', 'BCF & incidents', 'Données', 'PMB Live'], ifc: ['Visionneuse IFC', 'Contrôle qualité', 'Tableau de bord', 'BCF & incidents'] },
-                  en: { revit: ['BIM Health', 'BCF & Issues', 'Data', 'PMB Live'], ifc: ['IFC Viewer', 'Quality Control', 'Dashboard', 'BCF & Issues'] },
-                  es: { revit: ['BIM Health', 'BCF e incidencias', 'Datos', 'PMB Live'], ifc: ['Visor IFC', 'Control de calidad', 'Panel de control', 'BCF e incidencias'] },
-                  it: { revit: ['BIM Health', 'BCF e issue', 'Dati', 'PMB Live'], ifc: ['Visualizzatore IFC', 'Controllo qualità', 'Dashboard', 'BCF e issue'] },
-                  pt: { revit: ['BIM Health', 'BCF e ocorrências', 'Dados', 'PMB Live'], ifc: ['Visualizador IFC', 'Controlo de qualidade', 'Painel de controlo', 'BCF e ocorrências'] },
-                  de: { revit: ['BIM Health', 'BCF und Vorgänge', 'Daten', 'PMB Live'], ifc: ['IFC-Viewer', 'Qualitätsprüfung', 'Dashboard', 'BCF und Vorgänge'] }
-                };
-                assert.deepEqual(state.revitIconAlts, iconLabels[lang].revit, 'Revit feature icon accessibility labels');
-                assert.deepEqual(state.ifcIconAlts, iconLabels[lang].ifc, 'IFC feature icon accessibility labels');
+                assert.equal(await page.locator('main h1').count(), 1);
+                assert.equal(await page.locator('.mk-hero .mk-primary').getAttribute('href'), '/downloads.html#ifc');
+                assert.equal(await page.locator('.globalLinks .ifcNavLink').getAttribute('href'), '/ifc.html');
+                assert.equal(await page.locator('.globalLinks .revitNavLink').getAttribute('href'), '/revit.html');
               }
               if (width === 390) {
                 await page.click('.mobileMenuBtn');
