@@ -3,6 +3,9 @@ const assert = require('node:assert/strict');
 
 const pages = [
   { path: 'index.html', label: 'homepage', frDescription: 'PMB IFC Platform : visualisez, fédérez, contrôlez et exploitez vos maquettes IFC directement sur Windows. Viewer gratuit et fonctionnalités professionnelles.' },
+  { path: 'ifc.html', label: 'IFC product', frDescription: 'PMB IFC Platform : visualisez, fédérez, contrôlez et exploitez vos maquettes IFC directement sur Windows. Viewer gratuit et fonctionnalités professionnelles.' },
+  { path: 'revit.html', label: 'Revit product', frDescription: 'Un plugin indépendant pour gagner du temps sur les tâches répétitives : gestion des données, codification, publication et contrôle du modèle.' },
+  { path: 'ifc-it.html', label: 'IFC IT', frDescription: 'Application de bureau Windows, traitements IFC locaux et service centralisé de comptes et de licences.' },
   { path: 'docs.html', label: 'Revit documentation', frDescription: 'Documentation technique du plugin Pimp My BIM pour Autodesk Revit 2023 à 2027 : installation, modules, exports et rapports.' },
   { path: 'downloads.html', label: 'downloads', frDescription: 'Connectez-vous à votre compte PMB pour télécharger les applications Windows.' },
   { path: 'faq.html', label: 'FAQ', frDescription: 'Installation Windows, compte PMB, licences, accès gratuit IFC et compatibilité Revit : réponses aux questions fréquentes.' },
@@ -11,6 +14,8 @@ const pages = [
   { path: 'account.html', label: 'account', frDescription: 'Gérez votre compte Pimp My BIM, votre plan et vos accès depuis un espace unique.' }
 ];
 const locales = ['fr', 'en', 'es', 'it', 'pt', 'de'];
+const revitManifest = {commercialName:'PMB Revit Plugin — Beta 01',version:'1.1.0-beta.38',compatibility:'Revit 2023–2027',downloadUrl:'https://download.pimpmybim.fr/revit/beta/1.1.0-beta.38/PMB-Revit-Plugin-Beta-01-Setup.exe',sha256:'ab'.repeat(32)};
+const revitVersion = `${revitManifest.commercialName} · ${revitManifest.version}`;
 const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_PT', de: 'de_DE' };
 
 (async () => {
@@ -24,6 +29,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
       if (item.path === 'downloads.html') {
         await baselinePage.route(/\/api\/account\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
         await baselinePage.route(/\/api\/updates\/latest\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
+        await baselinePage.route(/\/api\/updates\/revit-latest$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(revitManifest) }));
       }
       try {
         await baselinePage.goto('http://127.0.0.1:8765/' + item.path, { waitUntil: 'load' });
@@ -48,6 +54,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
             if (item.path === 'downloads.html') {
               await page.route(/\/api\/account\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
               await page.route(/\/api\/updates\/latest\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
+              await page.route(/\/api\/updates\/revit-latest$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(revitManifest) }));
             }
             page.on('pageerror', error => errors.push(error.message));
             page.on('console', message => {
@@ -62,7 +69,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 { timeout: 5000 }
               );
               if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro', { timeout: 5000 });
-              if (item.path === 'downloads.html') await page.waitForFunction(() => document.querySelector('#ifcReleaseVersion')?.textContent.trim() === 'PMB IFC Platform 1.2.3', null, { timeout: 5000 });
+              if (item.path === 'downloads.html') await page.waitForFunction(revitVersion => document.querySelector('#ifcReleaseVersion')?.textContent.trim() === 'PMB IFC Platform 1.2.3' && document.querySelector('#revitReleaseVersion')?.textContent.trim() === revitVersion, revitVersion, { timeout: 5000 });
               if (item.path === 'updates.html') await page.waitForFunction(() => {
                 const value = document.querySelector('#ifcHistoryList')?.textContent.trim() || '';
                 return value && value !== 'Chargement des versions…' && value !== 'Loading releases…';
@@ -97,7 +104,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                     text: [...document.querySelectorAll('[data-pmb-en]')].map(el => {
                       const source = el.dataset.pmbEn || '';
                       const result = expected(source);
-                      return { source, actual: el.textContent.trim(), expected: el.id === 'ifcReleaseVersion' ? 'PMB IFC Platform 1.2.3' : result.value, available: result.available };
+                      return { source, actual: el.textContent.trim(), expected: el.id === 'ifcReleaseVersion' ? 'PMB IFC Platform 1.2.3' : el.id === 'revitReleaseVersion' ? 'PMB Revit Plugin — Beta 01 · 1.1.0-beta.38' : el.id === 'revitInstallerStatus' ? expected('An active PMB Revit BETA licence is required.').value : result.value, available: result.available };
                     }),
                     aria: [...document.querySelectorAll('[data-pmb-aria-en]')].map(el => {
                       const source = el.dataset.pmbAriaEn || '';

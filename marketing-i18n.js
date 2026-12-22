@@ -379,12 +379,12 @@
     "Revit-Plugin entdecken"
   ],
   "revitStatus": [
-    "Bêta 01 • accès après connexion",
-    "Beta 01 • access after sign-in",
-    "Beta 01 • acceso tras iniciar sesión",
-    "Beta 01 • accesso dopo login",
-    "Beta 01 • acesso após iniciar sessão",
-    "Beta 01 • Zugriff nach Anmeldung"
+    "Bêta 01 • comptes autorisés",
+    "Beta 01 • authorised accounts",
+    "Beta 01 • cuentas autorizadas",
+    "Beta 01 • account autorizzati",
+    "Beta 01 • contas autorizadas",
+    "Beta 01 • autorisierte Konten"
   ],
   "revitDocs": [
     "Documentation Revit",
