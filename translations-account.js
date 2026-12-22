@@ -510,12 +510,12 @@ window.PMBAccountTranslations = {
     "Escolher o plano IFC Platform",
     "IFC Platform-Tarif auswählen"
   ],
-  "Consultez les offres et votre plan actuel. Les changements d’offre et les paiements ne sont pas encore disponibles.": [
-    "View plans and your current subscription. Plan changes and payments are not yet available.",
-    "Consulta los planes y tu suscripción actual. Los cambios de plan y pagos aún no están disponibles.",
-    "Consulta i piani e l'abbonamento attuale. Modifiche e pagamenti non sono ancora disponibili.",
-    "Consulte os planos e a subscrição atual. Alterações de plano e pagamentos ainda não estão disponíveis.",
-    "Tarife und aktuelles Abonnement einsehen. Tarifwechsel und Zahlungen sind noch nicht verfügbar."
+  "Consultez les offres et votre plan actuel. Tarifs indicatifs HT par utilisateur. Les changements d’offre et les paiements ne sont pas encore disponibles.": [
+    "View plans and your current subscription. Indicative prices per user, excluding VAT. Plan changes and payments are not yet available.",
+    "Consulta los planes y tu suscripción actual. Precios orientativos por usuario, sin IVA. Los cambios de plan y pagos aún no están disponibles.",
+    "Consulta i piani e l'abbonamento attuale. Prezzi indicativi per utente, IVA esclusa. Modifiche e pagamenti non sono ancora disponibili.",
+    "Consulte os planos e a subscrição atual. Preços indicativos por utilizador, sem IVA. Alterações de plano e pagamentos ainda não estão disponíveis.",
+    "Tarife und aktuelles Abonnement einsehen. Unverbindliche Preise pro Nutzer, zzgl. MwSt. Tarifwechsel und Zahlungen sind noch nicht verfügbar."
   ],
   "Période de facturation": [
     "Billing period",

@@ -1212,12 +1212,12 @@ Object.assign(window.PMBDocTranslations,{
     "Sem ativação paga",
     "Keine kostenpflichtige Aktivierung"
   ],
-  "IFC Control — 19,90 €/mois ou 199 €/an": [
-    "IFC Control — €19.90/month or €199/year",
-    "IFC Control — 19,90 €/mes o 199 €/año",
-    "IFC Control — 19,90 €/mese o 199 €/anno",
-    "IFC Control — 19,90 €/mês ou 199 €/ano",
-    "IFC Control — 19,90 €/Monat oder 199 €/Jahr"
+  "IFC Control — 24,90 € HT/mois ou 249 € HT/an": [
+    "IFC Control — €24.90/month or €249/year (excl. VAT)",
+    "IFC Control — 24,90 €/mes o 249 €/año (sin IVA)",
+    "IFC Control — 24,90 €/mese o 249 €/anno (IVA esclusa)",
+    "IFC Control — 24,90 €/mês ou 249 €/ano (sem IVA)",
+    "IFC Control — 24,90 €/Monat oder 249 €/Jahr (zzgl. MwSt.)"
   ],
   "2 maximum": [
     "2 maximum",
@@ -1226,12 +1226,12 @@ Object.assign(window.PMBDocTranslations,{
     "Máximo 2",
     "Maximal 2"
   ],
-  "IFC Pro — 29,90 €/mois ou 299 €/an": [
-    "IFC Pro — €29.90/month or €299/year",
-    "IFC Pro — 29,90 €/mes o 299 €/año",
-    "IFC Pro — 29,90 €/mese o 299 €/anno",
-    "IFC Pro — 29,90 €/mês ou 299 €/ano",
-    "IFC Pro — 29,90 €/Monat oder 299 €/Jahr"
+  "IFC Pro — 39,90 € HT/mois ou 399 € HT/an": [
+    "IFC Pro — €39.90/month or €399/year (excl. VAT)",
+    "IFC Pro — 39,90 €/mes o 399 €/año (sin IVA)",
+    "IFC Pro — 39,90 €/mese o 399 €/anno (IVA esclusa)",
+    "IFC Pro — 39,90 €/mês ou 399 €/ano (sem IVA)",
+    "IFC Pro — 39,90 €/Monat oder 399 €/Jahr (zzgl. MwSt.)"
   ],
   "Pro + coordination avancée, comparaison, quantités, planning, reporting, personnalisations, outils IFC/Revit": [
     "Pro + advanced coordination, comparison, quantities, planning, reporting, customization, IFC/Revit tools",

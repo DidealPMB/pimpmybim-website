@@ -677,17 +677,17 @@ Object.assign(window.PMBTranslations,{
     "/ ano",
     "/ Jahr"
   ],
-  "equivalent to 22.42 € / month": [
-    "equivale a 22,42 € / mes",
-    "pari a 22,42 € / mese",
-    "equivalente a 22,42 € / mês",
-    "entspricht 22,42 € / Monat"
+  "equivalent to {{price}} / month": [
+    "equivale a {{price}} / mes",
+    "pari a {{price}} / mese",
+    "equivalente a {{price}} / mês",
+    "entspricht {{price}} / Monat"
   ],
-  "equivalent to 31.58 € / month": [
-    "equivale a 31,58 € / mes",
-    "pari a 31,58 € / mese",
-    "equivalente a 31,58 € / mês",
-    "entspricht 31,58 € / Monat"
+  "12 monthly payments": [
+    "12 mensualidades",
+    "12 rate mensili",
+    "12 mensalidades",
+    "12 Monatszahlungen"
   ],
   "Quality rules and analyses": [
     "Reglas y análisis de calidad",

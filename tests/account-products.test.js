@@ -8,7 +8,7 @@ function setup(licenses){
  const nodes=new Map();const rendered=[];
  function el(){return {children:[],textContent:"",append(...x){this.children.push(...x)},replaceChildren(){this.children=[]}}}
  const $=id=>{if(!nodes.has(id))nodes.set(id,el());return nodes.get(id)};
- const c=vm.createContext({accountTr:s=>s,$,document:{createElement:el},productNames:new Map([["PMB-PLATFORM","IFC"],["PMB-REVIT","Revit"]]),get:(o,...keys)=>keys.map(k=>o?.[k]).find(v=>v!==undefined)??null,planLabel:(code,name,product)=>product+" "+code,formatDate:x=>x,clearNotice(){},activeProfile:async()=>({licenses}),renderDashboard:(...a)=>rendered.push(a),authorized:async()=>assert.fail("Unexpected legacy entitlement call")});
+ const c=vm.createContext({accountTr:s=>s,$,document:{createElement:el},productNames:new Map([["PMB-PLATFORM","IFC"],["PMB-REVIT","Revit"]]),get:(o,...keys)=>keys.map(k=>o?.[k]).find(v=>v!==undefined)??null,planLabel:(code,name,product)=>product+" "+code,formatDate:x=>x,clearNotice(){},activeProfile:async()=>({licenses}),renderDashboard:(...a)=>rendered.push(a),AbortController,setTimeout,clearTimeout,authorized:async path=>{assert.equal(path,"/api/account/devices");return []}});
  vm.runInContext(part,c);
  return {c,$,rendered};
 }
