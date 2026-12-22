@@ -2,15 +2,20 @@ const { chromium } = require('playwright');
 const assert = require('node:assert/strict');
 
 const pages = [
-  { path: 'index.html', label: 'homepage', frDescription: 'Pimp My BIM — plugin Revit et plateforme IFC pour automatiser la production, contrôler les données et fiabiliser les livrables BIM.' },
+  { path: 'index.html', label: 'homepage', frDescription: 'PMB IFC Platform : visualisez, fédérez, contrôlez et exploitez vos maquettes IFC directement sur Windows. Viewer gratuit et fonctionnalités professionnelles.' },
+  { path: 'ifc.html', label: 'IFC product', frDescription: 'PMB IFC Platform : visualisez, fédérez, contrôlez et exploitez vos maquettes IFC directement sur Windows. Viewer gratuit et fonctionnalités professionnelles.' },
+  { path: 'revit.html', label: 'Revit product', frDescription: 'Un plugin indépendant pour gagner du temps sur les tâches répétitives : gestion des données, codification, publication et contrôle du modèle.' },
+  { path: 'ifc-it.html', label: 'IFC IT', frDescription: 'Application de bureau Windows, traitements IFC locaux et service centralisé de comptes et de licences.' },
   { path: 'docs.html', label: 'Revit documentation', frDescription: 'Documentation technique du plugin Pimp My BIM pour Autodesk Revit 2023 à 2027 : installation, modules, exports et rapports.' },
   { path: 'downloads.html', label: 'downloads', frDescription: 'Connectez-vous à votre compte PMB pour télécharger les applications Windows.' },
   { path: 'faq.html', label: 'FAQ', frDescription: 'Installation Windows, compte PMB, licences, accès gratuit IFC et compatibilité Revit : réponses aux questions fréquentes.' },
   { path: 'updates.html', label: 'release status', frDescription: 'Versions bêta Windows de PMB IFC Platform, historique des releases et compatibilité du plugin Revit.' },
-  { path: 'demo.html', label: 'product demo', frDescription: 'Pimp My BIM — démonstration produit.' },
+  { path: 'demo.html', label: 'product demo', frDescription: 'Pimp My BIM — démonstrations IFC et Revit.' },
   { path: 'account.html', label: 'account', frDescription: 'Gérez votre compte Pimp My BIM, votre plan et vos accès depuis un espace unique.' }
 ];
 const locales = ['fr', 'en', 'es', 'it', 'pt', 'de'];
+const revitManifest = {commercialName:'PMB Revit Plugin — Beta 01',version:'1.1.0-beta.38',compatibility:'Revit 2023–2027',downloadUrl:'https://download.pimpmybim.fr/revit/beta/1.1.0-beta.38/PMB-Revit-Plugin-Beta-01-Setup.exe',sha256:'ab'.repeat(32)};
+const revitVersion = `${revitManifest.commercialName} · ${revitManifest.version}`;
 const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_PT', de: 'de_DE' };
 
 (async () => {
@@ -24,6 +29,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
       if (item.path === 'downloads.html') {
         await baselinePage.route(/\/api\/account\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
         await baselinePage.route(/\/api\/updates\/latest\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
+        await baselinePage.route(/\/api\/updates\/revit-latest$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(revitManifest) }));
       }
       try {
         await baselinePage.goto('http://127.0.0.1:8765/' + item.path, { waitUntil: 'load' });
@@ -48,6 +54,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
             if (item.path === 'downloads.html') {
               await page.route(/\/api\/account\/me$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 'active', emailVerified: true }) }));
               await page.route(/\/api\/updates\/latest\?channel=beta$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ version: '1.2.3', channel: 'beta', downloadUrl: 'https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.2.3.exe' }) }));
+              await page.route(/\/api\/updates\/revit-latest$/, route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(revitManifest) }));
             }
             page.on('pageerror', error => errors.push(error.message));
             page.on('console', message => {
@@ -62,7 +69,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 { timeout: 5000 }
               );
               if (item.path === 'index.html') await page.waitForSelector('.pmbPricingIntro', { timeout: 5000 });
-              if (item.path === 'downloads.html') await page.waitForFunction(() => document.querySelector('#ifcReleaseVersion')?.textContent.trim() === 'PMB IFC Platform 1.2.3', null, { timeout: 5000 });
+              if (item.path === 'downloads.html') await page.waitForFunction(revitVersion => document.querySelector('#ifcReleaseVersion')?.textContent.trim() === 'PMB IFC Platform 1.2.3' && document.querySelector('#revitReleaseVersion')?.textContent.trim() === revitVersion, revitVersion, { timeout: 5000 });
               if (item.path === 'updates.html') await page.waitForFunction(() => {
                 const value = document.querySelector('#ifcHistoryList')?.textContent.trim() || '';
                 return value && value !== 'Chargement des versions…' && value !== 'Loading releases…';
@@ -97,7 +104,7 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                     text: [...document.querySelectorAll('[data-pmb-en]')].map(el => {
                       const source = el.dataset.pmbEn || '';
                       const result = expected(source);
-                      return { source, actual: el.textContent.trim(), expected: el.id === 'ifcReleaseVersion' ? 'PMB IFC Platform 1.2.3' : result.value, available: result.available };
+                      return { source, actual: el.textContent.trim(), expected: el.id === 'ifcReleaseVersion' ? 'PMB IFC Platform 1.2.3' : el.id === 'revitReleaseVersion' ? 'PMB Revit Plugin — Beta 01 · 1.1.0-beta.38' : el.id === 'revitInstallerStatus' ? expected('An active PMB Revit BETA licence is required.').value : result.value, available: result.available };
                     }),
                     aria: [...document.querySelectorAll('[data-pmb-aria-en]')].map(el => {
                       const source = el.dataset.pmbAriaEn || '';
@@ -196,24 +203,25 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 assert.equal(state.updatesLocalization.historyState, state.updatesLocalization.expectedHistoryState, 'Release history error-state localization');
               }
               if (item.path === 'index.html') {
-                const placeholders = { fr: 'vous@entreprise.com', en: 'you@company.com', es: 'tu@empresa.com', it: 'tu@azienda.it', pt: 'voce@empresa.com', de: 'sie@unternehmen.de' };
-                assert.equal(state.releasePlaceholder, placeholders[lang], 'Homepage release email placeholder');
+                assert.equal(await page.locator('.mk-module-grid .mk-module').count(), 6, 'Six IFC feature categories');
+                assert.equal(await page.locator('.mk-brand-stage .coreCard img').getAttribute('src'), '/assets/icons/marketing/logo.webp');
+                assert.equal(await page.locator('.mk-brand-stage .orbitIcon').count(), 4);
+                assert.equal(await page.locator('#ifc-demo video source').getAttribute('src'), '/assets/videos/PMB-IFC-DEMO.mp4');
+                assert.equal(await page.locator('#ifc-demo video[controls][playsinline]').count(), 1);
+                assert.equal(await page.locator('.mk-hero .mk-outline').getAttribute('href'), '#ifc-demo');
+                assert.equal(await page.locator('a.mk-module[href^="/docs-app.html#"]').count(), 6);
+                assert.equal(await page.locator('.mk-step-number').count(), 0);
+                assert.equal(await page.locator('video[autoplay]').count(), 0, 'No autoplay video');
                 assert.ok(state.pricingIntro, 'Homepage pricing introduction is missing');
                 assert.ok(state.standaloneIntro, 'Homepage standalone introduction is missing');
                 assert.equal(state.pricingIntro, state.pricingExpected.intro, 'Homepage pricing introduction localization');
                 assert.equal(state.standaloneIntro, state.pricingExpected.standalone, 'Homepage standalone introduction localization');
                 assert.deepEqual(state.pricingDescriptions, state.pricingExpected.descriptions, 'Homepage offer descriptions localization');
                 assert.equal(state.pricingPeriodLabel, state.pricingExpected.period, 'Homepage billing-period accessible label');
-                const iconLabels = {
-                  fr: { revit: ['BIM Health', 'BCF & incidents', 'Données', 'PMB Live'], ifc: ['Visionneuse IFC', 'Contrôle qualité', 'Tableau de bord', 'BCF & incidents'] },
-                  en: { revit: ['BIM Health', 'BCF & Issues', 'Data', 'PMB Live'], ifc: ['IFC Viewer', 'Quality Control', 'Dashboard', 'BCF & Issues'] },
-                  es: { revit: ['BIM Health', 'BCF e incidencias', 'Datos', 'PMB Live'], ifc: ['Visor IFC', 'Control de calidad', 'Panel de control', 'BCF e incidencias'] },
-                  it: { revit: ['BIM Health', 'BCF e issue', 'Dati', 'PMB Live'], ifc: ['Visualizzatore IFC', 'Controllo qualità', 'Dashboard', 'BCF e issue'] },
-                  pt: { revit: ['BIM Health', 'BCF e ocorrências', 'Dados', 'PMB Live'], ifc: ['Visualizador IFC', 'Controlo de qualidade', 'Painel de controlo', 'BCF e ocorrências'] },
-                  de: { revit: ['BIM Health', 'BCF und Vorgänge', 'Daten', 'PMB Live'], ifc: ['IFC-Viewer', 'Qualitätsprüfung', 'Dashboard', 'BCF und Vorgänge'] }
-                };
-                assert.deepEqual(state.revitIconAlts, iconLabels[lang].revit, 'Revit feature icon accessibility labels');
-                assert.deepEqual(state.ifcIconAlts, iconLabels[lang].ifc, 'IFC feature icon accessibility labels');
+                assert.equal(await page.locator('main h1').count(), 1);
+                assert.equal(await page.locator('.mk-hero .mk-primary').getAttribute('href'), '/downloads.html#ifc');
+                assert.equal(await page.locator('.globalLinks .ifcNavLink').getAttribute('href'), '/ifc.html');
+                assert.equal(await page.locator('.globalLinks .revitNavLink').getAttribute('href'), '/revit.html');
               }
               if (width === 390) {
                 await page.click('.mobileMenuBtn');
@@ -260,6 +268,55 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
       } finally {
         await baselineContext.close();
       }
+    }
+
+    // Exercise genuine click/tap navigation, including a tablet using the desktop header.
+    for (const width of [390, 1024, 1440]) {
+      const interactionContext = await browser.newContext({ viewport: { width, height: 900 }, hasTouch: width !== 1440, reducedMotion: 'reduce' });
+      try {
+        await interactionContext.addInitScript(() => {
+          localStorage.setItem('pmb-site-lang', 'fr');
+          localStorage.setItem('pmb-analytics-consent-v2', JSON.stringify({ analytics: false, necessary: true, ts: Date.now() }));
+        });
+        const page = await interactionContext.newPage();
+        const url = 'http://127.0.0.1:8765';
+        await page.goto(url + '/index.html');
+        await page.waitForSelector('.pmbPricingTabs');
+        await page.locator('.mk-brand-stage .coreCard img').evaluate(img => img.decode());
+        await page.locator('.mk-module-icon').first().scrollIntoViewIfNeeded();
+        await page.locator('.mk-module-icon').last().scrollIntoViewIfNeeded();
+        await page.waitForFunction(() => [...document.querySelectorAll('.mk-module-icon')].every(img => img.complete && img.naturalWidth > 0));
+        await page.evaluate(() => scrollTo(0,0));
+        if (width <= 900) await page.locator('.mobileMenuBtn').click();
+        const resources = page.locator('.resourcesBtn');
+        await resources.click();
+        assert.equal(await resources.getAttribute('aria-expanded'), 'true');
+        await page.locator('.resourceMenu a').first().waitFor({ state: 'visible' });
+        await resources.click();
+        assert.equal(await resources.getAttribute('aria-expanded'), 'false');
+        await resources.click();
+        await page.keyboard.press('Escape');
+        assert.equal(await resources.getAttribute('aria-expanded'), 'false');
+        if (width <= 900) await page.locator('.mobileMenuBtn').click();
+        await page.locator('.mk-hero .mk-outline').click();
+        await page.waitForURL(/index\.html#ifc-demo$/);
+        await page.locator('#ifc-demo video').waitFor({ state: 'visible' });
+        const demoWidth = await page.locator('#ifc-demo video').evaluate(el => el.getBoundingClientRect().width);
+        assert.ok(demoWidth >= Math.min(width * .85, 1000), 'IFC video should occupy the available width');
+        await page.goto(url + '/index.html');
+        await page.locator('a.mk-module').first().click();
+        await page.waitForURL(/docs-app\.html#viewer$/);
+        await page.locator('#viewer').waitFor({ state: 'attached' });
+        await page.goto(url + '/index.html');
+        await page.locator('.mk-hero .mk-primary').click();
+        // Unauthenticated downloads intentionally redirect straight to sign-in.
+        await page.waitForURL(/account\.html\?returnTo=downloads/);
+        await page.locator('#loginForm').waitFor({ state: 'visible' });
+        await page.goto(url + '/index.html');
+        await page.locator('.pmbPricingTabs [data-period="annual"]').click();
+        assert.equal(await page.locator('.pmbPricingTabs [data-period="annual"]').getAttribute('aria-pressed'),'true');
+        console.log('PASS homepage interactions, branding and account gate', width);
+      } finally { await interactionContext.close(); }
     }
 
     // Verify that the shared language selector persists a user-initiated change across reloads.

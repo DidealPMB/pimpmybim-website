@@ -386,11 +386,11 @@ Object.assign(window.PMBTranslations, {
     "O PMB Revit Plugin e o PMB IFC Platform são o mesmo produto?",
     "Sind PMB Revit Plugin und PMB IFC Platform dasselbe Produkt?"
   ],
-  "The plugin runs inside Autodesk Revit and provides production and automation tools. PMB IFC Platform is a Windows desktop application that processes files locally. The IFC beta can be downloaded with a free PMB account. The initial Revit installer is being prepared. Updates have been tested in Revit 2023.": [
-    "El plugin funciona dentro de Autodesk Revit y ofrece herramientas de producción y automatización. PMB IFC Platform es una aplicación de escritorio Windows que procesa archivos localmente. La beta IFC se puede descargar con una cuenta PMB gratuita. El instalador inicial de Revit está en preparación. Las actualizaciones se han probado en Revit 2023.",
-    "Il plugin funziona in Autodesk Revit e offre strumenti di produzione e automazione. PMB IFC Platform è un'applicazione desktop Windows che elabora i file localmente. La beta IFC è scaricabile con un account PMB gratuito. Il programma di installazione iniziale Revit è in preparazione. Gli aggiornamenti sono stati testati in Revit 2023.",
-    "O plugin funciona no Autodesk Revit e oferece ferramentas de produção e automação. O PMB IFC Platform é uma aplicação Windows que processa ficheiros localmente. A beta IFC pode ser transferida com uma conta PMB gratuita. O instalador inicial Revit está em preparação. As atualizações foram testadas no Revit 2023.",
-    "Das Plugin läuft in Autodesk Revit und bietet Werkzeuge für Produktion und Automatisierung. PMB IFC Platform ist eine Windows-Desktopanwendung, die Dateien lokal verarbeitet. Die IFC-Beta kann mit einem kostenlosen PMB-Konto heruntergeladen werden. Das Revit-Erstinstallationsprogramm wird vorbereitet. Updates wurden in Revit 2023 getestet."
+  "The plugin runs inside Autodesk Revit and provides production and automation tools. PMB IFC Platform is a Windows desktop application that processes files locally. The IFC beta can be downloaded with a free PMB account. The Revit Beta 01 installer is available to accounts with beta access. Updates have been tested in Revit 2023.": [
+    "El plugin funciona dentro de Autodesk Revit y ofrece herramientas de producción y automatización. PMB IFC Platform es una aplicación de escritorio Windows que procesa archivos localmente. La beta IFC se puede descargar con una cuenta PMB gratuita. El instalador Revit Beta 01 está disponible para cuentas con acceso beta. Las actualizaciones se han probado en Revit 2023.",
+    "Il plugin funziona in Autodesk Revit e offre strumenti di produzione e automazione. PMB IFC Platform è un'applicazione desktop Windows che elabora i file localmente. La beta IFC è scaricabile con un account PMB gratuito. Il programma di installazione Revit Beta 01 è disponibile per gli account con accesso beta. Gli aggiornamenti sono stati testati in Revit 2023.",
+    "O plugin funciona no Autodesk Revit e oferece ferramentas de produção e automação. O PMB IFC Platform é uma aplicação Windows que processa ficheiros localmente. A beta IFC pode ser transferida com uma conta PMB gratuita. O instalador Revit Beta 01 está disponível para contas com acesso beta. As atualizações foram testadas no Revit 2023.",
+    "Das Plugin läuft in Autodesk Revit und bietet Werkzeuge für Produktion und Automatisierung. PMB IFC Platform ist eine Windows-Desktopanwendung, die Dateien lokal verarbeitet. Die IFC-Beta kann mit einem kostenlosen PMB-Konto heruntergeladen werden. Das Revit-Beta-01-Installationsprogramm ist für Konten mit Beta-Zugriff verfügbar. Updates wurden in Revit 2023 getestet."
   ],
   "Is the IFC viewer free?": [
     "¿Es gratuito el visor IFC?",
@@ -434,11 +434,11 @@ Object.assign(window.PMBTranslations, {
     "Posso comprar uma licença online?",
     "Kann ich eine Lizenz online kaufen?"
   ],
-  "Not yet. Prices are indicative, and online payments and commercial activation are not available. The IFC beta is available; the initial Revit installer is being prepared.": [
-    "Todavía no. Los precios son orientativos y los pagos en línea y la activación comercial no están disponibles. La beta IFC está disponible; el instalador inicial Revit está en preparación.",
-    "Non ancora. I prezzi sono indicativi e i pagamenti online e l'attivazione commerciale non sono disponibili. La beta IFC è disponibile; il programma di installazione iniziale Revit è in preparazione.",
-    "Ainda não. Os preços são indicativos e os pagamentos online e a ativação comercial não estão disponíveis. A beta IFC está disponível; o instalador inicial Revit está em preparação.",
-    "Noch nicht. Die Preise sind unverbindlich; Online-Zahlung und kommerzielle Aktivierung sind noch nicht verfügbar. Die IFC-Beta ist verfügbar, das Revit-Erstinstallationsprogramm wird vorbereitet."
+  "Not yet. Prices are indicative, and online payments and commercial activation are not available. The IFC beta is available; the Revit Beta 01 installer is available to accounts with beta access.": [
+    "Todavía no. Los precios son orientativos y los pagos en línea y la activación comercial no están disponibles. La beta IFC está disponible; el instalador Revit Beta 01 está disponible para cuentas con acceso beta.",
+    "Non ancora. I prezzi sono indicativi e i pagamenti online e l'attivazione commerciale non sono disponibili. La beta IFC è disponibile; il programma di installazione Revit Beta 01 è disponibile per gli account con accesso beta.",
+    "Ainda não. Os preços são indicativos e os pagamentos online e a ativação comercial não estão disponíveis. A beta IFC está disponível; o instalador Revit Beta 01 está disponível para contas com acesso beta.",
+    "Noch nicht. Die Preise sind unverbindlich; Online-Zahlung und kommerzielle Aktivierung sind noch nicht verfügbar. Die IFC-Beta ist verfügbar, das Revit-Beta-01-Installationsprogramm ist für Konten mit Beta-Zugriff verfügbar."
   ],
   "How will licensing work?": [
     "¿Cómo funcionarán las licencias?",
