@@ -12,5 +12,17 @@ for(const page of ['index.html','ifc.html','revit.html','demo.html','ifc-it.html
 });
 test('homepage retains all historic section anchors and IFC leads the portfolio',()=>{
  const html=read('index.html');for(const id of ['top','products','ifc','revit','pricing']) assert.match(html,new RegExp(`id="${id}"`));
- assert.ok(html.indexOf('id="ifc"')<html.indexOf('id="revit"'));assert.match(html,/href="\/downloads\.html#ifc"/);assert.match(html,/PMB-IFC-DEMO.mp4/);
+ assert.ok(html.indexOf('id="ifc"')<html.indexOf('id="revit"'));assert.match(html,/href="\/downloads\.html#ifc"/);assert.match(html,/class="productStage mk-brand-stage"/);assert.match(html,/assets\/icons\/marketing\/logo.webp/);assert.match(read('ifc.html'),/PMB-IFC-DEMO.mp4/);
+});
+
+test('IFC module cards lead to real documentation sections and use PMB artwork',()=>{
+ const docs=read('docs-app.html');
+ for(const page of ['index.html','ifc.html']){
+  const html=read(page);
+  assert.doesNotMatch(html,/mk-step-number|mk-module-symbol/);
+  const links=[...html.matchAll(/<a class="mk-module" href="\/docs-app\.html#([^"]+)">/g)];
+  assert.equal(links.length,6);
+  for(const [,anchor] of links) assert.match(docs,new RegExp('id="'+anchor+'"'));
+  assert.equal([...html.matchAll(/class="mk-module-icon"/g)].length,6);
+ }
 });

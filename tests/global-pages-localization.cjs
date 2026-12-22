@@ -204,7 +204,10 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
               }
               if (item.path === 'index.html') {
                 assert.equal(await page.locator('.mk-module-grid .mk-module').count(), 6, 'Six IFC feature categories');
-                assert.equal(await page.locator('.mk-hero video source').getAttribute('src'), '/assets/videos/PMB-IFC-DEMO.mp4');
+                assert.equal(await page.locator('.mk-brand-stage .coreCard img').getAttribute('src'), '/assets/icons/marketing/logo.webp');
+                assert.equal(await page.locator('.mk-brand-stage .orbitIcon').count(), 4);
+                assert.equal(await page.locator('a.mk-module[href^="/docs-app.html#"]').count(), 6);
+                assert.equal(await page.locator('.mk-step-number').count(), 0);
                 assert.equal(await page.locator('video[autoplay]').count(), 0, 'No autoplay video');
                 assert.ok(state.pricingIntro, 'Homepage pricing introduction is missing');
                 assert.ok(state.standaloneIntro, 'Homepage standalone introduction is missing');
@@ -262,6 +265,53 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
       } finally {
         await baselineContext.close();
       }
+    }
+
+    // Exercise genuine click/tap navigation, including a tablet using the desktop header.
+    for (const width of [390, 1024, 1440]) {
+      const interactionContext = await browser.newContext({ viewport: { width, height: 900 }, hasTouch: width !== 1440, reducedMotion: 'reduce' });
+      try {
+        await interactionContext.addInitScript(() => {
+          localStorage.setItem('pmb-site-lang', 'fr');
+          localStorage.setItem('pmb-analytics-consent-v2', JSON.stringify({ analytics: false, necessary: true, ts: Date.now() }));
+        });
+        const page = await interactionContext.newPage();
+        const url = 'http://127.0.0.1:8765';
+        await page.goto(url + '/index.html');
+        await page.waitForSelector('.pmbPricingTabs');
+        await page.locator('.mk-brand-stage .coreCard img').evaluate(img => img.decode());
+        await page.locator('.mk-module-icon').first().scrollIntoViewIfNeeded();
+        await page.locator('.mk-module-icon').last().scrollIntoViewIfNeeded();
+        await page.waitForFunction(() => [...document.querySelectorAll('.mk-module-icon')].every(img => img.complete && img.naturalWidth > 0));
+        await page.evaluate(() => scrollTo(0,0));
+        if (width <= 900) await page.locator('.mobileMenuBtn').click();
+        const resources = page.locator('.resourcesBtn');
+        await resources.click();
+        assert.equal(await resources.getAttribute('aria-expanded'), 'true');
+        await page.locator('.resourceMenu a').first().waitFor({ state: 'visible' });
+        await resources.click();
+        assert.equal(await resources.getAttribute('aria-expanded'), 'false');
+        await resources.click();
+        await page.keyboard.press('Escape');
+        assert.equal(await resources.getAttribute('aria-expanded'), 'false');
+        if (width <= 900) await page.locator('.mobileMenuBtn').click();
+        await page.locator('.mk-hero .mk-outline').click();
+        await page.waitForURL(/demo\.html#ifc-demo$/);
+        await page.goto(url + '/index.html');
+        await page.locator('a.mk-module').first().click();
+        await page.waitForURL(/docs-app\.html#viewer$/);
+        await page.locator('#viewer').waitFor({ state: 'attached' });
+        await page.goto(url + '/index.html');
+        await page.locator('.mk-hero .mk-primary').click();
+        await page.waitForURL(/downloads\.html#ifc$/);
+        await page.locator('#downloadGate').waitFor({ state: 'visible' });
+        await page.locator('#downloadGate a').click();
+        await page.waitForURL(/account\.html\?returnTo=downloads/);
+        await page.goto(url + '/index.html');
+        await page.locator('.pmbPricingTabs [data-period="annual"]').click();
+        assert.equal(await page.locator('.pmbPricingTabs [data-period="annual"]').getAttribute('aria-pressed'),'true');
+        console.log('PASS homepage interactions, branding and account gate', width);
+      } finally { await interactionContext.close(); }
     }
 
     // Verify that the shared language selector persists a user-initiated change across reloads.

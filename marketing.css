@@ -48,10 +48,39 @@
 .marketing-page .mk-step-grid article{min-width:0;padding:24px 23px 24px 0}
 .marketing-page .mk-step-grid article+article{padding-left:23px;border-left:1px solid var(--line)}
 .marketing-page .mk-step-grid p,.marketing-page .mk-module p{margin-top:9px;font-size:14px;line-height:1.6}
-.marketing-page .mk-step-number{font-variant-numeric:tabular-nums;color:#5d8a2c;font-weight:800;font-size:13px;letter-spacing:.05em;margin-bottom:13px}
 .marketing-page .mk-module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .marketing-page .mk-module{border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:24px;min-height:170px;min-width:0;transition:border-color .15s}
-.marketing-page .mk-module:hover{border-color:#9cbe66}
+.marketing-page a.mk-module{display:block;color:var(--text);text-decoration:none;cursor:pointer;transition:border-color .15s,background .15s,transform .15s}
+.marketing-page a.mk-module:hover,.marketing-page a.mk-module:focus-visible{border-color:#9cbe66;background:color-mix(in srgb,var(--surface) 96%,#a5e351);transform:translateY(-2px)}
+.marketing-page .mk-module-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:12px}
+.marketing-page .mk-module-icon{display:block;width:60px;height:60px;object-fit:contain;flex:none}
+.marketing-page .mk-module-arrow{color:var(--muted);font-size:23px;line-height:1;transition:color .15s,transform .15s}
+.marketing-page a.mk-module:hover .mk-module-arrow{color:#86b346;transform:translateX(3px)}
+.marketing-page .mk-btn{cursor:pointer;position:relative}
+.marketing-page .mk-btn:active,.marketing-page a.mk-module:active{transform:translateY(1px)}
+/* Restore the original PMB ecosystem with real module artwork, on the new IFC-first hero. */
+.marketing-page .mk-brand-stage{container-type:inline-size;width:100%;min-height:0;aspect-ratio:1.04;max-height:540px;isolation:isolate;color:#f2f7ee}
+.marketing-page .mk-brand-stage .halo{width:85%;height:85%;max-width:475px;max-height:475px}
+.marketing-page .mk-brand-stage .ring{border-color:#b7d88e37;display:block;max-height:100%}
+.marketing-page .mk-brand-stage .ring.one{width:70%;height:auto;aspect-ratio:1}
+.marketing-page .mk-brand-stage .ring.two{width:91%;height:auto;aspect-ratio:1}
+.marketing-page .mk-brand-stage .coreCard{width:52%;height:auto;aspect-ratio:1/1.05;border:1px solid #a8e52d38;border-radius:26px;box-shadow:0 20px 70px #080f0a70,0 0 42px #9ee33a20}
+.marketing-page .mk-brand-stage .coreCard img{width:85%;height:auto;object-fit:contain}
+.marketing-page .mk-brand-stage .floatCard{grid-template-columns:38px minmax(0,1fr);column-gap:9px;min-width:0;width:clamp(128px,37cqw,180px);max-width:44%;padding:12px;border-radius:13px;background:#1f3025;border:1px solid #63815680;box-shadow:0 8px 26px #0f191454;z-index:5}
+.marketing-page .mk-brand-stage .heroToolIcon{width:38px;height:38px;object-fit:contain}
+.marketing-page .mk-brand-stage .floatCard b{font-size:clamp(10px,2.4cqw,13px);line-height:1.2;color:#edf6e9;white-space:normal}
+.marketing-page .mk-brand-stage .floatCard span{font-size:clamp(8px,2.1cqw,11px);color:#bfcebe;line-height:1.2}
+.marketing-page .mk-brand-stage .floatCard .signal{margin-top:8px;opacity:.7}
+.marketing-page .mk-brand-stage .fc1{top:12%;left:0}
+.marketing-page .mk-brand-stage .fc2{top:20%;right:0}
+.marketing-page .mk-brand-stage .fc3{bottom:15%;left:2%}
+.marketing-page .mk-brand-stage .fc4{bottom:8%;right:2%}
+.marketing-page .mk-brand-stage .orbitIcon{--orbit-radius:min(35cqw,200px);width:40px;height:40px;margin:-20px;background:#25382b;border-color:#95b65975;border-radius:11px;animation-duration:29s}
+.marketing-page .mk-brand-stage .orbitIcon img{width:29px;height:29px}
+.marketing-page .mk-brand-stage :is(.orbitB,.orbitD){--orbit-radius:min(43cqw,230px);animation-duration:38s}
+@media(max-width:760px){.marketing-page .mk-brand-stage{max-width:510px;margin-inline:auto;max-height:none}.marketing-page .mk-brand-stage .floatCard{padding:9px;grid-template-columns:30px minmax(0,1fr)}.marketing-page .mk-brand-stage .heroToolIcon{width:30px;height:30px}}
+@media(max-width:440px){.marketing-page .mk-brand-stage .floatCard{padding:7px;column-gap:6px;grid-template-columns:25px minmax(0,1fr)}.marketing-page .mk-brand-stage .heroToolIcon{width:25px;height:25px}.marketing-page .mk-brand-stage .orbitIcon{width:32px;height:32px;margin:-16px}.marketing-page .mk-brand-stage .orbitIcon img{width:23px;height:23px}.marketing-page .mk-brand-stage .coreCard{border-radius:16px}}
+@media(prefers-reduced-motion:reduce){.marketing-page .mk-brand-stage .orbitA{transform:translate(-29cqw,-26cqw)}.marketing-page .mk-brand-stage .orbitB{transform:translate(31cqw,-25cqw)}.marketing-page .mk-brand-stage .orbitC{transform:translate(-27cqw,29cqw)}.marketing-page .mk-brand-stage .orbitD{transform:translate(30cqw,27cqw)}}
 .marketing-page .mk-module-symbol{width:38px;height:38px;display:grid;place-items:center;position:relative;border-radius:9px;margin-bottom:19px;background:#e8f4d7;color:#496a28;overflow:hidden}
 .marketing-page .mk-module-symbol i{display:block;position:absolute;background:currentColor;border-radius:2px}
 .marketing-page .mk-sym-0 i{width:17px;height:9px;border:1.5px solid currentColor;background:#e8f4d7;transform:skewY(-18deg)}.marketing-page .mk-sym-0 i:nth-child(1){top:9px}.marketing-page .mk-sym-0 i:nth-child(2){top:15px}.marketing-page .mk-sym-0 i:nth-child(3){top:21px}
