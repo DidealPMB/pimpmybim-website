@@ -435,7 +435,7 @@ Object.assign(window.PMBTranslations, {
     "Kann ich eine Lizenz online kaufen?"
   ],
   "Not yet. Prices are indicative, and online payments and commercial activation are not available. The IFC beta is available; the Revit Beta 01 installer is available to accounts with beta access.": [
-    "Todavía no. Los precios son orientativos y los pagos en línea y la activación comercial no están disponibles. La beta IFC está disponible; el instalador inicial Revit está en preparación.",
+    "Todavía no. Los precios son orientativos y los pagos en línea y la activación comercial no están disponibles. La beta IFC está disponible; el instalador Revit Beta 01 está disponible para cuentas con acceso beta.",
     "Non ancora. I prezzi sono indicativi e i pagamenti online e l'attivazione commerciale non sono disponibili. La beta IFC è disponibile; il programma di installazione Revit Beta 01 è disponibile per gli account con accesso beta.",
     "Ainda não. Os preços são indicativos e os pagamentos online e a ativação comercial não estão disponíveis. A beta IFC está disponível; o instalador Revit Beta 01 está disponível para contas com acesso beta.",
     "Noch nicht. Die Preise sind unverbindlich; Online-Zahlung und kommerzielle Aktivierung sind noch nicht verfügbar. Die IFC-Beta ist verfügbar, das Revit-Beta-01-Installationsprogramm ist für Konten mit Beta-Zugriff verfügbar."
