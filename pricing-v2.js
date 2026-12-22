@@ -51,7 +51,6 @@
           <li>${en ? pmbTr("Quantities and planning") : "Quantités et planning"}</li>
           <li>${en ? pmbTr("IFC optimization and Data Manager") : "Optimiseur IFC et Data Manager"}</li>
           <li>${en ? pmbTr("Analysis history and reports") : "Historique des analyses et rapports"}</li></ul>
-        <p class="pmbTrialNote">${en ? pmbTr("A 14-day Pro trial is planned for the commercial launch.") : "Essai Pro de 14 jours prévu au lancement commercial."}</p>
         ${access("ifc", true)}
       </article>
     </div>

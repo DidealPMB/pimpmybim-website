@@ -1559,12 +1559,6 @@ Object.assign(window.PMBTranslations, {
     "Histórico de análises e relatórios",
     "Analyseverlauf und Berichte"
   ],
-  "A 14-day Pro trial is planned for the commercial launch.": [
-    "Está prevista una prueba de Pro de 14 días para el lanzamiento comercial.",
-    "È prevista una prova Pro di 14 giorni al lancio commerciale.",
-    "Está previsto um período experimental Pro de 14 dias no lançamento comercial.",
-    "Zum Vertriebsstart ist eine 14-tägige Pro-Testversion geplant."
-  ],
   "A separate plugin for Revit production and automation.": [
     "Un plugin independiente para la producción y automatización en Revit.",
     "Un plugin indipendente per la produzione e l’automazione in Revit.",
@@ -1595,10 +1589,10 @@ Object.assign(window.PMBTranslations, {
     "A beta IFC pode ser descarregada com uma conta gratuita; o acesso avançado é atribuído separadamente. Os planos pagos e as compras online estarão disponíveis no lançamento.",
     "Die IFC-Beta kann mit einem kostenlosen Konto heruntergeladen werden; der erweiterte Zugriff wird separat vergeben. Kostenpflichtige Tarife und Online-Käufe werden zum Vertriebsstart freigeschaltet."
   ],
-  "Free and Pro are the planned editions for each product. The account and licensing service already works for assigned access. The 14-day IFC Pro trial is planned for launch; online purchases are not yet available.": [
-    "Free y Pro son las ediciones previstas para cada producto. El servicio de cuenta y licencias ya funciona para los accesos asignados. La prueba de 14 días de IFC Pro está prevista para el lanzamiento; las compras en línea aún no están disponibles.",
-    "Free e Pro sono le edizioni previste per ogni prodotto. Il servizio account e licenze funziona già per gli accessi assegnati. La prova di IFC Pro di 14 giorni è prevista al lancio; gli acquisti online non sono ancora disponibili.",
-    "Free e Pro são as edições previstas para cada produto. O serviço de conta e licenças já funciona para os acessos atribuídos. O período experimental de 14 dias do IFC Pro está previsto para o lançamento; as compras online ainda não estão disponíveis.",
-    "Free und Pro sind die geplanten Editionen für jedes Produkt. Der Konto- und Lizenzdienst funktioniert bereits für zugewiesene Zugänge. Die 14-tägige IFC-Pro-Testversion ist zum Vertriebsstart geplant; Online-Käufe sind noch nicht verfügbar."
+  "Free and Pro are the planned editions for each product. The Free edition lets you discover the product. The account and licensing service already works for assigned access. Online purchases are not yet available.": [
+    "Free y Pro son las ediciones previstas para cada producto. La edición Free permite descubrir el producto. El servicio de cuenta y licencias ya funciona para los accesos asignados. Las compras en línea aún no están disponibles.",
+    "Free e Pro sono le edizioni previste per ogni prodotto. L’edizione Free consente di scoprire il prodotto. Il servizio account e licenze funziona già per gli accessi assegnati. Gli acquisti online non sono ancora disponibili.",
+    "Free e Pro são as edições previstas para cada produto. A edição Free permite conhecer o produto. O serviço de conta e licenças já funciona para os acessos atribuídos. As compras online ainda não estão disponíveis.",
+    "Free und Pro sind die geplanten Editionen für jedes Produkt. Mit der Free-Edition kann das Produkt erkundet werden. Der Konto- und Lizenzdienst funktioniert bereits für zugewiesene Zugänge. Online-Käufe sind noch nicht verfügbar."
   ]
 });

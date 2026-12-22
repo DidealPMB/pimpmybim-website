@@ -58,7 +58,7 @@ test("exactly Free and Pro per product in all six languages, with validated amou
     }
     assert.doesNotMatch(html,/BIM Suite|Revit Premium|IFC Control|{{price}}/);
     if(locale!=="en")assert.doesNotMatch(html,/equivalent to /);
-    assert.match(html,/14/);
+    assert.doesNotMatch(html,/14[ -](?:day|jours|días|giorni|dias|tägig)|pmbTrialNote/i);
   }
 });
 test("billing toggle updates both paid plans and accessible selected state",()=>{
@@ -100,7 +100,7 @@ test("IFC docs, its five translations, FAQ and commercial terms match the simpli
   const french="IFC Pro — 49,90 € HT/mois ou 499 € HT/an";
   assert.ok(docs.includes(french));
   assert.ok(docs.includes("IFC Free — 0 €"));
-  assert.doesNotMatch(docs,/IFC Control —|39,90 € HT/);
+  assert.doesNotMatch(docs,/IFC Control —|39,90 € HT|Essai IFC Pro|14 jours/);
   const translations=ctx.window.PMBDocTranslations[french];
   assert.equal(translations.length,5);
   for(const translation of translations) {

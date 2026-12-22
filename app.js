@@ -1,4 +1,4 @@
-(()=>{const s=document.createElement('script');s.src='/site-bootstrap.js?v=20261222-pricing2';document.head.appendChild(s)})();
+(()=>{const s=document.createElement('script');s.src='/site-bootstrap.js?v=20261222-pricing3';document.head.appendChild(s)})();
 const $=(s,r=document)=>r.querySelector(s);const $$=(s,r=document)=>[...r.querySelectorAll(s)];const root=document.documentElement;
 
 

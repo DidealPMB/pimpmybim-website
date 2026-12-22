@@ -5666,19 +5666,12 @@ Object.assign(window.PMBDocTranslations, {
     "Free + BIM Audit, coordenação avançada, comparação, quantidades, planeamento, relatórios, personalização, ferramentas IFC/Revit",
     "Free + BIM Audit, erweiterte Koordination, Vergleich, Mengen, Planung, Berichte, Anpassungen, IFC/Revit-Werkzeuge"
   ],
-  "Essai IFC Pro (prévu)": [
-    "IFC Pro trial (planned)",
-    "Prueba IFC Pro (prevista)",
-    "Prova IFC Pro (prevista)",
-    "Período experimental IFC Pro (previsto)",
-    "IFC-Pro-Testversion (geplant)"
-  ],
-  "Les offres commerciales sont IFC Free et IFC Pro. Les codes techniques historiques restent compatibles avec les licences déjà attribuées. Un essai IFC Pro de 14 jours est prévu au lancement.": [
-    "The commercial plans are IFC Free and IFC Pro. Legacy technical codes remain compatible with existing licenses. A 14-day IFC Pro trial is planned for launch.",
-    "Las ofertas comerciales son IFC Free e IFC Pro. Los códigos técnicos históricos siguen siendo compatibles con las licencias ya asignadas. Está prevista una prueba de IFC Pro de 14 días para el lanzamiento.",
-    "Le offerte commerciali sono IFC Free e IFC Pro. I codici tecnici precedenti restano compatibili con le licenze già assegnate. È prevista una prova IFC Pro di 14 giorni al lancio.",
-    "As ofertas comerciais são IFC Free e IFC Pro. Os códigos técnicos anteriores permanecem compatíveis com as licenças já atribuídas. Está previsto um período experimental IFC Pro de 14 dias no lançamento.",
-    "Die kommerziellen Tarife sind IFC Free und IFC Pro. Bisherige technische Codes bleiben mit bereits zugewiesenen Lizenzen kompatibel. Zum Start ist eine 14-tägige IFC-Pro-Testversion geplant."
+  "Les offres commerciales sont IFC Free et IFC Pro. Les codes techniques historiques restent compatibles avec les licences déjà attribuées.": [
+    "The commercial plans are IFC Free and IFC Pro. Legacy technical codes remain compatible with existing licenses.",
+    "Las ofertas comerciales son IFC Free e IFC Pro. Los códigos técnicos históricos siguen siendo compatibles con las licencias ya asignadas.",
+    "Le offerte commerciali sono IFC Free e IFC Pro. I codici tecnici precedenti restano compatibili con le licenze già assegnate.",
+    "As ofertas comerciais são IFC Free e IFC Pro. Os códigos técnicos anteriores permanecem compatíveis com as licenças já atribuídas.",
+    "Die kommerziellen Tarife sind IFC Free und IFC Pro. Bisherige technische Codes bleiben mit bereits zugewiesenen Lizenzen kompatibel."
   ],
   "Les achats en ligne ne sont pas encore ouverts. Les modalités de paiement, de facturation, de renouvellement et de résiliation seront précisées avant leur activation.": [
     "Online purchases are not yet open. Payment, invoicing, renewal and cancellation terms will be specified before activation.",
