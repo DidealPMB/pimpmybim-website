@@ -446,12 +446,6 @@ Object.assign(window.PMBTranslations, {
     "Como funcionarão as licenças?",
     "Wie funktioniert die Lizenzierung?"
   ],
-  "The planned tiers are Free / Pro / Premium for Revit and Viewer / Control / Pro for IFC. The account and licensing service already works for assigned access. Commercial payments through Stancer are not yet available.": [
-    "Los planes previstos son Free / Pro / Premium para Revit y Viewer / Control / Pro para IFC. El servicio de cuentas y licencias ya funciona para los accesos asignados. Los pagos comerciales mediante Stancer aún no están disponibles.",
-    "I piani previsti sono Free / Pro / Premium per Revit e Viewer / Control / Pro per IFC. Il servizio account e licenze funziona già per gli accessi assegnati. I pagamenti commerciali tramite Stancer non sono ancora disponibili.",
-    "Os planos previstos são Free / Pro / Premium para Revit e Viewer / Control / Pro para IFC. O serviço de contas e licenças já funciona para acessos atribuídos. Os pagamentos comerciais através da Stancer ainda não estão disponíveis.",
-    "Geplant sind Free / Pro / Premium für Revit und Viewer / Control / Pro für IFC. Der Konto- und Lizenzdienst funktioniert bereits für zugewiesene Zugänge. Kommerzielle Zahlungen über Stancer sind noch nicht verfügbar."
-  ],
   "Which IFC checks are planned?": [
     "¿Qué comprobaciones IFC están previstas?",
     "Quali controlli IFC sono previsti?",
@@ -574,18 +568,6 @@ Object.assign(window.PMBTranslations,{
     "PREZZI",
     "PREÇOS",
     "PREISE"
-  ],
-  "Choose Revit, IFC or the PMB BIM Suite.": [
-    "Elige Revit, IFC o PMB BIM Suite.",
-    "Scegli Revit, IFC o PMB BIM Suite.",
-    "Escolha Revit, IFC ou PMB BIM Suite.",
-    "Wählen Sie Revit, IFC oder die PMB BIM Suite."
-  ],
-  "The planned Free, Revit, IFC and BIM Suite offers are in pre-launch. Prices shown are indicative; online sales are not open yet.": [
-    "Las ofertas Free, Revit, IFC y BIM Suite están en fase de prelanzamiento. Los precios son orientativos; la venta en línea aún no está disponible.",
-    "Le offerte Free, Revit, IFC e BIM Suite sono in fase di pre-lancio. I prezzi sono indicativi; la vendita online non è ancora disponibile.",
-    "As ofertas Free, Revit, IFC e BIM Suite estão em pré-lançamento. Os preços são indicativos; as vendas online ainda não estão abertas.",
-    "Die Tarife Free, Revit, IFC und BIM Suite befinden sich in der Vorbereitungsphase. Die Preise sind unverbindlich; der Online-Verkauf ist noch nicht verfügbar."
   ],
   "Billing period": [
     "Periodo de facturación",
@@ -742,18 +724,6 @@ Object.assign(window.PMBTranslations,{
     "Ti serve un solo prodotto?",
     "Precisa de apenas um produto?",
     "Benötigen Sie nur ein Produkt?"
-  ],
-  "Standalone Revit and IFC plans are planned. Online purchase will open with the public launch.": [
-    "Se prevén planes independientes de Revit e IFC. La compra en línea se abrirá con el lanzamiento público.",
-    "Sono previsti piani Revit e IFC separati. L'acquisto online sarà disponibile al lancio pubblico.",
-    "Estão previstos planos Revit e IFC separados. A compra online abrirá no lançamento público.",
-    "Separate Revit- und IFC-Tarife sind geplant. Der Online-Kauf wird zum öffentlichen Start verfügbar sein."
-  ],
-  "Indicative prices per user, excluding VAT where applicable. Online sales are not open yet. Compare annual bundle and standalone prices before choosing. The IFC beta can be downloaded with a free account; advanced access is assigned separately.": [
-    "Precios orientativos por usuario, sin IVA cuando corresponda. La venta en línea aún no está disponible. Compara los precios anuales de los paquetes y productos individuales antes de elegir. La beta IFC se descarga con una cuenta gratuita; el acceso avanzado se asigna por separado.",
-    "Prezzi indicativi per utente, IVA esclusa ove applicabile. La vendita online non è ancora disponibile. Confronta i prezzi annuali delle suite e dei prodotti singoli prima di scegliere. La beta IFC è scaricabile con un account gratuito; l'accesso avanzato è assegnato separatamente.",
-    "Preços indicativos por utilizador, sem IVA quando aplicável. As vendas online ainda não estão abertas. Compare os preços anuais das suites e produtos individuais antes de escolher. A beta IFC pode ser transferida com uma conta gratuita; o acesso avançado é atribuído separadamente.",
-    "Unverbindliche Preise pro Nutzer, gegebenenfalls zzgl. MwSt. Der Online-Verkauf ist noch nicht verfügbar. Vergleichen Sie die Jahrespreise der Suiten und Einzelprodukte. Die IFC-Beta kann mit einem kostenlosen Konto heruntergeladen werden; erweiterte Zugänge werden separat vergeben."
   ],
   "Unable to verify your session. Please try again.": [
     "No se pudo verificar tu sesión. Inténtalo de nuevo.",
@@ -1478,12 +1448,6 @@ Object.assign(window.PMBTranslations, {
     "Dois produtos. Dois modelos simples.",
     "Zwei Produkte. Zwei einfache Modelle."
   ],
-  "Planned Free, Revit, IFC and BIM Suite offers. Displayed prices are indicative; online sales are not open yet.": [
-    "Las ofertas Free, Revit, IFC y BIM Suite están previstas. Los precios mostrados son orientativos; la venta en línea aún no está abierta.",
-    "Le offerte Free, Revit, IFC e BIM Suite sono previste. I prezzi visualizzati sono indicativi; le vendite online non sono ancora aperte.",
-    "As ofertas Free, Revit, IFC e BIM Suite estão previstas. Os preços apresentados são indicativos; as vendas online ainda não estão abertas.",
-    "Die Angebote Free, Revit, IFC und BIM Suite sind geplant. Die angezeigten Preise sind Richtwerte; der Online-Verkauf ist noch nicht geöffnet."
-  ],
   "Standalone Revit and IFC subscriptions are planned. Online purchase will open with the public launch.": [
     "Se prevén suscripciones independientes para Revit e IFC. La compra en línea se abrirá con el lanzamiento público.",
     "Sono previsti abbonamenti separati per Revit e IFC. L'acquisto online sarà attivato con il lancio pubblico.",
@@ -1531,5 +1495,110 @@ Object.assign(window.PMBTranslations, {
     "Guide tecniche per installare, configurare e utilizzare entrambi i prodotti.",
     "Guias técnicas para instalar, configurar e utilizar ambos os produtos.",
     "Technische Anleitungen zur Installation, Konfiguration und Nutzung beider Produkte."
+  ]
+});
+
+Object.assign(window.PMBTranslations, {
+  "Two products. Free or Pro.": [
+    "Dos productos. Free o Pro.",
+    "Due prodotti. Free o Pro.",
+    "Dois produtos. Free ou Pro.",
+    "Zwei Produkte. Free oder Pro."
+  ],
+  "One free and one Pro plan for each product. Prices are indicative, per user, excluding VAT. Online sales are not open yet.": [
+    "Una oferta gratuita y una Pro para cada producto. Precios orientativos por usuario, sin IVA. La venta en línea aún no está disponible.",
+    "Un piano gratuito e uno Pro per ogni prodotto. Prezzi indicativi per utente, IVA esclusa. Le vendite online non sono ancora attive.",
+    "Uma oferta gratuita e uma Pro por produto. Preços indicativos por utilizador, sem IVA. As vendas online ainda não estão disponíveis.",
+    "Ein kostenloser und ein Pro-Tarif pro Produkt. Unverbindliche Preise pro Nutzer, zzgl. MwSt. Der Online-Verkauf ist noch nicht verfügbar."
+  ],
+  "View, explore and coordinate IFC models.": [
+    "Visualiza, explora y coordina modelos IFC.",
+    "Visualizza, esplora e coordina i modelli IFC.",
+    "Visualize, explore e coordene modelos IFC.",
+    "IFC-Modelle anzeigen, erkunden und koordinieren."
+  ],
+  "The complete platform for professional BIM quality control.": [
+    "La plataforma completa para el control de calidad BIM profesional.",
+    "La piattaforma completa per il controllo qualità BIM professionale.",
+    "A plataforma completa para o controlo de qualidade BIM profissional.",
+    "Die vollständige Plattform für professionelle BIM-Qualitätsprüfung."
+  ],
+  "Model federation and IFC properties": [
+    "Federación de modelos y propiedades IFC",
+    "Federazione dei modelli e proprietà IFC",
+    "Federação de modelos e propriedades IFC",
+    "Modellföderation und IFC-Eigenschaften"
+  ],
+  "Everything in IFC Free": [
+    "Todo lo incluido en IFC Free",
+    "Tutto ciò che è incluso in IFC Free",
+    "Tudo o que está incluído no IFC Free",
+    "Alle Funktionen von IFC Free"
+  ],
+  "Version comparison and georeferencing": [
+    "Comparación de versiones y georreferenciación",
+    "Confronto delle versioni e georeferenziazione",
+    "Comparação de versões e georreferenciação",
+    "Versionsvergleich und Georeferenzierung"
+  ],
+  "Quantities and planning": [
+    "Cantidades y planificación",
+    "Quantità e pianificazione",
+    "Quantidades e planeamento",
+    "Mengen und Planung"
+  ],
+  "IFC optimization and Data Manager": [
+    "Optimización IFC y Data Manager",
+    "Ottimizzazione IFC e Data Manager",
+    "Otimização IFC e Data Manager",
+    "IFC-Optimierung und Data Manager"
+  ],
+  "Analysis history and reports": [
+    "Historial de análisis e informes",
+    "Cronologia delle analisi e report",
+    "Histórico de análises e relatórios",
+    "Analyseverlauf und Berichte"
+  ],
+  "A 14-day Pro trial is planned for the commercial launch.": [
+    "Está prevista una prueba de Pro de 14 días para el lanzamiento comercial.",
+    "È prevista una prova Pro di 14 giorni al lancio commerciale.",
+    "Está previsto um período experimental Pro de 14 dias no lançamento comercial.",
+    "Zum Vertriebsstart ist eine 14-tägige Pro-Testversion geplant."
+  ],
+  "A separate plugin for Revit production and automation.": [
+    "Un plugin independiente para la producción y automatización en Revit.",
+    "Un plugin indipendente per la produzione e l’automazione in Revit.",
+    "Um plugin independente para produção e automatização no Revit.",
+    "Ein separates Plugin für Produktion und Automatisierung in Revit."
+  ],
+  "Discover the essential Revit tools.": [
+    "Descubre las herramientas esenciales de Revit.",
+    "Scopri gli strumenti essenziali di Revit.",
+    "Descubra as ferramentas essenciais do Revit.",
+    "Die wichtigsten Revit-Werkzeuge entdecken."
+  ],
+  "Advanced tools for everyday BIM production.": [
+    "Herramientas avanzadas para la producción BIM diaria.",
+    "Strumenti avanzati per la produzione BIM quotidiana.",
+    "Ferramentas avançadas para a produção BIM diária.",
+    "Erweiterte Werkzeuge für die tägliche BIM-Produktion."
+  ],
+  "Everything in Revit Free": [
+    "Todo lo incluido en Revit Free",
+    "Tutto ciò che è incluso in Revit Free",
+    "Tudo o que está incluído no Revit Free",
+    "Alle Funktionen von Revit Free"
+  ],
+  "The IFC beta can be downloaded with a free account; advanced access is assigned separately. Paid plans and online purchases will open at launch.": [
+    "La beta IFC se puede descargar con una cuenta gratuita; el acceso avanzado se asigna por separado. Los planes de pago y las compras en línea se abrirán con el lanzamiento.",
+    "La beta IFC è scaricabile con un account gratuito; l’accesso avanzato è assegnato separatamente. I piani a pagamento e gli acquisti online saranno disponibili al lancio.",
+    "A beta IFC pode ser descarregada com uma conta gratuita; o acesso avançado é atribuído separadamente. Os planos pagos e as compras online estarão disponíveis no lançamento.",
+    "Die IFC-Beta kann mit einem kostenlosen Konto heruntergeladen werden; der erweiterte Zugriff wird separat vergeben. Kostenpflichtige Tarife und Online-Käufe werden zum Vertriebsstart freigeschaltet."
+  ],
+  "Free and Pro are the planned editions for each product. The account and licensing service already works for assigned access. The 14-day IFC Pro trial is planned for launch; online purchases are not yet available.": [
+    "Free y Pro son las ediciones previstas para cada producto. El servicio de cuenta y licencias ya funciona para los accesos asignados. La prueba de 14 días de IFC Pro está prevista para el lanzamiento; las compras en línea aún no están disponibles.",
+    "Free e Pro sono le edizioni previste per ogni prodotto. Il servizio account e licenze funziona già per gli accessi assegnati. La prova di IFC Pro di 14 giorni è prevista al lancio; gli acquisti online non sono ancora disponibili.",
+    "Free e Pro são as edições previstas para cada produto. O serviço de conta e licenças já funciona para os acessos atribuídos. O período experimental de 14 dias do IFC Pro está previsto para o lançamento; as compras online ainda não estão disponíveis.",
+    "Free und Pro sind die geplanten Editionen für jedes Produkt. Der Konto- und Lizenzdienst funktioniert bereits für zugewiesene Zugänge. Die 14-tägige IFC-Pro-Testversion ist zum Vertriebsstart geplant; Online-Käufe sind noch nicht verfügbar."
   ]
 });

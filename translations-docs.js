@@ -1212,13 +1212,6 @@ Object.assign(window.PMBDocTranslations,{
     "Sem ativação paga",
     "Keine kostenpflichtige Aktivierung"
   ],
-  "IFC Control — 24,90 € HT/mois ou 249 € HT/an": [
-    "IFC Control — €24.90/month or €249/year (excl. VAT)",
-    "IFC Control — 24,90 €/mes o 249 €/año (sin IVA)",
-    "IFC Control — 24,90 €/mese o 249 €/anno (IVA esclusa)",
-    "IFC Control — 24,90 €/mês ou 249 €/ano (sem IVA)",
-    "IFC Control — 24,90 €/Monat oder 249 €/Jahr (zzgl. MwSt.)"
-  ],
   "2 maximum": [
     "2 maximum",
     "2 como máximo",
@@ -1226,12 +1219,12 @@ Object.assign(window.PMBDocTranslations,{
     "Máximo 2",
     "Maximal 2"
   ],
-  "IFC Pro — 39,90 € HT/mois ou 399 € HT/an": [
-    "IFC Pro — €39.90/month or €399/year (excl. VAT)",
-    "IFC Pro — 39,90 €/mes o 399 €/año (sin IVA)",
-    "IFC Pro — 39,90 €/mese o 399 €/anno (IVA esclusa)",
-    "IFC Pro — 39,90 €/mês ou 399 €/ano (sem IVA)",
-    "IFC Pro — 39,90 €/Monat oder 399 €/Jahr (zzgl. MwSt.)"
+  "IFC Pro — 49,90 € HT/mois ou 499 € HT/an": [
+    "IFC Pro — €49.90/month or €499/year (excl. VAT)",
+    "IFC Pro — 49,90 €/mes o 499 €/año (sin IVA)",
+    "IFC Pro — 49,90 €/mese o 499 €/anno (IVA esclusa)",
+    "IFC Pro — 49,90 €/mês ou 499 €/ano (sem IVA)",
+    "IFC Pro — 49,90 €/Monat oder 499 €/Jahr (zzgl. MwSt.)"
   ],
   "Pro + coordination avancée, comparaison, quantités, planning, reporting, personnalisations, outils IFC/Revit": [
     "Pro + advanced coordination, comparison, quantities, planning, reporting, customization, IFC/Revit tools",
@@ -3804,12 +3797,12 @@ Object.assign(window.PMBDocTranslations, {
     "Destinatários, subcontratantes e transferências",
     "Empfänger, Auftragsverarbeiter und Übermittlungen"
   ],
-  "Les données sont accessibles uniquement aux personnes et prestataires nécessaires à la finalité concernée. Les services utilisés comprennent Cloudflare (publication, réseau, stockage et protection anti-robot Turnstile), OVHcloud (domaine et serveur de licences), Brevo (e-mails transactionnels), Microsoft 365 (messagerie professionnelle) et Google Analytics 4 (mesure d’audience sous réserve de consentement). Stancer est le prestataire de paiement retenu pour la future ouverture des ventes. Les paiements en ligne ne sont pas encore ouverts. Tout transfert hors Espace économique européen sera encadré selon le mécanisme juridique applicable au prestataire concerné ; aucune garantie de localisation n’est annoncée sans vérification préalable.": [
-    "Data are accessible only to persons and providers necessary for the relevant purpose. Services include Cloudflare (publishing, network, storage and Turnstile bot protection), OVHcloud (domain and licence server), Brevo (transactional emails), Microsoft 365 (business email) and Google Analytics 4 (audience measurement subject to consent). Stancer is the payment provider selected for the future sales launch. Online payments are not yet open. Any transfer outside the European Economic Area will be governed by the legal mechanism applicable to the provider concerned; no location guarantee is announced without prior verification.",
-    "Los datos solo son accesibles a las personas y proveedores necesarios para la finalidad correspondiente. Los servicios incluyen Cloudflare (publicación, red, almacenamiento y protección antibots Turnstile), OVHcloud (dominio y servidor de licencias), Brevo (correos transaccionales), Microsoft 365 (correo profesional) y Google Analytics 4 (medición de audiencia sujeta a consentimiento). Stancer es el proveedor de pagos elegido para la futura apertura de ventas. Los pagos en línea aún no están abiertos. Toda transferencia fuera del Espacio Económico Europeo se regirá por el mecanismo jurídico aplicable al proveedor; no se anuncia ninguna garantía de localización sin verificación previa.",
-    "I dati sono accessibili solo alle persone e ai fornitori necessari alla finalità interessata. I servizi includono Cloudflare (pubblicazione, rete, archiviazione e protezione anti-bot Turnstile), OVHcloud (dominio e server licenze), Brevo (email transazionali), Microsoft 365 (posta professionale) e Google Analytics 4 (misurazione del pubblico subordinata al consenso). Stancer è il prestatore di pagamento scelto per la futura apertura delle vendite. I pagamenti online non sono ancora attivi. Ogni trasferimento fuori dallo Spazio economico europeo sarà disciplinato dal meccanismo giuridico applicabile al fornitore; nessuna garanzia di localizzazione è annunciata senza verifica preventiva.",
-    "Os dados são acessíveis apenas às pessoas e prestadores necessários à finalidade em causa. Os serviços incluem Cloudflare (publicação, rede, armazenamento e proteção anti-bot Turnstile), OVHcloud (domínio e servidor de licenças), Brevo (emails transacionais), Microsoft 365 (correio profissional) e Google Analytics 4 (medição de audiência sujeita a consentimento). A Stancer é o prestador de pagamentos escolhido para a futura abertura das vendas. Os pagamentos online ainda não estão abertos. Qualquer transferência para fora do Espaço Económico Europeu será enquadrada pelo mecanismo jurídico aplicável ao prestador; nenhuma garantia de localização é anunciada sem verificação prévia.",
-    "Daten sind nur den für den jeweiligen Zweck erforderlichen Personen und Dienstleistern zugänglich. Die Dienste umfassen Cloudflare (Veröffentlichung, Netzwerk, Speicherung und Turnstile-Bot-Schutz), OVHcloud (Domain und Lizenzserver), Brevo (Transaktions-E-Mails), Microsoft 365 (geschäftliche E-Mail) und Google Analytics 4 (Reichweitenmessung vorbehaltlich Einwilligung). Stancer ist der für den künftigen Vertriebsstart ausgewählte Zahlungsdienstleister. Online-Zahlungen sind noch nicht freigeschaltet. Jede Übermittlung außerhalb des Europäischen Wirtschaftsraums wird nach dem für den jeweiligen Anbieter geltenden Rechtsmechanismus geregelt; ohne vorherige Prüfung wird keine Standortgarantie abgegeben."
+  "Les données sont accessibles uniquement aux personnes et prestataires nécessaires à la finalité concernée. Les services utilisés comprennent Cloudflare (publication, réseau, stockage et protection anti-robot Turnstile), OVHcloud (domaine et serveur de licences), Brevo (e-mails transactionnels), Microsoft 365 (messagerie professionnelle) et Google Analytics 4 (mesure d’audience sous réserve de consentement). Les paiements en ligne ne sont pas encore ouverts. Tout transfert hors Espace économique européen sera encadré selon le mécanisme juridique applicable au prestataire concerné ; aucune garantie de localisation n’est annoncée sans vérification préalable.": [
+    "Data are accessible only to persons and providers necessary for the relevant purpose. Services include Cloudflare (publishing, network, storage and Turnstile bot protection), OVHcloud (domain and licence server), Brevo (transactional emails), Microsoft 365 (business email) and Google Analytics 4 (audience measurement subject to consent). Online payments are not yet open. Any transfer outside the European Economic Area will be governed by the legal mechanism applicable to the provider concerned; no location guarantee is announced without prior verification.",
+    "Los datos solo son accesibles a las personas y proveedores necesarios para la finalidad correspondiente. Los servicios incluyen Cloudflare (publicación, red, almacenamiento y protección antibots Turnstile), OVHcloud (dominio y servidor de licencias), Brevo (correos transaccionales), Microsoft 365 (correo profesional) y Google Analytics 4 (medición de audiencia sujeta a consentimiento). Los pagos en línea aún no están abiertos. Toda transferencia fuera del Espacio Económico Europeo se regirá por el mecanismo jurídico aplicable al proveedor; no se anuncia ninguna garantía de localización sin verificación previa.",
+    "I dati sono accessibili solo alle persone e ai fornitori necessari alla finalità interessata. I servizi includono Cloudflare (pubblicazione, rete, archiviazione e protezione anti-bot Turnstile), OVHcloud (dominio e server licenze), Brevo (email transazionali), Microsoft 365 (posta professionale) e Google Analytics 4 (misurazione del pubblico subordinata al consenso). I pagamenti online non sono ancora attivi. Ogni trasferimento fuori dallo Spazio economico europeo sarà disciplinato dal meccanismo giuridico applicabile al fornitore; nessuna garanzia di localizzazione è annunciata senza verifica preventiva.",
+    "Os dados são acessíveis apenas às pessoas e prestadores necessários à finalidade em causa. Os serviços incluem Cloudflare (publicação, rede, armazenamento e proteção anti-bot Turnstile), OVHcloud (domínio e servidor de licenças), Brevo (emails transacionais), Microsoft 365 (correio profissional) e Google Analytics 4 (medição de audiência sujeita a consentimento). Os pagamentos online ainda não estão abertos. Qualquer transferência para fora do Espaço Económico Europeu será enquadrada pelo mecanismo jurídico aplicável ao prestador; nenhuma garantia de localização é anunciada sem verificação prévia.",
+    "Daten sind nur den für den jeweiligen Zweck erforderlichen Personen und Dienstleistern zugänglich. Die Dienste umfassen Cloudflare (Veröffentlichung, Netzwerk, Speicherung und Turnstile-Bot-Schutz), OVHcloud (Domain und Lizenzserver), Brevo (Transaktions-E-Mails), Microsoft 365 (geschäftliche E-Mail) und Google Analytics 4 (Reichweitenmessung vorbehaltlich Einwilligung). Online-Zahlungen sind noch nicht freigeschaltet. Jede Übermittlung außerhalb des Europäischen Wirtschaftsraums wird nach dem für den jeweiligen Anbieter geltenden Rechtsmechanismus geregelt; ohne vorherige Prüfung wird keine Standortgarantie abgegeben."
   ],
   "Vos droits": [
     "Your rights",
@@ -5655,5 +5648,43 @@ Object.assign(window.PMBDocTranslations, {
     "Le versioni beta sono destinate alla valutazione e possono contenere errori o funzionalità incomplete. I diritti di prova sono limitati alle condizioni e alla durata comunicate al momento dell’assegnazione. L’accesso beta gratuito non costituisce un abbonamento a pagamento e non comporta rinnovi automatici a pagamento. La sottoscrizione di un’offerta a pagamento richiede un’azione distinta. L’utente deve conservare i propri file e backup indipendentemente dalla durata della licenza.",
     "As versões beta destinam-se à avaliação e podem conter erros ou funcionalidades incompletas. Os direitos de teste limitam-se às condições e à duração comunicadas na atribuição. O acesso beta gratuito não constitui uma subscrição paga nem implica renovação paga automática. A adesão a uma oferta paga exige uma ação distinta. O utilizador deve conservar os seus ficheiros e cópias de segurança independentemente da duração da licença.",
     "Betaversionen dienen der Evaluierung und können Fehler oder unvollständige Funktionen enthalten. Testrechte sind auf die bei der Vergabe mitgeteilten Bedingungen und die Dauer begrenzt. Kostenloser Betazugang ist kein kostenpflichtiges Abonnement und löst keine automatische kostenpflichtige Verlängerung aus. Ein kostenpflichtiges Abonnement erfordert einen gesonderten Schritt. Nutzer müssen ihre Dateien und Sicherungen unabhängig von der Lizenzdauer aufbewahren."
+  ]
+});
+
+Object.assign(window.PMBDocTranslations, {
+  "IFC Free — 0 €": [
+    "IFC Free — €0",
+    "IFC Free — 0 €",
+    "IFC Free — 0 €",
+    "IFC Free — 0 €",
+    "IFC Free — 0 €"
+  ],
+  "Free + BIM Audit, coordination avancée, comparaison, quantités, planning, reporting, personnalisations, outils IFC/Revit": [
+    "Free + BIM Audit, advanced coordination, comparison, quantities, planning, reporting, customizations, IFC/Revit tools",
+    "Free + BIM Audit, coordinación avanzada, comparación, cantidades, planificación, informes, personalización, herramientas IFC/Revit",
+    "Free + BIM Audit, coordinamento avanzato, confronto, quantità, pianificazione, report, personalizzazione, strumenti IFC/Revit",
+    "Free + BIM Audit, coordenação avançada, comparação, quantidades, planeamento, relatórios, personalização, ferramentas IFC/Revit",
+    "Free + BIM Audit, erweiterte Koordination, Vergleich, Mengen, Planung, Berichte, Anpassungen, IFC/Revit-Werkzeuge"
+  ],
+  "Essai IFC Pro (prévu)": [
+    "IFC Pro trial (planned)",
+    "Prueba IFC Pro (prevista)",
+    "Prova IFC Pro (prevista)",
+    "Período experimental IFC Pro (previsto)",
+    "IFC-Pro-Testversion (geplant)"
+  ],
+  "Les offres commerciales sont IFC Free et IFC Pro. Les codes techniques historiques restent compatibles avec les licences déjà attribuées. Un essai IFC Pro de 14 jours est prévu au lancement.": [
+    "The commercial plans are IFC Free and IFC Pro. Legacy technical codes remain compatible with existing licenses. A 14-day IFC Pro trial is planned for launch.",
+    "Las ofertas comerciales son IFC Free e IFC Pro. Los códigos técnicos históricos siguen siendo compatibles con las licencias ya asignadas. Está prevista una prueba de IFC Pro de 14 días para el lanzamiento.",
+    "Le offerte commerciali sono IFC Free e IFC Pro. I codici tecnici precedenti restano compatibili con le licenze già assegnate. È prevista una prova IFC Pro di 14 giorni al lancio.",
+    "As ofertas comerciais são IFC Free e IFC Pro. Os códigos técnicos anteriores permanecem compatíveis com as licenças já atribuídas. Está previsto um período experimental IFC Pro de 14 dias no lançamento.",
+    "Die kommerziellen Tarife sind IFC Free und IFC Pro. Bisherige technische Codes bleiben mit bereits zugewiesenen Lizenzen kompatibel. Zum Start ist eine 14-tägige IFC-Pro-Testversion geplant."
+  ],
+  "Les achats en ligne ne sont pas encore ouverts. Les modalités de paiement, de facturation, de renouvellement et de résiliation seront précisées avant leur activation.": [
+    "Online purchases are not yet open. Payment, invoicing, renewal and cancellation terms will be specified before activation.",
+    "Las compras en línea aún no están abiertas. Las modalidades de pago, facturación, renovación y cancelación se precisarán antes de su activación.",
+    "Gli acquisti online non sono ancora attivi. Le modalità di pagamento, fatturazione, rinnovo e disdetta saranno precisate prima dell’attivazione.",
+    "As compras online ainda não estão abertas. As modalidades de pagamento, faturação, renovação e cancelamento serão especificadas antes da ativação.",
+    "Online-Käufe sind noch nicht freigeschaltet. Zahlungs-, Rechnungs-, Verlängerungs- und Kündigungsbedingungen werden vor der Aktivierung festgelegt."
   ]
 });

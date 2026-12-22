@@ -1834,3 +1834,13 @@ Object.assign(window.PMBAccountTranslations, {
     "Auswahl gespeichert: {{plan}} ({{cycle}}). Zahlungen sind noch nicht verfügbar; Ihr aktueller Tarif bleibt unverändert."
   ]
 });
+
+Object.assign(window.PMBAccountTranslations, {
+  "Rester sur IFC Free": [
+    "Stay on IFC Free",
+    "Mantener IFC Free",
+    "Mantieni IFC Free",
+    "Manter IFC Free",
+    "Bei IFC Free bleiben"
+  ]
+});

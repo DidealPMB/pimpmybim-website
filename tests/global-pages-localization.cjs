@@ -143,12 +143,13 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                     return window.PMBTranslations?.[key]?.[index] || key;
                   };
                   return {
-                    intro: tr('The planned Free, Revit, IFC and BIM Suite offers are in pre-launch. Prices shown are indicative; online sales are not open yet.', 'Les offres Free, Revit, IFC et PMB BIM Suite sont en pré-lancement. Les tarifs affichés sont indicatifs et l’achat en ligne n’est pas encore ouvert.'),
-                    standalone: tr('Standalone Revit and IFC plans are planned. Online purchase will open with the public launch.', 'Les abonnements Revit et IFC séparés sont prévus. L’achat en ligne ouvrira avec le lancement public.'),
+                    intro: tr('One free and one Pro plan for each product. Prices are indicative, per user, excluding VAT. Online sales are not open yet.', 'Une offre gratuite et une offre Pro pour chaque produit. Tarifs indicatifs HT par utilisateur. L’achat en ligne n’est pas encore ouvert.'),
+                    standalone: tr('A separate plugin for Revit production and automation.', 'Un plugin indépendant pour la production et l’automatisation Revit.'),
                     descriptions: [
-                      tr('Planned free offer to explore the ecosystem.', 'Offre gratuite prévue pour découvrir l’écosystème.'),
-                      tr('The core suite for Revit production and IFC quality control.', 'Le cœur de l’écosystème pour produire dans Revit et contrôler vos IFC.'),
-                      tr('For BIM managers and recurring quality-control workflows.', 'Pour les BIM managers et les workflows de contrôle récurrents.')
+                      tr('View, explore and coordinate IFC models.', 'Consultez, explorez et coordonnez vos maquettes IFC.'),
+                      tr('The complete platform for professional BIM quality control.', 'La plateforme complète pour le contrôle qualité BIM professionnel.'),
+                      tr('Discover the essential Revit tools.', 'Découvrez les outils essentiels pour Revit.'),
+                      tr('Advanced tools for everyday BIM production.', 'Des outils avancés pour la production BIM au quotidien.')
                     ],
                     period: tr('Billing period', 'Période de facturation')
                   };

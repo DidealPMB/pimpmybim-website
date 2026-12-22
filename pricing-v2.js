@@ -1,33 +1,98 @@
-(()=>{
-const pmbTr = s => window.PMBTranslations?.[s]?.[['es','it','pt','de'].indexOf(localStorage.getItem('pmb-site-lang')||document.documentElement.lang)] || s;
+(() => {
+  const locale = localStorage.getItem('pmb-site-lang') || document.documentElement.lang;
+  const en = locale !== 'fr';
+  const pmbTr = s => window.PMBTranslations?.[s]?.[['es','it','pt','de'].indexOf(locale)] || s;
 
-const en=(localStorage.getItem('pmb-site-lang')||document.documentElement.lang)!== 'fr';
-// Amounts in cents, per user, excluding VAT.
-const prices = {
-  revitPro: { monthly: 790, annual: 6900 },
-  revitPremium: { monthly: 990, annual: 8900 },
-  ifcControl: { monthly: 2490, annual: 24900 },
-  ifcPro: { monthly: 3990, annual: 39900 },
-  suite: { monthly: 2990, annual: 29900 },
-  suitePremium: { monthly: 4990, annual: 49900 }
-};
-const money = cents => (cents / 100).toFixed(cents % 100 ? 2 : 0).replace('.', ',') + ' €';
-const monthlyEquivalent = annual => {
-  const cents = Math.round(annual / 12);
-  const formatted = (cents / 100).toFixed(2).replace('.', (en && (localStorage.getItem('pmb-site-lang') || document.documentElement.lang) === 'en') ? '.' : ',') + ' €';
-  return (en ? pmbTr("equivalent to {{price}} / month") : "soit {{price}} / mois").replace('{{price}}', formatted);
-};
-const suitePrice = key => {
-  const {monthly, annual} = prices[key];
-  const year = en ? pmbTr("year") : "an";
-  const month = en ? pmbTr("/ month") : "/ mois";
-  return `<div class="pmbSuitePrice" data-plan="${key}" data-monthly="${money(monthly)}" data-annual="${money(annual)}" data-list-annual="${money(monthly * 12)}">${money(monthly)} <small>${month}</small></div><div class="pmbAnnual" data-monthly="${money(annual)} / ${year}" data-annual="${monthlyEquivalent(annual)}">${money(annual)} / ${year}</div>`;
-};
-const standalonePrice = key => {
-  const {monthly, annual} = prices[key];
-  return `<b data-plan="${key}" data-monthly="${money(monthly)}" data-annual="${money(annual)}">${money(monthly)} / ${en ? pmbTr("month") : "mois"}</b><span>${money(annual)} / ${en ? pmbTr("year") : "an"}</span>`;
-};
-const html=`<div class="wrap"><div class="sectionHead"><div><div class="kicker">${en?pmbTr("PRICING"):"TARIFS"}</div><h2>${en?pmbTr("Choose Revit, IFC or the PMB BIM Suite."):"Choisissez Revit, IFC ou PMB BIM Suite."}</h2></div><p class="pmbPricingIntro">${en?pmbTr("The planned Free, Revit, IFC and BIM Suite offers are in pre-launch. Prices shown are indicative; online sales are not open yet."):"Les offres Free, Revit, IFC et PMB BIM Suite sont en pré-lancement. Les tarifs affichés sont indicatifs et l’achat en ligne n’est pas encore ouvert."}</p></div><div class="pmbPricingTabs" role="group" aria-label="${en?pmbTr("Billing period"):"Période de facturation"}"><button class="active" data-period="monthly">${en?pmbTr("Monthly"):"Mensuel"}</button><button data-period="annual">${en?pmbTr("Annual"):"Annuel"}</button></div><div class="pmbSuiteGrid"><article class="pmbSuiteCard"><div class="eyebrow">${en?pmbTr("Get started"):"Découvrir PMB"}</div><h3>PMB Free</h3><p class="desc">${en?pmbTr("Planned free offer to explore the ecosystem."):"Offre gratuite prévue pour découvrir l’écosystème."}</p><div class="pmbSuitePrice">0 €</div><div class="pmbAnnual">${en?pmbTr("Free"):"Gratuit"}</div><ul><li>${en?pmbTr("Essential Revit modules"):"Modules Revit essentiels"}</li><li>Viewer IFC</li><li>${en?pmbTr("No credit card required"):"Accès sans carte bancaire"}</li></ul><a class="btn" href="downloads.html?plan=pmb-free">${en?pmbTr("See access options"):"Voir les modalités d’accès"}</a></article><article class="pmbSuiteCard featured"><span class="pmbSuiteBadge">Revit + IFC</span><div class="eyebrow">${en?pmbTr("Production + control"):"Production + contrôle"}</div><h3>PMB BIM Suite</h3><p class="desc">${en?pmbTr("The core suite for Revit production and IFC quality control."):"Le cœur de l’écosystème pour produire dans Revit et contrôler vos IFC."}</p>${suitePrice("suite")}<ul><li>PMB Revit Pro</li><li>IFC Control</li><li>${en?pmbTr("Quality rules and analyses"):"Règles et analyses qualité"}</li><li>${en?pmbTr("Advanced Revit automation"):"Automatisations Revit avancées"}</li></ul><a class="btn primary" href="downloads.html?plan=bim-suite">${en?pmbTr("See access options"):"Voir les modalités d’accès"}</a></article><article class="pmbSuiteCard"><div class="eyebrow">${en?pmbTr("Full suite"):"Suite complète"}</div><h3>PMB BIM Suite Premium</h3><p class="desc">${en?pmbTr("For BIM managers and recurring quality-control workflows."):"Pour les BIM managers et les workflows de contrôle récurrents."}</p>${suitePrice("suitePremium")}<ul><li>PMB Revit Premium</li><li>IFC Pro</li><li>${en?pmbTr("Analysis history"):"Historique des analyses"}</li><li>${en?pmbTr("Issues and advanced tracking"):"Issues et suivi avancé"}</li><li>${en?pmbTr("All Premium modules"):"Tous les modules Premium"}</li></ul><a class="btn" href="downloads.html?plan=bim-suite-premium">${en?pmbTr("See access options"):"Voir les modalités d’accès"}</a></article></div><div class="pmbStandalone"><div class="kicker">${en?pmbTr("STANDALONE"):"À LA CARTE"}</div><h3>${en?pmbTr("Need only one product?"):"Besoin d’un seul produit ?"}</h3><p class="lead">${en?pmbTr("Standalone Revit and IFC plans are planned. Online purchase will open with the public launch."):"Les abonnements Revit et IFC séparés sont prévus. L’achat en ligne ouvrira avec le lancement public."}</p><div class="pmbStandaloneGrid"><div class="pmbMiniPlan"><strong>PMB Revit Pro</strong>${standalonePrice("revitPro")}</div><div class="pmbMiniPlan"><strong>PMB Revit Premium</strong>${standalonePrice("revitPremium")}</div><div class="pmbMiniPlan"><strong>IFC Control</strong>${standalonePrice("ifcControl")}</div><div class="pmbMiniPlan"><strong>IFC Pro</strong>${standalonePrice("ifcPro")}</div></div><p class="pmbPricingNote">${en?pmbTr("Indicative prices per user, excluding VAT where applicable. Online sales are not open yet. Compare annual bundle and standalone prices before choosing. The IFC beta can be downloaded with a free account; advanced access is assigned separately."):"Tarifs envisagés par utilisateur, hors taxes le cas échéant. Les offres ne sont pas encore ouvertes à l’achat en ligne. Comparez les tarifs annuels des offres groupées et séparées avant de choisir. La bêta IFC est téléchargeable avec un compte gratuit ; les droits avancés sont attribués séparément."}</p></div></div>`;
-function init(){const target=document.querySelector('#pricing');if(!target)return;target.innerHTML=html;target.querySelectorAll('.pmbPricingTabs button').forEach(btn=>btn.addEventListener('click',()=>{target.querySelectorAll('.pmbPricingTabs button').forEach(b=>b.classList.toggle('active',b===btn));const annual=btn.dataset.period==='annual';target.querySelectorAll('.pmbSuitePrice[data-monthly]').forEach(el=>{el.innerHTML=annual?`<del title="${en?pmbTr("12 monthly payments"):"12 mensualités"}">${el.dataset.listAnnual}</del> ${el.dataset.annual} <small>${en?pmbTr("/ year"):"/ an"}</small>`:`${el.dataset.monthly} <small>${en?pmbTr("/ month"):"/ mois"}</small>`});target.querySelectorAll('.pmbAnnual[data-monthly]').forEach(el=>el.textContent=annual?el.dataset.annual:el.dataset.monthly)}))}
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+  // Commercial catalogue, in cents per user, excluding VAT.
+  // Technical entitlement codes remain independent of these public offers.
+  const prices = {
+    ifcPro: { monthly: 4990, annual: 49900 },
+    revitPro: { monthly: 990, annual: 8900 }
+  };
+  const money = cents => (cents / 100).toFixed(cents % 100 ? 2 : 0).replace('.', ',') + ' €';
+  const monthlyEquivalent = annual => {
+    const formatted = (Math.round(annual / 12) / 100).toFixed(2).replace('.', locale === 'en' ? '.' : ',') + ' €';
+    return (en ? pmbTr("equivalent to {{price}} / month") : "soit {{price}} / mois").replace('{{price}}', formatted);
+  };
+  const paidPrice = key => {
+    const {monthly, annual} = prices[key];
+    return `<div class="pmbSuitePrice" data-plan="${key}" data-monthly="${money(monthly)}" data-annual="${money(annual)}" data-list-annual="${money(monthly * 12)}">${money(monthly)} <small>${en ? pmbTr("/ month") : "/ mois"}</small></div>
+      <div class="pmbAnnual" data-monthly="${money(annual)} / ${en ? pmbTr("year") : "an"}" data-annual="${monthlyEquivalent(annual)}">${money(annual)} / ${en ? pmbTr("year") : "an"}</div>`;
+  };
+  const freePrice = key => `<div class="pmbSuitePrice" data-plan="${key}">0 €</div><div class="pmbAnnual">${en ? pmbTr("Free") : "Gratuit"}</div>`;
+  const access = (product, primary = false) => `<a class="btn${primary ? ' primary' : ''}" href="downloads.html#${product}">${en ? pmbTr("See access options") : "Voir les modalités d’accès"}</a>`;
+  const html = `<div class="wrap">
+    <div class="sectionHead"><div><div class="kicker">${en ? pmbTr("PRICING") : "TARIFS"}</div>
+      <h2>${en ? pmbTr("Two products. Free or Pro.") : "Deux produits. Free ou Pro."}</h2></div>
+      <p class="pmbPricingIntro">${en ? pmbTr("One free and one Pro plan for each product. Prices are indicative, per user, excluding VAT. Online sales are not open yet.") : "Une offre gratuite et une offre Pro pour chaque produit. Tarifs indicatifs HT par utilisateur. L’achat en ligne n’est pas encore ouvert."}</p>
+    </div>
+    <div class="pmbPricingTabs" role="group" aria-label="${en ? pmbTr("Billing period") : "Période de facturation"}">
+      <button type="button" class="active" aria-pressed="true" data-period="monthly">${en ? pmbTr("Monthly") : "Mensuel"}</button>
+      <button type="button" aria-pressed="false" data-period="annual">${en ? pmbTr("Annual") : "Annuel"}</button>
+    </div>
+    <h3 class="pmbProductHeading">PMB IFC Platform</h3>
+    <div class="pmbSuiteGrid">
+      <article class="pmbSuiteCard"><h4>IFC Free</h4>
+        <p class="desc">${en ? pmbTr("View, explore and coordinate IFC models.") : "Consultez, explorez et coordonnez vos maquettes IFC."}</p>
+        ${freePrice("ifcFree")}
+        <ul><li>${en ? pmbTr("IFC Viewer") : "Viewer IFC"}</li>
+          <li>${en ? pmbTr("Model federation and IFC properties") : "Fédération de maquettes et propriétés IFC"}</li>
+          <li>${en ? pmbTr("BCF & Issues") : "Gestion BCF"}</li>
+          <li>${en ? pmbTr("No credit card required") : "Accès sans carte bancaire"}</li></ul>
+        ${access("ifc")}
+      </article>
+      <article class="pmbSuiteCard featured"><h4>IFC Pro</h4>
+        <p class="desc">${en ? pmbTr("The complete platform for professional BIM quality control.") : "La plateforme complète pour le contrôle qualité BIM professionnel."}</p>
+        ${paidPrice("ifcPro")}
+        <ul><li>${en ? pmbTr("Everything in IFC Free") : "Toutes les fonctionnalités IFC Free"}</li>
+          <li>${en ? pmbTr("Quality rules and analyses") : "Règles et analyses qualité"}</li>
+          <li>Smart Views</li>
+          <li>${en ? pmbTr("Version comparison and georeferencing") : "Comparaison de versions et géoréférencement"}</li>
+          <li>${en ? pmbTr("Quantities and planning") : "Quantités et planning"}</li>
+          <li>${en ? pmbTr("IFC optimization and Data Manager") : "Optimiseur IFC et Data Manager"}</li>
+          <li>${en ? pmbTr("Analysis history and reports") : "Historique des analyses et rapports"}</li></ul>
+        <p class="pmbTrialNote">${en ? pmbTr("A 14-day Pro trial is planned for the commercial launch.") : "Essai Pro de 14 jours prévu au lancement commercial."}</p>
+        ${access("ifc", true)}
+      </article>
+    </div>
+    <div class="pmbStandalone">
+      <h3 class="pmbProductHeading">PMB Revit Plugin</h3>
+      <p class="lead">${en ? pmbTr("A separate plugin for Revit production and automation.") : "Un plugin indépendant pour la production et l’automatisation Revit."}</p>
+      <div class="pmbSuiteGrid pmbRevitGrid">
+        <article class="pmbSuiteCard"><h4>Revit Free</h4>
+          <p class="desc">${en ? pmbTr("Discover the essential Revit tools.") : "Découvrez les outils essentiels pour Revit."}</p>
+          ${freePrice("revitFree")}
+          <ul><li>${en ? pmbTr("Essential Revit modules") : "Modules Revit essentiels"}</li></ul>${access("revit")}
+        </article>
+        <article class="pmbSuiteCard featured"><h4>Revit Pro</h4>
+          <p class="desc">${en ? pmbTr("Advanced tools for everyday BIM production.") : "Des outils avancés pour la production BIM au quotidien."}</p>
+          ${paidPrice("revitPro")}
+          <ul><li>${en ? pmbTr("Everything in Revit Free") : "Toutes les fonctionnalités Revit Free"}</li>
+            <li>${en ? pmbTr("Advanced Revit automation") : "Automatisations Revit avancées"}</li></ul>${access("revit", true)}
+        </article>
+      </div>
+    </div>
+    <p class="pmbPricingNote">${en ? pmbTr("The IFC beta can be downloaded with a free account; advanced access is assigned separately. Paid plans and online purchases will open at launch.") : "La bêta IFC est téléchargeable avec un compte gratuit ; les droits avancés sont attribués séparément. Les abonnements payants et l’achat en ligne ouvriront au lancement."}</p>
+  </div>`;
+  function init() {
+    const target = document.querySelector('#pricing');
+    if (!target) return;
+    target.innerHTML = html;
+    const buttons = target.querySelectorAll('.pmbPricingTabs button');
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+      buttons.forEach(b => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-pressed', String(b === btn));
+      });
+      const annual = btn.dataset.period === 'annual';
+      target.querySelectorAll('.pmbSuitePrice[data-monthly]').forEach(el => {
+        el.innerHTML = annual
+          ? `<del title="${en ? pmbTr("12 monthly payments") : "12 mensualités"}">${el.dataset.listAnnual}</del> ${el.dataset.annual} <small>${en ? pmbTr("/ year") : "/ an"}</small>`
+          : `${el.dataset.monthly} <small>${en ? pmbTr("/ month") : "/ mois"}</small>`;
+      });
+      target.querySelectorAll('.pmbAnnual[data-monthly]').forEach(el => el.textContent = annual ? el.dataset.annual : el.dataset.monthly);
+    }));
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
 })();

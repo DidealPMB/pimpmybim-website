@@ -156,7 +156,7 @@ function renderOtherSessions(snapshot){
     row.append(info,status);list.appendChild(row)
   })
 }
-function planLabel(code,name,product){if(product==="PMB-REVIT")return name||("Revit "+(code||"Free"));const c=String(code||"FREE").toUpperCase();if(c==="PREMIUM")return"IFC Pro";if(c==="PRO")return"IFC Control";if(c==="FREE")return"IFC Viewer";if(c==="TRIAL")return"IFC Trial";if(c==="OWNER"||c==="PROMAX")return"PMB Owner";return name||("PMB "+c)}
+function planLabel(code,name,product){if(product==="PMB-REVIT")return name||("Revit "+(code||"Free"));const c=String(code||"FREE").toUpperCase();if(c==="PREMIUM")return"IFC Pro";if(c==="PRO")return"IFC Control";if(c==="FREE")return"IFC Free";if(c==="TRIAL")return"IFC Trial";if(c==="OWNER"||c==="PROMAX")return"PMB Owner";return name||("PMB "+c)}
 function projectLimitText(value){return value===null||value===undefined?accountTr("Non renseigné"):String(value)}
 function initials(name){const parts=String(name||"P").trim().split(/\s+/).filter(Boolean);return (parts[0]?.[0]||"P")+(parts.length>1?(parts.at(-1)?.[0]||""):"")}
 const featureCatalog = {
@@ -637,7 +637,7 @@ function renderBillingCycle(){
   document.querySelectorAll(".accountPlanPrice [data-monthly][data-yearly]").forEach(el=>{el.textContent=accountTr(el.dataset[billingCycle]||el.textContent)})
 }
 function choosePlan(plan){
-  const status=$("planChoiceStatus"),label=plan==="PRO"?"IFC Control":plan==="PREMIUM"?"IFC Pro":"IFC Viewer";
+  const status=$("planChoiceStatus"),label=plan==="PRO"?"IFC Control":plan==="PREMIUM"?"IFC Pro":"IFC Free";
   localStorage.setItem("pmb-account-plan-intent-v1",JSON.stringify({plan,billingCycle,selectedAt:new Date().toISOString()}));
   status.hidden=false;status.className="planChoiceStatus success";
   status.textContent=accountPlanChoiceText(label,billingCycle,plan==="FREE")
