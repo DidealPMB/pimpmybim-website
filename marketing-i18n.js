@@ -98,6 +98,14 @@
     "Visualizador gratuito",
     "Kostenloser Viewer"
   ],
+  "ifcDemoTitle": [
+    "PMB IFC Platform en action.",
+    "PMB IFC Platform in action.",
+    "PMB IFC Platform en acción.",
+    "PMB IFC Platform in azione.",
+    "PMB IFC Platform em ação.",
+    "PMB IFC Platform in Aktion."
+  ],
   "demoLabel": [
     "Démonstration de la plateforme IFC",
     "IFC platform demonstration",

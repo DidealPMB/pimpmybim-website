@@ -26,3 +26,16 @@ test('IFC module cards lead to real documentation sections and use PMB artwork',
   assert.equal([...html.matchAll(/class="mk-module-icon"/g)].length,6);
  }
 });
+
+test('the homepage retains the animated identity and a dedicated wide IFC demo player',()=>{
+ const html=read('index.html');
+ assert.match(html,/class="productStage mk-brand-stage"/);
+ assert.match(html,/href="#ifc-demo"/);
+ const section=html.match(/<section[^>]*id="ifc-demo"[^>]*>[\s\S]*?<\/section>/)?.[0];
+ assert.ok(section);
+ assert.match(section,/class="mk-media mk-media-wide"/);
+ assert.match(section,/<video controls playsinline/);
+ assert.match(section,/\/assets\/videos\/PMB-IFC-DEMO\.mp4/);
+ assert.ok(html.indexOf('id="ifc"')<html.indexOf('id="ifc-demo"'));
+ assert.ok(html.indexOf('id="ifc-demo"')<html.indexOf('id="pricing"'));
+});

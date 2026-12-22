@@ -206,6 +206,9 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
                 assert.equal(await page.locator('.mk-module-grid .mk-module').count(), 6, 'Six IFC feature categories');
                 assert.equal(await page.locator('.mk-brand-stage .coreCard img').getAttribute('src'), '/assets/icons/marketing/logo.webp');
                 assert.equal(await page.locator('.mk-brand-stage .orbitIcon').count(), 4);
+                assert.equal(await page.locator('#ifc-demo video source').getAttribute('src'), '/assets/videos/PMB-IFC-DEMO.mp4');
+                assert.equal(await page.locator('#ifc-demo video[controls][playsinline]').count(), 1);
+                assert.equal(await page.locator('.mk-hero .mk-outline').getAttribute('href'), '#ifc-demo');
                 assert.equal(await page.locator('a.mk-module[href^="/docs-app.html#"]').count(), 6);
                 assert.equal(await page.locator('.mk-step-number').count(), 0);
                 assert.equal(await page.locator('video[autoplay]').count(), 0, 'No autoplay video');
@@ -296,17 +299,19 @@ const ogLocales = { fr: 'fr_FR', en: 'en_GB', es: 'es_ES', it: 'it_IT', pt: 'pt_
         assert.equal(await resources.getAttribute('aria-expanded'), 'false');
         if (width <= 900) await page.locator('.mobileMenuBtn').click();
         await page.locator('.mk-hero .mk-outline').click();
-        await page.waitForURL(/demo\.html#ifc-demo$/);
+        await page.waitForURL(/index\.html#ifc-demo$/);
+        await page.locator('#ifc-demo video').waitFor({ state: 'visible' });
+        const demoWidth = await page.locator('#ifc-demo video').evaluate(el => el.getBoundingClientRect().width);
+        assert.ok(demoWidth >= Math.min(width * .85, 1000), 'IFC video should occupy the available width');
         await page.goto(url + '/index.html');
         await page.locator('a.mk-module').first().click();
         await page.waitForURL(/docs-app\.html#viewer$/);
         await page.locator('#viewer').waitFor({ state: 'attached' });
         await page.goto(url + '/index.html');
         await page.locator('.mk-hero .mk-primary').click();
-        await page.waitForURL(/downloads\.html#ifc$/);
-        await page.locator('#downloadGate').waitFor({ state: 'visible' });
-        await page.locator('#downloadGate a').click();
+        // Unauthenticated downloads intentionally redirect straight to sign-in.
         await page.waitForURL(/account\.html\?returnTo=downloads/);
+        await page.locator('#loginForm').waitFor({ state: 'visible' });
         await page.goto(url + '/index.html');
         await page.locator('.pmbPricingTabs [data-period="annual"]').click();
         assert.equal(await page.locator('.pmbPricingTabs [data-period="annual"]').getAttribute('aria-pressed'),'true');
