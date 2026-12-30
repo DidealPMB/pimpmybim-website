@@ -617,6 +617,15 @@ async function authenticate(path,payload){
   await loadDashboard()
 }
 function switchAuth(mode){
+  // A cached v1 document can still load the new script. Never submit the old alias.
+  if(mode==="register" && !$("registerFirstName")){
+    const url=new URL(location.href);
+    if(url.searchParams.get("form")!=="2"){
+      url.searchParams.set("form","2");
+      location.replace(url.pathname+url.search+url.hash);
+    }else showNotice(accountTr("Le formulaire a changé. Rechargez la page avant de vous inscrire."),"error");
+    return;
+  }
   const login=mode==="login";
   $("loginForm").hidden=!login;
   $("registerForm").hidden=login;
@@ -702,6 +711,9 @@ async function registrationTermsVersion(){
   if(get(current,"currentVersion","CurrentVersion")!==displayedTermsVersion){
     throw new Error(accountTr("Les conditions d’utilisation ont changé. Rechargez la page ou réessayez ultérieurement."));
   }
+  if(get(current,"registrationSchema","RegistrationSchema")!==2){
+    throw Object.assign(new Error("Registration schema unavailable"),{data:{code:"REGISTRATION_FORM_OUTDATED"}});
+  }
   return displayedTermsVersion;
 }
 function accountSecurityError(err){
@@ -711,6 +723,7 @@ function accountSecurityError(err){
     const count=Math.ceil(seconds);return accountTr("Trop de tentatives de connexion.")+(Number.isFinite(seconds)&&seconds>0?" "+accountTr("Réessayez dans ")+count+accountTr(count===1?" seconde.":" secondes."):" "+accountTr("Réessayez dans quelques instants."));
   }
   if(code==="PASSWORD_TOO_COMMON"||code==="PASSWORD_COMPROMISED")return accountTr("Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.");
+  if(code==="REGISTRATION_FORM_OUTDATED")return accountTr("Le formulaire a changé. Rechargez la page avant de vous inscrire.");
   if(code==="REGISTRATION_TEMPORARILY_DISABLED")return accountTr("Les inscriptions sont temporairement suspendues.");
   if(code==="PASSWORD_CHECK_UNAVAILABLE"||err.status===503)return accountTr("Le service de vérification est temporairement indisponible. Réessayez ultérieurement.");
   if(code==="PASSWORD_POLICY_VIOLATION")return accountTr("Le mot de passe ne respecte pas les critères indiqués.");

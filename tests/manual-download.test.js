@@ -61,6 +61,7 @@ test("distribution blocks direct binaries while retaining legacy updates only wh
   assert.equal(await get(revit.replace("PMB","%50MB")),403);
   assert.equal(await get(ifc,"false"),403);
   assert.equal(await get(ifc),200);
+  assert.equal(await get(ifc,""),200);
   assert.equal(await get("/beta/latest.json"),200);
   assert.equal(await get("/revit/beta/installer/latest.json"),200);
   assert.equal(await get("/revit/beta/update.zip"),200);

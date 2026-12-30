@@ -251,6 +251,13 @@ window.PMBAccountTranslations = {
     "Empresa declarada (opcional)",
     "Angegebenes Unternehmen (optional)"
   ],
+  "Le formulaire a changé. Rechargez la page avant de vous inscrire.": [
+    "The form has changed. Reload the page before registering.",
+    "El formulario ha cambiado. Recarga la página antes de registrarte.",
+    "Il modulo è cambiato. Ricarica la pagina prima di registrarti.",
+    "O formulário mudou. Recarregue a página antes de se registar.",
+    "Das Formular hat sich geändert. Laden Sie vor der Registrierung die Seite neu."
+  ],
   "Nom affiché": [
     "Display name",
     "Nombre visible",

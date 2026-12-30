@@ -1,0 +1,9 @@
+name = "pmb-distribution"
+main = "distribution.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "download.pimpmybim.fr/revit/beta/*", zone_name = "pimpmybim.fr" }]
+
+[vars]
+LEGACY_IFC_UPDATES = "true"
