@@ -3,7 +3,7 @@ const downloadEnglish = () => (localStorage.getItem('pmb-site-lang') || document
 const SESSION_KEY = "pmb-account-web-session-v1";
 const requestedVersion = new URLSearchParams(location.search).get("version");
 const versionPattern = /^\d+\.\d+\.\d+(?:-[\w.-]+)?$/;
-const LOGIN_URL = "/account.html?returnTo=downloads" + (requestedVersion && versionPattern.test(requestedVersion) ? "&version=" + encodeURIComponent(requestedVersion) : "");
+const LOGIN_URL = "/account.html?returnTo=downloads" + (requestedVersion && versionPattern.test(requestedVersion) ? "&version=" + encodeURIComponent(requestedVersion) : location.hash === "#revit" ? "&product=revit" : "");
 let currentAccountProfile = null;
 function readSession() {
   try { return JSON.parse(sessionStorage.getItem(SESSION_KEY) || "null"); }
@@ -52,6 +52,22 @@ async function requireSession() {
   location.replace(LOGIN_URL);
   return false;
 }
+async function downloadInstaller(product, version) {
+  const session = readSession();
+  const response = await fetch("/api/download?product=" + product + "&version=" + encodeURIComponent(version), {
+    headers: { Authorization: "Bearer " + (session?.accessToken || session?.AccessToken) },
+    cache: "no-store", redirect: "error"
+  });
+  if (response.status === 401) return location.replace(LOGIN_URL);
+  if (!response.ok || response.headers.get("content-type") !== "application/octet-stream") {
+    throw new Error("Installer unavailable");
+  }
+  const anchor = document.createElement("a");
+  anchor.href = URL.createObjectURL(await response.blob());
+  anchor.download = product === "revit" ? "PMB-Revit-Plugin-Beta-01-Setup.exe" : "PMB-IFC-Platform-Setup-" + version + ".exe";
+  anchor.click();
+  setTimeout(() => URL.revokeObjectURL(anchor.href), 60000);
+}
 async function showIfcRelease() {
   const link = document.getElementById("ifcReleaseLink");
   const version = document.getElementById("ifcReleaseVersion");
@@ -70,7 +86,7 @@ async function showIfcRelease() {
     link.removeAttribute("aria-disabled");
     link.onclick = async event => {
       event.preventDefault();
-      try { if (await requireSession()) location.assign(release.downloadUrl); }
+      try { if (await requireSession()) await downloadInstaller("ifc", release.version); }
       catch { version.textContent = (downloadEnglish() ? pmbTr("Unable to verify your session. Please try again.") : "Impossible de vérifier votre session. Réessayez."); }
     };
   } catch { version.textContent = (downloadEnglish() ? pmbTr("Download temporarily unavailable. Please try again later.") : "Téléchargement temporairement indisponible. Réessayez plus tard."); }
@@ -103,7 +119,7 @@ async function showRevitRelease() {
     link.onclick = async event => {
       event.preventDefault();
       try {
-        if (await requireSession() && hasActiveRevitBetaAccess()) location.assign(release.downloadUrl);
+        if (await requireSession() && hasActiveRevitBetaAccess()) await downloadInstaller("revit", release.version);
         else status.textContent = downloadEnglish()
           ? pmbTr("An active PMB Revit BETA licence is required.")
           : "Une licence PMB Revit BÊTA active est nécessaire.";

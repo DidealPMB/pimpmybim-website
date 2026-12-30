@@ -230,6 +230,27 @@ window.PMBAccountTranslations = {
     "Guardar nova palavra-passe",
     "Neues Passwort speichern"
   ],
+  "Prénom": [
+    "First name",
+    "Nombre",
+    "Nome",
+    "Nome",
+    "Vorname"
+  ],
+  "Nom de famille": [
+    "Last name",
+    "Apellidos",
+    "Cognome",
+    "Apelido",
+    "Nachname"
+  ],
+  "Entreprise déclarée (facultatif)": [
+    "Declared company (optional)",
+    "Empresa declarada (opcional)",
+    "Azienda dichiarata (facoltativa)",
+    "Empresa declarada (opcional)",
+    "Angegebenes Unternehmen (optional)"
+  ],
   "Nom affiché": [
     "Display name",
     "Nombre visible",

@@ -13,9 +13,25 @@ let passwordResetToken="";
 const $=id=>document.getElementById(id);
 const authView=$("authView"),dashboardView=$("dashboardView"),guestHero=$("guestHero"),notice=$("accountNotice");
 let session=loadSession();
-const returnToDownloads=new URLSearchParams(location.search).get("returnTo")==="downloads";
-const requestedDownloadVersion=new URLSearchParams(location.search).get("version");
-const downloadsReturnUrl="/downloads.html"+(requestedDownloadVersion&&/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(requestedDownloadVersion)?"?version="+encodeURIComponent(requestedDownloadVersion):"");
+// Email verification may open a new tab. Keep only the allowlisted destination.
+const downloadIntentKey="pmb-download-intent";
+const accountParams=new URLSearchParams(location.search);
+let pendingDownload;
+if(accountParams.has("verify")){
+  try {
+    const saved=JSON.parse(localStorage.getItem(downloadIntentKey));
+    if(saved?.expires>Date.now())pendingDownload=saved;
+  } catch {}
+}
+const returnToDownloads=accountParams.get("returnTo")==="downloads"||Boolean(pendingDownload);
+const requestedDownloadVersion=accountParams.get("version")||pendingDownload?.version;
+const requestedRevit=accountParams.get("product")==="revit"||pendingDownload?.revit===true;
+const validVersion=requestedDownloadVersion&&/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(requestedDownloadVersion);
+const downloadsReturnUrl="/downloads.html"+(validVersion?"?version="+encodeURIComponent(requestedDownloadVersion):requestedRevit?"#revit":"");
+function resumeDownload(){
+  try { localStorage.removeItem(downloadIntentKey); } catch {}
+  location.replace(downloadsReturnUrl);
+}
 let currentPlanCode="";
 let billingCycle="monthly";
 
@@ -504,6 +520,9 @@ function renderDashboard(profile,ent,devices){
   $("sidebarEmail").textContent=email;
   $("accountAvatar").textContent=initials(display).toUpperCase();
   $("profileName").textContent=display;
+  $("profileFirstName").textContent=get(profile,"firstName","FirstName")||"—";
+  $("profileLastName").textContent=get(profile,"lastName","LastName")||"—";
+  $("profileDeclaredCompanyName").textContent=get(profile,"declaredCompanyName","DeclaredCompanyName")||"—";
   $("profileEmail").textContent=email||"—";
   $("profileStatus").textContent=disabled?accountTr("Désactivé"):accountTr("Actif");
   $("profileStatusBadge").textContent=disabled?accountTr("Désactivé"):accountTr("Compte actif");
@@ -594,7 +613,7 @@ async function loadDashboard(){
 async function authenticate(path,payload){
   const data=await request(path,{method:"POST",body:JSON.stringify(payload)});
   saveSession(data);
-  if(returnToDownloads){await activeProfile();location.replace(downloadsReturnUrl);return;}
+  if(returnToDownloads){await activeProfile();resumeDownload();return;}
   await loadDashboard()
 }
 function switchAuth(mode){
@@ -792,7 +811,9 @@ $("registerForm")?.addEventListener("submit",async e=>{
     const result=await request("/api/account/register",{
       method:"POST",
       body:JSON.stringify({
-        displayName:$("registerName").value.trim(),
+        firstName:$("registerFirstName").value.trim(),
+        lastName:$("registerLastName").value.trim(),
+        declaredCompanyName:$("registerDeclaredCompanyName").value.trim(),
         email:$("registerEmail").value.trim(),
         password,
         turnstileToken:captchaToken,
@@ -800,6 +821,12 @@ $("registerForm")?.addEventListener("submit",async e=>{
         termsVersion
       })
     });
+    if(returnToDownloads){
+      try { localStorage.setItem(downloadIntentKey,JSON.stringify({
+        version:validVersion?requestedDownloadVersion:null,
+        revit:requestedRevit,expires:Date.now()+1800000
+      })); } catch {}
+    }
     $("registerForm").reset();saveSession(null);switchAuth("login");
     showNotice(accountApiMessage(result.message,"Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail."),"success")
   }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
@@ -956,7 +983,7 @@ async function handlePasswordResetLink(){
   if(await handleVerificationLink())return;
   if(await handlePasswordResetLink())return;
   if(!session){showGuest();if(returnToDownloads)showNotice(accountTr("Connectez-vous ou créez un compte gratuit pour accéder aux téléchargements."),"info");return}
-  try{if(returnToDownloads){await activeProfile();location.replace(downloadsReturnUrl);return;}await loadDashboard()}
+  try{if(returnToDownloads){await activeProfile();resumeDownload();return;}await loadDashboard()}
   catch{saveSession(null);showGuest();showNotice(accountTr("Votre session a expiré. Connectez-vous à nouveau."),"error")}
 })();
 })();
