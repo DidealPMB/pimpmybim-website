@@ -3,11 +3,11 @@ import test from "node:test";
 import vm from "node:vm";
 import {readFileSync} from "node:fs";
 const source=readFileSync(new URL("../ifc-downloads.js",import.meta.url),"utf8");
-function setup(session,fetch,search=""){
+function setup(session,fetch,search="",hash=""){
  const storage=new Map(session?[["pmb-account-web-session-v1",JSON.stringify(session)]]:[]);
  const redirects=[],downloads=[],elements=new Map();
  function element(id){if(!elements.has(id))elements.set(id,{style:{},hidden:false,attrs:{},textContent:"",removeAttribute(k){delete this.attrs[k];if(k==="href")delete this.href},setAttribute(k,v){this.attrs[k]=v},querySelector(){return this.anchor??={}}});return elements.get(id)}
- const c=vm.createContext({URLSearchParams,fetch,Event,localStorage:{getItem:k=>k==='pmb-site-lang'?'fr':null},location:{search,replace:x=>redirects.push(x),assign:x=>downloads.push(x)},sessionStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},window:{addEventListener(){},dispatchEvent(){}},document:{getElementById:element}});
+ const c=vm.createContext({URLSearchParams,URL,setTimeout:fn=>fn(),fetch,Event,localStorage:{getItem:k=>k==='pmb-site-lang'?'fr':null},location:{search,hash,replace:x=>redirects.push(x),assign:x=>downloads.push(x)},sessionStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},window:{addEventListener(){},dispatchEvent(){}},document:{createElement:()=>({click(){downloads.push(this.download)}}),getElementById:element}});
  vm.runInContext(source,c);
  return {c,redirects,downloads,element,storage};
 }
@@ -18,6 +18,11 @@ const revitRelease={commercialName:"PMB Revit Plugin — Beta 01",version:"1.1.0
 test("anonymous visitor redirected with requested version preserved",async()=>{
  const h=setup(null,()=>assert.fail("anonymous fetch"),"?version=1.0.0-beta.2");
  await h.c.bootDownloads();assert.deepEqual(h.redirects,["/account.html?returnTo=downloads&version=1.0.0-beta.2"]);assert.equal(h.element("downloadContent").hidden,true);
+});
+test("Revit selection survives the login redirect",async()=>{
+ const h=setup(null,()=>assert.fail("anonymous fetch"),"","#revit");
+ await h.c.bootDownloads();
+ assert.deepEqual(h.redirects,["/account.html?returnTo=downloads&product=revit"]);
 });
 test("disabled or unverified profiles cannot download",async()=>{
  for(const profile of [{status:"Disabled",emailVerified:true},{status:"Active",emailVerified:false},null,{}]){
@@ -50,6 +55,7 @@ test("invalid installer URL is never enabled",async()=>{
 });
 test("active PMB Revit beta account can download the validated universal installer",async()=>{
  const h=setup(token,async(path)=>{
+  if(path==="/api/download?product=revit&version="+revitRelease.version)return new Response(new Uint8Array([1]),{headers:{"Content-Type":"application/octet-stream"}});
   if(path==="/api/account/me")return Response.json(revitBeta);
   if(path==="/api/updates/revit-latest")return Response.json(revitRelease);
   return Response.json({channel:"beta",version:"1.0.0-beta.3",downloadUrl:"https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-1.0.0-beta.3.exe"});
@@ -58,7 +64,7 @@ test("active PMB Revit beta account can download the validated universal install
  assert.equal(h.element("revitReleaseLink").attrs["aria-disabled"],undefined);
  assert.equal(h.element("revitReleaseSha").textContent,revitRelease.sha256);
  await h.element("revitReleaseLink").onclick({preventDefault(){}});
- assert.deepEqual(h.downloads,[revitRelease.downloadUrl]);
+ assert.deepEqual(h.downloads,["PMB-Revit-Plugin-Beta-01-Setup.exe"]);
 });
 test("verified Free account cannot download the Revit beta installer",async()=>{
  const free={...active,licenses:[]};

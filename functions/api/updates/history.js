@@ -1,6 +1,6 @@
 import { onRequestGet as latest } from "./latest.js";
 
-export async function onRequestGet({ request }) {
+export async function onRequestGet({ request, env }) {
   const headers = { "Cache-Control": "no-store" };
   const url = new URL(request.url);
   url.searchParams.set("channel", "beta");
@@ -16,6 +16,10 @@ export async function onRequestGet({ request }) {
       const found = await Promise.all(versions.map(async version => {
         const downloadUrl = "https://download.pimpmybim.fr/beta/PMB-IFC-Platform-Setup-" + version + ".exe";
         try {
+          if (env?.MANUAL_INSTALLERS) {
+            const object = await env.MANUAL_INSTALLERS.head(new URL(downloadUrl).pathname.slice(1));
+            return object?.size > 0 ? { version, downloadUrl } : null;
+          }
           const check = await fetch(downloadUrl, { method: "HEAD", redirect: "manual", cf: { cacheTtl: 0 } });
           return check.ok && Number(check.headers.get("content-length")) > 0 && !/text\/html/i.test(check.headers.get("content-type") || "") ? { version, downloadUrl } : null;
         } catch { return null; }

@@ -1,0 +1,14 @@
+/account
+  Cache-Control: no-store
+/account.html
+  Cache-Control: no-store
+/account.js
+  Cache-Control: no-store
+/translations-account.js
+  Cache-Control: no-store
+/downloads
+  Cache-Control: no-store
+/downloads.html
+  Cache-Control: no-store
+/ifc-downloads.js
+  Cache-Control: no-store

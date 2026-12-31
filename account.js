@@ -13,9 +13,25 @@ let passwordResetToken="";
 const $=id=>document.getElementById(id);
 const authView=$("authView"),dashboardView=$("dashboardView"),guestHero=$("guestHero"),notice=$("accountNotice");
 let session=loadSession();
-const returnToDownloads=new URLSearchParams(location.search).get("returnTo")==="downloads";
-const requestedDownloadVersion=new URLSearchParams(location.search).get("version");
-const downloadsReturnUrl="/downloads.html"+(requestedDownloadVersion&&/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(requestedDownloadVersion)?"?version="+encodeURIComponent(requestedDownloadVersion):"");
+// Email verification may open a new tab. Keep only the allowlisted destination.
+const downloadIntentKey="pmb-download-intent";
+const accountParams=new URLSearchParams(location.search);
+let pendingDownload;
+if(accountParams.has("verify")){
+  try {
+    const saved=JSON.parse(localStorage.getItem(downloadIntentKey));
+    if(saved?.expires>Date.now())pendingDownload=saved;
+  } catch {}
+}
+const returnToDownloads=accountParams.get("returnTo")==="downloads"||Boolean(pendingDownload);
+const requestedDownloadVersion=accountParams.get("version")||pendingDownload?.version;
+const requestedRevit=accountParams.get("product")==="revit"||pendingDownload?.revit===true;
+const validVersion=requestedDownloadVersion&&/^\d+\.\d+\.\d+(?:-[\w.-]+)?$/.test(requestedDownloadVersion);
+const downloadsReturnUrl="/downloads.html"+(validVersion?"?version="+encodeURIComponent(requestedDownloadVersion):requestedRevit?"#revit":"");
+function resumeDownload(){
+  try { localStorage.removeItem(downloadIntentKey); } catch {}
+  location.replace(downloadsReturnUrl);
+}
 let currentPlanCode="";
 let billingCycle="monthly";
 
@@ -504,6 +520,9 @@ function renderDashboard(profile,ent,devices){
   $("sidebarEmail").textContent=email;
   $("accountAvatar").textContent=initials(display).toUpperCase();
   $("profileName").textContent=display;
+  $("profileFirstName").textContent=get(profile,"firstName","FirstName")||"—";
+  $("profileLastName").textContent=get(profile,"lastName","LastName")||"—";
+  $("profileDeclaredCompanyName").textContent=get(profile,"declaredCompanyName","DeclaredCompanyName")||"—";
   $("profileEmail").textContent=email||"—";
   $("profileStatus").textContent=disabled?accountTr("Désactivé"):accountTr("Actif");
   $("profileStatusBadge").textContent=disabled?accountTr("Désactivé"):accountTr("Compte actif");
@@ -594,10 +613,19 @@ async function loadDashboard(){
 async function authenticate(path,payload){
   const data=await request(path,{method:"POST",body:JSON.stringify(payload)});
   saveSession(data);
-  if(returnToDownloads){await activeProfile();location.replace(downloadsReturnUrl);return;}
+  if(returnToDownloads){await activeProfile();resumeDownload();return;}
   await loadDashboard()
 }
 function switchAuth(mode){
+  // A cached v1 document can still load the new script. Never submit the old alias.
+  if(mode==="register" && !$("registerFirstName")){
+    const url=new URL(location.href);
+    if(url.searchParams.get("form")!=="2"){
+      url.searchParams.set("form","2");
+      location.replace(url.pathname+url.search+url.hash);
+    }else showNotice(accountTr("Le formulaire a changé. Rechargez la page avant de vous inscrire."),"error");
+    return;
+  }
   const login=mode==="login";
   $("loginForm").hidden=!login;
   $("registerForm").hidden=login;
@@ -683,6 +711,9 @@ async function registrationTermsVersion(){
   if(get(current,"currentVersion","CurrentVersion")!==displayedTermsVersion){
     throw new Error(accountTr("Les conditions d’utilisation ont changé. Rechargez la page ou réessayez ultérieurement."));
   }
+  if(get(current,"registrationSchema","RegistrationSchema")!==2){
+    throw Object.assign(new Error("Registration schema unavailable"),{data:{code:"REGISTRATION_FORM_OUTDATED"}});
+  }
   return displayedTermsVersion;
 }
 function accountSecurityError(err){
@@ -692,6 +723,7 @@ function accountSecurityError(err){
     const count=Math.ceil(seconds);return accountTr("Trop de tentatives de connexion.")+(Number.isFinite(seconds)&&seconds>0?" "+accountTr("Réessayez dans ")+count+accountTr(count===1?" seconde.":" secondes."):" "+accountTr("Réessayez dans quelques instants."));
   }
   if(code==="PASSWORD_TOO_COMMON"||code==="PASSWORD_COMPROMISED")return accountTr("Ce mot de passe est trop courant ou figure dans une fuite connue. Choisissez-en un autre.");
+  if(code==="REGISTRATION_FORM_OUTDATED")return accountTr("Le formulaire a changé. Rechargez la page avant de vous inscrire.");
   if(code==="REGISTRATION_TEMPORARILY_DISABLED")return accountTr("Les inscriptions sont temporairement suspendues.");
   if(code==="PASSWORD_CHECK_UNAVAILABLE"||err.status===503)return accountTr("Le service de vérification est temporairement indisponible. Réessayez ultérieurement.");
   if(code==="PASSWORD_POLICY_VIOLATION")return accountTr("Le mot de passe ne respecte pas les critères indiqués.");
@@ -792,7 +824,9 @@ $("registerForm")?.addEventListener("submit",async e=>{
     const result=await request("/api/account/register",{
       method:"POST",
       body:JSON.stringify({
-        displayName:$("registerName").value.trim(),
+        firstName:$("registerFirstName").value.trim(),
+        lastName:$("registerLastName").value.trim(),
+        declaredCompanyName:$("registerDeclaredCompanyName").value.trim(),
         email:$("registerEmail").value.trim(),
         password,
         turnstileToken:captchaToken,
@@ -800,6 +834,12 @@ $("registerForm")?.addEventListener("submit",async e=>{
         termsVersion
       })
     });
+    if(returnToDownloads){
+      try { localStorage.setItem(downloadIntentKey,JSON.stringify({
+        version:validVersion?requestedDownloadVersion:null,
+        revit:requestedRevit,expires:Date.now()+1800000
+      })); } catch {}
+    }
     $("registerForm").reset();saveSession(null);switchAuth("login");
     showNotice(accountApiMessage(result.message,"Si cette adresse peut être vérifiée, un lien vient d'être envoyé. Consultez votre boîte mail."),"success")
   }catch(err){showNotice(accountSecurityError(err),"error");resetTurnstile()}
@@ -956,7 +996,7 @@ async function handlePasswordResetLink(){
   if(await handleVerificationLink())return;
   if(await handlePasswordResetLink())return;
   if(!session){showGuest();if(returnToDownloads)showNotice(accountTr("Connectez-vous ou créez un compte gratuit pour accéder aux téléchargements."),"info");return}
-  try{if(returnToDownloads){await activeProfile();location.replace(downloadsReturnUrl);return;}await loadDashboard()}
+  try{if(returnToDownloads){await activeProfile();resumeDownload();return;}await loadDashboard()}
   catch{saveSession(null);showGuest();showNotice(accountTr("Votre session a expiré. Connectez-vous à nouveau."),"error")}
 })();
 })();

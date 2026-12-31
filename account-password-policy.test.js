@@ -33,5 +33,21 @@ test("registration sends explicit consent and exact terms version",()=>{
   ctx.request=async()=>({currentVersion:"other"});
   await assert.rejects(ctx.registrationTermsVersion(),/changé/);
   ctx.request=async()=>({currentVersion:"CGU-2026-12-06"});
+  await assert.rejects(ctx.registrationTermsVersion(),err=>err.data.code==="REGISTRATION_FORM_OUTDATED");
+  ctx.request=async()=>({currentVersion:"CGU-2026-12-06",registrationSchema:2});
   assert.equal(await ctx.registrationTermsVersion(),"CGU-2026-12-06");
+});
+
+test("cached v1 document reloads once without losing the download destination",()=>{
+  const fragment=source.slice(source.indexOf("function switchAuth("),source.indexOf("function setAuthStage("));
+  const redirects=[],notices=[];
+  const location={href:"https://pimpmybim.fr/account?returnTo=downloads&product=revit",replace:path=>redirects.push(path)};
+  const ctx=vm.createContext({URL,location,$:()=>null,showNotice:s=>notices.push(s),accountTr:s=>s});
+  vm.runInContext(fragment,ctx);
+  ctx.switchAuth("register");
+  assert.deepEqual(redirects,["/account?returnTo=downloads&product=revit&form=2"]);
+  location.href=new URL(redirects[0],location.href).href;
+  ctx.switchAuth("register");
+  assert.equal(redirects.length,1);
+  assert.match(notices[0],/Rechargez/);
 });
